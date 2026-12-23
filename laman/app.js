@@ -302,10 +302,10 @@ function pilihSusunan(id, garisMasa) {
 function lukisIsu() {
   const nS = namaSumber(), pilihan = location.hash.split("/")[1];
   const lama = [...document.querySelectorAll("details.isu")], terbuka = new Set(lama.filter((d) => d.open).map((d) => d.id));
-  return (data.jejak || []).map((isu, i) => {
+  return (data.jejak || []).map((isu) => {
     const d = el("details", "isu"), s = el("summary"), badan = el("div");
     d.id = `isu-${isu.id}`;
-    d.open = lama.length ? terbuka.has(d.id) : pilihan ? pilihan === isu.id : i === 0;
+    d.open = lama.length ? terbuka.has(d.id) : pilihan === isu.id; // tertutup kecuali dibuka pembaca atau melalui pautan kongsi
     s.append(el("h2", "", isu.tajuk), el("p", "", isu.terang),
       el("p", "meta", `${isu.laporan} laporan daripada ${isu.portal} sumber. Terkini: ${tarikhPendek(isu.hari[0].tarikh)}.`));
     badan.append(butangKongsi(`Jejak isu: ${isu.tajuk}`, "", `${LAMAN}#isu/${isu.id}`, "Kongsi isu ini"));
