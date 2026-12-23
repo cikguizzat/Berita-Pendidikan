@@ -1,8 +1,10 @@
 {
- "dikemaskini": "2026-12-23T02:42:26Z",
+ "dikemaskini": "2026-12-23T06:08:55Z",
  "suapan": {
-  "berjaya": 49,
-  "gagal": []
+  "berjaya": 48,
+  "gagal": [
+   "Google News KPT 1"
+  ]
  },
  "sumber": [
   {
@@ -90,6 +92,144 @@
  ],
  "berita": [
   {
+   "id": "79487c96e7b4",
+   "tajuk": "Explainer-Why are South Korean university students protesting a chief justice's impeachment?",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLTRaVEkxWlIyeWctakhKWlZiRG1MaUdoV1VTOHBHbWF0MzZwSnZaR2I3UU9nMWEtdEhucjViYk5hLWh3VGpDb1ZBRUU0RnFaZjVMdUJwaGc5MTljQjZFYkppZGRsZzhQQmdqdGlkVTh5YWVIT0ZZLVhDX0VTWU1pOFNpTi02N3pRdXQ3aDNrVFlNTko0MnVKekctY21seGJPamdQdHRyeHdEdURpSG5BQ2FDTlhmY0EtOU8tVTVmeHhfMlI5U1dGbjcxRm1keGhHbmpiRGlTazhKZw?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-23T05:58:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "ipt"
+   ],
+   "luar": "bahagian",
+   "kumpulan": "79487c96e7b4"
+  },
+  {
+   "id": "643f199b7b9d",
+   "tajuk": "KPM buka peluang anak warga FGV ke SBP, sekolah khusus",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzJJYkdLeG9kVFRmc2RCTTctWkFSYVo2azQ5UXAzelQ5RjEwUGFNdEl3YVZ1REhnWWp4c1RZOVBBSEdKdFdka0xhMHlzWTV3RE9zWV83WmlxQkQwX1o1UDRGSTE2ZDViNmVmTU9DdUJIcDhfVzV4SGNJbGR4X3pXclRKX2hwSlNZVzFhUzlMYU9VOUdEdGM5blhacDg?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-23T05:45:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ]
+  },
+  {
+   "id": "3ac2f4c485f2",
+   "tajuk": "Education Ministry opens more fully residential, special school opportunities for FGV employees’ children",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc0JVVXpWaE5aN2dWc2lacnc4akVYYXNZNkplVG9KdFp5bFpRSl9yZ2tGZ3RyWlJVMXhGMzRlSzIwYWVEZmRKSnFKbVp2QXg1aURfN29UQlEzZDAyaFphS2xLUjRvWFp2dmdSSHY3bHphUnNlcnRid0h4eTI5MEozYTZSRjF6SFZTazZ1dTNybUZScEZoZFdMbHJiQV9QOUc2dHZ4SnFKdkI1d2s3TUNoTXdtTXpGdjVhdFZhUjl1X3NTblRxNkFGRlBqS1dfdTB4bFNRUVIwRDNhN2pMWlk4MkFZTHFrOExLcDFOT05yUENwUE3SAfgBQVVfeXFMUGhWdjFoQXNrc21BV2dVYXQ5aGRZazBuZXdHUjdPdnpkMWRueWpaRHFFbnJJQmNyX3NNZDB4V21tR2ZZTFI5Y2gxcXl0NV9VclZ5MnA3WGxOaU4xelNkeEFBd3JQbkRKdTJyU0V4akxpc1BMdFF0a0UyZEE4Tjc1QlZRazR6SFZ3UGV3Vk9JZ1JCMTBfbDJfTjNmYlUtOXZZWFlfMUFoS3p3WEtELU5NSmhFSEl0ZU82TGNlc0paVXRaeEZjdTZOZkExNWJrekZnZ0c0Z2g1RS1JVnFyRWI5R05EWmRBS0psN0ROMXBZUkNLYlRiRmFHN1M?oc=5",
+   "sumber": "malaymail",
+   "masa": "2026-12-23T05:32:34Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ]
+  },
+  {
+   "id": "a0f87274116b",
+   "tajuk": "South Korean students to march on parliament over chief justice's impeachment",
+   "url": "https://www.nst.com.my/world/world/2026/12/1604683/south-korean-students-march-parliament-over-chief-justices-impeachment",
+   "sumber": "nst",
+   "masa": "2026-12-23T05:30:28Z",
+   "ringkasan": "SEOUL: Thousands of South Korean university students are set to rally in Seoul on Wednesday to protest parliament’s impeachment of Supreme Court Chief Justice Jo Hee-de, as a campus backlash against the move by the…",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "luar": "bahagian",
+   "kumpulan": "79487c96e7b4"
+  },
+  {
+   "id": "0ae17669defc",
+   "tajuk": "Beri kuasa kepada mahasiswa, warga universiti pilih naib canselor, rektor",
+   "url": "https://www.bharian.com.my/berita/pendidikan/2026/12/1772757/beri-kuasa-kepada-mahasiswa-warga-universiti-pilih-naib-canselor",
+   "sumber": "bharian",
+   "masa": "2026-12-23T05:22:26Z",
+   "ringkasan": "KUALA LUMPUR: Kolektif Mahasiswa UiTM (KMUiTM) menggesa kerajaan melaksanakan reformasi terhadap Akta Universiti Teknologi MARA 1976 bagi memberikan kuasa kepada warga universiti untuk memilih kepimpinan tertinggi…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "kumpulan": "0ae17669defc"
+  },
+  {
+   "id": "0a506be57e8a",
+   "tajuk": "KPM, FGV teroka kerjasama perluas peluang pendidikan anak warga kerja",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1772755/kpm-fgv-teroka-kerjasama-perluas-peluang-pendidikan-anak-warga-kerja",
+   "sumber": "bharian",
+   "masa": "2026-12-23T05:20:42Z",
+   "ringkasan": "KPM, FGV teroka kerjasama perluas peluang pendidikan anak warga kerja",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian"
+   ]
+  },
+  {
+   "id": "5578994d6ef4",
+   "tajuk": "PTPTN, MAIM team up to boost education savings for 7 asnaf newborns",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1604650/ptptn-maim-team-boost-education-savings-7-asnaf-newborns",
+   "sumber": "nst",
+   "masa": "2026-12-23T05:00:02Z",
+   "ringkasan": "KUALA LUMPUR: Seven newborns from asnaf families in Melaka have received RM500 each in education savings through a collaboration between the National Higher Education Fund Corporation (PTPTN) and the Melaka Islamic…",
+   "bahasa": "en",
+   "kategori": [
+    "bantuan"
+   ]
+  },
+  {
+   "id": "e116acf710bd",
+   "tajuk": "Education Ministry, FGV explore partnership to boost educational access for staff's children",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1604638/education-ministry-fgv-explore-partnership-boost-educational-access",
+   "sumber": "nst",
+   "masa": "2026-12-23T04:38:42Z",
+   "ringkasan": "KUALA LUMPUR: The Education Ministry is open to exploring potential collaboration with FGV Holdings Bhd to expand educational opportunities for children of its employees.",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian"
+   ]
+  },
+  {
+   "id": "de23735db77c",
+   "tajuk": "Malaysia has built the foundations for inclusive education. Can MTSS take us further? — Faizanah Abdul Alim Sidique",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWU9VSER1MjlGQndLTUczZzFEdmJpOW02MG5FLTYxQXhIS1kwS182OE55cmVMQkJqLUVLZ0hjRmRwelY4WVNjdjVtUUhUZ05rSFdqQ1dSVnVRdkp4TUpydDdTbHFIOE9iMFpQd1lZSnEtMlVEeXk4LUZ1TTNGeWNHalh5NTFUTDd5enZ1OTZDMC1hejZoYS1RX29rUENYVVFfRXpITFBNZnF1bG52ZzRtcDYtZUZHcHV5a2s4Sk5OaW1CZ2NHckRCWWJGU0NMRE8ydFp0aWx0dDl6NjlNZTVwR0lHMlo3NFRGbEk2Q2xwODJDRmloQXlwdXo2cnhBM29HSkpFVmxn0gGLAkFVX3lxTE9UU1hDN2d2ZllfOGZvLXd0XzBIYlBPMERPU1hxNFA4eXhabDJIZFFtSVZrWldRQXBjaWdSSEtnejZvRnMwbnhyNUtQNEVkamwwMmV3S2lZRkx0SG9jMV9ZYzBOU0NRN3RYaVhQTTJGWjJQeU9pSlVncEFiZENkdHpKXzRxRWJSMmg2LTR6UTNMcGxmTzRIZktxa0RFdzZDNHZ1bDVMTTFRTVNXelpJaC1UUnhwelRKdTBMWFI3NVUtLUFSV0ozUTlHdXNkWTdjcllvOGZLRzZzdWRVdXEzUnZUYkN3WGsxYWFGMUlxSzJfbElTcWxOUWsxdlkxOEx3eDVFMFF0SHgyN0FSdw?oc=5",
+   "sumber": "malaymail",
+   "masa": "2026-12-23T04:18:45Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": []
+  },
+  {
+   "id": "c4f2d56ebefa",
+   "tajuk": "Inisiatif penjimatan air PAAB buat Kolej Vokasional Ampangan",
+   "url": "https://www.kosmo.com.my/2026/12/23/inisiatif-penjimatan-air-paab-buat-kolej-vokasional-ampangan/",
+   "sumber": "kosmo",
+   "masa": "2026-12-23T03:43:49Z",
+   "ringkasan": "WARGA Kolej Vokasional Ampangan, Seremban, Negeri Sembilan kini dapat menikmati penjimatan bekalan air apabila kemudahan itu dinaik taraf oleh Pengurusan Aset Air Berhad (PAAB) baru-baru ini dengan pelbagai inisiatif…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ]
+  },
+  {
+   "id": "25458303342f",
+   "tajuk": "Tuition Second Chance bantu calon SPM ulangan percuma",
+   "url": "https://www.hmetro.com.my/taxonomy/term/2057/2026/12/1452147/tuition-second-chance-bantu-calon-spm-ulangan-percuma",
+   "sumber": "hmetro",
+   "masa": "2026-12-23T02:55:07Z",
+   "ringkasan": "Kuala Lumpur : Usahawan Jason Kee tampil menaja sepenuhnya program Tuition Second Chance bagi menyediakan kelas ulang kaji percuma khusus untuk calon Sijil Pelajaran Malaysia (SPM) 2026 yang terbabit dengan peperiksaan…",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ]
+  },
+  {
    "id": "7906859a820b",
    "tajuk": "'Beri kuasa kepada mahasiswa, warga universiti pilih naib canselor, rektor' - Kolektif Mahasiswa UiTM",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452131/beri-kuasa-kepada-mahasiswa-warga-universiti-pilih-naib-canselor-rektor",
@@ -99,7 +239,8 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "kumpulan": "0ae17669defc"
   },
   {
    "id": "824d00eb37b3",
@@ -133,7 +274,8 @@
    "masa": "2026-12-23T00:51:10Z",
    "ringkasan": "KUALA LUMPUR: Agenda pembaharuan dasar berteraskan kesejahteraan rakyat, daripada peluasan akses pendidikan dan perlindungan ibu bekerja hingga pemberian peluang kedua kepada bekas pesalah, mewarnai persidangan Dewan…",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [],
+   "kumpulan": "013456ee624b"
   },
   {
    "id": "fe012c6bf3db",
@@ -175,7 +317,8 @@
    "masa": "2026-12-23T00:40:00Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [],
+   "kumpulan": "013456ee624b"
   },
   {
    "id": "6c6afc16679c",
@@ -280,17 +423,6 @@
    "kategori": [
     "guru"
    ]
-  },
-  {
-   "id": "880f5796b5f8",
-   "tajuk": "2026 \"Study Beijing\" Education Exhibitions held in Egypt, Morocco",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUjhzaVR6WHB5SnlKRC04aXZEZ3JuYm9WdDhxUTB2Y0xZbnZ6Ui1wT19IR0ozOUs0RDJ5WnI5UWNqRXVWSFgzNlNjemJCMVdOMWV2emt2V3JPZFVDTllhazUxVnhvSU84SUxtOUVMRExlTzNBZmVIVWUtMzV2eWMzS2NVUlplc3NubWFVNnNUMXpmakl1TUNVWTR0RmdvUE13Mm4tWkFwNlVHTzZnZnExMnNQWExCVEJsOFd2Wl9KQURadXV1cmppaWp6VdIB0AFBVV95cUxQN3NtN24yVHJsakk1SUg1SUJDb2NMbkd0bUlDc19hdkVEdDdxRWoxc0xqcjh5RmphTW81UnVDXzRweG0xZ2ZMNFNfLWthTnRZemV3Um9fREkyQy1Rck1yUDd5NDZKc0VZbXdQSG0zMUtLN0pieEpUTWNyVkU0eWlTWDlUSU55U2R5T1ZjVlVOS19tWXZEeFFVNWVpRU1JQTZ4bXNORF9TekR6VnlSelNzNWhwaWQ0ZGlvamdBLWhxZDNHV0tuc2twdUstT0N1SkJZ?oc=5",
-   "sumber": "malaymail",
-   "masa": "2026-12-22T14:50:47Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [],
-   "luar": "tajuk"
   },
   {
    "id": "e9522371b490",
@@ -424,18 +556,6 @@
    ]
   },
   {
-   "id": "fe15a9afc150",
-   "tajuk": "Takaful IKHLAS tawar perlindungan perjalanan sempena cuti sekolah, musim perayaan",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdE14cDRoMV85dzJyc2ZKM3JHUVhoT2Rkc0dud0tfWmhMOFJPbkpSejFZc0lIdEo4QlBEZTBGN0VMUEZBTjdlQ1RvaTZLbXpuWGhHOWVnVm9mWGFTY3pQZ2NGY2FkYzlBcmRSaXhUVllpckY5VmtQWG1fb2QxQW1KUExIam13am9wbEtuZ0U3TjFtanBFYlpYS3ZwU2FFNmY3N3hYYVdnbFR3LWRna2hKcXl2N3VSd0JkcERqYV9PU0k?oc=5",
-   "sumber": "awani",
-   "masa": "2026-12-22T04:20:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ]
-  },
-  {
    "id": "8f89c176a210",
    "tajuk": "38 bilik darjah baharu bernilai RM20.75 juta dibina, tampung hampir 1,000 murid",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPczZHVGJRdENMTkRsRkxTOUhIcHVPTWV0VzNLVi13YVg2VVYzOTVoZ2tzMXVhd1poLXRZM3UwUTR0a3BPLW03Q1AwUnNSSWhhZG9ORkI3Y1FjNkxVYUIxclJHLU5DQWJuQWtuRWFwWlpaX3VPejlLQ21JWVlWanJIZW5qTkVnQVEtcGMxaHU0TEl0bVJYUUFFdEYzejRlYlVRcUJJY3pkTGZtODB5b3lfUkpndmZSRVA5ZWpMQW13?oc=5",
@@ -498,26 +618,17 @@
    ]
   },
   {
-   "id": "18163cd39e63",
+   "id": "d632660f0aeb",
    "tajuk": "Remaja berhenti sekolah demi jaga adik-adik selepas bapa sakit dibantu sambung belajar",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbV9oeGo5blNXdzNEc2pMMUdmYTJWcWIzNUFQNVZNMElhLVdEM0FfcGEyb0k1QTZPWDR4UHNLaDZhdmRodXBYcjVjdEZsLUU5OW1FS0Y4a2w2MENaQ05FRDBEYTRVdmxJZE96V240OW5nbmh4T2FKeDZpOE94WTNyX0JWc1RRbWpjdElVc2gtbEFkMVlvN2lEajVZWllKYWpzclBmejlSUGVKR2dfc0ZFMWtfc1plazZsUlItVWV30gHDAUFVX3lxTE0xTFBBTDlLc2FkUDAtVlhoMk5CRi0xb3UxQWQwVlZzcmttRFRFaTZVNnBKLXd1WGVEZklSSUF1RDh1N1RZU3NaRkNPYUNrM0JqRkZNMmJ2dkxuanFXNVFfMm9kaFZkNzVrWUFOUEZIbG45dGQ4YWdzcTF6VVg4WWZWazRoRTVhYTcxSUg0c3FGUnRWdmVqMTR1VEtaaFhHQk1OMGZpZk1IeHhUcl8xaVVJTkxxZlZ3X25MVGtkdXg1czF3RQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZGVGX1VGUDB6ekp0QnNBaE95Q2RLMnF2QmtkYW1scU03R3RDaWVCVHNIZmpMaVFyWXpkajdrMUcxUmxQUGlkaFkwelJVcjd4dDVpV2J0a1VwS3N4Tl90di1qQ19HR3k4M1NSX2xmNnZ6UUZMN2NBTGRodVhEdEJ3el9SQ1hKekxYUHRld0p2YTFVUFNCUnNEM1Z0aHNDdjRlMEFXTks5Q3VWQjFWN2drYUNObFFpZkJFU2tLTGQ5M0FJQXctYVdVUE1RTGRmaVZ20gHDAUFVX3lxTE0xTFBBTDlLc2FkUDAtVlhoMk5CRi0xb3UxQWQwVlZzcmttRFRFaTZVNnBKLXd1WGVEZklSSUF1RDh1N1RZU3NaRkNPYUNrM0JqRkZNMmJ2dkxuanFXNVFfMm9kaFZkNzVrWUFOUEZIbG45dGQ4YWdzcTF6VVg4WWZWazRoRTVhYTcxSUg0c3FGUnRWdmVqMTR1VEtaaFhHQk1OMGZpZk1IeHhUcl8xaVVJTkxxZlZ3X25MVGtkdXg1czF3RQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-22T02:20:04Z",
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
-  },
-  {
-   "id": "3d4409e48c32",
-   "tajuk": "K-ekonomi dan pendidikan: CEFL membina bakat global",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLVlpTFh2RkJBQUkzN3JTNC0xdXVCOXhLNmZ5M2I4WVAzR19Wb1h4aDhCTGl3VFcxNlBOZjlBblJZUVJtLUU2NTU0eVhuRzlUV0N5VWRIUkpXaUg1QTAtb1dWTThObkFYYTlTYkNZdGE0NGJPTXNPNXR6c1JLZ002Y2VXdXhIRWZzSzJR?oc=5",
-   "sumber": "awani",
-   "masa": "2026-12-22T02:01:48Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": []
+   ],
+   "kumpulan": "d632660f0aeb"
   },
   {
    "id": "33af3831b2ad",
@@ -543,7 +654,8 @@
     "guru",
     "murid",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "c18be769452e"
   },
   {
    "id": "ed8b6773ef95",
@@ -555,7 +667,8 @@
    "bahasa": "en",
    "kategori": [
     "guru"
-   ]
+   ],
+   "kumpulan": "ed8b6773ef95"
   },
   {
    "id": "7662bd83230e",
@@ -594,19 +707,6 @@
    ]
   },
   {
-   "id": "5299d0d87404",
-   "tajuk": "AMERICA BUSINESS FORUM MELABUHKAN TIRAI DI MIAMI DENGAN TRUMP MEMBAHAS PELABURAN, MILEI KEBEBASAN, BESSENT PERTUMBUHAN DAN SHAKIRA MENGUMUMKAN 33 SEKOLAH UNTUK COLOMBIA",
-   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOdEcySWQ4SWYwVUN2dW9ORHBVdVp5Y1k5c1kzczF1aV85aWhtb0tHb1B0MlR1TUw5QTNuLXBDdEhMWFp5aTkxVElTMnQtMkRTc3NiQnJidkpHbTJJaHNQa0xFQmVvVzRwbHUtN0pZZGtpOHA0Z0hmRHNYSVliYkVXUUc5VlppNk51WndxZnJBOWRVZVFYUTcxRnU3V1NRTGRFYkVBQXNpX2ZneUwwUnQ5a3QtNWtjaVZTMGRGQ1lLdFh2VWpQa0VnMjJ4RFA2b1FJNHdXdVVZU1lzeWdvd0lXT1JzOVF6VnlxOVVWRFJFbnRuWEsxU1ZxTy1xb2lwREg1RkVDd0Z6Vy1rXzlzY2VpczhRREoycWo0ei1yX0FpX19rSmFzVTNfa0NzS3dFb0Ziel9xZERveWM5V3JS?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-21T19:01:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ],
-   "luar": "tajuk"
-  },
-  {
    "id": "18cf807261d7",
    "tajuk": "Three Pahang teachers plead not guilty to sexual assault charges involving students",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSzBhajdPeHhHM2FRQnc3QWprdTFSUUxET1IwM1QzYUlKMmZaWFRFZ1Q3dWhSdjd0eERoVVZHSEF4OVJYaWNmZ1FNRWtIUkpDUHBucXJhLXVfdGsydjdOWXVQZzUzaDFCbkxxSnV2YXFmak82bFJPUGNwQUVDWEdRSmFxZzlHb0N6RWZnd2NGUEc0eXQzQ0ZHY1M2UmtQQU1CX0NNQXdEcmlUazBIOUxhbE42YzNKXy1NQXhXX3ZzOVduVUNSWE9NSGZSOE05dktpSzNINjRrZnDSAd4BQVVfeXFMTTFSWVEtS3I3WGVRalpoNHJyTkpPbjdrNmt2VHlmNEVfVDVNSm5sU1IwX2ozOHlkZGZCZEZUX0lEZ0o3LXNQV0Q3aEt0UlN3blNERkZ3d2J2NThnTWtLay0tQUNzUkdhWHBpOWVsaUdUZVBQdWp6TVo5Q1djWXdDR2V3dGZhb2Z3X2NDWEhJUlpTbVVGMnBwdkVOckZia21tV1M2RUMtXzhJWFdWZlZoaGNUMGJHT1hiMmE0N2ZiRTBnNjE2RXp0NHlTWDM1Q052ZEpEcngweTQwV2ZJa3hR?oc=5",
@@ -630,7 +730,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "87d490f2e52e"
   },
   {
    "id": "4ebcfd3b3472",
@@ -643,7 +744,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "87d490f2e52e"
   },
   {
    "id": "cd32a1d49889",
@@ -656,20 +758,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
-  },
-  {
-   "id": "b93234345eec",
-   "tajuk": "Dulu merangkak ke sekolah, kini remaja OKU raih emas sukan",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR1NfU2hjVWVMRTlqdXM1ckhsd0RXVDZmX3I1RlV6YjFSWHVwNEJuWG9tc2t4Z215OUExZkNMUkZTN0VtNGlVS2pNNXc5LTQyQmZka1c2eTNkQ2ZPc2xQZUZZTmx2bVNwdjAwLXpRRkJiOUY5d0hKdFA2SjhjQWN1R1lpVV9rTk1UV0oya2tEWU03NGxnX0x2dlR4RW9EQTBrczBkV0x6dFhyZGJlaUVkeVI1amNMQdIBtgFBVV95cUxPR1NfU2hjVWVMRTlqdXM1ckhsd0RXVDZmX3I1RlV6YjFSWHVwNEJuWG9tc2t4Z215OUExZkNMUkZTN0VtNGlVS2pNNXc5LTQyQmZka1c2eTNkQ2ZPc2xQZUZZTmx2bVNwdjAwLXpRRkJiOUY5d0hKdFA2SjhjQWN1R1lpVV9rTk1UV0oya2tEWU03NGxnX0x2dlR4RW9EQTBrczBkV0x6dFhyZGJlaUVkeVI1amNMQQ?oc=5",
-   "sumber": "hmetro",
-   "masa": "2026-12-21T12:00:25Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
    ],
-   "luar": "bahagian"
+   "kumpulan": "87d490f2e52e"
   },
   {
    "id": "04fb1e2da4a2",
@@ -695,7 +785,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "87d490f2e52e"
   },
   {
    "id": "e735402f1eff",
@@ -706,6 +797,7 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "jpn",
     "murid"
    ]
   },
@@ -720,7 +812,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "87d490f2e52e"
   },
   {
    "id": "908e03b7f086",
@@ -733,7 +826,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "ed8b6773ef95"
   },
   {
    "id": "efd1f4eddbd1",
@@ -746,7 +840,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "87d490f2e52e"
   },
   {
    "id": "fe65bcc9b8dc",
@@ -759,7 +854,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "c18be769452e"
   },
   {
    "id": "4a21087e7545",
@@ -772,20 +868,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
-  },
-  {
-   "id": "26d785780df7",
-   "tajuk": "Chinese childcare centre uses infant ‘cold-air baths’ to prep for elite schools",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcUpSVVpLWmo2NU9iWGZNa3RYdVlHOGhiTC1QMVAyblNkZ1pNc3c3UnkzUFliM0k0R0tTR3N6LWhGWnBWQWRIQWRWT2hQV1NCWEpQV3FKazRxMkZCNklBVlp2VjRkYXFENTBNNGNiVXpzVEpwQnQ2Z0hwLUYwN2VtYTlhOWVObzJEZU9JUDBuLXVtQ01VX0xZaGhabVN0dFUwa09MS09BYjh5VXlLZGJVYjdJcVJtMXp6UDZxQVFDQmcwZjQ0WmpJUTRyUllsQjdDTFJMLVNobw?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-21T08:52:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid"
    ],
-   "luar": "bahagian"
+   "kumpulan": "87d490f2e52e"
   },
   {
    "id": "eec6e2a0b225",
@@ -798,7 +882,8 @@
    "kategori": [
     "kementerian",
     "guru"
-   ]
+   ],
+   "kumpulan": "eec6e2a0b225"
   },
   {
    "id": "86b30d576815",
@@ -820,7 +905,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "84317a5fc7f8"
   },
   {
    "id": "304a07bc864e",
@@ -832,7 +918,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "84317a5fc7f8"
   },
   {
    "id": "cc88b9f35b17",
@@ -934,19 +1021,6 @@
    ]
   },
   {
-   "id": "a17ca8c6a542",
-   "tajuk": "Myanmar students, MSMEs explore overseas education, business opportunities",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd0RCZnQxdGpNTlRIR2loLVJ5dVhPbjhnWmV4U29KekxYNXlXS19TRnRtZnRkeE84Q09ScHlaQlBMa1F1dmVnMlBCUm1pcDZOWlI1MFNoOWExSVZBdUg1Y1dLX2xwMEpyNFNzQkpyUThrNElLWHYyWUloay0tQjl5WVhWRl8xc1RuWHRhY2xTZS1mR2xxS1p5VTk5bllRRDkxQVpLUmlUNktMNzhxMDV1cmV2X1pyb2pNTkpqbUtud1RYb2tiMWFtdWNzR1lkS2k2?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-21T05:11:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid"
-   ],
-   "luar": "bahagian"
-  },
-  {
    "id": "cdcf682fc4c5",
    "tajuk": "3 guru hadapi tuduhan amang pelajar lelaki dan perempuan",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeHRONDlDclJQV3BtYnNXeU1uMm1CLTJDeU5zSnBBX0JQTHIzOTJ2a1JERVBPTFhmeGN0OW1oNlBYRmx5bkNZd05hUFlPRXV1T296YTNOVWtLb2xjS2FvRmtfSjI3OVhCV21IbndfQVlhQVRTMFl2elpvOU5DZWs2Y3BzTVBiMFdPM3J4U3RZX0J4Wmo4cl81cU42MDA0R0NURGRnRW41Rkwyal9ZcXdF0gG0AUFVX3lxTFBPNl9iOU9aQnprdE5qT3NHc2V3T2NZR2NsUzZxeXk4WjRPSUVGZVEyRVRYbnlxbzlTTmkwUEdpdEh5cXZQSnktY05qSGJXNnVfZUg0NFIxdm5meDVubGIwT1pYRUxfeE5YUVdOdVIzXy14SzU2ZlB5TW1EMzMxYWo0Z3BKRHY4SnYtcXpQWm5DY0hLMmhtc2pGMHZUOTJreUZjdGxDM2I1NnRWZklWOTVJS2JTaQ?oc=5",
@@ -993,7 +1067,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "d632660f0aeb"
   },
   {
    "id": "411929df357c",
@@ -1059,18 +1134,6 @@
    ]
   },
   {
-   "id": "7e8b9eca3841",
-   "tajuk": "Cuti sekolah ruang bentuk sahsiah anak",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUt3RTU1QTJHcm41bm5taWt3MTVXSDZ2QWU3SGpiZ3pFVkVKY2ZvOWd3STd6VFlnWURqTnd1LUNWVXBkTk9LR1p3aDY4QjA4QnV3X3dPeUFsdHVHSnlFZWRtaE45aXRKUXBubUhKQTdBenF3NUtTSmJfUDBWNnlTY3hldVkwcWEzYlpxVDBnZVM?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-21T01:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ]
-  },
-  {
    "id": "325b38c5106d",
    "tajuk": "6,000 Tambun students get vouchers",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjNBYlBYYmIya0pBc2JLbHRkU0VMWFVLb2NndEMzaWVuSGFYdFl0cFRHTU1CM0ZOazNZNDJMdEZ5VTlJNXBkRmlpVm1RSy05ZmdQd2dGQjFndmZWQVZkUVhJUWJyRWxsa2Y0Tk5tUjF1cWd6Q2ZhZVF5Y2RsZHBpNmNtSk1BTWNhZzM0?oc=5",
@@ -1081,7 +1144,8 @@
    "kategori": [
     "murid",
     "bantuan"
-   ]
+   ],
+   "kumpulan": "325b38c5106d"
   },
   {
    "id": "6baf3f85b579",
@@ -1131,7 +1195,8 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "kumpulan": "5abf45ad5e28"
   },
   {
    "id": "1fc0b717c4a4",
@@ -1144,7 +1209,8 @@
    "kategori": [
     "kementerian",
     "guru"
-   ]
+   ],
+   "kumpulan": "eec6e2a0b225"
   },
   {
    "id": "40867d0e207c",
@@ -1157,7 +1223,8 @@
    "kategori": [
     "kementerian",
     "guru"
-   ]
+   ],
+   "kumpulan": "40867d0e207c"
   },
   {
    "id": "6bf2bc5ef883",
@@ -1170,7 +1237,8 @@
    "kategori": [
     "kementerian",
     "guru"
-   ]
+   ],
+   "kumpulan": "40867d0e207c"
   },
   {
    "id": "b89e89040c41",
@@ -1182,7 +1250,8 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "kumpulan": "5abf45ad5e28"
   },
   {
    "id": "014d0b346dcf",
@@ -1194,7 +1263,8 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "kumpulan": "5abf45ad5e28"
   },
   {
    "id": "fbc67ddbb7bd",
@@ -1242,7 +1312,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "7a2cc8a73202"
   },
   {
    "id": "11d6b523cb0c",
@@ -1292,7 +1363,8 @@
    "kategori": [
     "guru",
     "murid"
-   ]
+   ],
+   "kumpulan": "7a2cc8a73202"
   },
   {
    "id": "bf4002c2f8d8",
@@ -1328,18 +1400,6 @@
    "bahasa": "ms",
    "kategori": [
     "guru"
-   ]
-  },
-  {
-   "id": "757dd2ca9ad4",
-   "tajuk": "Isi cuti sekolah dengan aktiviti keagamaan",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPek9YRkdxLUZUWkN1V0hOYUpkZmhfR1lQcWxRZ0RMVVBQRmptOUZ2RGs3NDQtUUFwT0Q0TzFyMzV4Nnl4Nm5TdlFfbHZwNm9zd3oxbzNrbXowc3J0WmtkNDdzZWhnd29WMGw2NlZ5VEhUd3ZwWlBScVQ1QVdLMHJndWlhUkhkcnJxcWhFbFdWNVI3OGhuUW9rQVhKTXFpZW5ra1Nv?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-20T08:04:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
    ]
   },
   {
@@ -1390,6 +1450,18 @@
    ]
   },
   {
+   "id": "9ec0a7438dfd",
+   "tajuk": "Fadhlina arah penelitian segera punca banjir di Nibong Tebal",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2N1aVpPTlNSVzlPell6S2dQczZkNncwaktkNnFOZ3dFaXNkM3k5R18xVEo4VmN2eGI3MVlTenY1WVFOVjF5aXRSZFhPWXRydnZoNzItTDhET1JLWU1KOFJ0dy1TWGNTN0lhZS11YnNFZGhHN0RmNm9KSnYzQndSRFUyQ2dFYUtWT3YxVjlUQUV3S3AtYVhDLQ?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-20T07:34:39Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian"
+   ]
+  },
+  {
    "id": "fe548904851b",
    "tajuk": "6,000 Tambun students get back-to-school aid",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSU1sbzRlVGZjSHpzWjNyLTlIUlh0VHZiNTE1OXNMT1JkSWhsWWZKVjM2ODdzdk1JTi1IanhBUHRtb01weVBnZXVJZEVzekd6NmtaMThOYVZ3cERKTEh4R1c5Y2g1TFFhYmYzeVpMMkhfbmYzNkhRekh3V3dKaVlUbm13UllrbHlqSlRyUFFQRHBzNzJ1d295Ug?oc=5",
@@ -1400,7 +1472,8 @@
    "kategori": [
     "murid",
     "bantuan"
-   ]
+   ],
+   "kumpulan": "325b38c5106d"
   },
   {
    "id": "b26db59118de",
@@ -1438,18 +1511,6 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
-  },
-  {
-   "id": "9e617ca4a91d",
-   "tajuk": "Himpunan basikal klasik jadi pengisian cuti sekolah",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVpVajVQZHNiUVNUQ2hvbU1EbUpNcGNKYkFpTDdERTB4WUQ0NmNnenJjU19QcUVYSUNfbkRMRE1MLWc2YmFXZlVXTzkyYzliZkFiYUtXZDY2MWx4Q0hTMVE2R1h6OEwzOUhWYl93LUpSbTNvbTNDaHZWYzlCN3hCRkdPYmdKLWFoSFd2a1RvbGNIOFFiaFc5bTlkcw?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-20T05:23:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
    ]
   },
   {
@@ -1573,7 +1634,8 @@
    "kategori": [
     "guru",
     "murid"
-   ]
+   ],
+   "kumpulan": "495fdcd53b47"
   },
   {
    "id": "1af94fe832e1",
@@ -1637,18 +1699,6 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
-    "murid"
-   ]
-  },
-  {
-   "id": "9627980db5f6",
-   "tajuk": "Fewer students, more clinics - Malay Mail",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMlduSU1HempXbExUMjh1bTdRTkhmYUJTQ1FldEN3cjhCUFRqSFRfdzM5aUFXSFBKWFNHdEFlbW9rLV9VS2NIdElGcE9DX0F6LU8wUUN2VXZCbTRlUUYxYzRaOE5TWVVBUUJKaWRoRDk5MGhFVE84VmVWckdENm1RRlNNaVV6ZVpzU2ctdjJwRWp3V25xd21TVEhxeXI2STFsczNsczJwYmh1VzRMLXJjRHlyRVVONmdyclpKWDluOS1oVGYyQlY0RUcxWUwzVVgxTkUwWQ?oc=5",
-   "sumber": "malaymail",
-   "masa": "2026-12-19T10:41:16Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
     "murid"
    ]
   },
@@ -1765,27 +1815,15 @@
    ]
   },
   {
-   "id": "52d3cf52224c",
-   "tajuk": "162,000 kenderaan dijangka guna WCE sehari sempena Krismas, cuti sekolah",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSVpwcG5uUFVqeE1pMmdrbk5mTDdPbnhtcWNma3Y5UlI1c0syRkVXS1BiYk1SV0JnVnRueE9MODRvekRSZk9ZQXRUaU0tckpSRzNWTC0yUmMxZmU0TE1OdmxzSDktTTNlcU85bGU1MTl2Z3dpcEpqc2NxM0xsQ0NPbDd1SkFCeVhuamJFUlFwNWxNOEZoUWpXemFXWUVWY3RVQk0wQjZmclNuRVdjUG93THR4cTdiajBndnlNN1RLR1RPd0kwanVEOHBqM0TSAVxBVV95cUxQaUtaUlV5QW45S2VwRzYxR3RQTTF2NGJjR1VaeVdWN1c5R2x0QWpvTXV6b3FpcHNfOElVZi1mZS1CNTZucEkzaUhXN2dVUDl6Z3FQTXhQdng3ZTRJaA?oc=5",
-   "sumber": "sinar",
-   "masa": "2026-12-19T06:28:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ]
-  },
-  {
-   "id": "a3ec3f020b0b",
-   "tajuk": "WCE jangka lebih 160,000 kenderaan sempena Krismas, cuti sekolah",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWER5RDVld29TQU11NzFaOVctbXhOSVFsaG5Qa3JzVHJ3UkY0N3VuWXh5VmZieFpldU9DM3pzaDRhTVduN0VnYTBkWXZ1UDdWZzZTMHYtNkRSbk9Tbkw5dHMwX19KU0dMOVlEVjQ1aEFJSXNYUFBZYkIyUTNvRTJ1V2hWeEx6YjFBbUhST1JJTzBGb0p4aGRacTczSllhVEQwbHg4SDJPMUxQWUtqNHNlYVA0VdIBuAFBVV95cUxOT21rQ1NEbEZMaW5Jd2xZS1pqMVpEZGxjZFFReGRmWEVfZTl0OWhQU1kwTWEzLUduVUZMeU54cWlpaFVrQ1J4U1pqOVIzMS1BY3NSaHpkbmd4cnJUTzBHdjEzck5nR3JzVXlJbTZRY19pNzI1N0Fva0JFdUxxdDJDbVNZbTVFbE5XVlZfX0ZVS1lma1QwSWNsSFlGYml4X0xmbllzSTRHdC1NM09nOS05LU4xVXp5V1c1?oc=5",
+   "id": "96d2e561c038",
+   "tajuk": "Aduan terus kepada PM bukti pendekatan tanpa birokrasi - Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORTZXRUM0SmJ1TVByZHNmOXZHSDhnWmxDS3g5MTdZdHRoQnFtY0xJRDVuUDBPVklMRXNoaEJUSmNfUWNHTkN5Z0lwYWZBa0dndVRTYXl4TUFxYWdiVngybVpDTk9Xb1dONzYwQTNfaU1YU1kwRHhOaXljdl9aSVZxZ3ptd3RkY0NDUEQ0R0ctd2d1V2xKeVBmZ1A5NVNCMFBQTWpIT1NZdjFyX1M2V2hlc1BhVVRZUlNzQ0JKVWtjdXQ4andCYnZr0gG6AUFVX3lxTE01QjBuUVJqYTFoRThRQjNlMUx5YkV5Zkc3NzBkTFpVN0hRU0pyaGhIT0xWaXp2SkIxdFBRTE1CZ2Y5d3FlN09QU18wN0VZUmR4RHJyZFc2NTFSaTNLdXZQSVp1aGNWYUpPc1lqUTYwVm15Y1k4T3R1b0x4Q25qalVfMmxjbGNud1Z4eW15VDV4Z2lnWnJXWVdrR2IxMmZGOVA5Wm9TUE9HdWtkWWdJeVF2alE2RlFwd216QQ?oc=5",
    "sumber": "hmetro",
-   "masa": "2026-12-19T05:45:53Z",
+   "masa": "2026-12-19T05:51:38Z",
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "kementerian"
    ]
   },
   {
@@ -1799,7 +1837,8 @@
    "kategori": [
     "kementerian",
     "murid"
-   ]
+   ],
+   "kumpulan": "c6a8e16e1450"
   },
   {
    "id": "c6440b114e39",
@@ -1824,7 +1863,8 @@
    "kategori": [
     "kementerian",
     "murid"
-   ]
+   ],
+   "kumpulan": "c6a8e16e1450"
   },
   {
    "id": "53c934d1bffc",
@@ -1888,7 +1928,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "99cab97b4204"
   },
   {
    "id": "324a4beccbc2",
@@ -1900,7 +1941,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "99cab97b4204"
   },
   {
    "id": "0a43fbe39d18",
@@ -1913,7 +1955,8 @@
    "kategori": [
     "kementerian",
     "murid"
-   ]
+   ],
+   "kumpulan": "0a43fbe39d18"
   },
   {
    "id": "32a8aa854423",
@@ -1925,7 +1968,8 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian"
-   ]
+   ],
+   "kumpulan": "0a43fbe39d18"
   },
   {
    "id": "a4c51beca441",
@@ -1963,6 +2007,19 @@
    "kategori": []
   },
   {
+   "id": "69ceb16a8816",
+   "tajuk": "Fadhlina wants more original Malay science and technology books for young readers in 2027",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON2pIUERqZmRCV2p1V0UtRFFob2JRTGFIWm1jMHVMd1Y5NTF6N3k5ODd2YzNTLXRaTGI5cEV6cFVDN3hsSVFPTFA2Z0t6ZlVic0I2LUcwV3JtNDRueWVWejU2TG9NSTBzZXRlcWg3S0kxMjVGR2ExY2xXYUhIaVk1WUMydy1OSG9rSVNRZ1BRRzN0amlTdGV6NzJtMDRSYnlyLWVxM2hzX1NzYkFPY1ludk9nOW8zZUpPRlhiNjFwRWF3YWR6X0lRSHJyLUFrSnVXb29Ed0dlaVRJYmVwR1k3dtIB5gFBVV95cUxNcEdJQzRjSE5mU0Eya05LVXN6MXo4azRSX3Z3dmxpTTVQUHoyQ1Z4NnR6VzVLalRqR2xwWjM0aUFDOWQ0ZGpBVHlIeWpxS2JHS25tQVRQWlR3cjNJOXpjUXd4Z2pyMUJNQ3lZT1E2bldyNzNTRU9kTTJMcmZ5TmYtMG54d3IzTG1PenllMWphYVNvclJuLVNGTjdEV3RLRzZLRndCekVrYmthUVEyOTNScTNNWW5KMWh0S2o3RzFlamFHTFU1aF9GcGZaWHF0VnJpOHNJMl8zMnlLcnZ4ZVBkc0NfQ3lSUQ?oc=5",
+   "sumber": "malaymail",
+   "masa": "2026-12-19T01:23:18Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian"
+   ],
+   "kumpulan": "69ceb16a8816"
+  },
+  {
    "id": "208357273393",
    "tajuk": "Siswa jadi kuli, terjerat ‘pakej pelajar’ sindiket along",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ09ham9CcklzclhHN2M2MWRZUXIzOXE1eUJMd1UzeTRHYzlzaEtGVDZoQUYtV2RleTZnc2dqRHVQR0NNeE5jb05Pd3NpdG1ORkloekI2c1pwd2ZIaE0yRUJ2OFYzbXV4X1A5UWtFN1hOaWJVU0w1aTJ0QkNKR2d6aEVxVzFaNEdPWkFTb3EwbzRkMjA2?oc=5",
@@ -1987,34 +2044,9 @@
    ]
   },
   {
-   "id": "6937d611abf3",
-   "tajuk": "Court deals Trump setback in effort to ban foreign students at Harvard",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWUd2WnJ1SGh6bVZ1S1kwU3lBeU9aWGtORkZ1d0huWWVsRzdWZWV6RHZjS2J5Y0k5cmQxdnhSREgxbzVVTDVRaFhYdkxTVE1iajhsM2wwel9wVDE0N3M1dk85V1pWRkpTRTY1VlIxRmNNMGU1a2RXY21SYjVldWVaMXlrWjhwS1dhQjZwMTRwR3ZUeFkxTzJibWtTRmh5QjI2MGRLZGlLNnZ1NFY0UUY5MG530gG3AUFVX3lxTE80SlI2Q0gzV3dTMUtQZ1VRbWFaN2ZpUGt4Qjl6dUNCQzFmclRYMm9ZTkVVeHkwd2E0OTlSekdtSlF3OERTM3paeVVKNkpuOThHRE1BNmtaY0hsZElaLXE4bXl3cUc3X0tZbG9SbXM1U0ZHVDhMOGZiME9LX2RzSTFhcHBOV3RzZmZLVWMxUlFWS1YybE9RSW9kQUhmU3dILVdFWTJSSG0zbXVodHJjUnYzdV9Obi1iOA?oc=5",
-   "sumber": "nst",
-   "masa": "2026-12-19T00:08:55Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid"
-   ],
-   "luar": "bahagian"
-  },
-  {
    "id": "104e95504570",
    "tajuk": "Pekerja sosial sekolah perlu diwujudkan",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVd0ZUVHUVFCYW5tblNPaEZLOXRUWXlJVkJzeWxhMlV1MVNZZ0hjSkJNUjFyNnpwanQ3WkFNTktWdF81RHZlLVk1emE5OWRhdlRzWDh1T2xoQ3FWbTgtV3pNdnpuX1pqSTJENVZaMWJHMnlxa1R2alU4UE1vSGEtS3hyd2hrZlozZnFLOXZOc2c4dw?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-19T00:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ]
-  },
-  {
-   "id": "614f272d5572",
-   "tajuk": "Cuti sekolah peluang didik anak-anak",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUEpGdUJaSnQ1aVV0TGQ1UjZPeUw4UmxXaHd5dllhQlE0VW9jRVdMcDJSblE4bGQ2U2NERmJ3T0NyWVJNOWN4Z3hKcGswcUpkUDk2YzNnZGtub1hxX2pFWjMtWUxLeFBkZldaOHp3NlJQVzh0cEpoek9GNzZkWmF0NTA1SlpzWURhblo0Nk9n?oc=5",
    "sumber": "utusan",
    "masa": "2026-12-19T00:00:00Z",
    "ringkasan": "",
@@ -2049,6 +2081,18 @@
    ]
   },
   {
+   "id": "a5dc187be208",
+   "tajuk": "Perbanyak karya sains dan teknologi berbahasa Melayu untuk generasi muda - Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQzVBUi1wYVJKQnIzaDhBa2E1bGVORzByNTZKOWJCaVRrcW5PVmNaUXZRU0E5a2JSUVpYbnRod2ZyRHV4b3NKVmNVZklFWlY4R3MwSnY5b1U2MVp4dFBwbTFJenBndFhDWTlURnhpUmlzTE16aE80RGNpaUVPWXlEbWRnTEJ5LWpVdnM3VUh5dmNpSVVXUzFPQ3JvRDE0ZU1WQWY2STZET24zaDNwWGxkU0l3RklEUFVLa2xUU0JMcWhyZw?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-18T22:30:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian"
+   ]
+  },
+  {
    "id": "0b9f03356a82",
    "tajuk": "Anwar lulus peruntukan segera baik pulih SMK Taman Tasik",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2xlOF82ZmoyRDJqMUVlNUlnSER2WnJXbTl5NFdWMGlsZlVZcGh1M3dHa05mOFJpOURXanRRNUJibXBRekV3cG42Snd5Wk1UOFFJYmtmN3ZtT1VRTWJFVHdZMUdZejJPeDNGRC1YWTNfSXUzUllYZmJ2MEZWZW9LRWh0czlLRHNtdDJNLW9nZFBnblU?oc=5",
@@ -2059,6 +2103,19 @@
    "kategori": [
     "murid"
    ]
+  },
+  {
+   "id": "bf371989b6ac",
+   "tajuk": "Fadhlina calls for more Malay-language science, technology books for young readers",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS196T2VKcDZpNmp3QzBxY3k4UmJMRl9OU0VXZS1hLW5OZGtmSmxHOGlIMk0yWjBPV2NWdnZYOVdnUXJObkstbjJXSC1wRnpmbVV4VktHbHgydzFpQVpVNGRkRVZKNlBQa2VKN3hoOWdoLU9rcE0xakcxbkg1cVJqdG4ya2NHbk5EbEhQQ0RTYTFUdDdwZlFsdUt2R0ZnVFBkUF9XMndkVm5MdEFabXNPNGNQNlVWZEpjbDBGV0pqbDg4dFB1cGhQWGFPdHrSAb8BQVVfeXFMUGxzdUN5TnJ1OU11dlIyWUFiMmpyR0d5MEhWeXhRRFlHYU9UVFVZNC1wQnFiSFZIZGFUVDZLMHlTVVVQdHctSTNwSzdFSTU2czFRU09XTU5TNUdYRDNYTWZNLWFDcTBGV2xXaG5GSjJ2MHlDeEVmejM5MjVhVlREMU5VbzEwNWhmR2RaSTJFRzRBZjRxLXloSXJmMEU1Y0RPYTg5OTVUanJ3V0k0eEpqNU1JaFNhOHljSm5nOVNoN2c?oc=5",
+   "sumber": "nst",
+   "masa": "2026-12-18T15:38:05Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian"
+   ],
+   "kumpulan": "69ceb16a8816"
   },
   {
    "id": "8c4a33bf08ec",
@@ -2144,7 +2201,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "20514476dd38"
   },
   {
    "id": "e6fe4ede150a",
@@ -2155,6 +2213,18 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": []
+  },
+  {
+   "id": "c73d4872e268",
+   "tajuk": "Malam Apresiasi #RakanMediaKPT 2026: KPT Iktiraf Sumbangan Media Dalam Membentuk Masyarakat Berilmu",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV2llNTQ5UHJtZC1naVN0dnJaMmFlemFPUk1namN0bmVJRXM2cmdSdGl1Snp0TGFjU2pHVk9BXzlKR3FDNHc0eVBGcTE2YVVOZnpxY3lqWFdZTXVac1BNYUIxazdCRzRfNGh2aUZwaS1KLU1XaXlUMWNXZE5OdzFnYVd6dEpTUjlwOEZPM3plMjhITW9kM2VwU3JweXNocmJSUTV4SzlVbW1taFRGTmJHQzdVRF96VVUwMG1IYV9JaU1OUjFxMTNSeFVLS2xtQld1WWloemNNYVFueFZQYm93?oc=5",
+   "sumber": "kpt",
+   "masa": "2026-12-18T10:23:44Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ]
   },
   {
    "id": "f248c47b20eb",
@@ -2189,7 +2259,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "d4de4bbdf3e0"
   },
   {
    "id": "4e874bf546d7",
@@ -2226,7 +2297,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "d4de4bbdf3e0"
   },
   {
    "id": "c0e03dec3979",
@@ -2264,19 +2336,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
-  },
-  {
-   "id": "02bf94a51a19",
-   "tajuk": "Anak Pemandu Bas Sekolah Kini Pemilik 120 Bas",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RQzhaRGt3V211Q1FYN3ZNejNJeVpvenpWRTRsTDEweHpUaGItdGtjQnowcjhmRlJYcXhURkxDakpQU3BOeGxCbGd3cTRxRHNIdlU3emt1SlZReC15MHc?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-18T07:51:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ]
+   ],
+   "kumpulan": "146164ba3556"
   },
   {
    "id": "0ee60b9e0cea",
@@ -2289,18 +2350,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
-  },
-  {
-   "id": "a58604b14fc7",
-   "tajuk": "China-aided digital education enhancement project launched in Myanmar",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjRBbWhpN1FGb3MxbHRRUFJseUxhNmtnVk1RNkxQUjNwYnNxT2hUeGZ3Tk1YRGxpbUxPdzJJdGdWbDdFTldOYUNjdWloOFlWVUQ5cTczZFpTSFBBb2ZUcDAyd1hOSHNZTlJBeGNMOHN2MFZLNEtOdkV6WW43dERQWmpjR1V1amQzQWkxOEpYaFpDcDJwOTFwSGQ5OWJ2dnpxcXcwd3dFaEwtYU84WHhONmxmWHhKTlg3TDJxcGE3TW4xQzRybUMwX3haWEo?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-18T07:30:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [],
-   "luar": "bahagian"
+   ],
+   "kumpulan": "146164ba3556"
   },
   {
    "id": "41d303f9e0f1",
@@ -2313,17 +2364,8 @@
    "kategori": [
     "guru",
     "murid"
-   ]
-  },
-  {
-   "id": "73831e6b8a5f",
-   "tajuk": "Culture, education lift Malaysia’s well-being index in 2025, but health takes a hit",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbkItZ2RuYUprbUk2V2h6UHFrUHI5S3VDNldwOUNsaElVSEtRNENmbHpvMWEzUXp0SFpRVDdUcUVSYVJnYmJUdldLdU8xY3FuSU05cXRZSGF2Um9ZaEZKajhhRVJfdVhIMGtrNFFCS1g4aTM3c3pwNVNud25GQm9JRmw4MW82dDRkT1hkcnp2TGhfeml2MXAxUnhmQ2xha29xWWF4SE50UlBQVk82bmRfU2ZIU2lMUV9SQlZIZjZUVFVTOWVVR0tTem1OejBwMElMX0hTbNIB2gFBVV95cUxQYXNOOWlpNW5RQ2d0RjZGdVIyN0xsYzZPRFRzcmdKWlpoUFBmT2liUWc3YnotMmRqTkRhTFJ2YVBDU1d3OWk4cFRUbmNrclA1Tl91WTNYZ1h4R2YyNGx1al93Z2pMdWNONkIzU2laemRmbGwzWXNFZUxjVVM3Z3FURmJBenR3QzNEbUM1VW5HMS1YSUI3LUhvVVJtMjc1ZzdNdDJxRzRwQzRHUURXVTVlZGJBajEtRkRjMVBkV3FtN3ZPZE9HZ3MzcHctVFRFcTJJVFhPS1ZJeWhMZw?oc=5",
-   "sumber": "malaymail",
-   "masa": "2026-12-18T07:07:33Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": []
+   ],
+   "kumpulan": "495fdcd53b47"
   },
   {
    "id": "88bb30952381",
@@ -2360,19 +2402,8 @@
    "kategori": [
     "guru",
     "peperiksaan"
-   ]
-  },
-  {
-   "id": "99fef48c716c",
-   "tajuk": "HONOR bawa keusahawanan AI ke kampus, pelajar bina laman web sendiri guna HONOR Pad 20 Pro",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjNvM2NaTkZOMVU4SHM4NjQ2dFFaVEpnZTFieXFjWVgwdVhmclpmVWFoNUpHUGdJLWhpY2cxb04ybTJVZmdpUDhuREVqMW5ZbFNBTnp5MHFVcnAzWmlicWEwbUJfcElPcXpWMlhEbFR2NVFOVnJkNjNrd0hUSi1wRmo2TGxYbXZmaVBvZWxnMldYalZ1NGJ1LTRJMkpFZzVBbVBOaUxBU1lIYWZ1eC1rZm9YcXJuVWkza014XzRuQnpPTVNo?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-18T06:15:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ]
+   ],
+   "kumpulan": "20514476dd38"
   },
   {
    "id": "bd76630a87a2",
@@ -2471,19 +2502,6 @@
    ]
   },
   {
-   "id": "bca9ee15283e",
-   "tajuk": "How Afghan women are resisting the medical school ban",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcUdFMjZ3RVBJR2E0LWhtVjRlaDJ2RWJJZ0VpQkJHdUpSWUZVSUc2a3BqN0RRZ1JGYV9vRnhmS0xXOHljcDllR3lLSGszY0pTT2J2eGF0cnoxSUpXWmgtal9xU3ZrV2N5UDdHbktnSGtWTFhzUy1yQ1hoeW8zeG9pOGdfeUFncnVVVXBGNEt0U2czYjhJRG56ckhfNkdDVUF3bWfSAacBQVVfeXFMUEJnRmphRW0zTVZNcUNkekhJWUZJaF9MMURNNWFrNHU0U1FLZXF5bjAzeWNWaFpxVWZGMzdNNERPVXF3TVR6Q1pkWGFXR3NSSllPMDczYy1WUWRrVTRPZVdXYi1tZGVraldtU2VHVGlxcGRHTTRpQXBEb1NkN3hMclR3QkRNc3lvTjdzRUVzQkV1dVdvZElENFdEQWJWcGpnQjI1V25LdzA?oc=5",
-   "sumber": "nst",
-   "masa": "2026-12-18T02:40:27Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid"
-   ],
-   "luar": "bahagian"
-  },
-  {
    "id": "ef07c85a6407",
    "tajuk": "Islamic University of Madinah Sertai 50 Universiti Arab Terbaik dengan Kemajuan Terbesar dalam Times Higher Education Arab University Rankings 2027",
    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNNDJXZHZES1l2TTZTcGJMTkFqOG56SWNIVmFMLVVfM2twU2Z5OTNhemdZd2NNWHdzWTVGVVhCRDFmaHFzTmRGQWs0dXBKMmIzenR3UDBSd0diblN4T2Z3R3BjNnkzZVRPTVJ4R09ldktWa0djcXJpMDlUdVFJbGJNR3Z3N1ZSZmJ6WXJCZUpjaWpsajJTS0x1ZXVJNDBzQ3ZzeXdOSWJtZjRzVndpbWpVWDdEWkc2S2ZUbjY0WmhvQ3pielJkTGhLSXFFaURHWG43VFBlSkhnZ2c5aE81U1MzRWxlYWpsN3RrMm02bUwtR21ETVFVLUp5WjFrWUF2S0ZhdDMxVzJYRmpkY2ZQSUFvcmZNcE1xT1hFNzhUR19HTE5KUk0?oc=5",
@@ -2506,7 +2524,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "db2b5645409c"
   },
   {
    "id": "08ac1fc94f3a",
@@ -2580,19 +2599,21 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "kumpulan": "db2b5645409c"
   },
   {
-   "id": "91653f39bd37",
+   "id": "2a67c18ed9ef",
    "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T00:55:19Z",
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "bedc80fa5817",
@@ -2607,17 +2628,6 @@
    ]
   },
   {
-   "id": "e982cdbd7d15",
-   "tajuk": "Terapi Gen KL003 Kanglin Biotec Ditampilkan dalam Program Pendidikan ASH 2026, Mencatat Sejarah sebagai yang Pertama bagi Institusi Perubatan Tanah Besar China",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWXlKVGVmZG9nZzVKV1AtQWhKUGJYLU5PSjlZMzBJemJKVlJSVFBacUhGTExBRGJhYnFaRVRPVURrUm5URDhpR2xYXzhndWJwS1NrZ2ctR0J3TU1lcktwakJuelJjdm9SdkNOZ2g3X0RXOUltcjUzY29La2YxRTdZQ2Y2dHEwNkRjVVhKRGpWblFlU2dnMktJUHFHaVk5RHRCbmptY2Yzc1Vib3lnSmNjdlBmN25SMlR0VHhubWcwWmdqSkx2d2RqTTNvYzBVQ1AzNmxENDM0VmNiTGJGV0gybzVEbHdKcXp4dXVYMW8xOG92QkRYQTEzYURVRmlwT0pnb0xMOFNENTQ2YXN1V2dZUFpUdi1QdEhFWjZfYWVqUXM?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-18T00:41:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [],
-   "luar": "tajuk"
-  },
-  {
    "id": "4f271bdc44bc",
    "tajuk": "Pengembalian UPSR, PT3 perlu penilaian teliti - PM",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMnd5b2NMNHRUUV91OENQa3NlekFicTBlYlZQWmJCTVBOODAyMTVhVFNINGJRTGV1RWswSzFHaUN6ZFV5alZ4d2pIN0FWQVdlSWJZS0xLMzc5V1NuTDJodzBoWWdpdjZYNnRKTG8yM1huaklWaVRZRU13Y2Z6RHpTbVlTYnQ4WVU?oc=5",
@@ -2627,6 +2637,18 @@
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
+   ]
+  },
+  {
+   "id": "1ff7626e87e8",
+   "tajuk": "Fadhlina: 60 minutes allocated for character development in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQUtXU1VUeXNPX3MwaE5HRnBXZjNIemdmTnFoWE9ZbjFvWmZsX3lrLTlJdUlJc2JXajRCR0FubkY3MlM5bk5wVmxsUlBTQVNTaTFUYmMybzNRV3p3X2FjMkZWcWxucmtiYWFfWi1JRHdHSVQwdDBIQXBuaFJpbzJvbElqa2lweF9LWGpTY0t2aWNHSXY0blZVcnYxa3oyd09xVi10S3lPcG5HcW4yMjdZcnhBcw?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-17T23:49:42Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian"
    ]
   },
   {
@@ -2652,7 +2674,8 @@
    "bahasa": "en",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "a1ada99d74a3"
   },
   {
    "id": "b3ce120ea085",
@@ -2677,7 +2700,8 @@
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "7a877e80758c",
@@ -2736,7 +2760,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "67c173b89bde"
   },
   {
    "id": "b962d7535b91",
@@ -2749,7 +2774,8 @@
    "kategori": [
     "kementerian",
     "murid"
-   ]
+   ],
+   "kumpulan": "67c173b89bde"
   },
   {
    "id": "560f481f51be",
@@ -2785,7 +2811,8 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian"
-   ]
+   ],
+   "kumpulan": "67c173b89bde"
   },
   {
    "id": "82f4de593076",
@@ -2797,7 +2824,8 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian"
-   ]
+   ],
+   "kumpulan": "67c173b89bde"
   },
   {
    "id": "febac002d9f6",
@@ -2809,7 +2837,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "67c173b89bde"
   },
   {
    "id": "ec09546bd328",
@@ -2832,6 +2861,18 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": []
+  },
+  {
+   "id": "78da4023fa0b",
+   "tajuk": "A little more time before Year One at six becomes compulsory? Fadhlina says it’s possible",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNXczalZKZmlXRE1DcjFPaGpVcFBzdTAzX0JrLW1VOS0tWVJmSWdlUXNScUxsOGt6b19vd2EtaVAtazZDYmpRSlZOWWEtM3d3VWgzVzR5WVdOcU9lcVd1VHhHNHotcnhabHpWbGZGRmRPRkl1NnpldkllUUdsdkdrcTBENmdZOW5xbmVmRm93SFZkaTNDcmcwQTFmZU1KMEd1bDB0WUxIV3hlWG1TTTdyb0JjcXZDTXlUTHR1TjNwVHNYQnA2Q0M0TUZnbFhSZmdybndQMExRM1E2anh5Z0HSAeMBQVVfeXFMUHQ3VFJoMEdmMG14OTZCSi1XN1dxVWZQNy1INU02Q3Z2QlBVMzRpVVNMSExLQjhERjd3endPdU4xTTA3U3pXVHlPdlNEdmZOQ1lBbmlQWm9TZGpXRkIzNmRQNlFiV0VSdkdDbHlydXdDQlFKWjVGa0t1U0ZXd1kwc3hJa1RyM1hzVmUtNFhVZnNpZVd1WjBhNFhjSTNOZGl1bFdMREpqS0p3UUotckxXRC1EYXc2MURPSzJMRTdNNy1LSnB1eHA2RlhLUFhPem1LV3pWMklneG1oRFVyVTRrV25xVGc?oc=5",
+   "sumber": "malaymail",
+   "masa": "2026-12-17T12:11:12Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian"
+   ]
   },
   {
    "id": "28459a5d5ac1",
@@ -2865,7 +2906,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "67c173b89bde"
   },
   {
    "id": "446a4adb592b",
@@ -2986,7 +3028,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "54475d0b668f"
   },
   {
    "id": "038ca4e79ba1",
@@ -3022,7 +3065,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "54475d0b668f"
   },
   {
    "id": "9400279961c4",
@@ -3134,7 +3178,8 @@
    "bahasa": "en",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "a1ada99d74a3"
   },
   {
    "id": "87751fb68406",
@@ -3160,20 +3205,8 @@
    "kategori": [
     "guru",
     "murid"
-   ]
-  },
-  {
-   "id": "d6464fe36909",
-   "tajuk": "Google bayar penalti RM4.18 bilion, benarkan sekolah nyahaktif ciri AI",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGhxdHN5TkJ6M2dXcDN4T2wxUGtjQ2JKMEpxaFJfY3Q1LVdENnNJR3Zrb0NBMERpQ2l6WVhrSXVoSEQyZ1phbENYdHUyWEY1VEZ2RC1FWk5JRmo0SGxHVmNLVlpYMXVESHpQUEFQYW1FeWlGSjI4ak81a05qYW01MFFFVG1Vb0VTRjBaMnFHa0phdlpBbW1wUmZKeHJEd3dEWjBaTmg1Tm81ZFdxR3BGNzZn?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-17T05:05:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
    ],
-   "luar": "bahagian"
+   "kumpulan": "8b9dfe6eed61"
   },
   {
    "id": "333dca5fc6d1",
@@ -3237,7 +3270,8 @@
    "kategori": [
     "guru",
     "murid"
-   ]
+   ],
+   "kumpulan": "8b9dfe6eed61"
   },
   {
    "id": "9f57feed0430",
@@ -3250,18 +3284,6 @@
    "kategori": [
     "murid",
     "bantuan"
-   ]
-  },
-  {
-   "id": "89e17bbecb8f",
-   "tajuk": "Mesin pencetak rosak, cuti sekolah punca pejabat imigresen sesak",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzdlR3pOZjY0TEY4R2VoYnBIX2QzMjhNTXQwNU5UOVYtcG1QV1JhSEo2X29WNWVKUnR6eTg5TG5tQXgzUUdpTlA3TjFlNkFCdlpkeUEyTW9LRS1oMm1fVlZBWlFqNlE5bElYeUptcHdnbkZIa2lSa050Z1YxVHB0c09sRlo0QmlyX0FfaUIxOVBDS3QxeHY4cjVYZy01SWx5SkE?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-17T02:21:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
    ]
   },
   {
@@ -3299,43 +3321,6 @@
    "kategori": []
   },
   {
-   "id": "8fef0869eb9b",
-   "tajuk": "Down to the wire as schools vie for Kota Kemuning Cup",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0JwVTBwaVpFU3FfcFJvWkYxZ1BZYlQ5dG5kYVZrbHZDYjVHTUtuTUsxTnVZT1lHUzZwWV9tNUtqTFNFY0w4bm95eUhRbkZoMk8yaXpHOXhTOTRZZHgzUGEyQTl6TUpWbmZYalFkazVPdXJMNTUtSGtpWXdKR05HRHdTVW5uODRmRXhkbWlQT2t2Q1B5WGljTW5aYTB5bU92aG92Q2FkUlNfMUx5?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-17T00:03:19Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid"
-   ]
-  },
-  {
-   "id": "d305432666c6",
-   "tajuk": "Students share digital skills with elephant centre staff",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGpWUE9fWHc1T1dMVEFtY0d0ZWZNUzk1SWVYb0dPSGMwMi1mcVFGdVpHaTFDNUJBUHBBaEtmOUxKRENMajJDdnY1WUNOQk16QVNKREpDSmZMZG9WYVdXMjFoRlJ0dDRLVEYzQmNiRFIwYklUZzhoUVZNRHRmVHFTSGZtVlhuSUQ2c2dCcTE3QUMtb2FYZEhDQnNSc0lyODB3NUktaHh4S2Z6NkhpcVI3Sw?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-16T23:59:40Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid"
-   ]
-  },
-  {
-   "id": "8c9ac9a59720",
-   "tajuk": "Google setuju bayar AS$1 bilion, benarkan sekolah sekat ciri AI dalam carian",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN29RMTBEVkk3eXA5Y3U5bWlRLXFfM3NGMjBEY3pOcm1aMERFNFFmc3l3MWY5QWhCVERBNG84NGQwWGo4bUVyY3hMYk84Z2t2bHBwSmotWG5JSzBkMU04SEtVWDRmTlU4Y08zOUFhYnhPNV8yX2Y3S3h6ejM1eVlveEdDcS1lb3d6MlptTF9EQkdoX2EzdDZ5eDZnYjhMSTNTVlpHVEtfS2FsUTdOY0tzZGcydE0?oc=5",
-   "sumber": "awani",
-   "masa": "2026-12-16T23:40:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ],
-   "luar": "bahagian"
-  },
-  {
    "id": "6ceb9fe7d12c",
    "tajuk": "SK Giok perlu dinaik taraf sebagai SK Giok K9",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONWhsQVdfdmo2OV9FZ0NpUmw3R0FUa3dYZE5RT01iUmdINWJsZlFSLUtmVXFFRDllTEJDamZDZGdhN3I5SnFsbThVUXhXUWpuT25zU3pSX29nT2dXazJTQjhiVnQ3VW9NNjFIdk9JenpJcjBKanRFY3NKbVA1Z1hZYVhHczVwZ2QxTFpqMFZRWjk?oc=5",
@@ -3346,19 +3331,6 @@
    "kategori": [
     "murid"
    ]
-  },
-  {
-   "id": "128231c7f695",
-   "tajuk": "Roundup: \"Ink Across Cultures\" exhibition connects Saudi students with Chinese art, enterprises",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeEJqZ1BhdVNhUHpaQURHMkxpRklaME5zMk04MXhGUUplSTNFVEt0NXJEVHlndjB3MjBoR2tOTl9uakdnRDRSdHpHeHQ0cjAzODBHbHNrOEdzcnJWSEhpNjlBLUVqSm0xQXJEMS1oQ2diS2U3MlVWN085ZXY5T0pOMW9fdmxESXVUTHRLaEtBMGlva1E2RmtJUzRkZHdvdnNZYldhTmlIeXZRYlNTVVlCWVBNMTNvYkhkcDJxR0FqQnJQNzFiYXBPRkVJek1QVHRuelBnb1NOQQ?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-16T17:19:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid"
-   ],
-   "luar": "bahagian"
   },
   {
    "id": "191e54466304",
@@ -3375,22 +3347,9 @@
    "tanpa_jam": true
   },
   {
-   "id": "9a3413811b6c",
-   "tajuk": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHZQR1dncExNT1dnd3lyRFVpWTlUYkNyM0RBd2pRT1dsTGpnWTdOYjNiZkR5czZYbFZWNEx4ZGJXNlVKMjJ1N2tKTUtGUDhPb2IzYTl4OWthYkhTUmdjbUNnbFZteEhQN2lpYk1qTXNkS1QyWUY4SE5aVHBjQ0lCUEJVU1Zic3JUbHoyZFRGYV8wOVNaS3dBVVpISWFYWTVFb0RaVk1TME1SSzV1LWVaVkRKdThqQVJZM1ZrWGlLY044NkZxWTZMTW1pcVFHa202?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-16T15:56:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid"
-   ],
-   "luar": "bahagian"
-  },
-  {
-   "id": "27b8eb6f2f8d",
+   "id": "2fbdbe4e6625",
    "tajuk": "5.23 juta murid terima Bantuan Awal Persekolahan",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRVk5U0pqRlpsZnZhSmdTTzNncWV6SmQyNzdqRDV1SnRTdzNmbWdxUEZ1dklNMWR3dUpWTVFHck8wZXdiMTZuTUM4ei1Zc201SnlfZDcyekljY2p4Q0hGa0hKdk9sams5dWdLV2k4R09ScGNPaW84YUVMNmhCUl83RlFZbndTV3NKcnlDQm11ZzZ2YkhPODNTTUV5UTNIUmPSAaQBQVVfeXFMTy1fX2t3UTJ6dWZzNkcyWG55eFh2aGUzZDlYU0lDRVhlOFdBWW9ZS3RRODRlUmlQRWtNZ080c0dJLUpISjF3VjdpejUzdkExb2NGWWIzbURtRzhpMWtRckZyQlJPc2dOWlRqaURRbzF3VmNGaGJYSDFTb0RoTjE2SnVqYS1QRVNDa3NWam0wSzhnYmc4aEhYNS1wUFhtVzVTdXd5UzI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYW80dlFsNUlmaXhDb0huSk1maHFzS0hVbm1hYjhEcTVQV2RDdERZVTAyMkU5SUx2N0RFMi1GNHhtLWhNMjlhaVc2UEp4clBOOHlod3hoQ2RuQVZKbmhQZXl3WXlTc09HZ0JNWnBxV0FSM01Dby04ODRzSkhhMERzUTZwRUdsVi00YTNKcERjLVprYkR6cEFBeW9CU1JCMGRQZjA2VmZpZHpQNWNtY0FrNVRR0gGkAUFVX3lxTE8tX19rd1EyenVmczZHMlhueXhYdmhlM2Q5WFNJQ0VYZThXQVlvWUt0UTg0ZVJpUEVrTWdPNHNHSS1KSEoxd1Y3aXo1M3ZBMW9jRlliM21EbUc4aTFrUXJGckJST3NnTlpUamlEUW8xd1ZjRmhiWEgxU29EaE4xNkp1amEtUEVTQ2tzVmptMEs4Z2JnOGhIWDUtcFBYbVc1U3V3eVMy?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-16T15:46:48Z",
    "ringkasan": "",
@@ -3423,7 +3382,8 @@
    "bahasa": "en",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "52ada5ba3f50"
   },
   {
    "id": "6ad550008ec1",
@@ -3436,7 +3396,8 @@
    "kategori": [
     "kementerian",
     "murid"
-   ]
+   ],
+   "kumpulan": "52ada5ba3f50"
   },
   {
    "id": "b4f66b39e0c3",
@@ -3449,7 +3410,8 @@
    "kategori": [
     "murid",
     "bantuan"
-   ]
+   ],
+   "kumpulan": "b4f66b39e0c3"
   },
   {
    "id": "7b4f5e4ccde0",
@@ -3463,7 +3425,8 @@
     "kementerian",
     "murid",
     "bantuan"
-   ]
+   ],
+   "kumpulan": "b4f66b39e0c3"
   },
   {
    "id": "2f0ee3dd2c96",
@@ -3565,18 +3528,6 @@
    ]
   },
   {
-   "id": "ab7054c56c36",
-   "tajuk": "PNM jadi tumpuan musim cuti sekolah, kurangkan masa skrin anak",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmhMbjBMR2hUUGlDNWZQMUVyd0hubGNDRFQ0TmVFVm0yeW5feWxHb2U4eXRRZGV4YlRucEVORFgzWGM2czd5VTRZVGxWSEtYRjVkY3JLeDhpOXJvYjhYbnVPZ3lpUjJ1UkVSSzdKTDdRdFlvaDZ3UUk2dW9OSnA3QXJENTBqSXFZVWEwbHZPX3VubDVrY3RCb0I3MjE2ZWROcDhUTm1rLVVjc0Zya0lNZWZB0gG3AUFVX3lxTFB4eXI5RnZ4VFVOMTJ4S3pFZjFTZTNMVHdfc0c1TkJiMU1yclZyUmNLeWtXR214NEhhVDJyQkJfRVhuaFdJelJsSkZkejJXRnlnWTlQYkxvd3laczl1X21qWTNQdklIM2V0SS1nTFcycmRNYkZVdUlWOUJrVmZhblJFRDlGMU8xMDR3dWN0blVQak4xMWg0Q3pSbzVXUW5RTVphYkpwVXdXemRWcFZjdmVmVkNKMGR1QQ?oc=5",
-   "sumber": "hmetro",
-   "masa": "2026-12-16T10:37:28Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ]
-  },
-  {
    "id": "daff21034515",
    "tajuk": "Fahmi: Form Six students to receive RM2,500 annual aid, RM200 school assistance from Jan 10",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ2d1U2VsdmtRcjVTbDE3N3I1cmktMmdaLThJVW82czhYRWxwZWxfWU95UWlZd0FPR0d3NHJSVnRUa0Z0MVdEeWl3X2g1bWpQYzM2MWxZcl9NUlhsS2FVbFhha0tOMjNpb0hHMFBBSTR6bnV5R28ybHFGYkJoZWRIaVpPVzVHaEZNc1BtRGJ4NzVVUmNrdm5WQXVaYW1vM211azluNGhJTm5EZ2p6VjRuMUQtbU9HOHh0ZlprNmlUSm5XeUUxOVZXV001ZS1FOEZ4Qjhhd19IRFR6R21UcTc00gHkAUFVX3lxTE9fZW44T0NNQTFrNzMxTzlub2llQUQ1cnpGZ3RVU2VDMjJYYWdONi1UR3J4RHVBM2dESHdxOTRBcGxVNE9qOTA3ajEwNkg0eDFDeUJaZXJicU8wMWpWTExLeTd2aml4OWstdVRHUmdxOGFOdl9vN2J2czE1eWh2RF9xdktZMnREbUkzb3RtTEZtLVp6ZnVYUzNYVVR5U0lnMlpfUmhsUmpqM2d3ekJOZ0M0bDF6RjB5b09UbTVoTEYxNjBMUWlxTGY0TTZjRlctMzJzeU5TX3p3XzR0TTRDSUIycmRiTQ?oc=5",
@@ -3612,7 +3563,8 @@
    "kategori": [
     "murid",
     "bantuan"
-   ]
+   ],
+   "kumpulan": "c33406e89042"
   },
   {
    "id": "9cc057343d2d",
@@ -3636,7 +3588,8 @@
    "bahasa": "en",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "52ada5ba3f50"
   },
   {
    "id": "71d49738e2c9",
@@ -3650,7 +3603,8 @@
     "jpn",
     "guru",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "71d49738e2c9"
   },
   {
    "id": "a503916d1cf6",
@@ -3674,7 +3628,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "5080bd18ed2a"
   },
   {
    "id": "da4d1125b71f",
@@ -3687,7 +3642,8 @@
    "kategori": [
     "murid",
     "bantuan"
-   ]
+   ],
+   "kumpulan": "c33406e89042"
   },
   {
    "id": "5eb3dbdd5ee8",
@@ -3773,7 +3729,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "5080bd18ed2a"
   },
   {
    "id": "21695147d5e0",
@@ -3812,7 +3769,8 @@
     "kementerian",
     "murid",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "a93887be7922"
   },
   {
    "id": "ef9490c530fc",
@@ -3824,7 +3782,8 @@
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "ef9490c530fc"
   },
   {
    "id": "45c206ac0432",
@@ -3836,7 +3795,8 @@
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "ef9490c530fc"
   },
   {
    "id": "7aa37fe09e86",
@@ -3850,7 +3810,8 @@
     "kementerian",
     "murid",
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "a93887be7922"
   },
   {
    "id": "22d99013a4b2",
@@ -3862,7 +3823,8 @@
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "kumpulan": "71d49738e2c9"
   },
   {
    "id": "cc72c36306e8",
@@ -3874,7 +3836,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "kumpulan": "5080bd18ed2a"
   },
   {
    "id": "110edf5e0c5f",
@@ -3901,7 +3864,8 @@
    "kategori": [
     "kementerian",
     "murid"
-   ]
+   ],
+   "kumpulan": "a93887be7922"
   },
   {
    "id": "6cf6a85d9822",
@@ -4019,16 +3983,6 @@
    "kategori": [
     "ipt"
    ]
-  },
-  {
-   "id": "91a65b8df067",
-   "tajuk": "Yayasan Hasanah terus perkasa komuniti, perluas akses pendidikan sepanjang 2026",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzgwanc1THNHY09RdlozYVU1cTZBZ2pHM2t3VEczbF92WUI5RGVodjNqMUg3akMxakdycXhPbXJZNlEzb1dIenZsN1Bid1UxV1UwZG5Rbmx1ZFFZUXdVRVRZM3pvMHE0Q0ZxYUJfYjRhUlV5QlpsLXM0Tm1XeEJtM2sxb3FKNEN4bzVKSnJSUm1PeE4zN3ZEVEVkYWZpaVFUYlFtb0JqdkdOdWtGVjRvbW9n?oc=5",
-   "sumber": "awani",
-   "masa": "2026-12-16T01:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": []
   },
   {
    "id": "86b4853dc05b",
@@ -4227,6 +4181,7 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
+    "jpn",
     "murid"
    ]
   },
@@ -4292,18 +4247,280 @@
    "kategori": [
     "peperiksaan"
    ]
+  }
+ ],
+ "ditolak": [
+  {
+   "tajuk": "Peluang suri rumah, pelajar jadi usahawan piza",
+   "url": "https://www.utusan.com.my/nasional/2026/12/peluang-suri-rumah-pelajar-jadi-usahawan-piza/",
+   "sumber": "utusan",
+   "masa": "2026-12-23T04:59:43Z",
+   "ringkasan": "KUALA LUMPUR: Azack Pizza Gangstar membuka peluang kepada suri rumah, pelajar dan individu yang bekerja dari rumah untuk menjana pendapatan tambahan dengan menjadi usahawan piza. Peluang di bawah Program Usahawan Azack…",
+   "sebab": "tiada kata sokongan"
   },
   {
-   "id": "c2f0d4a2e030",
-   "tajuk": "SPM 2026 Bermula Hari Ini, Pelbagai Persiapan Dilakukan Pastikan Kelancaran",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nSWNfYVU1eUpaYlFLdko1LUNQWWduN1JqRmpSXzNPQWxSNVhTRHluZzNQR2haLXJCOU80VmY2aU9qN21DU1hfaDFVdm51aHJBRXpzRFV4RXpDRHlzUmlsZw?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-11-23T03:49:00Z",
+   "tajuk": "ECRL sedia 16 perjalanan tren tambahan sempena cuti sekolah, tahun baharu 2027",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbUFvYXZ4TTFlWndXMzBxMTFiSWJoZ0tyTjVVemdZVmNMdEZVcXh6S0trVWFmb1I3aFNBYjluNzdrQm9CWEVHclN0ZUcxcmpCXzF6X2wxcFk1OFVEcXhrSUMzUXlCOWpHaHRFaU1CQlJ6V012TnJjM2FXSk5sTDZqS1VRaTFwZl8xZ0lIVkVLd3VOOVBPVkNKZjFrNFJwakRFWVctUEJLWkE3QTlBaG16blhjTEo3d2JWcEF1Nw?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-23T04:29:53Z",
    "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "peperiksaan"
-   ]
+   "sebab": "hanya menyebut cuti sekolah"
+  },
+  {
+   "tajuk": "2026 \"Study Beijing\" Education Exhibitions held in Egypt, Morocco",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUjhzaVR6WHB5SnlKRC04aXZEZ3JuYm9WdDhxUTB2Y0xZbnZ6Ui1wT19IR0ozOUs0RDJ5WnI5UWNqRXVWSFgzNlNjemJCMVdOMWV2emt2V3JPZFVDTllhazUxVnhvSU84SUxtOUVMRExlTzNBZmVIVWUtMzV2eWMzS2NVUlplc3NubWFVNnNUMXpmakl1TUNVWTR0RmdvUE13Mm4tWkFwNlVHTzZnZnExMnNQWExCVEJsOFd2Wl9KQURadXV1cmppaWp6VdIB0AFBVV95cUxQN3NtN24yVHJsakk1SUg1SUJDb2NMbkd0bUlDc19hdkVEdDdxRWoxc0xqcjh5RmphTW81UnVDXzRweG0xZ2ZMNFNfLWthTnRZemV3Um9fREkyQy1Rck1yUDd5NDZKc0VZbXdQSG0zMUtLN0pieEpUTWNyVkU0eWlTWDlUSU55U2R5T1ZjVlVOS19tWXZEeFFVNWVpRU1JQTZ4bXNORF9TekR6VnlSelNzNWhwaWQ0ZGlvamdBLWhxZDNHV0tuc2twdUstT0N1SkJZ?oc=5",
+   "sumber": "malaymail",
+   "masa": "2026-12-22T14:50:47Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Takaful IKHLAS tawar perlindungan perjalanan sempena cuti sekolah, musim perayaan",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdE14cDRoMV85dzJyc2ZKM3JHUVhoT2Rkc0dud0tfWmhMOFJPbkpSejFZc0lIdEo4QlBEZTBGN0VMUEZBTjdlQ1RvaTZLbXpuWGhHOWVnVm9mWGFTY3pQZ2NGY2FkYzlBcmRSaXhUVllpckY5VmtQWG1fb2QxQW1KUExIam13am9wbEtuZ0U3TjFtanBFYlpYS3ZwU2FFNmY3N3hYYVdnbFR3LWRna2hKcXl2N3VSd0JkcERqYV9PU0k?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-22T04:20:00Z",
+   "ringkasan": "",
+   "sebab": "promosi atau perniagaan"
+  },
+  {
+   "tajuk": "K-ekonomi dan pendidikan: CEFL membina bakat global",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLVlpTFh2RkJBQUkzN3JTNC0xdXVCOXhLNmZ5M2I4WVAzR19Wb1h4aDhCTGl3VFcxNlBOZjlBblJZUVJtLUU2NTU0eVhuRzlUV0N5VWRIUkpXaUg1QTAtb1dWTThObkFYYTlTYkNZdGE0NGJPTXNPNXR6c1JLZ002Y2VXdXhIRWZzSzJR?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-22T02:01:48Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "AMERICA BUSINESS FORUM MELABUHKAN TIRAI DI MIAMI DENGAN TRUMP MEMBAHAS PELABURAN, MILEI KEBEBASAN, BESSENT PERTUMBUHAN DAN SHAKIRA MENGUMUMKAN 33 SEKOLAH UNTUK COLOMBIA",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOdEcySWQ4SWYwVUN2dW9ORHBVdVp5Y1k5c1kzczF1aV85aWhtb0tHb1B0MlR1TUw5QTNuLXBDdEhMWFp5aTkxVElTMnQtMkRTc3NiQnJidkpHbTJJaHNQa0xFQmVvVzRwbHUtN0pZZGtpOHA0Z0hmRHNYSVliYkVXUUc5VlppNk51WndxZnJBOWRVZVFYUTcxRnU3V1NRTGRFYkVBQXNpX2ZneUwwUnQ5a3QtNWtjaVZTMGRGQ1lLdFh2VWpQa0VnMjJ4RFA2b1FJNHdXdVVZU1lzeWdvd0lXT1JzOVF6VnlxOVVWRFJFbnRuWEsxU1ZxTy1xb2lwREg1RkVDd0Z6Vy1rXzlzY2VpczhRREoycWo0ei1yX0FpX19rSmFzVTNfa0NzS3dFb0Ziel9xZERveWM5V3JS?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-21T19:01:00Z",
+   "ringkasan": "",
+   "sebab": "promosi atau perniagaan"
+  },
+  {
+   "tajuk": "Dulu merangkak ke sekolah, kini remaja OKU raih emas sukan",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR1NfU2hjVWVMRTlqdXM1ckhsd0RXVDZmX3I1RlV6YjFSWHVwNEJuWG9tc2t4Z215OUExZkNMUkZTN0VtNGlVS2pNNXc5LTQyQmZka1c2eTNkQ2ZPc2xQZUZZTmx2bVNwdjAwLXpRRkJiOUY5d0hKdFA2SjhjQWN1R1lpVV9rTk1UV0oya2tEWU03NGxnX0x2dlR4RW9EQTBrczBkV0x6dFhyZGJlaUVkeVI1amNMQdIBtgFBVV95cUxPR1NfU2hjVWVMRTlqdXM1ckhsd0RXVDZmX3I1RlV6YjFSWHVwNEJuWG9tc2t4Z215OUExZkNMUkZTN0VtNGlVS2pNNXc5LTQyQmZka1c2eTNkQ2ZPc2xQZUZZTmx2bVNwdjAwLXpRRkJiOUY5d0hKdFA2SjhjQWN1R1lpVV9rTk1UV0oya2tEWU03NGxnX0x2dlR4RW9EQTBrczBkV0x6dFhyZGJlaUVkeVI1amNMQQ?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-21T12:00:25Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Chinese childcare centre uses infant ‘cold-air baths’ to prep for elite schools",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcUpSVVpLWmo2NU9iWGZNa3RYdVlHOGhiTC1QMVAyblNkZ1pNc3c3UnkzUFliM0k0R0tTR3N6LWhGWnBWQWRIQWRWT2hQV1NCWEpQV3FKazRxMkZCNklBVlp2VjRkYXFENTBNNGNiVXpzVEpwQnQ2Z0hwLUYwN2VtYTlhOWVObzJEZU9JUDBuLXVtQ01VX0xZaGhabVN0dFUwa09MS09BYjh5VXlLZGJVYjdJcVJtMXp6UDZxQVFDQmcwZjQ0WmpJUTRyUllsQjdDTFJMLVNobw?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-21T08:52:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Myanmar students, MSMEs explore overseas education, business opportunities",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd0RCZnQxdGpNTlRIR2loLVJ5dVhPbjhnWmV4U29KekxYNXlXS19TRnRtZnRkeE84Q09ScHlaQlBMa1F1dmVnMlBCUm1pcDZOWlI1MFNoOWExSVZBdUg1Y1dLX2xwMEpyNFNzQkpyUThrNElLWHYyWUloay0tQjl5WVhWRl8xc1RuWHRhY2xTZS1mR2xxS1p5VTk5bllRRDkxQVpLUmlUNktMNzhxMDV1cmV2X1pyb2pNTkpqbUtud1RYb2tiMWFtdWNzR1lkS2k2?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-21T05:11:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Cuti sekolah ruang bentuk sahsiah anak",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUt3RTU1QTJHcm41bm5taWt3MTVXSDZ2QWU3SGpiZ3pFVkVKY2ZvOWd3STd6VFlnWURqTnd1LUNWVXBkTk9LR1p3aDY4QjA4QnV3X3dPeUFsdHVHSnlFZWRtaE45aXRKUXBubUhKQTdBenF3NUtTSmJfUDBWNnlTY3hldVkwcWEzYlpxVDBnZVM?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-21T01:00:00Z",
+   "ringkasan": "",
+   "sebab": "hanya menyebut cuti sekolah"
+  },
+  {
+   "tajuk": "Isi cuti sekolah dengan aktiviti keagamaan",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPek9YRkdxLUZUWkN1V0hOYUpkZmhfR1lQcWxRZ0RMVVBQRmptOUZ2RGs3NDQtUUFwT0Q0TzFyMzV4Nnl4Nm5TdlFfbHZwNm9zd3oxbzNrbXowc3J0WmtkNDdzZWhnd29WMGw2NlZ5VEhUd3ZwWlBScVQ1QVdLMHJndWlhUkhkcnJxcWhFbFdWNVI3OGhuUW9rQVhKTXFpZW5ra1Nv?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-20T08:04:00Z",
+   "ringkasan": "",
+   "sebab": "hanya menyebut cuti sekolah"
+  },
+  {
+   "tajuk": "Himpunan basikal klasik jadi pengisian cuti sekolah",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVpVajVQZHNiUVNUQ2hvbU1EbUpNcGNKYkFpTDdERTB4WUQ0NmNnenJjU19QcUVYSUNfbkRMRE1MLWc2YmFXZlVXTzkyYzliZkFiYUtXZDY2MWx4Q0hTMVE2R1h6OEwzOUhWYl93LUpSbTNvbTNDaHZWYzlCN3hCRkdPYmdKLWFoSFd2a1RvbGNIOFFiaFc5bTlkcw?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-20T05:23:00Z",
+   "ringkasan": "",
+   "sebab": "hanya menyebut cuti sekolah"
+  },
+  {
+   "tajuk": "Fewer students, more clinics - Malay Mail",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMlduSU1HempXbExUMjh1bTdRTkhmYUJTQ1FldEN3cjhCUFRqSFRfdzM5aUFXSFBKWFNHdEFlbW9rLV9VS2NIdElGcE9DX0F6LU8wUUN2VXZCbTRlUUYxYzRaOE5TWVVBUUJKaWRoRDk5MGhFVE84VmVWckdENm1RRlNNaVV6ZVpzU2ctdjJwRWp3V25xd21TVEhxeXI2STFsczNsczJwYmh1VzRMLXJjRHlyRVVONmdyclpKWDluOS1oVGYyQlY0RUcxWUwzVVgxTkUwWQ?oc=5",
+   "sumber": "malaymail",
+   "masa": "2026-12-19T10:41:16Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "162,000 kenderaan dijangka guna WCE sehari sempena Krismas, cuti sekolah",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSVpwcG5uUFVqeE1pMmdrbk5mTDdPbnhtcWNma3Y5UlI1c0syRkVXS1BiYk1SV0JnVnRueE9MODRvekRSZk9ZQXRUaU0tckpSRzNWTC0yUmMxZmU0TE1OdmxzSDktTTNlcU85bGU1MTl2Z3dpcEpqc2NxM0xsQ0NPbDd1SkFCeVhuamJFUlFwNWxNOEZoUWpXemFXWUVWY3RVQk0wQjZmclNuRVdjUG93THR4cTdiajBndnlNN1RLR1RPd0kwanVEOHBqM0TSAVxBVV95cUxQaUtaUlV5QW45S2VwRzYxR3RQTTF2NGJjR1VaeVdWN1c5R2x0QWpvTXV6b3FpcHNfOElVZi1mZS1CNTZucEkzaUhXN2dVUDl6Z3FQTXhQdng3ZTRJaA?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-19T06:28:00Z",
+   "ringkasan": "",
+   "sebab": "hanya menyebut cuti sekolah"
+  },
+  {
+   "tajuk": "WCE jangka lebih 160,000 kenderaan sempena Krismas, cuti sekolah",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWER5RDVld29TQU11NzFaOVctbXhOSVFsaG5Qa3JzVHJ3UkY0N3VuWXh5VmZieFpldU9DM3pzaDRhTVduN0VnYTBkWXZ1UDdWZzZTMHYtNkRSbk9Tbkw5dHMwX19KU0dMOVlEVjQ1aEFJSXNYUFBZYkIyUTNvRTJ1V2hWeEx6YjFBbUhST1JJTzBGb0p4aGRacTczSllhVEQwbHg4SDJPMUxQWUtqNHNlYVA0VdIBuAFBVV95cUxOT21rQ1NEbEZMaW5Jd2xZS1pqMVpEZGxjZFFReGRmWEVfZTl0OWhQU1kwTWEzLUduVUZMeU54cWlpaFVrQ1J4U1pqOVIzMS1BY3NSaHpkbmd4cnJUTzBHdjEzck5nR3JzVXlJbTZRY19pNzI1N0Fva0JFdUxxdDJDbVNZbTVFbE5XVlZfX0ZVS1lma1QwSWNsSFlGYml4X0xmbllzSTRHdC1NM09nOS05LU4xVXp5V1c1?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-19T05:45:53Z",
+   "ringkasan": "",
+   "sebab": "hanya menyebut cuti sekolah"
+  },
+  {
+   "tajuk": "Court deals Trump setback in effort to ban foreign students at Harvard",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWUd2WnJ1SGh6bVZ1S1kwU3lBeU9aWGtORkZ1d0huWWVsRzdWZWV6RHZjS2J5Y0k5cmQxdnhSREgxbzVVTDVRaFhYdkxTVE1iajhsM2wwel9wVDE0N3M1dk85V1pWRkpTRTY1VlIxRmNNMGU1a2RXY21SYjVldWVaMXlrWjhwS1dhQjZwMTRwR3ZUeFkxTzJibWtTRmh5QjI2MGRLZGlLNnZ1NFY0UUY5MG530gG3AUFVX3lxTE80SlI2Q0gzV3dTMUtQZ1VRbWFaN2ZpUGt4Qjl6dUNCQzFmclRYMm9ZTkVVeHkwd2E0OTlSekdtSlF3OERTM3paeVVKNkpuOThHRE1BNmtaY0hsZElaLXE4bXl3cUc3X0tZbG9SbXM1U0ZHVDhMOGZiME9LX2RzSTFhcHBOV3RzZmZLVWMxUlFWS1YybE9RSW9kQUhmU3dILVdFWTJSSG0zbXVodHJjUnYzdV9Obi1iOA?oc=5",
+   "sumber": "nst",
+   "masa": "2026-12-19T00:08:55Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Cuti sekolah peluang didik anak-anak",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUEpGdUJaSnQ1aVV0TGQ1UjZPeUw4UmxXaHd5dllhQlE0VW9jRVdMcDJSblE4bGQ2U2NERmJ3T0NyWVJNOWN4Z3hKcGswcUpkUDk2YzNnZGtub1hxX2pFWjMtWUxLeFBkZldaOHp3NlJQVzh0cEpoek9GNzZkWmF0NTA1SlpzWURhblo0Nk9n?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-19T00:00:00Z",
+   "ringkasan": "",
+   "sebab": "hanya menyebut cuti sekolah"
+  },
+  {
+   "tajuk": "Anak Pemandu Bas Sekolah Kini Pemilik 120 Bas",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RQzhaRGt3V211Q1FYN3ZNejNJeVpvenpWRTRsTDEweHpUaGItdGtjQnowcjhmRlJYcXhURkxDakpQU3BOeGxCbGd3cTRxRHNIdlU3emt1SlZReC15MHc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-18T07:51:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "China-aided digital education enhancement project launched in Myanmar",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjRBbWhpN1FGb3MxbHRRUFJseUxhNmtnVk1RNkxQUjNwYnNxT2hUeGZ3Tk1YRGxpbUxPdzJJdGdWbDdFTldOYUNjdWloOFlWVUQ5cTczZFpTSFBBb2ZUcDAyd1hOSHNZTlJBeGNMOHN2MFZLNEtOdkV6WW43dERQWmpjR1V1amQzQWkxOEpYaFpDcDJwOTFwSGQ5OWJ2dnpxcXcwd3dFaEwtYU84WHhONmxmWHhKTlg3TDJxcGE3TW4xQzRybUMwX3haWEo?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-18T07:30:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Culture, education lift Malaysia’s well-being index in 2025, but health takes a hit",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbkItZ2RuYUprbUk2V2h6UHFrUHI5S3VDNldwOUNsaElVSEtRNENmbHpvMWEzUXp0SFpRVDdUcUVSYVJnYmJUdldLdU8xY3FuSU05cXRZSGF2Um9ZaEZKajhhRVJfdVhIMGtrNFFCS1g4aTM3c3pwNVNud25GQm9JRmw4MW82dDRkT1hkcnp2TGhfeml2MXAxUnhmQ2xha29xWWF4SE50UlBQVk82bmRfU2ZIU2lMUV9SQlZIZjZUVFVTOWVVR0tTem1OejBwMElMX0hTbNIB2gFBVV95cUxQYXNOOWlpNW5RQ2d0RjZGdVIyN0xsYzZPRFRzcmdKWlpoUFBmT2liUWc3YnotMmRqTkRhTFJ2YVBDU1d3OWk4cFRUbmNrclA1Tl91WTNYZ1h4R2YyNGx1al93Z2pMdWNONkIzU2laemRmbGwzWXNFZUxjVVM3Z3FURmJBenR3QzNEbUM1VW5HMS1YSUI3LUhvVVJtMjc1ZzdNdDJxRzRwQzRHUURXVTVlZGJBajEtRkRjMVBkV3FtN3ZPZE9HZ3MzcHctVFRFcTJJVFhPS1ZJeWhMZw?oc=5",
+   "sumber": "malaymail",
+   "masa": "2026-12-18T07:07:33Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "HONOR bawa keusahawanan AI ke kampus, pelajar bina laman web sendiri guna HONOR Pad 20 Pro",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRjNvM2NaTkZOMVU4SHM4NjQ2dFFaVEpnZTFieXFjWVgwdVhmclpmVWFoNUpHUGdJLWhpY2cxb04ybTJVZmdpUDhuREVqMW5ZbFNBTnp5MHFVcnAzWmlicWEwbUJfcElPcXpWMlhEbFR2NVFOVnJkNjNrd0hUSi1wRmo2TGxYbXZmaVBvZWxnMldYalZ1NGJ1LTRJMkpFZzVBbVBOaUxBU1lIYWZ1eC1rZm9YcXJuVWkza014XzRuQnpPTVNo?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-18T06:15:00Z",
+   "ringkasan": "",
+   "sebab": "promosi atau perniagaan"
+  },
+  {
+   "tajuk": "How Afghan women are resisting the medical school ban",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcUdFMjZ3RVBJR2E0LWhtVjRlaDJ2RWJJZ0VpQkJHdUpSWUZVSUc2a3BqN0RRZ1JGYV9vRnhmS0xXOHljcDllR3lLSGszY0pTT2J2eGF0cnoxSUpXWmgtal9xU3ZrV2N5UDdHbktnSGtWTFhzUy1yQ1hoeW8zeG9pOGdfeUFncnVVVXBGNEt0U2czYjhJRG56ckhfNkdDVUF3bWfSAacBQVVfeXFMUEJnRmphRW0zTVZNcUNkekhJWUZJaF9MMURNNWFrNHU0U1FLZXF5bjAzeWNWaFpxVWZGMzdNNERPVXF3TVR6Q1pkWGFXR3NSSllPMDczYy1WUWRrVTRPZVdXYi1tZGVraldtU2VHVGlxcGRHTTRpQXBEb1NkN3hMclR3QkRNc3lvTjdzRUVzQkV1dVdvZElENFdEQWJWcGpnQjI1V25LdzA?oc=5",
+   "sumber": "nst",
+   "masa": "2026-12-18T02:40:27Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Terapi Gen KL003 Kanglin Biotec Ditampilkan dalam Program Pendidikan ASH 2026, Mencatat Sejarah sebagai yang Pertama bagi Institusi Perubatan Tanah Besar China",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWXlKVGVmZG9nZzVKV1AtQWhKUGJYLU5PSjlZMzBJemJKVlJSVFBacUhGTExBRGJhYnFaRVRPVURrUm5URDhpR2xYXzhndWJwS1NrZ2ctR0J3TU1lcktwakJuelJjdm9SdkNOZ2g3X0RXOUltcjUzY29La2YxRTdZQ2Y2dHEwNkRjVVhKRGpWblFlU2dnMktJUHFHaVk5RHRCbmptY2Yzc1Vib3lnSmNjdlBmN25SMlR0VHhubWcwWmdqSkx2d2RqTTNvYzBVQ1AzNmxENDM0VmNiTGJGV0gybzVEbHdKcXp4dXVYMW8xOG92QkRYQTEzYURVRmlwT0pnb0xMOFNENTQ2YXN1V2dZUFpUdi1QdEhFWjZfYWVqUXM?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-18T00:41:00Z",
+   "ringkasan": "",
+   "sebab": "promosi atau perniagaan"
+  },
+  {
+   "tajuk": "Rural school bags several technology awards",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcEFIalI0dWlHZkJGWEc0UUZCbEd2eldZcUswV2lBZV9HY1ZsTmkza0lSUlE1cVB4TVEyaFVqSm9oRk1EQTFzb3dlenhOWm51cENYaTJDOWdFU21qN1psdGlxWEtvQUZickNxVTF3Sjk5RERXN3E5QXhaSlpDb2ROb0hjaEpLbGtSUXlpYU5nX1h0M1NkN2pWVQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-18T00:01:29Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "MACC probes alleged school cooked food tender cartel",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPak5fVnBjMmlQNkh6ZjREYnFjRXU2dzFFd2lHOFRWc3pNaExncXBCZVBZUFBwZHNCdEtPUjlvQXdkU1huMl9wQ1JTM0RYeWE3UHQ2alRXSkxGOGp1Mk5qOWVDZjJ4WlNZOWg4YUpldHJ4VTI4YW9WclY1XzBIbzhUdENSVDVZTE9XMi0zTV9JQXBQUmZKTU5fb3ByX2pVNFZWX3l4Ug?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-17T12:19:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Google bayar penalti RM4.18 bilion, benarkan sekolah nyahaktif ciri AI",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcGhxdHN5TkJ6M2dXcDN4T2wxUGtjQ2JKMEpxaFJfY3Q1LVdENnNJR3Zrb0NBMERpQ2l6WVhrSXVoSEQyZ1phbENYdHUyWEY1VEZ2RC1FWk5JRmo0SGxHVmNLVlpYMXVESHpQUEFQYW1FeWlGSjI4ak81a05qYW01MFFFVG1Vb0VTRjBaMnFHa0phdlpBbW1wUmZKeHJEd3dEWjBaTmg1Tm81ZFdxR3BGNzZn?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-17T05:05:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Mesin pencetak rosak, cuti sekolah punca pejabat imigresen sesak",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzdlR3pOZjY0TEY4R2VoYnBIX2QzMjhNTXQwNU5UOVYtcG1QV1JhSEo2X29WNWVKUnR6eTg5TG5tQXgzUUdpTlA3TjFlNkFCdlpkeUEyTW9LRS1oMm1fVlZBWlFqNlE5bElYeUptcHdnbkZIa2lSa050Z1YxVHB0c09sRlo0QmlyX0FfaUIxOVBDS3QxeHY4cjVYZy01SWx5SkE?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-17T02:21:00Z",
+   "ringkasan": "",
+   "sebab": "hanya menyebut cuti sekolah"
+  },
+  {
+   "tajuk": "Down to the wire as schools vie for Kota Kemuning Cup",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0JwVTBwaVpFU3FfcFJvWkYxZ1BZYlQ5dG5kYVZrbHZDYjVHTUtuTUsxTnVZT1lHUzZwWV9tNUtqTFNFY0w4bm95eUhRbkZoMk8yaXpHOXhTOTRZZHgzUGEyQTl6TUpWbmZYalFkazVPdXJMNTUtSGtpWXdKR05HRHdTVW5uODRmRXhkbWlQT2t2Q1B5WGljTW5aYTB5bU92aG92Q2FkUlNfMUx5?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-17T00:03:19Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Students share digital skills with elephant centre staff",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGpWUE9fWHc1T1dMVEFtY0d0ZWZNUzk1SWVYb0dPSGMwMi1mcVFGdVpHaTFDNUJBUHBBaEtmOUxKRENMajJDdnY1WUNOQk16QVNKREpDSmZMZG9WYVdXMjFoRlJ0dDRLVEYzQmNiRFIwYklUZzhoUVZNRHRmVHFTSGZtVlhuSUQ2c2dCcTE3QUMtb2FYZEhDQnNSc0lyODB3NUktaHh4S2Z6NkhpcVI3Sw?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-16T23:59:40Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Google setuju bayar AS$1 bilion, benarkan sekolah sekat ciri AI dalam carian",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN29RMTBEVkk3eXA5Y3U5bWlRLXFfM3NGMjBEY3pOcm1aMERFNFFmc3l3MWY5QWhCVERBNG84NGQwWGo4bUVyY3hMYk84Z2t2bHBwSmotWG5JSzBkMU04SEtVWDRmTlU4Y08zOUFhYnhPNV8yX2Y3S3h6ejM1eVlveEdDcS1lb3d6MlptTF9EQkdoX2EzdDZ5eDZnYjhMSTNTVlpHVEtfS2FsUTdOY0tzZGcydE0?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-16T23:40:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Roundup: \"Ink Across Cultures\" exhibition connects Saudi students with Chinese art, enterprises",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeEJqZ1BhdVNhUHpaQURHMkxpRklaME5zMk04MXhGUUplSTNFVEt0NXJEVHlndjB3MjBoR2tOTl9uakdnRDRSdHpHeHQ0cjAzODBHbHNrOEdzcnJWSEhpNjlBLUVqSm0xQXJEMS1oQ2diS2U3MlVWN085ZXY5T0pOMW9fdmxESXVUTHRLaEtBMGlva1E2RmtJUzRkZHdvdnNZYldhTmlIeXZRYlNTVVlCWVBNMTNvYkhkcDJxR0FqQnJQNzFiYXBPRkVJek1QVHRuelBnb1NOQQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-16T17:19:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHZQR1dncExNT1dnd3lyRFVpWTlUYkNyM0RBd2pRT1dsTGpnWTdOYjNiZkR5czZYbFZWNEx4ZGJXNlVKMjJ1N2tKTUtGUDhPb2IzYTl4OWthYkhTUmdjbUNnbFZteEhQN2lpYk1qTXNkS1QyWUY4SE5aVHBjQ0lCUEJVU1Zic3JUbHoyZFRGYV8wOVNaS3dBVVpISWFYWTVFb0RaVk1TME1SSzV1LWVaVkRKdThqQVJZM1ZrWGlLY044NkZxWTZMTW1pcVFHa202?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-16T15:56:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "PNM jadi tumpuan musim cuti sekolah, kurangkan masa skrin anak",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmhMbjBMR2hUUGlDNWZQMUVyd0hubGNDRFQ0TmVFVm0yeW5feWxHb2U4eXRRZGV4YlRucEVORFgzWGM2czd5VTRZVGxWSEtYRjVkY3JLeDhpOXJvYjhYbnVPZ3lpUjJ1UkVSSzdKTDdRdFlvaDZ3UUk2dW9OSnA3QXJENTBqSXFZVWEwbHZPX3VubDVrY3RCb0I3MjE2ZWROcDhUTm1rLVVjc0Zya0lNZWZB0gG3AUFVX3lxTFB4eXI5RnZ4VFVOMTJ4S3pFZjFTZTNMVHdfc0c1TkJiMU1yclZyUmNLeWtXR214NEhhVDJyQkJfRVhuaFdJelJsSkZkejJXRnlnWTlQYkxvd3laczl1X21qWTNQdklIM2V0SS1nTFcycmRNYkZVdUlWOUJrVmZhblJFRDlGMU8xMDR3dWN0blVQak4xMWg0Q3pSbzVXUW5RTVphYkpwVXdXemRWcFZjdmVmVkNKMGR1QQ?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-16T10:37:28Z",
+   "ringkasan": "",
+   "sebab": "hanya menyebut cuti sekolah"
+  },
+  {
+   "tajuk": "Yayasan Hasanah terus perkasa komuniti, perluas akses pendidikan sepanjang 2026",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzgwanc1THNHY09RdlozYVU1cTZBZ2pHM2t3VEczbF92WUI5RGVodjNqMUg3akMxakdycXhPbXJZNlEzb1dIenZsN1Bid1UxV1UwZG5Rbmx1ZFFZUXdVRVRZM3pvMHE0Q0ZxYUJfYjRhUlV5QlpsLXM0Tm1XeEJtM2sxb3FKNEN4bzVKSnJSUm1PeE4zN3ZEVEVkYWZpaVFUYlFtb0JqdkdOdWtGVjRvbW9n?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-16T01:00:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
   }
  ]
 }
