@@ -1,8 +1,58 @@
 {
- "dikemaskini": "2026-12-23T10:44:39Z",
+ "dikemaskini": "2026-12-23T10:51:09Z",
  "suapan": {
-  "berjaya": 60,
-  "gagal": []
+  "berjaya": 11,
+  "gagal": [
+   "Google News KPT 1",
+   "Google News KPT 2",
+   "Google News KPT 3",
+   "Google News Bernama 1",
+   "Google News Bernama 2",
+   "Google News Bernama 3",
+   "Google News Berita Harian 1",
+   "Google News Berita Harian 2",
+   "Google News Berita Harian 3",
+   "Google News Harian Metro 1",
+   "Google News Harian Metro 2",
+   "Google News Harian Metro 3",
+   "Google News Sinar Harian 1",
+   "Google News Sinar Harian 2",
+   "Google News Sinar Harian 3",
+   "Google News Utusan Malaysia 1",
+   "Google News Utusan Malaysia 2",
+   "Google News Utusan Malaysia 3",
+   "Google News Kosmo 1",
+   "Google News Kosmo 2",
+   "Google News Kosmo 3",
+   "Google News Astro Awani 1",
+   "Google News Astro Awani 2",
+   "Google News Astro Awani 3",
+   "Google News The Star 1",
+   "Google News The Star 2",
+   "Google News New Straits Times 1",
+   "Google News New Straits Times 2",
+   "Google News Malay Mail 1",
+   "Google News Malay Mail 2",
+   "Tanda luar thestar.com.my/aseanplus",
+   "Tanda luar thestar.com.my/news/world",
+   "Tanda luar malaymail.com/news/world",
+   "Tanda luar nst.com.my/world",
+   "Tanda luar astroawani.com/berita-dunia",
+   "Tanda luar utusan.com.my/luar-negara",
+   "Tanda luar bharian.com.my/dunia",
+   "Tanda luar hmetro.com.my/global",
+   "Tanda rencana thestar.com.my/opinion",
+   "Tanda rencana nst.com.my/opinion",
+   "Tanda rencana malaymail.com/news/what-you-think",
+   "Tanda rencana bharian.com.my/rencana",
+   "Tanda rencana hmetro.com.my/rencana",
+   "Tanda rencana hmetro.com.my/addin",
+   "Tanda rencana utusan.com.my/rencana",
+   "Tanda rencana sinarharian.com.my/suara-sinar",
+   "Tanda rencana astroawani.com/kolumnis",
+   "Google News khas 1",
+   "Google News khas 2"
+  ]
  },
  "sumber": [
   {
@@ -115,7 +165,7 @@
   "78bf3686d18f",
   "0a506be57e8a",
   "176f3ba0f3d6",
-  "c3878a58d6a5"
+  "013456ee624b"
  ],
  "berita": [
   {
@@ -578,7 +628,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c3878a58d6a5"
+   "utama": true,
+   "kumpulan": "013456ee624b"
   },
   {
    "id": "fe012c6bf3db",
@@ -619,7 +670,7 @@
     "akta"
    ],
    "jenis": "berita",
-   "kumpulan": "c3878a58d6a5"
+   "kumpulan": "013456ee624b"
   },
   {
    "id": "c3878a58d6a5",
@@ -633,8 +684,7 @@
     "akta"
    ],
    "jenis": "berita",
-   "utama": true,
-   "kumpulan": "c3878a58d6a5"
+   "kumpulan": "013456ee624b"
   },
   {
    "id": "6c6afc16679c",
@@ -4232,7 +4282,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "ef9490c530fc"
+   "kumpulan": "a1a0b2da2008"
   },
   {
    "id": "1cfb2c1bf352",
@@ -4381,7 +4431,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "ef9490c530fc"
+   "kumpulan": "a1a0b2da2008"
   },
   {
    "id": "eb200d23fc6e",
@@ -4475,7 +4525,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "a93887be7922"
+   "utama": true,
+   "kumpulan": "cbeb5a6071b0"
   },
   {
    "id": "d5a69c8e8917",
@@ -4538,7 +4589,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "ef9490c530fc"
+   "kumpulan": "a1a0b2da2008"
   },
   {
    "id": "9a5acd57b9eb",
@@ -4573,8 +4624,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "utama": true,
-   "kumpulan": "a93887be7922"
+   "kumpulan": "cbeb5a6071b0"
   },
   {
    "id": "ef9490c530fc",
@@ -4589,8 +4639,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "utama": true,
-   "kumpulan": "ef9490c530fc"
+   "kumpulan": "a1a0b2da2008"
   },
   {
    "id": "a1a0b2da2008",
@@ -4608,7 +4657,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "ef9490c530fc"
+   "utama": true,
+   "kumpulan": "a1a0b2da2008"
   },
   {
    "id": "7aa37fe09e86",
@@ -4625,7 +4675,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "a93887be7922"
+   "kumpulan": "cbeb5a6071b0"
   },
   {
    "id": "286d05615aa8",
@@ -4680,7 +4730,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "a93887be7922"
+   "kumpulan": "cbeb5a6071b0"
   },
   {
    "id": "2121deb9e4ce",
@@ -4696,7 +4746,7 @@
     "keselamatan"
    ],
    "jenis": "berita",
-   "kumpulan": "a93887be7922"
+   "kumpulan": "cbeb5a6071b0"
   },
   {
    "id": "6cf6a85d9822",

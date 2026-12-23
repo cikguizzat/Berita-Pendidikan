@@ -461,7 +461,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c3878a58d6a5"
+   "utama": true,
+   "kumpulan": "013456ee624b"
   },
   {
    "id": "fe012c6bf3db",
@@ -502,7 +503,7 @@
     "akta"
    ],
    "jenis": "berita",
-   "kumpulan": "c3878a58d6a5"
+   "kumpulan": "013456ee624b"
   },
   {
    "id": "c3878a58d6a5",
@@ -516,8 +517,7 @@
     "akta"
    ],
    "jenis": "berita",
-   "utama": true,
-   "kumpulan": "c3878a58d6a5"
+   "kumpulan": "013456ee624b"
   },
   {
    "id": "6c6afc16679c",
@@ -4115,7 +4115,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "ef9490c530fc"
+   "kumpulan": "a1a0b2da2008"
   },
   {
    "id": "1cfb2c1bf352",
@@ -4264,7 +4264,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "ef9490c530fc"
+   "kumpulan": "a1a0b2da2008"
   },
   {
    "id": "eb200d23fc6e",
@@ -4358,7 +4358,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "a93887be7922"
+   "utama": true,
+   "kumpulan": "cbeb5a6071b0"
   },
   {
    "id": "d5a69c8e8917",
@@ -4421,7 +4422,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "ef9490c530fc"
+   "kumpulan": "a1a0b2da2008"
   },
   {
    "id": "9a5acd57b9eb",
@@ -4456,8 +4457,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "utama": true,
-   "kumpulan": "a93887be7922"
+   "kumpulan": "cbeb5a6071b0"
   },
   {
    "id": "ef9490c530fc",
@@ -4472,8 +4472,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "utama": true,
-   "kumpulan": "ef9490c530fc"
+   "kumpulan": "a1a0b2da2008"
   },
   {
    "id": "a1a0b2da2008",
@@ -4491,7 +4490,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "ef9490c530fc"
+   "utama": true,
+   "kumpulan": "a1a0b2da2008"
   },
   {
    "id": "7aa37fe09e86",
@@ -4508,7 +4508,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "a93887be7922"
+   "kumpulan": "cbeb5a6071b0"
   },
   {
    "id": "286d05615aa8",
@@ -4563,7 +4563,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "a93887be7922"
+   "kumpulan": "cbeb5a6071b0"
   },
   {
    "id": "2121deb9e4ce",
@@ -4579,7 +4579,7 @@
     "keselamatan"
    ],
    "jenis": "berita",
-   "kumpulan": "a93887be7922"
+   "kumpulan": "cbeb5a6071b0"
   },
   {
    "id": "6cf6a85d9822",
