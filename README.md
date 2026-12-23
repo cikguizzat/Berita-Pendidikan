@@ -14,7 +14,7 @@ Workflow berjadual hanya berjalan daripada branch utama (default branch).
 
 - Sumber dan kata carian: `skrip/sumber.json`
 - Peraturan tapisan dan kategori: `skrip/tapisan.py`
-- Berita yang salah ditapis keluar (lihat senarai di kaki laman): salin tajuknya ke `terima_manual` dalam `skrip/sumber.json`
+- Berita yang salah ditapis keluar (buka alamat laman dengan `#semakan` di hujungnya): salin tajuknya ke `terima_manual` dalam `skrip/sumber.json`
 - Gabungan laporan berulang: `skrip/kumpulan.py`
 - Bahagian (tab): KPM ialah kandungan laman rasmi moe.gov.my; Rencana (termasuk kolum dan surat pembaca) dikenal pasti oleh `skrip/jenis.py`; selebihnya Berita
 - Pembacaan artikel untuk mengesahkan lokasi: `skrip/artikel.py`. `"baca": false` dalam `skrip/sumber.json` bermaksud artikel laman itu tidak dibaca (The Star melarangnya dalam terma lamannya)

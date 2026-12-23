@@ -202,9 +202,13 @@ function lukis() {
   $("lagi").hidden = hasil.length <= tapis.had;
 }
 
+// Untuk semakan pengurus sahaja: dipaparkan apabila alamat berakhir dengan #semakan.
 function lukisDitolak() {
+  const semak = location.hash === "#semakan";
   const d = data.ditolak || [], nS = Object.fromEntries(data.sumber.map((s) => [s.id, s.nama]));
-  $("ditolak").hidden = !d.length;
+  $("ditolak").hidden = !semak;
+  $("ditolak").open = semak;
+  if (!semak) return $("ditolak-senarai").replaceChildren();
   $("ditolak-tajuk").textContent = `Berita yang ditapis keluar dalam 14 hari (${d.length})`;
   $("ditolak-senarai").replaceChildren(...d.map((b) => {
     const li = el("li");
@@ -269,8 +273,8 @@ async function muat() {
     if (pertama) for (const s of data.sumber) $("sumber").append(new Option(s.nama, s.id));
     lukisTempoh();
     lukisStatus();
-    lukisDitolak();
     lukis();
+    if (pertama) tunjukSemakan(); else lukisDitolak();
   } catch {
     $("status").textContent = data
       ? "Tidak dapat menyemak berita baharu. Berita di bawah ialah salinan terakhir."
@@ -283,7 +287,11 @@ $("cari").oninput = () => { clearTimeout(tunda); tunda = setTimeout(() => data &
 $("sumber").onchange = $("bahasa").onchange = $("lokasi").onchange = () => data && mula();
 $("tempoh").onchange = () => data && tukarTempoh();
 $("lagi").onclick = () => { tapis.had += SEHALAMAN; lukis(); };
-window.addEventListener("hashchange", () => { tapis.tab = dariHash(); tapis.kategori = ""; if (data) mula(); });
+window.addEventListener("hashchange", () => { tapis.tab = dariHash(); tapis.kategori = ""; if (data) { mula(); tunjukSemakan(); } });
+function tunjukSemakan() {
+  lukisDitolak();
+  if (location.hash === "#semakan") $("ditolak").scrollIntoView();
+}
 muat();
 setInterval(muat, 10 * 60e3);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) muat(); });
