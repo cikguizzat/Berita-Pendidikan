@@ -55,7 +55,7 @@ h2{font-size:1.35rem;margin:2rem 0 .6rem;line-height:1.2}
 .baharu{background:var(--kuning);color:var(--atas-kuning);font-size:.85rem;font-weight:700;border-radius:3px;padding:.05rem .4rem;margin-right:.5rem;white-space:nowrap}
 .luar{background:#5b4a86;color:#fff;font-size:.85rem;font-weight:700;border-radius:3px;padding:.05rem .4rem;margin-right:.5rem;white-space:nowrap}
 .ringkasan{margin:.3rem 0 0;max-width:70ch}
-.meta{margin:.3rem 0 0;font-size:.92rem;color:var(--pudar);display:flex;flex-wrap:wrap;gap:.25rem .6rem}
+.meta{margin:.3rem 0 0;font-size:.92rem;color:var(--pudar);display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .6rem}
 .meta b{color:var(--pautan)}
 .rasmi{margin:.35rem 0 0;font-size:.92rem;overflow-wrap:anywhere}
 .rasmi a{color:var(--pautan);font-weight:700}
@@ -114,4 +114,11 @@ h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
   .tab{gap:.2rem;margin-inline:-.4rem}
   .tab a{padding-inline:.55rem;font-size:.92rem;white-space:nowrap}
   .tab span{display:none}
+}
+/* Laptop: dua kolum bagi setiap tarikh, dibaca dari kiri ke kanan. Jurang 1px menjadi garis pemisah. */
+@media(min-width:52rem){
+  .hari-senarai{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--garis)}
+  .hari-senarai li{background:var(--sel);min-width:0}
+  .hari-senarai li+li{border-top:0}
+  .hari-senarai li:last-child:nth-child(odd){grid-column:1/-1}
 }

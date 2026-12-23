@@ -23,11 +23,19 @@
     "mula": "2027-01-04"
    }
   ],
-  "nota": "Semua negeri.",
+  "nota": "Sekolah harian di semua negeri. Kolej vokasional bermula 5 Januari. Tarikh 19 Januari hanya untuk murid baharu tertentu di sekolah khusus.",
   "sumber": [
    {
     "nama": "Surat Siaran KPM, kalendar akademik 2027",
     "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
+   },
+   {
+    "nama": "Berita Harian",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1753075/kpm-susun-tarikh-pembukaan-sekolah-2027"
+   },
+   {
+    "nama": "Berita RTM",
+    "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/sesi-persekolahan-2027-4-atau-19-januari/"
    }
   ],
   "sah": true
