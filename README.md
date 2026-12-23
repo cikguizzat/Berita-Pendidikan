@@ -20,7 +20,7 @@ Workflow berjadual hanya berjalan daripada branch utama (default branch).
 - Bahagian (tab): KPM ialah kandungan laman rasmi moe.gov.my; Rencana (termasuk kolum dan surat pembaca) dikenal pasti oleh `skrip/jenis.py`; selebihnya Berita
 - Pembacaan artikel untuk mengesahkan lokasi: `skrip/artikel.py`. `"baca": false` dalam `skrip/sumber.json` bermaksud artikel laman itu tidak dibaca (The Star melarangnya dalam terma lamannya)
 - Percanggahan fakta: kenyataan KPM dipaut sebagai rujukan rasmi; tajuk utama mengikut majoriti sumber dan tarikh yang berbeza ditandakan
-- Paparan: `laman/`
+- Paparan: `laman/`. Perubahan di sini sahaja diterbitkan terus tanpa mengumpul berita semula
 - Arkib bulanan: `laman/data/arkib/`, ditulis automatik dan tidak dibuang
 - Label Luar Negara: `skrip/lokasi.py`. Untuk berita yang terlepas, tambah tajuknya dalam `luar_manual` di `skrip/sumber.json`
 
