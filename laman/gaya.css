@@ -94,7 +94,8 @@ footer p{margin:.4rem 0;max-width:75ch}
 .tarikh li p,.nota{margin:.1rem 0 0;font-size:.92rem;color:var(--pudar)}
 .tarikh a{color:var(--pautan)}
 .tarikh .nota{margin-block:.8rem}
-/* Jejak isu dan ringkasan mingguan */
+/* Jejak isu */
+.susun{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin-top:1.25rem}
 .isu{margin-top:1.25rem;background:var(--sel);border:1px solid var(--garis);border-radius:8px}
 .isu summary{cursor:pointer;padding:1rem;background:#fdf1e6;border-radius:8px;position:relative;padding-right:3rem;list-style:none}
 .isu summary::-webkit-details-marker{display:none}
@@ -110,7 +111,6 @@ h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
 .garis-masa ul,.rencana-isu{list-style:none;margin:0;padding:0}
 .garis-masa ul li+li,.rencana-isu li+li{margin-top:.7rem}
 .garis-masa .tajuk,.rencana-isu .tajuk{font-size:1rem}
-.ke-isu{display:inline-block;padding-block:.4rem;color:var(--pautan)}
 .nota{max-width:75ch}
 #senarai>.nota{margin-block:1.25rem}
 #cadangan li{margin:.6rem 0}

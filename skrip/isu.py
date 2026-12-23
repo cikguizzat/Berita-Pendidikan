@@ -1,4 +1,4 @@
-"""Jejak isu, ringkasan tujuh hari dan cadangan tarikh, semuanya daripada berita yang sudah dikumpul."""
+"""Jejak isu dan cadangan tarikh, semuanya daripada berita yang sudah dikumpul."""
 import datetime as dt
 import re
 
@@ -71,30 +71,6 @@ def jejak(berita, senarai):
                       "rencana": [{**_ringkas(b), "tarikh": _hari(b), **({"penulis": b["penulis"]} if b.get("penulis") else {})}
                                   for b in sorted(padan, key=_masa, reverse=True) if b.get("jenis") == "rencana"][:5]})
     return hasil
-
-
-def ringkasan(berita, senarai, sekarang, maks=5):
-    """Ringkasan tujuh hari terakhir. Setiap isu dalam `senarai` muncul sekali sahaja supaya satu isu tidak memenuhi ruang."""
-    mula = (sekarang.astimezone(MYT) - dt.timedelta(days=6)).date()
-    baru = [b for b in berita if mula.isoformat() <= _hari(b) and not b.get("luar")]
-    kumpulan = {}
-    for b in baru:
-        if b.get("jenis") == "berita" and b.get("kumpulan"):
-            kumpulan.setdefault(b["kumpulan"], []).append(b)
-    utama, isu_ada = [], set()
-    for g in sorted(kumpulan.values(), key=lambda g: (-len({b["sumber"] for b in g}), -max(map(_masa, g)).timestamp())):
-        w = next((b for b in g if b.get("utama")), g[0])
-        isu = next((i["id"] for i in senarai if any(tentang(i, b) for b in g)), None)
-        if len({b["sumber"] for b in g}) < 3 or (isu and isu in isu_ada):
-            continue
-        isu_ada.add(isu)
-        utama.append({**_ringkas(w), "tarikh": _hari(w), "lain": _satu_portal(g, w), **({"isu": isu} if isu else {})})
-        if len(utama) == maks:
-            break
-    pilih = lambda jenis, syarat=lambda b: True: [{**_ringkas(b), "tarikh": _hari(b)} for b in sorted(baru, key=_masa, reverse=True)
-                                                  if b.get("jenis") == jenis and syarat(b)][:maks]
-    return {"mula": mula.isoformat(), "tamat": sekarang.astimezone(MYT).date().isoformat(), "utama": utama,
-            "kpm": pilih("kpm"), "rencana": pilih("rencana", lambda b: b.get("kategori"))}
 
 
 def cadangan_tarikh(berita, sekarang, maks=20):

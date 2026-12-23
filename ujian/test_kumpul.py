@@ -8,7 +8,7 @@ import unittest
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "skrip"))
 from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, penulis_pilihan, simpan_arkib, tambah_pilihan, url_selamat  # noqa: E402
 from artikel import cari, hurai_artikel, nama_penulis, peta_pautan  # noqa: E402
-from isu import cadangan_tarikh, jejak, ringkasan  # noqa: E402
+from isu import cadangan_tarikh, jejak  # noqa: E402
 from jenis import rencana  # noqa: E402
 from kumpulan import kaitkan_kpm, kumpulkan, samakan_lokasi, tarikh  # noqa: E402
 from lokasi import lokasi_isi, luar_negara  # noqa: E402
@@ -304,7 +304,7 @@ class Kumpul(unittest.TestCase):
         return {"id": tajuk + sumber, "tajuk": tajuk, "url": f"https://{sumber}.my/{tajuk}", "sumber": sumber, "masa": masa,
                 "bahasa": "ms", "jenis": "berita", "kategori": ["murid"], "ringkasan": "", **x}
 
-    def test_jejak_isu_dan_ringkasan(self):
+    def test_jejak_isu(self):
         isu = [{"id": "spm", "tajuk": "SPM", "terang": "", "mesti": ["bocor", "SPM"]}]
         B = [self._b("Kertas SPM bocor", s, "2026-12-20T02:00:00Z", kumpulan="g", utama=s == "utusan") for s in ("nst", "utusan", "kosmo")]
         B += [self._b("SPM bocor lagi", s, "2026-12-21T02:00:00Z", kumpulan="h") for s in ("nst", "utusan", "kosmo")]
@@ -313,8 +313,6 @@ class Kumpul(unittest.TestCase):
         j = jejak(B + B, isu)[0]  # berita yang sama dalam arkib tidak dikira dua kali
         self.assertEqual((j["laporan"], j["portal"], [h["tarikh"] for h in j["hari"]], len(j["rencana"])), (6, 3, ["2026-12-21", "2026-12-20"], 1))
         self.assertEqual((j["hari"][1]["peristiwa"][0]["sumber"], len(j["hari"][1]["peristiwa"][0]["lain"])), ("utusan", 2))
-        r = ringkasan(B, isu, dt.datetime(2026, 12, 23, 1, tzinfo=UTC))
-        self.assertEqual((r["mula"], r["tamat"], len(r["utama"]), len(r["rencana"])), ("2026-12-17", "2026-12-23", 1, 1))
 
     def test_cadangan_tarikh(self):
         k = lambda t: [c["tarikh"] for c in cadangan_tarikh([self._b(t, "nst", "2026-12-20T02:00:00Z")], dt.datetime(2026, 12, 23, tzinfo=UTC))]

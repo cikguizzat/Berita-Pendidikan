@@ -18,7 +18,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 from artikel import Pembaca
-from isu import cadangan_tarikh, jejak, ringkasan
+from isu import cadangan_tarikh, jejak
 from jenis import rencana, seksyen_rencana
 from kumpulan import isu_utama, kaitkan_kpm, kumpulkan, samakan_lokasi
 from lokasi import dari_bahagian, luar_negara
@@ -418,7 +418,6 @@ def main():
         "arkib": arkib,
         "isu": isu,
         "jejak": jejak(berita + lama, senarai_isu),
-        "ringkasan": ringkasan(berita, senarai_isu, sekarang),
         "cadangan_tarikh": cadangan_tarikh(berita, sekarang),
         "berita": berita,
         "ditolak": ditolak,
