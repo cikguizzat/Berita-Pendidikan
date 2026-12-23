@@ -1,0 +1,69 @@
+name: Kemas kini berita
+
+on:
+  schedule:
+    - cron: "17 * * * *" # setiap jam; minit 17 mengelakkan kesesakan GitHub pada minit 0
+  workflow_dispatch:
+  push:
+    paths: ["skrip/**", "ujian/**", "laman/**", ".github/workflows/kemaskini.yml"]
+
+concurrency:
+  group: kemaskini
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  kumpul:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      pages: ${{ steps.pages.outputs.aktif }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Uji
+        run: python3 -m unittest discover ujian
+      - name: Kumpul berita
+        run: python3 skrip/kumpul.py
+      - name: Simpan data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add laman/data/berita.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Kemas kini berita"
+          git pull --rebase
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: laman
+      - name: Semak sama ada GitHub Pages sudah dihidupkan
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          aktif=$(gh api "repos/$GITHUB_REPOSITORY" --jq .has_pages)
+          echo "aktif=$aktif" >> "$GITHUB_OUTPUT"
+          if [ "$aktif" != "true" ]; then
+            echo "::warning::GitHub Pages belum dihidupkan. Settings > Pages > Source: GitHub Actions."
+          fi
+
+  terbit:
+    needs: kumpul
+    if: needs.kumpul.outputs.pages == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

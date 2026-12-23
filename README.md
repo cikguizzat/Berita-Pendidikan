@@ -1,0 +1,25 @@
+# Berita Pendidikan Malaysia
+
+Dashboard berita pendidikan daripada sumber rasmi dan media utama Malaysia, dikemas kini setiap jam oleh GitHub Actions.
+
+## Hidupkan dashboard (sekali sahaja)
+
+1. Buka **Settings** > **Pages** dalam repo ini.
+2. Di bawah **Build and deployment** > **Source**, pilih **GitHub Actions**.
+3. Buka tab **Actions** > **Kemas kini berita** > **Run workflow**.
+
+Workflow berjadual hanya berjalan daripada branch utama (default branch).
+
+## Ubah suai
+
+- Sumber dan kata carian: `skrip/sumber.json`
+- Peraturan tapisan dan kategori: `skrip/tapisan.py`
+- Paparan: `laman/`
+
+## Uji di komputer sendiri
+
+```sh
+python3 -m unittest discover ujian
+python3 skrip/kumpul.py
+python3 -m http.server -d laman
+```

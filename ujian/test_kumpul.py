@@ -1,0 +1,104 @@
+import datetime as dt
+import pathlib
+import sys
+import unittest
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "skrip"))
+from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, url_selamat  # noqa: E402
+from tapisan import bahasa, kategorikan  # noqa: E402
+
+BH = {"id": "bharian", "nama": "Berita Harian", "bahasa": "ms", "domain": ["bharian.com.my"]}
+
+
+def rss(tajuk, sumber="https://www.bharian.com.my", pautan="https://news.google.com/x"):
+    return (f'<rss><channel><item><title>{tajuk}</title><link>{pautan}</link>'
+            f'<pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>'
+            f'<source url="{sumber}">Berita Harian</source></item></channel></rss>').encode()
+
+
+def berita(tajuk, **k):
+    return {"tajuk": tajuk, "url": "https://a.my/" + tajuk, "sumber": "bharian", "ringkasan": "",
+            "masa": dt.datetime(2026, 12, 22, tzinfo=UTC), "terus": False, **k}
+
+
+class Tapisan(unittest.TestCase):
+    def test_topik_diminta(self):
+        self.assertIn("kementerian", kategorikan("KPM umum takwim baharu"))
+        self.assertIn("jpn", kategorikan("Jabatan Pendidikan Negeri Kedah sahkan kes buli"))
+        self.assertIn("ppd", kategorikan("Pejabat Pendidikan Daerah Kulim siasat aduan"))
+        self.assertIn("guru", kategorikan("Penempatan guru interim bermula Januari"))
+        self.assertIn("murid", kategorikan("Murid tahun satu terima bantuan"))
+
+    def test_jpn_pendaftaran_ditolak(self):
+        self.assertIsNone(kategorikan("JPN buka kaunter MyKad hujung minggu"))
+        self.assertNotIn("jpn", kategorikan("JPN bantu pelajar tiada MyKad"))
+
+    def test_guru_samar(self):
+        self.assertIsNone(kategorikan("Guru silat menang pingat emas"))
+        self.assertIsNone(kategorikan("Cikgu Ahmad tanding kerusi Parlimen"))
+
+    def test_pendidikan_tinggi_bukan_kpm(self):
+        k = kategorikan("Menteri Pendidikan Tinggi lancar dana")
+        self.assertIn("ipt", k)
+        self.assertNotIn("kementerian", k)
+
+    def test_bukan_pendidikan(self):
+        self.assertIsNone(kategorikan("Harga minyak turun lima sen"))
+
+    def test_bahasa(self):
+        self.assertEqual(bahasa("Teachers to get new allowance", "ms"), "en")
+        self.assertEqual(bahasa("Guru akan terima elaun baharu", "en"), "ms")
+
+
+class Kumpul(unittest.TestCase):
+    def test_nama_sumber_dibuang_dari_tajuk(self):
+        self.assertEqual(hurai(rss("Guru baharu lapor diri - Berita Harian"), [BH])[0]["tajuk"], "Guru baharu lapor diri")
+
+    def test_domain_luar_ditolak(self):
+        for jahat in ("https://contoh.com", "https://bharian.com.my.jahat.com", "https://xbharian.com.my"):
+            self.assertEqual(hurai(rss("Guru", jahat), [BH]), [])
+
+    def test_pautan_tidak_selamat(self):
+        self.assertIsNone(url_selamat("javascript:alert(1)"))
+        self.assertEqual(hurai(rss("Guru", pautan="javascript:alert(1)"), [BH]), [])
+
+    def test_halaman_arkib_ditolak(self):
+        self.assertFalse(artikel("sekolah sabah pilihan ibu Archives", BH))
+        self.assertFalse(artikel("Kurikulum Persekolahan 2027", BH))
+        self.assertTrue(artikel("Guru ditahan polis selepas nahas", BH))
+
+    def test_tajuk_huruf_besar_hanya_untuk_sumber_ditanda(self):
+        t = "KPM Fokus Pembangunan Modal Insan Berkualiti"
+        self.assertTrue(artikel(t, BH))
+        self.assertFalse(artikel(t, {**BH, "tolak_huruf_besar": True}))
+
+    def test_anjakan_jam(self):
+        s = {**BH, "anjakan_jam": -8}
+        h = hurai(rss("Guru baharu", pautan="https://www.bharian.com.my/a"), [], s)
+        self.assertEqual(h[0]["masa"], dt.datetime(2026, 12, 21, 17, tzinfo=UTC))
+
+    def test_laman_kpm(self):
+        s = {"id": "kpm", "domain": ["moe.gov.my"]}
+        h = hurai_kpm(b'''<div class="tab-post item p-border"><h4><span>PENTING</span>
+            <a href="bap-2027" timestamp="2026-12-23">Kenyataan Media BAP</a></h4><p class="meta"> 16 Dis 2026 </p>
+            </div><a href="ucapan">Daripada : Orang awam 17 Dis 2026</a>''', s)
+        self.assertEqual([(b["tajuk"], b["url"]) for b in h],
+                         [("Kenyataan Media BAP", "https://www.moe.gov.my/bap-2027")])
+        self.assertEqual(h[0]["masa"], dt.datetime(2026, 12, 15, 16, tzinfo=UTC))
+        with self.assertRaises(ValueError):
+            hurai_kpm(b"<html></html>", s)
+
+    def test_gabung(self):
+        kini = dt.datetime(2026, 12, 23, tzinfo=UTC)
+        h = gabung([
+            berita("KPM umum cuti sekolah"),
+            berita("KPM umum cuti sekolah!", url="https://b.my/1", terus=True),
+            berita("Sekolah lama", masa=kini - dt.timedelta(days=31)),
+            berita("Sekolah masa depan", masa=kini + dt.timedelta(hours=8)),
+        ], kini)
+        self.assertEqual([b["tajuk"] for b in h], ["Sekolah masa depan", "KPM umum cuti sekolah!"])
+        self.assertEqual(h[0]["masa"], kini)
+
+
+if __name__ == "__main__":
+    unittest.main()

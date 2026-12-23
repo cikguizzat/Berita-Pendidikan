@@ -1,0 +1,34 @@
+{
+  "tempoh": "7d",
+  "carian": {
+    "ms": [
+      "\"Kementerian Pendidikan\" OR KPM OR \"Jabatan Pendidikan\" OR \"Pejabat Pendidikan Daerah\" OR PPD",
+      "guru OR cikgu OR murid OR sekolah",
+      "pelajar OR SPM OR peperiksaan OR universiti OR biasiswa"
+    ],
+    "en": [
+      "\"Education Ministry\" OR \"Ministry of Education\" OR \"Education Department\" OR teachers",
+      "students OR pupils OR schools OR SPM OR university OR scholarship"
+    ]
+  },
+  "carian_khas": [
+    "\"Jabatan Pendidikan Negeri\" OR \"Pengarah Pendidikan\" OR JPN sekolah",
+    "\"Pejabat Pendidikan Daerah\" OR \"Pegawai Pendidikan Daerah\" OR PPD sekolah"
+  ],
+  "sumber": [
+    {"id": "kpm", "nama": "KPM", "bahasa": "ms", "domain": ["moe.gov.my"],
+     "laman": "https://www.moe.gov.my/", "google": false},
+    {"id": "kpt", "nama": "KPT", "bahasa": "ms", "domain": ["mohe.gov.my"]},
+    {"id": "bernama", "nama": "Bernama", "bahasa": "ms", "domain": ["bernama.com"]},
+    {"id": "bharian", "nama": "Berita Harian", "bahasa": "ms", "domain": ["bharian.com.my"],
+     "rss": ["https://www.bharian.com.my/feed"], "anjakan_jam": -8, "tolak_huruf_besar": true},
+    {"id": "hmetro", "nama": "Harian Metro", "bahasa": "ms", "domain": ["hmetro.com.my"]},
+    {"id": "sinar", "nama": "Sinar Harian", "bahasa": "ms", "domain": ["sinarharian.com.my"]},
+    {"id": "utusan", "nama": "Utusan Malaysia", "bahasa": "ms", "domain": ["utusan.com.my"]},
+    {"id": "kosmo", "nama": "Kosmo", "bahasa": "ms", "domain": ["kosmo.com.my"]},
+    {"id": "awani", "nama": "Astro Awani", "bahasa": "ms", "domain": ["astroawani.com"]},
+    {"id": "thestar", "nama": "The Star", "bahasa": "en", "domain": ["thestar.com.my"]},
+    {"id": "nst", "nama": "New Straits Times", "bahasa": "en", "domain": ["nst.com.my"]},
+    {"id": "malaymail", "nama": "Malay Mail", "bahasa": "en", "domain": ["malaymail.com"]}
+  ]
+}

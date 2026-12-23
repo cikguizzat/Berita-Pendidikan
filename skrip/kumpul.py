@@ -1,0 +1,275 @@
+"""Kumpul berita pendidikan daripada sumber sahih dan tulis laman/data/berita.json.
+
+Hanya guna pustaka standard Python. Jalankan: python3 skrip/kumpul.py
+"""
+import concurrent.futures as cf
+import datetime as dt
+import email.utils
+import hashlib
+import html
+import json
+import pathlib
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+
+from tapisan import KATEGORI, bahasa, kategorikan
+
+AKAR = pathlib.Path(__file__).resolve().parent.parent
+FAIL_SUMBER = AKAR / "skrip" / "sumber.json"
+FAIL_DATA = AKAR / "laman" / "data" / "berita.json"
+SIMPAN_HARI = 30
+MAKS_BAIT = 5_000_000
+UTC = dt.timezone.utc
+MYT = dt.timezone(dt.timedelta(hours=8))
+BULAN = {b: i for i, b in enumerate("jan feb mac apr mei jun jul ogo sep okt nov dis".split(), 1)}
+# Halaman tag, arkib dan seksyen yang kadangkala muncul dalam Google News.
+BUKAN_ARTIKEL = re.compile(r"\barchives?\b(?: - page .*)?$|^portal rasmi", re.I)
+EJEN = "Mozilla/5.0 (compatible; BeritaPendidikanBot/1.0)"
+
+
+def ambil(url):
+    try:
+        return _ambil(url)
+    except (urllib.error.URLError, TimeoutError):  # termasuk 429 dan 5xx: cuba sekali lagi
+        time.sleep(5)
+        return _ambil(url)
+
+
+def _ambil(url):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": EJEN, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        data = r.read(MAKS_BAIT + 1)
+    if len(data) > MAKS_BAIT:
+        raise ValueError("suapan terlalu besar")
+    return data
+
+
+def bersih(teks, had=None):
+    teks = html.unescape(re.sub(r"<[^>]+>", " ", html.unescape(teks or "")))
+    teks = re.sub(r"\s+", " ", teks).strip()
+    if had and len(teks) > had:
+        teks = teks[:had].rsplit(" ", 1)[0].rstrip(" ,.;:") + "…"
+    return teks
+
+
+def masa(teks):
+    if not teks:
+        return None
+    try:
+        t = email.utils.parsedate_to_datetime(teks.strip())
+    except (ValueError, TypeError):
+        try:
+            t = dt.datetime.fromisoformat(teks.strip().replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    return (t if t.tzinfo else t.replace(tzinfo=UTC)).astimezone(UTC)
+
+
+def url_selamat(url):
+    url = (url or "").strip()
+    p = urllib.parse.urlsplit(url)
+    if p.scheme == "http":
+        url = "https" + url[4:]
+    return url if p.scheme in ("http", "https") and p.hostname else None
+
+
+def padan_domain(url, sumber):
+    hos = (urllib.parse.urlsplit(url or "").hostname or "").lower()
+    for s in sumber:
+        if any(hos == d or hos.endswith("." + d) for d in s["domain"]):
+            return s
+    return None
+
+
+def _tag(el):
+    return el.tag.rsplit("}", 1)[-1].lower()
+
+
+def hurai(data, sumber, tetap=None):
+    """Hurai RSS. `tetap` = sumber suapan terus; None = Google News (sumber dibaca daripada <source>)."""
+    hasil = []
+    for item in ET.fromstring(data).iter():
+        if _tag(item) != "item":
+            continue
+        m = {}
+        for anak in item:
+            m.setdefault(_tag(anak), anak)
+        teks = lambda k: (m[k].text or "") if k in m else ""
+        tajuk, pautan, ringkasan = bersih(teks("title")), url_selamat(teks("link")), ""
+        if tetap:
+            # Suapan terus mesti memaut ke domain sumber itu sendiri.
+            s = tetap if padan_domain(pautan, [tetap]) else None
+            ringkasan = bersih(teks("description"), 220)
+        else:
+            s = padan_domain(m["source"].get("url") if "source" in m else "", sumber)
+            tajuk = re.sub(r"\s+[-|–]\s+" + re.escape(bersih(teks("source"))) + r"$", "", tajuk)
+            tajuk = re.sub(r"\s*\|\s*Sinar \w+$", "", tajuk)
+            if s and not artikel(tajuk, s):
+                continue
+        t = masa(teks("pubdate") or teks("date"))
+        if t and tetap:
+            t += dt.timedelta(hours=tetap.get("anjakan_jam", 0))
+        if s and tajuk and pautan and t:
+            hasil.append({"tajuk": tajuk, "url": pautan, "sumber": s["id"], "ringkasan": ringkasan,
+                          "masa": t, "terus": bool(tetap)})
+    return hasil
+
+
+def hurai_kpm(data, s):
+    """Pengumuman, kenyataan media, surat siaran dan berita di laman utama moe.gov.my.
+
+    Bahagian lain (contohnya ucapan orang awam) sengaja tidak dibaca. Laman ini memberi tarikh tanpa jam.
+    """
+    h = data.decode("utf-8", "replace")
+    blok = [re.split(r"</p>", b, maxsplit=1)[0] for b in re.split(r'<div class="tab-post item', h)[1:]]
+    blok += [m[0] for m in re.finditer(r'<a href="[^"]+" splwpk-news=.*?</a>', h, re.S)]
+    hasil = []
+    for b in blok:
+        a = re.search(r'<a href="([^"]+)"', b)
+        teks = bersih(b[a.start():]) if a else ""
+        t = re.search(r"(\d{1,2}) ([A-Z][a-z]{2}) (20\d\d)$", teks)
+        if not t or t[2].lower() not in BULAN:
+            continue
+        tajuk = re.sub(r"\s*\bPENTING$", "", teks[:t.start()].strip()).replace("...", "…")
+        pautan = url_selamat(urllib.parse.urljoin("https://www.moe.gov.my/", a[1]))
+        if tajuk and padan_domain(pautan, [s]):
+            hasil.append({"tajuk": tajuk, "url": pautan, "sumber": s["id"], "ringkasan": "", "terus": True,
+                          "masa": dt.datetime(int(t[3]), BULAN[t[2].lower()], int(t[1]), tzinfo=MYT).astimezone(UTC),
+                          "tanpa_jam": True})
+    if not hasil:
+        raise ValueError("struktur laman KPM mungkin telah berubah")
+    return hasil
+
+
+def huruf_besar(tajuk):
+    kata = [k for k in re.findall(r"[^\W\d_]+", tajuk) if len(k) > 3]
+    return len(kata) >= 4 and sum(k[0].isupper() for k in kata) / len(kata) > 0.9
+
+
+def artikel(tajuk, s):
+    if BUKAN_ARTIKEL.search(tajuk) or len(tajuk.split()) < 4:
+        return False
+    return not (s.get("tolak_huruf_besar") and huruf_besar(tajuk))
+
+
+def kunci(tajuk):
+    return " ".join(re.findall(r"\w+", tajuk.lower()))
+
+
+def gabung(calon, sekarang):
+    """Tapis, buang berita berulang dan lama, susun terkini dahulu."""
+    had = sekarang - dt.timedelta(days=SIMPAN_HARI)
+    diterima, ikut_tajuk, ikut_url, set_sumber = [], set(), set(), {}
+    # Pautan terus diutamakan berbanding pautan Google News.
+    for b in sorted(calon, key=lambda b: (not b["terus"], b["masa"])):
+        b["masa"] = min(b["masa"], sekarang)
+        k = kunci(b["tajuk"])
+        if b["masa"] < had or k in ikut_tajuk or b["url"] in ikut_url:
+            continue
+        kat = kategorikan(b["tajuk"], b["ringkasan"])
+        if b["sumber"] == "kpm":  # laman rasmi: sentiasa diterima
+            kat = ["kementerian"] + [k for k in kat or [] if k != "kementerian"]
+        if kat is None:
+            continue
+        kata = set(k.split())
+        lama = set_sumber.setdefault(b["sumber"], [])
+        if any(len(kata & x) / len(kata | x) >= 0.85 for x in lama):
+            continue
+        lama.append(kata)
+        ikut_tajuk.add(k)
+        ikut_url.add(b["url"])
+        diterima.append({**b, "kategori": kat})
+    return sorted(diterima, key=lambda b: b["masa"], reverse=True)
+
+
+def senarai_suapan(konfig):
+    for s in konfig["sumber"]:
+        for url in s.get("rss", []):
+            yield "Suapan " + s["nama"], url, s
+        if "laman" in s:
+            yield "Laman " + s["nama"], s["laman"], s
+    # Satu carian bagi setiap sumber dan kumpulan kata kunci, dihadkan kepada domain sumber.
+    for s in konfig["sumber"]:
+        if s.get("google") is False:
+            continue
+        tapak = " OR ".join("site:" + d for d in s["domain"])
+        for i, c in enumerate(konfig["carian"][s["bahasa"]], 1):
+            yield f"Google News {s['nama']} {i}", google(c, tapak, konfig["tempoh"], s["bahasa"]), None
+    # Topik yang jarang muncul (JPN, PPD): cari di semua media sekali gus, 30 hari ke belakang.
+    semua = " OR ".join("site:" + d for s in konfig["sumber"] if s.get("google") is not False for d in s["domain"])
+    for i, c in enumerate(konfig["carian_khas"], 1):
+        yield f"Google News khas {i}", google(c, semua, f"{SIMPAN_HARI}d", "ms"), None
+
+
+def google(c, tapak, tempoh, bahasa):
+    hl, ceid = ("ms", "MY:ms") if bahasa == "ms" else ("en-MY", "MY:en")
+    return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": f"({c}) ({tapak}) when:{tempoh}", "hl": hl, "gl": "MY", "ceid": ceid})
+
+
+def main():
+    konfig = json.loads(FAIL_SUMBER.read_text("utf-8"))
+    sumber = konfig["sumber"]
+    sah = {s["id"]: s for s in sumber}
+    sekarang = dt.datetime.now(UTC).replace(microsecond=0)
+
+    def proses(kerja):
+        nama, url, tetap = kerja
+        try:
+            data = ambil(url)
+            if tetap and url == tetap.get("laman"):
+                return nama, hurai_kpm(data, tetap), None
+            return nama, hurai(data, sumber, tetap), None
+        except Exception as e:  # satu sumber gagal tidak boleh menghentikan yang lain
+            return nama, [], f"{type(e).__name__}: {e}"
+
+    calon, berjaya, gagal = [], 0, []
+    with cf.ThreadPoolExecutor(4) as ex:
+        for nama, item, ralat in ex.map(proses, senarai_suapan(konfig)):
+            print(f"{'GAGAL' if ralat else 'OK':5} {nama}: {ralat or len(item)}")
+            calon += item
+            if ralat:
+                gagal.append(nama)
+            else:
+                berjaya += 1
+    if not calon:
+        # Jangan tanda sebagai "dikemas kini" jika tiada apa-apa diterima.
+        print("Tiada berita diterima daripada mana-mana sumber; data lama dikekalkan.", file=sys.stderr)
+        return 1
+
+    if FAIL_DATA.exists():
+        for b in json.loads(FAIL_DATA.read_text("utf-8"))["berita"]:
+            if b["sumber"] in sah:
+                calon.append({**b, "masa": masa(b["masa"]),
+                              "terus": "news.google.com" not in b["url"]})
+
+    berita = [{
+        "id": hashlib.sha1(b["url"].encode()).hexdigest()[:12],
+        "tajuk": b["tajuk"], "url": b["url"], "sumber": b["sumber"],
+        "masa": b["masa"].isoformat().replace("+00:00", "Z"),
+        "ringkasan": b["ringkasan"],
+        "bahasa": bahasa(b["tajuk"], sah[b["sumber"]]["bahasa"]),
+        "kategori": b["kategori"],
+        **({"tanpa_jam": True} if b.get("tanpa_jam") else {}),
+    } for b in gabung(calon, sekarang)]
+
+    FAIL_DATA.parent.mkdir(parents=True, exist_ok=True)
+    FAIL_DATA.write_text(json.dumps({
+        "dikemaskini": sekarang.isoformat().replace("+00:00", "Z"),
+        "suapan": {"berjaya": berjaya, "gagal": gagal},
+        "sumber": [{"id": s["id"], "nama": s["nama"]} for s in sumber],
+        "kategori": [{"id": k, "nama": n} for k, n, _ in KATEGORI],
+        "berita": berita,
+    }, ensure_ascii=False, indent=1) + "\n", "utf-8")
+    print(f"{len(berita)} berita disimpan.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
