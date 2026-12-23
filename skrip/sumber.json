@@ -29,6 +29,7 @@
     ["hmetro.com.my/rencana", "ms"],
     ["hmetro.com.my/addin", "ms"],
     ["utusan.com.my/rencana", "ms"],
+    ["berita.rtm.gov.my/fokus/perspektif", "ms"],
     ["sinarharian.com.my/suara-sinar", "ms"],
     ["astroawani.com/kolumnis", "ms"]
   ],
@@ -44,11 +45,13 @@
     "Google bayar penalti RM4.18 bilion, benarkan sekolah nyahaktif ciri AI",
     "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement"
   ],
-  "penulis_pilihan": ["Dr. Anuar Ahmad"],
+  "penulis_pilihan": ["Dr. Anuar Ahmad", "Dr. Nor Nazrina Mohamad Nazry", "Muhammad Noor Abdul Aziz"],
   "carian_penulis": [
-    ["\"Anuar Ahmad\"", "site:utusan.com.my"],
-    ["\"Anuar Ahmad\"", "site:sinarharian.com.my OR site:astroawani.com"],
-    ["\"Anuar Ahmad\"", "site:bharian.com.my OR site:hmetro.com.my OR site:nst.com.my"]
+    ["\"Anuar Ahmad\"", "site:utusan.com.my", "ms"],
+    ["\"Anuar Ahmad\"", "site:sinarharian.com.my OR site:astroawani.com", "ms"],
+    ["\"Anuar Ahmad\"", "site:bharian.com.my OR site:hmetro.com.my OR site:nst.com.my", "ms"],
+    ["\"Nor Nazrina\"", "site:berita.rtm.gov.my OR site:bernama.com OR site:utusan.com.my", "ms"],
+    ["\"Muhammad Noor Abdul Aziz\"", "site:malaymail.com", "en"]
   ],
   "carian_khas": [
     "\"Jabatan Pendidikan Negeri\" OR \"Pengarah Pendidikan\" OR JPN sekolah",
@@ -60,6 +63,8 @@
     {"id": "kpt", "nama": "KPT", "bahasa": "ms", "domain": ["mohe.gov.my"], "baca": false},
     {"id": "bernama", "nama": "Bernama", "bahasa": "ms", "domain": ["bernama.com"],
      "senarai_url": ["https://www.bernama.com/news-sitemap.xml"]},
+    {"id": "rtm", "nama": "Berita RTM", "bahasa": "ms", "domain": ["berita.rtm.gov.my"],
+     "rss": ["https://berita.rtm.gov.my/feed/", "https://berita.rtm.gov.my/feed/?paged=2"], "senarai_url": ["https://berita.rtm.gov.my/"]},
     {"id": "bharian", "nama": "Berita Harian", "bahasa": "ms", "domain": ["bharian.com.my"],
      "rss": ["https://www.bharian.com.my/feed"], "anjakan_jam": -8, "tolak_huruf_besar": true},
     {"id": "hmetro", "nama": "Harian Metro", "bahasa": "ms", "domain": ["hmetro.com.my"],

@@ -129,6 +129,8 @@ def hurai(data, sumber, tetap=None, tanda=""):
         if t and tetap:
             t += dt.timedelta(hours=tetap.get("anjakan_jam", 0))
         if s and tajuk and pautan and t:
+            if re.search(r" - Page \d+$", tajuk):  # halaman indeks, bukan berita
+                continue
             hasil.append({"tajuk": tajuk, "url": pautan, "sumber": s["id"], "ringkasan": ringkasan,
                           "masa": t, "terus": bool(tetap), "tanda_sahaja": bool(tanda),
                           "bahagian_luar": tanda == "luar" or dari_bahagian(pautan, kategori),
@@ -261,16 +263,20 @@ def simpan_arkib(berita, sekarang, direktori):
     return indeks
 
 
+GELARAN = re.compile(r"^(?:(?:associate professor|professor|assoc|prof|dr|ts|madya|datuk|datin|dato|seri)\b[.' ]*)+")
+
+
 def penulis_pilihan(nama, senarai):
     """Padankan nama penulis pada halaman artikel dengan senarai penulis pilihan (gelaran diabaikan)."""
-    ringkas = lambda n: re.sub(r"^(?:(?:prof|dr|madya|datuk|dato)\b[.' ]*)+", "", n.lower().strip(" .")).strip()
-    return next((p for p in senarai if ringkas(p) == ringkas(nama or "")), None)
+    ringkas = lambda n: GELARAN.sub("", " ".join(n.lower().split()).strip(" .*")).strip()
+    ada = {ringkas(n) for n in nama or ()}
+    return next((p for p in senarai if ringkas(p) in ada), None)
 
 
 def tambah_pilihan(berita, pilihan):
     """Tambah tulisan pilihan yang kekal dalam tab Rencana walaupun lebih lama daripada tempoh paparan."""
     ada = {b["url"] for b in berita} | {kunci(b["tajuk"]) for b in berita}
-    baharu = [{"id": hashlib.sha1(p["url"].encode()).hexdigest()[:12], **p, "bahasa": "ms", "jenis": "rencana",
+    baharu = [{"id": hashlib.sha1(p["url"].encode()).hexdigest()[:12], **p, "bahasa": bahasa(p["tajuk"], "ms"), "jenis": "rencana",
                "kategori": nilai(p["tajuk"], "", True)[0], "disemak": True}
               for p in pilihan if p["url"] not in ada and kunci(p["tajuk"]) not in ada]
     return sorted(berita + baharu, key=lambda b: b["masa"], reverse=True)
@@ -296,8 +302,8 @@ def senarai_suapan(konfig):
             yield f"Tanda {tanda} {tapak}", google(c, "site:" + tapak, konfig["tempoh"], bhs), None
     # Topik yang jarang muncul (JPN, PPD): cari di semua media sekali gus, 30 hari ke belakang.
     semua = " OR ".join("site:" + d for s in konfig["sumber"] if s.get("google") is not False for d in s["domain"])
-    for c, tapak in konfig.get("carian_penulis", ()):
-        yield f"Google News penulis {tapak}", google(c, tapak, f"{SIMPAN_HARI}d", "ms"), None
+    for c, tapak, bhs in konfig.get("carian_penulis", ()):
+        yield f"Google News penulis {tapak}", google(c, tapak, f"{SIMPAN_HARI}d", bhs), None
     for i, c in enumerate(konfig["carian_khas"], 1):
         yield f"Google News khas {i}", google(c, semua, f"{SIMPAN_HARI}d", "ms"), None
 

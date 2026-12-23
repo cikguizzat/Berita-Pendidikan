@@ -43,7 +43,7 @@ def peta_pautan(data, asas):
             peta[slug_url(u)] = u
     else:
         for u in re.findall(r'href="([^"]+)"', h):
-            if re.search(r"/article/\d+/|/20\d\d/\d\d/", u):
+            if re.search(r"/article/\d+/|/20\d\d/\d\d/|/senarai-artikel/", u):
                 u = urllib.parse.urljoin(asas, html.unescape(u)).split("?")[0]
                 peta[slug_url(u)] = u
     return {k: v for k, v in peta.items() if len(k) >= 12 and v.startswith("https://")}
@@ -65,6 +65,20 @@ def _bersih(x):
     return re.sub(r"\s+", " ", html.unescape(x)).strip()
 
 
+def nama_penulis(og, h, tajuk):
+    """Nama yang dinyatakan sebagai penulis: meta halaman, hujung tajuk, baris "Oleh" dan nota biodata di akhir artikel.
+
+    Nama yang hanya dipetik dalam isi berita tidak dikira.
+    """
+    teks = re.sub(r"[ \t\r\n\xa0]+", " ", html.unescape(re.sub(r"<[^>]+>", "\n", re.sub(
+        r"<(script|style)\b.*?</\1>", " ", h, flags=re.S | re.I)).replace("\n", "¶")))
+    calon = [og.get("author", ""), *(t.rsplit(" — ", 1)[1] for t in (tajuk, og.get("og:title", "").replace("\xa0", " ")) if " — " in t)]
+    calon += re.findall(r"\b[Oo]leh\s*:?[\s¶]*([^¶]{4,80})", teks)
+    calon += re.findall(r"rasmi RTM\.?[\s¶]*([^¶]{4,80})", teks)  # nota akhir ruangan pendapat RTM
+    calon += re.findall(r"¶[\s*]*([^¶]{4,160}?),? (?:ialah|adalah|merupakan|is|are) ", teks)
+    return [n.strip() for c in calon for n in re.split(r"\s+(?:and|dan|&)\s+|\s*,\s*", c) if n.strip()]
+
+
 def hurai_artikel(data, tajuk):
     """Pulangkan {"petikan", "seksyen", "lokasi"} daripada halaman artikel, atau None jika bukan artikel itu."""
     h = data.decode("utf-8", "replace")
@@ -74,6 +88,7 @@ def hurai_artikel(data, tajuk):
         c = re.search(r'content="([^"]*)"', m[0], re.S)
         if n and c:
             og.setdefault(n[1].lower(), _bersih(c[1]))
+    penulis = nama_penulis(og, h, tajuk)
     seksyen = re.findall(r'"articleSection"\s*:\s*(\[[^\]]*\]|"[^"]*")', h)
     seksyen = re.findall(r'"([^"]+)"', seksyen[0]) if seksyen else []
     if og.get("article:section"):
@@ -95,9 +110,10 @@ def hurai_artikel(data, tajuk):
     isi = perenggan[mula:mula + 12]
     petikan = isi[0] if isi and re.match(r"[A-Z][A-Z .'’-]{2,40}\s*(?:,|:|–|—|--| - )", isi[0]) else (
         og.get("og:description") or og.get("description") or (isi[0] if isi else ""))
+    petikan = re.sub(r"^SAUDARA PENGARANG\s+", "", petikan)
     if not petikan and not isi:
         return None
-    return {"petikan": petikan, "seksyen": seksyen, "penulis": og.get("author", ""), "lokasi": lokasi_isi(tajuk, " ".join(isi) or petikan, seksyen),
+    return {"petikan": petikan, "seksyen": seksyen, "penulis": penulis, "lokasi": lokasi_isi(tajuk, " ".join(isi) or petikan, seksyen),
             "isi_sokong": isi_sokong(" ".join(isi))}
 
 

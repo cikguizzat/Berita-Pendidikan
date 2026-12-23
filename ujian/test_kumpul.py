@@ -7,7 +7,7 @@ import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "skrip"))
 from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, penulis_pilihan, simpan_arkib, tambah_pilihan, url_selamat  # noqa: E402
-from artikel import cari, hurai_artikel, peta_pautan  # noqa: E402
+from artikel import cari, hurai_artikel, nama_penulis, peta_pautan  # noqa: E402
 from jenis import rencana  # noqa: E402
 from kumpulan import kaitkan_kpm, kumpulkan, samakan_lokasi, tarikh  # noqa: E402
 from lokasi import lokasi_isi, luar_negara  # noqa: E402
@@ -274,14 +274,30 @@ class Kumpul(unittest.TestCase):
 
     def test_penulis_dan_rencana_pilihan(self):
         for n in ("DR. ANUAR AHMAD", "Anuar Ahmad"):
-            self.assertEqual(penulis_pilihan(n, ["Dr. Anuar Ahmad"]), "Dr. Anuar Ahmad")
-        for n in ("Zahra Ahmad", "", None):
-            self.assertIsNone(penulis_pilihan(n, ["Dr. Anuar Ahmad"]))
+            self.assertEqual(penulis_pilihan([n], ["Dr. Anuar Ahmad"]), "Dr. Anuar Ahmad")
+        for n in ("Zahra Ahmad", "Khairul Anuar Ahmad", ""):
+            self.assertIsNone(penulis_pilihan([n], ["Dr. Anuar Ahmad"]))
         p = {"tajuk": "Guru pemacu reformasi", "url": "https://a.my/1", "sumber": "utusan", "ringkasan": "",
              "masa": "2025-05-11T00:00:00Z", "penulis": "Dr. Anuar Ahmad"}
         h = tambah_pilihan([], [p])
         self.assertEqual((h[0]["jenis"], h[0]["kategori"]), ("rencana", ["guru"]))
         self.assertEqual(len(tambah_pilihan(h, [p])), 1)
+
+    def test_nama_penulis_pada_halaman(self):
+        def p(h, tajuk="Tajuk"):
+            return penulis_pilihan(nama_penulis({}, h, tajuk), ["Dr. Nor Nazrina Mohamad Nazry", "Muhammad Noor Abdul Aziz"])
+        self.assertEqual(p("<b>Oleh :</b><br>Dr Nor Nazrina Mohamad Nazry<p>Tahun baharu</p>"), "Dr. Nor Nazrina Mohamad Nazry")
+        self.assertEqual(p("<p>* Assoc Prof Dr Muhammad Noor Abdul Aziz and Dr Siti Noor are with UUM</p>"), "Muhammad Noor Abdul Aziz")
+        self.assertEqual(p("", "Learners — Zurina Hamid & Muhammad Noor Abdul Aziz"), "Muhammad Noor Abdul Aziz")
+        self.assertEqual(p("<p>pendirian rasmi RTM.</p><p>Dr. Nor Nazrina Mohamad Nazry,</p>"), "Dr. Nor Nazrina Mohamad Nazry")
+        self.assertIsNone(p("<p>Menurut Dr Nor Nazrina Mohamad Nazry, murid perlu berfikir.</p>"))
+
+    def test_halaman_indeks_ditolak(self):
+        x = lambda t: (f'<item><title>{t} - Portal Berita RTM</title><link>https://news.google.com/rss/articles/x</link>'
+                       '<pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate><source url="https://berita.rtm.gov.my">Portal Berita RTM</source></item>')
+        s = [{"id": "rtm", "domain": ["berita.rtm.gov.my"]}]
+        data = "<rss><channel>" + x("Senarai berita terkini SPM - Page 6") + x("Hampir 20,000 guru dilatih sebagai jurulatih utama") + "</channel></rss>"
+        self.assertEqual([b["tajuk"] for b in hurai(data.encode(), s)], ["Hampir 20,000 guru dilatih sebagai jurulatih utama"])
 
     def test_arkib_bulanan(self):
         def b(tajuk, masa, **k):

@@ -162,7 +162,7 @@ function kad({ b, lain, terbaharu, rasmi }, p, namaSumber, namaKategori) {
   if (b.ringkasan) { const r = el("p", "ringkasan", b.ringkasan); r.lang = b.bahasa; li.append(r); }
   const meta = el("p", "meta");
   meta.append(el("b", "", namaSumber[b.sumber] || b.sumber));
-  if (b.penulis) meta.append(el("span", "", b.penulis));
+  if (b.penulis && !b.tajuk.includes(b.penulis)) meta.append(el("span", "", b.penulis));
   if (!b.tanpa_jam) { const t = el("time", "", masaPenuh(p)); t.dateTime = b.masa; meta.append(t); }
   for (const k of b.kategori) meta.append(el("span", `label k-${k}`, namaKategori[k]));
   li.append(meta);

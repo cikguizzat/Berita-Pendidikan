@@ -3,7 +3,7 @@ import re
 
 # "addin" ialah ruangan kolum agama Harian Metro.
 URL = re.compile(r"/(?:rencana|kolum(?:nis)?|minda|opinion|columnists?|letters|what-you-think|komentar[\w-]*|forum|"
-                 r"surat-pembaca|pendapat|pandangan|suara-sinar|analisis|addin)/", re.I)
+                 r"surat-pembaca|pendapat|pandangan|suara-sinar|perspektif|analisis|addin)/", re.I)
 SEKSYEN = {"forum", "surat pembaca", "rencana", "kolumnis", "kolum", "minda", "opinion", "columnists", "letters",
            "what you think", "komentar", "pendapat", "pandangan", "analisis", "suara sinar"}
 TAJUK = re.compile(r"\[kolumnis\]|\[rencana\]|^(?:kias & kalbu|komentar|kolum|rencana|pendapat|letters?|opinion|comment)\s*[:|]|"
