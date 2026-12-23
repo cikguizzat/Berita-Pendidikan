@@ -95,6 +95,8 @@ class Tapisan(unittest.TestCase):
                         ("[KOLUMNIS] Pendidikan 2027", "awani", "https://a.my/x"),
                         ("Why MOE must act — Faizanah Abdul Alim Sidique", "malaymail", "https://a.my/x")):
             self.assertTrue(rencana({"tajuk": t, "sumber": s, "url": u}), t)
+        self.assertTrue(rencana({"tajuk": "Guru pembina insan tidak hanya penghabis silibus", "sumber": "hmetro",
+                                 "url": "https://www.hmetro.com.my/addin/2026/12/1452051/x"}))
         self.assertFalse(rencana({"tajuk": "Poster palsu – KPM", "sumber": "kosmo", "url": "https://a.my/x"}))
 
 
