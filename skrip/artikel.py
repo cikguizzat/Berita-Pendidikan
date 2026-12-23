@@ -5,12 +5,14 @@ The Star tidak dibaca ("baca": false): terma lamannya melarang pengambilan kandu
 """
 import concurrent.futures as cf
 import html
+import json
 import re
 import time
 import urllib.parse
 import urllib.robotparser
 
 from lokasi import lokasi_isi
+from tapisan import isi_sokong
 
 EJEN_ROBOT = "BeritaPendidikanBot"
 JEDA = 1.0  # saat antara dua permintaan ke laman yang sama
@@ -76,6 +78,12 @@ def hurai_artikel(data, tajuk):
     seksyen = re.findall(r'"([^"]+)"', seksyen[0]) if seksyen else []
     if og.get("article:section"):
         seksyen.append(og["article:section"])
+    m = re.search(r"&quot;body&quot;:(&quot;.*?(?<!\\)&quot;)[,}]", h, re.S)
+    if m:  # Berita Harian, Harian Metro dan NST menyimpan isi artikel sebagai JSON dalam atribut halaman
+        try:
+            h = json.loads(html.unescape(m[1]), strict=False)
+        except ValueError:
+            pass
     badan = re.sub(r"<(script|style|nav|footer|aside)\b.*?</\1>", " ", h, flags=re.S | re.I)
     perenggan = [p for p in (_bersih(x) for x in re.findall(r"<p\b[^>]*>(.*?)</p>", badan, re.S)) if len(p) > 40]
     # Perenggan pertama artikel biasanya bermula dengan nama tempat ("IPOH:", "TUMPAT –").
@@ -89,7 +97,8 @@ def hurai_artikel(data, tajuk):
         og.get("og:description") or og.get("description") or (isi[0] if isi else ""))
     if not petikan and not isi:
         return None
-    return {"petikan": petikan, "seksyen": seksyen, "lokasi": lokasi_isi(tajuk, " ".join(isi) or petikan, seksyen)}
+    return {"petikan": petikan, "seksyen": seksyen, "lokasi": lokasi_isi(tajuk, " ".join(isi) or petikan, seksyen),
+            "isi_sokong": isi_sokong(" ".join(isi))}
 
 
 class Pembaca:
@@ -141,6 +150,7 @@ class Pembaca:
                     continue
                 if h:
                     b.update(url=u, terus=True, disemak=True, lokasi=h["lokasi"], seksyen=h["seksyen"],
+                             isi_sokong=h["isi_sokong"],
                              ringkasan=h["petikan"] or b["ringkasan"])
                     n += 1
                     break

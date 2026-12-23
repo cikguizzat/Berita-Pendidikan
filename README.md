@@ -14,6 +14,7 @@ Workflow berjadual hanya berjalan daripada branch utama (default branch).
 
 - Sumber dan kata carian: `skrip/sumber.json`
 - Peraturan tapisan dan kategori: `skrip/tapisan.py`
+- Berita yang ditolak kerana "tiada kata sokongan" diterima semula jika isi artikelnya menyebut sekurang-kurangnya dua kata pendidikan (`KATA_ISI`)
 - Berita yang salah ditapis keluar (buka alamat laman dengan `#semakan` di hujungnya): salin tajuknya ke `terima_manual` dalam `skrip/sumber.json`
 - Gabungan laporan berulang: `skrip/kumpulan.py`
 - Bahagian (tab): KPM ialah kandungan laman rasmi moe.gov.my; Rencana (termasuk kolum dan surat pembaca) dikenal pasti oleh `skrip/jenis.py`; selebihnya Berita

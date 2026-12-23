@@ -21,7 +21,7 @@ from artikel import Pembaca
 from jenis import rencana, seksyen_rencana
 from kumpulan import isu_utama, kaitkan_kpm, kumpulkan, samakan_lokasi
 from lokasi import dari_bahagian, luar_negara
-from tapisan import KATEGORI, bahasa, nilai
+from tapisan import KATEGORI, TIADA_SOKONGAN, bahasa, nilai
 
 AKAR = pathlib.Path(__file__).resolve().parent.parent
 FAIL_SUMBER = AKAR / "skrip" / "sumber.json"
@@ -208,6 +208,8 @@ def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None):
         if b["masa"] < had or k in ikut_tajuk or b["url"] in ikut_url:
             continue
         kat, sebab = nilai(b["tajuk"], b["ringkasan"], k in terima)
+        if sebab == TIADA_SOKONGAN and b.get("isi_sokong"):  # isi artikel membuktikan kaitan dengan pendidikan
+            kat, sebab = nilai(b["tajuk"], b["ringkasan"], True)
         if b["sumber"] == "kpm":  # laman rasmi: sentiasa diterima
             kat = ["kementerian"] + [k for k in kat or [] if k != "kementerian"]
         if kat is None:
@@ -335,13 +337,16 @@ def main():
     ditolak, manual = [], (konfig["luar_manual"], konfig.get("terima_manual", ()))
     diterima = gabung(calon, sekarang, *manual, ditolak)
     # Baca artikel yang belum disemak, kemudian nilai semula dengan maklumat daripada isinya.
-    belum = [b for b in diterima if not b.get("disemak") and sah[b["sumber"]].get("baca", True)]
+    belum = [b for b in diterima if not (b.get("disemak") and "isi_sokong" in b) and sah[b["sumber"]].get("baca", True)]
+    belum += [b for b in ditolak if b["sebab"] == TIADA_SOKONGAN and "isi_sokong" not in b
+              and sah[b["sumber"]].get("baca", True)]
     Pembaca(ambil).baca(belum, sah, MASA_BACA)
     for b in belum:
         b["ringkasan"] = bersih(b["ringkasan"], 220)
         b["seksyen_rencana"] = b.get("seksyen_rencana") or seksyen_rencana(b.get("seksyen"))
         b["bahagian_luar"] = b["bahagian_luar"] or dari_bahagian(b["url"], b.get("seksyen", ()))
-    diterima = gabung(diterima, sekarang, *manual, ditolak)
+    semua, ditolak = diterima + ditolak, []
+    diterima = gabung(semua, sekarang, *manual, ditolak)
     berita = [{
         "id": hashlib.sha1(b["url"].encode()).hexdigest()[:12],
         "tajuk": b["tajuk"], "url": b["url"], "sumber": b["sumber"],
@@ -353,6 +358,7 @@ def main():
         # "bahagian" kekal pada larian berikutnya; yang lain dinilai semula setiap kali.
         **({"luar": b["luar"]} if b["luar"] else {}),
         **({"disemak": True} if b.get("disemak") else {}),
+        **({"isi_sokong": b["isi_sokong"]} if "isi_sokong" in b else {}),
         **({"lokasi": b["lokasi"]} if b.get("lokasi") else {}),
         **({"seksyen_rencana": b["seksyen_rencana"]} if b.get("seksyen_rencana") else {}),
         **({"tanpa_jam": True} if b.get("tanpa_jam") else {}),
@@ -365,7 +371,8 @@ def main():
         b["masa"] = iso(b["masa"])
     ditolak = [{"tajuk": b["tajuk"], "url": b["url"], "sumber": b["sumber"], "masa": iso(b["masa"]),
                 "ringkasan": b["ringkasan"], "sebab": b["sebab"],
-                **({"luar": "bahagian"} if b.get("bahagian_luar") else {})}
+                **({"luar": "bahagian"} if b.get("bahagian_luar") else {}),
+                **{k: b[k] for k in ("disemak", "isi_sokong", "lokasi", "seksyen_rencana") if b.get(k) is not None}}
                for b in sorted(ditolak, key=lambda b: b["masa"], reverse=True)]
 
     FAIL_DATA.parent.mkdir(parents=True, exist_ok=True)

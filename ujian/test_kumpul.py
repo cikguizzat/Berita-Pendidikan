@@ -11,7 +11,7 @@ from artikel import cari, hurai_artikel, peta_pautan  # noqa: E402
 from jenis import rencana  # noqa: E402
 from kumpulan import kaitkan_kpm, kumpulkan, samakan_lokasi, tarikh  # noqa: E402
 from lokasi import lokasi_isi, luar_negara  # noqa: E402
-from tapisan import bahasa, kategorikan, nilai  # noqa: E402
+from tapisan import bahasa, isi_sokong, kategorikan, nilai  # noqa: E402
 
 BH = {"id": "bharian", "nama": "Berita Harian", "bahasa": "ms", "domain": ["bharian.com.my"]}
 
@@ -88,6 +88,7 @@ class Tapisan(unittest.TestCase):
         for t in ("Dewan Negara lulus pindaan Akta Pendidikan bagi kemasukan kohort enam tahun",
                   "Dewan Negara passes Education Act amendments allowing six-year-old cohort to enter Year One"):
             self.assertIn("akta", kategorikan(t), t)
+        self.assertIn("akta", kategorikan("Shouting match erupts in Dewan Rakyat over proposal to teach Confucius in schools"))
         self.assertNotIn("akta", kategorikan("6,000 Pelajar Dalam Parlimen Tambun Terima Bantuan"))
 
     def test_rencana(self):
@@ -105,6 +106,12 @@ class Artikel(unittest.TestCase):
         p = peta_pautan(b"<urlset><url><loc>https://a.my/nasional/2026/12/guru-baharu-lapor-diri-esok/</loc></url></urlset>", "")
         self.assertEqual(cari("Guru baharu lapor diri esok", p), "https://a.my/nasional/2026/12/guru-baharu-lapor-diri-esok/")
         self.assertIsNone(cari("Guru lama lapor diri esok", p))
+
+    def test_isi_dalam_json(self):
+        h = hurai_artikel(b"""<meta name="og:description" content="Oleh Penulis"><x data="{&quot;body&quot;:&quot;&lt;p&gt;Oleh
+            Penulis&lt;\\/p&gt;&lt;p&gt;KULAI: Ibu bapa &lt;a href=\\&quot;x\\&quot;&gt;menghantar&lt;\\/a&gt; anak ke sekolah itu semalam.&lt;\\/p&gt;&quot;,&quot;y&quot;:1}">""", "x")
+        self.assertEqual((h["lokasi"], h["isi_sokong"]), ("my", True))
+        self.assertTrue(h["petikan"].startswith("KULAI"))
 
     def test_lokasi_daripada_isi(self):
         h = hurai_artikel(b"<p>SEOUL: Thousands of South Korean students are set to rally in Seoul on Wednesday.</p>", "x")
@@ -197,6 +204,16 @@ class Kumpul(unittest.TestCase):
         self.assertEqual(gabung([berita(t), berita(t, url="https://b.my/9")], kini, ditolak=tolak), [])
         self.assertEqual([b["sebab"] for b in tolak], ["tiada kata sokongan"])
         self.assertEqual(len(gabung([berita(t)], kini, terima_manual=[t])), 1)
+
+    def test_isi_artikel_menyokong(self):
+        kini, t = dt.datetime(2026, 12, 23, tzinfo=UTC), "Sekolah pilihan ramai"
+        self.assertTrue(isi_sokong("Ibu bapa menghantar anak ke sekolah itu"))
+        self.assertFalse(isi_sokong("Sekolah itu dan sekolah lain"))
+        g = gabung([berita(t, isi_sokong=True)], kini)
+        self.assertEqual(g[0]["kategori"], ["sekolah"])
+        self.assertEqual(gabung([berita(t, isi_sokong=False)], kini), [])
+        # Tapisan sukan, promosi dan tragedi tetap terpakai.
+        self.assertEqual(gabung([berita("Pelajar lemas di sungai", isi_sokong=True)], kini), [])
 
     def test_kumpulkan_laporan_sama(self):
         def b(i, tajuk, sumber="kosmo", jam=0, bhs="ms"):

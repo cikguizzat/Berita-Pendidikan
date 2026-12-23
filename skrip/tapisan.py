@@ -31,7 +31,7 @@ TEGAS = _re(
 LONGGAR = _re(r"pendidikan|persekolahan|sekolah|pelajar|education|schools?|schooling|students?")
 SOKONGAN = _re(
     # dasar dan pentadbiran
-    r"dasar|sistem pendidikan|akta|act|belanjawan|budget|peruntuk(?:an)?|kemasukan|pendaftaran|daftar|takwim|"
+    r"dasar|dewan (?:rakyat|negara)|teach|taught|sistem pendidikan|akta|act|belanjawan|budget|peruntuk(?:an)?|kemasukan|pendaftaran|daftar|takwim|"
     r"kalendar|penggal|timetable|perubahan|sesi|malaysian education|future of education|hope for education|"
     r"tahun (?:satu|enam)|enam tahun|six-year-olds?|year one|cohort|kohort|tingkatan|form (?:six|one|four|five)|"
     r"mrsm|sbp|tahfiz|uec|tvet|stem|robotics|inklusif|inclusive|" + JPN + r"|ppd|"
@@ -119,6 +119,18 @@ EN = _re(r"the|and|of|to|in|for|with|on|at|is|are|by|from|as|says?|will|not|over
          r"schools?|students?|teachers?|education|ministry|minister|university")
 
 
+TIADA_SOKONGAN = "tiada kata sokongan"
+# Kata dalam isi artikel yang menunjukkan kaitan dengan pendidikan. Setiap corak dikira sekali sahaja.
+KATA_ISI = [_re(c) for c in (r"ibu bapa|parents?", r"murid|pupils?", r"pelajar|students?", r"guru|cikgu|teachers?",
+                             r"sekolah|persekolahan|schools?")]
+HAD_ISI = 2
+
+
+def isi_sokong(isi):
+    """Benar jika isi artikel menyebut sekurang-kurangnya HAD_ISI kata pendidikan yang berlainan."""
+    return sum(bool(c.search(isi)) for c in KATA_ISI) >= HAD_ISI
+
+
 def nilai(tajuk, ringkasan="", paksa=False):
     """Pulangkan (kategori, sebab_ditolak).
 
@@ -145,7 +157,7 @@ def nilai(tajuk, ringkasan="", paksa=False):
             if not LONGGAR.search(tanpa_cuti) and not re.search(r"takwim|kalendar|penggal", t, re.I):
                 return None, "hanya menyebut cuti sekolah"
             if not SOKONGAN.search(tanpa_cuti + " \n " + CUTI.sub(" ", ringkasan)):
-                return None, "tiada kata sokongan"
+                return None, TIADA_SOKONGAN
         elif not SAMAR.search(t) or bukan_jpn:
             return None, None
         elif not (TEGAS.search(semua) or LONGGAR.search(semua) or KONTEKS.search(semua)):
