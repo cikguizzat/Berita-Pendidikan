@@ -1,14 +1,10 @@
 @font-face{font-family:Atkinson;src:url(fon/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Atkinson;src:url(fon/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
 /* Tema pastel: hijau sage dan krim lembut. Setiap kategori ada warna sendiri (--k-*). */
-:root{color-scheme:light dark;--latar:#f6faf7;--sel:#fff;--dakwat:#24382f;--pudar:#55695f;--garis:#d5e3da;
+:root{color-scheme:only light;--latar:#f6faf7;--sel:#fff;--dakwat:#24382f;--pudar:#55695f;--garis:#d5e3da;
   --kepala:#cfe3d6;--jam:#e6f1ea;--pautan:#2f6650;--kuning:#fbe7a8;--atas-kuning:#4a3a08;
   --k-semua:#cfe3d6;--k-kementerian:#cfe2f3;--k-jpn:#cdeaea;--k-ppd:#f6d9e4;--k-guru:#d3ebcf;--k-murid:#fbdcc8;
   --k-peperiksaan:#faeab4;--k-ipt:#e2dcf4;--k-bantuan:#e9e2d0}
-@media(prefers-color-scheme:dark){:root{--latar:#18211d;--sel:#212c27;--dakwat:#e3ece6;--pudar:#a9bab0;--garis:#35443c;
-  --kepala:#2c4337;--jam:#28362f;--pautan:#a9d6bd;--kuning:#e8d48f;--atas-kuning:#33290a;
-  --k-semua:#38543f;--k-kementerian:#2f475c;--k-jpn:#2b4e50;--k-ppd:#573a47;--k-guru:#37532f;--k-murid:#5c4030;
-  --k-peperiksaan:#554a22;--k-ipt:#453d60;--k-bantuan:#4c4634}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--latar);color:var(--dakwat);font:1rem/1.5 Atkinson,system-ui,sans-serif}
 .lebar{max-width:62rem;margin:0 auto;padding-inline:1rem}
@@ -41,8 +37,7 @@ h2{font-size:1.35rem;margin:2rem 0 .6rem;line-height:1.2}
 .tajuk:hover{color:var(--pautan);text-decoration:underline}
 .baharu{background:var(--kuning);color:var(--atas-kuning);font-size:.85rem;font-weight:700;border-radius:3px;padding:.05rem .4rem;margin-right:.5rem;white-space:nowrap}
 .ringkasan{margin:.3rem 0 0;max-width:70ch}
-.meta{margin:.3rem 0 0;font-size:.92rem;color:var(--pudar);display:flex;flex-wrap:wrap;gap:.25rem .8rem}
-.label+.label{margin-left:-.4rem}
+.meta{margin:.3rem 0 0;font-size:.92rem;color:var(--pudar);display:flex;flex-wrap:wrap;gap:.25rem .6rem}
 .meta b{color:var(--pautan)}
 .kosong{padding:2.5rem 0}
 #lagi{display:block;margin:1.5rem auto;padding-inline:1.5rem}
