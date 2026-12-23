@@ -6,7 +6,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "skrip"))
-from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, simpan_arkib, url_selamat  # noqa: E402
+from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, penulis_pilihan, simpan_arkib, tambah_pilihan, url_selamat  # noqa: E402
 from artikel import cari, hurai_artikel, peta_pautan  # noqa: E402
 from jenis import rencana  # noqa: E402
 from kumpulan import kaitkan_kpm, kumpulkan, samakan_lokasi, tarikh  # noqa: E402
@@ -271,6 +271,17 @@ class Kumpul(unittest.TestCase):
         ], kini)
         self.assertEqual([b["tajuk"] for b in h], ["Kelas masa depan di sekolah", "KPM umum cuti sekolah!"])
         self.assertEqual(h[0]["masa"], kini)
+
+    def test_penulis_dan_rencana_pilihan(self):
+        for n in ("DR. ANUAR AHMAD", "Anuar Ahmad"):
+            self.assertEqual(penulis_pilihan(n, ["Dr. Anuar Ahmad"]), "Dr. Anuar Ahmad")
+        for n in ("Zahra Ahmad", "", None):
+            self.assertIsNone(penulis_pilihan(n, ["Dr. Anuar Ahmad"]))
+        p = {"tajuk": "Guru pemacu reformasi", "url": "https://a.my/1", "sumber": "utusan", "ringkasan": "",
+             "masa": "2025-05-11T00:00:00Z", "penulis": "Dr. Anuar Ahmad"}
+        h = tambah_pilihan([], [p])
+        self.assertEqual((h[0]["jenis"], h[0]["kategori"]), ("rencana", ["guru"]))
+        self.assertEqual(len(tambah_pilihan(h, [p])), 1)
 
     def test_arkib_bulanan(self):
         def b(tajuk, masa, **k):

@@ -25,6 +25,7 @@ from tapisan import KATEGORI, TIADA_SOKONGAN, bahasa, nilai
 
 AKAR = pathlib.Path(__file__).resolve().parent.parent
 FAIL_SUMBER = AKAR / "skrip" / "sumber.json"
+FAIL_PILIHAN = AKAR / "skrip" / "rencana_pilihan.json"
 FAIL_DATA = AKAR / "laman" / "data" / "berita.json"
 DIR_ARKIB = AKAR / "laman" / "data" / "arkib"
 SIMPAN_HARI = 30  # paparan utama; berita lebih lama kekal dalam arkib bulanan
@@ -260,6 +261,21 @@ def simpan_arkib(berita, sekarang, direktori):
     return indeks
 
 
+def penulis_pilihan(nama, senarai):
+    """Padankan nama penulis pada halaman artikel dengan senarai penulis pilihan (gelaran diabaikan)."""
+    ringkas = lambda n: re.sub(r"^(?:(?:prof|dr|madya|datuk|dato)\b[.' ]*)+", "", n.lower().strip(" .")).strip()
+    return next((p for p in senarai if ringkas(p) == ringkas(nama or "")), None)
+
+
+def tambah_pilihan(berita, pilihan):
+    """Tambah tulisan pilihan yang kekal dalam tab Rencana walaupun lebih lama daripada tempoh paparan."""
+    ada = {b["url"] for b in berita} | {kunci(b["tajuk"]) for b in berita}
+    baharu = [{"id": hashlib.sha1(p["url"].encode()).hexdigest()[:12], **p, "bahasa": "ms", "jenis": "rencana",
+               "kategori": nilai(p["tajuk"], "", True)[0], "disemak": True}
+              for p in pilihan if p["url"] not in ada and kunci(p["tajuk"]) not in ada]
+    return sorted(berita + baharu, key=lambda b: b["masa"], reverse=True)
+
+
 def senarai_suapan(konfig):
     for s in konfig["sumber"]:
         for url in s.get("rss", []):
@@ -280,6 +296,8 @@ def senarai_suapan(konfig):
             yield f"Tanda {tanda} {tapak}", google(c, "site:" + tapak, konfig["tempoh"], bhs), None
     # Topik yang jarang muncul (JPN, PPD): cari di semua media sekali gus, 30 hari ke belakang.
     semua = " OR ".join("site:" + d for s in konfig["sumber"] if s.get("google") is not False for d in s["domain"])
+    for c, tapak in konfig.get("carian_penulis", ()):
+        yield f"Google News penulis {tapak}", google(c, tapak, f"{SIMPAN_HARI}d", "ms"), None
     for i, c in enumerate(konfig["carian_khas"], 1):
         yield f"Google News khas {i}", google(c, semua, f"{SIMPAN_HARI}d", "ms"), None
 
@@ -343,6 +361,8 @@ def main():
     Pembaca(ambil).baca(belum, sah, MASA_BACA)
     for b in belum:
         b["ringkasan"] = bersih(b["ringkasan"], 220)
+        if p := penulis_pilihan(b.get("penulis_halaman"), konfig.get("penulis_pilihan", ())):
+            b["penulis"] = p
         b["seksyen_rencana"] = b.get("seksyen_rencana") or seksyen_rencana(b.get("seksyen"))
         b["bahagian_luar"] = b["bahagian_luar"] or dari_bahagian(b["url"], b.get("seksyen", ()))
     semua, ditolak = diterima + ditolak, []
@@ -357,6 +377,7 @@ def main():
         "jenis": b["jenis"],
         # "bahagian" kekal pada larian berikutnya; yang lain dinilai semula setiap kali.
         **({"luar": b["luar"]} if b["luar"] else {}),
+        **({"penulis": b["penulis"]} if b.get("penulis") else {}),
         **({"disemak": True} if b.get("disemak") else {}),
         **({"isi_sokong": b["isi_sokong"]} if "isi_sokong" in b else {}),
         **({"lokasi": b["lokasi"]} if b.get("lokasi") else {}),
@@ -372,11 +393,12 @@ def main():
     ditolak = [{"tajuk": b["tajuk"], "url": b["url"], "sumber": b["sumber"], "masa": iso(b["masa"]),
                 "ringkasan": b["ringkasan"], "sebab": b["sebab"],
                 **({"luar": "bahagian"} if b.get("bahagian_luar") else {}),
-                **{k: b[k] for k in ("disemak", "isi_sokong", "lokasi", "seksyen_rencana") if b.get(k) is not None}}
+                **{k: b[k] for k in ("disemak", "isi_sokong", "lokasi", "seksyen_rencana", "penulis") if b.get(k) is not None}}
                for b in sorted(ditolak, key=lambda b: b["masa"], reverse=True)]
 
     FAIL_DATA.parent.mkdir(parents=True, exist_ok=True)
     arkib = simpan_arkib(berita, sekarang, DIR_ARKIB)
+    berita = tambah_pilihan(berita, json.loads(FAIL_PILIHAN.read_text("utf-8")))
     FAIL_DATA.write_text(json.dumps({
         "dikemaskini": iso(sekarang),
         "suapan": {"berjaya": berjaya, "gagal": gagal},

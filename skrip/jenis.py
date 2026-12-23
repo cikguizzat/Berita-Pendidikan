@@ -17,5 +17,5 @@ def seksyen_rencana(seksyen):
 
 
 def rencana(b):
-    return bool(URL.search(b["url"]) or b.get("seksyen_rencana") or TAJUK.search(b["tajuk"])
+    return bool(b.get("penulis") or URL.search(b["url"]) or b.get("seksyen_rencana") or TAJUK.search(b["tajuk"])
                 or (b["sumber"] == "malaymail" and PENULIS.search(b["tajuk"])))

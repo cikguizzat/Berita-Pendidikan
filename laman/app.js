@@ -54,7 +54,7 @@ function sepadan(abaiKategori) {
   return dalamTab(tapis.tab).filter((b) =>
     (!s || b.sumber === s) && (!bh || b.bahasa === bh) && (!lok || (lok === "luar") === Boolean(b.luar)) &&
     (abaiKategori || !tapis.kategori || b.kategori.includes(tapis.kategori)) &&
-    kata.every((k) => `${b.tajuk} ${b.ringkasan}`.toLowerCase().includes(k)));
+    kata.every((k) => `${b.tajuk} ${b.ringkasan} ${b.penulis || ""}`.toLowerCase().includes(k)));
 }
 
 // Satu kad bagi setiap berita: laporan portal lain disenaraikan di bawahnya.
@@ -162,6 +162,7 @@ function kad({ b, lain, terbaharu, rasmi }, p, namaSumber, namaKategori) {
   if (b.ringkasan) { const r = el("p", "ringkasan", b.ringkasan); r.lang = b.bahasa; li.append(r); }
   const meta = el("p", "meta");
   meta.append(el("b", "", namaSumber[b.sumber] || b.sumber));
+  if (b.penulis) meta.append(el("span", "", b.penulis));
   if (!b.tanpa_jam) { const t = el("time", "", masaPenuh(p)); t.dateTime = b.masa; meta.append(t); }
   for (const k of b.kategori) meta.append(el("span", `label k-${k}`, namaKategori[k]));
   li.append(meta);

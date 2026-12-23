@@ -97,7 +97,7 @@ def hurai_artikel(data, tajuk):
         og.get("og:description") or og.get("description") or (isi[0] if isi else ""))
     if not petikan and not isi:
         return None
-    return {"petikan": petikan, "seksyen": seksyen, "lokasi": lokasi_isi(tajuk, " ".join(isi) or petikan, seksyen),
+    return {"petikan": petikan, "seksyen": seksyen, "penulis": og.get("author", ""), "lokasi": lokasi_isi(tajuk, " ".join(isi) or petikan, seksyen),
             "isi_sokong": isi_sokong(" ".join(isi))}
 
 
@@ -150,7 +150,7 @@ class Pembaca:
                     continue
                 if h:
                     b.update(url=u, terus=True, disemak=True, lokasi=h["lokasi"], seksyen=h["seksyen"],
-                             isi_sokong=h["isi_sokong"],
+                             isi_sokong=h["isi_sokong"], penulis_halaman=h["penulis"],
                              ringkasan=h["petikan"] or b["ringkasan"])
                     n += 1
                     break
