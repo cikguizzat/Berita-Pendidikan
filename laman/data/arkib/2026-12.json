@@ -2,16 +2,84 @@
  "bulan": "2026-12",
  "berita": [
   {
-   "id": "7ca495466c04",
-   "tajuk": "Mahkamah naikkan jumlah jaminan pelajar Bangladesh dalam kes pandu laju hingga sebabkan kematian kepada RM30,000",
-   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1772829/mahkamah-naikkan-jumlah-jaminan-pelajar-bangladesh-dalam-kes-pandu",
-   "sumber": "bharian",
-   "masa": "2026-12-23T06:09:07Z",
-   "ringkasan": "AYER KEROH: Mahkamah Tinggi di sini hari ini menaikkan jumlah jaminan sekali ganda terhadap remaja perempuan Bangladesh yang berdepan pertuduhan memandu laju hingga menyebabkan kematian seorang pengawal keselamatan awal…",
+   "id": "47be0666566d",
+   "tajuk": "Bajet Melaka 2027: Guru KAFA, tadika dan sambilan terima BKK RM1,500",
+   "url": "https://www.sinarharian.com.my/article/809769/edisi/melaka-ns/bajet-melaka-2027-guru-kafa-tadika-dan-sambilan-terima-bkk-rm1500",
+   "sumber": "sinar",
+   "masa": "2026-12-23T07:05:00Z",
+   "ringkasan": "MELAKA - Melaka tidak melupakan jasa guru-guru Jabatan Agama Islam (JAIM) apabila mengumumkan Bantuan Khas Kewangan (BKK) sebanyak RM1,500 seorang menerusi Bajet Negeri Melaka 2027.",
    "bahasa": "ms",
    "kategori": [
+    "guru",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "e5add61177f2",
+   "tajuk": "KPM yakin guru Tahun Satu, Tingkatan Satu sedia laksana KP2027",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1772920/kpm-yakin-guru-tahun-satu-tingkatan-satu-sedia-laksana-kp2027",
+   "sumber": "bharian",
+   "masa": "2026-12-23T07:04:39Z",
+   "ringkasan": "PUTRAJAYA: Kementerian Pendidikan (KPM) yakin guru Tahun Satu dan Tingkatan Satu bersedia melaksanakan Kurikulum Persekolahan 2027 (KP2027) dengan latihan khusus disediakan bagi memastikan mereka menguasai kandungan…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "6979d8fb6924",
+   "tajuk": "KPM bangunkan sistem jadual waktu sekolah, masuk fasa rintis",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452247/kpm-bangunkan-sistem-jadual-waktu-sekolah-masuk-fasa-rintis",
+   "sumber": "hmetro",
+   "masa": "2026-12-23T06:41:36Z",
+   "ringkasan": "Putrajaya: Kementerian Pendidikan (KPM) sedang membangunkan sistem penyediaan jadual waktu sekolah sebagai alternatif bagi memudahkan pihak sekolah mengurus dan menyusun jadual waktu pengajaran.",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "de933c36a333",
+   "tajuk": "Only experienced teachers to teach next year’s Year One pupils, says Education Ministry",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTjlkN3pXWXlkRW9TRThwZFFpci1ic3FoRzFNcWQzMlU0UndmZ2ppOUsxby1fWFpWZ3ZidjkzQ1VBbGl5X210OWkyUHBBdzctdU04WkZJZnJGdTVtWmdMR21keWdXdkk1cDJ4ZkNjUERrLW9qeUx0RnRPanJ2TGxJcXcyR1BtSVVEMHg0NG9sR1BNN3VPLW5CZ21RRXN5bTVxekU3WExuVGdmQmFrWlpKLTdCY19SYmdXYWE5UmlYZHFLR0ZDLVdhc3A4RnJtZE9T?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-23T06:40:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "guru",
     "murid"
-   ]
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "10b75975a0ad",
+   "tajuk": "KPM buka peluang anak warga FGV ke SBP, sekolah khusus",
+   "url": "https://www.utusan.com.my/nasional/2026/12/kpm-buka-peluang-anak-warga-fgv-ke-sbp-sekolah-khusus/",
+   "sumber": "utusan",
+   "masa": "2026-12-23T06:35:02Z",
+   "ringkasan": "KUALA LUMPUR: Kementerian Pendidikan (KPM) membuka peluang kepada anak-anak warga kerja FGV Holdings Berhad (FGV) yang berkelayakan untuk memasuki sekolah berasrama penuh (SBP) serta sekolah khusus terbaik di seluruh…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "kumpulan": "0a506be57e8a"
   },
   {
    "id": "79487c96e7b4",
@@ -25,34 +93,9 @@
     "murid",
     "ipt"
    ],
+   "jenis": "berita",
    "luar": "bahagian",
-   "kumpulan": "79487c96e7b4"
-  },
-  {
-   "id": "643f199b7b9d",
-   "tajuk": "KPM buka peluang anak warga FGV ke SBP, sekolah khusus",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzJJYkdLeG9kVFRmc2RCTTctWkFSYVo2azQ5UXAzelQ5RjEwUGFNdEl3YVZ1REhnWWp4c1RZOVBBSEdKdFdka0xhMHlzWTV3RE9zWV83WmlxQkQwX1o1UDRGSTE2ZDViNmVmTU9DdUJIcDhfVzV4SGNJbGR4X3pXclRKX2hwSlNZVzFhUzlMYU9VOUdEdGM5blhacDg?oc=5",
-   "sumber": "awani",
-   "masa": "2026-12-23T05:45:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "kementerian",
-    "murid"
-   ]
-  },
-  {
-   "id": "3ac2f4c485f2",
-   "tajuk": "Education Ministry opens more fully residential, special school opportunities for FGV employees’ children",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPc0JVVXpWaE5aN2dWc2lacnc4akVYYXNZNkplVG9KdFp5bFpRSl9yZ2tGZ3RyWlJVMXhGMzRlSzIwYWVEZmRKSnFKbVp2QXg1aURfN29UQlEzZDAyaFphS2xLUjRvWFp2dmdSSHY3bHphUnNlcnRid0h4eTI5MEozYTZSRjF6SFZTazZ1dTNybUZScEZoZFdMbHJiQV9QOUc2dHZ4SnFKdkI1d2s3TUNoTXdtTXpGdjVhdFZhUjl1X3NTblRxNkFGRlBqS1dfdTB4bFNRUVIwRDNhN2pMWlk4MkFZTHFrOExLcDFOT05yUENwUE3SAfgBQVVfeXFMUGhWdjFoQXNrc21BV2dVYXQ5aGRZazBuZXdHUjdPdnpkMWRueWpaRHFFbnJJQmNyX3NNZDB4V21tR2ZZTFI5Y2gxcXl0NV9VclZ5MnA3WGxOaU4xelNkeEFBd3JQbkRKdTJyU0V4akxpc1BMdFF0a0UyZEE4Tjc1QlZRazR6SFZ3UGV3Vk9JZ1JCMTBfbDJfTjNmYlUtOXZZWFlfMUFoS3p3WEtELU5NSmhFSEl0ZU82TGNlc0paVXRaeEZjdTZOZkExNWJrekZnZ0c0Z2g1RS1JVnFyRWI5R05EWmRBS0psN0ROMXBZUkNLYlRiRmFHN1M?oc=5",
-   "sumber": "malaymail",
-   "masa": "2026-12-23T05:32:34Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "kementerian",
-    "murid"
-   ]
+   "kumpulan": "a0f87274116b"
   },
   {
    "id": "a0f87274116b",
@@ -60,13 +103,34 @@
    "url": "https://www.nst.com.my/world/world/2026/12/1604683/south-korean-students-march-parliament-over-chief-justices-impeachment",
    "sumber": "nst",
    "masa": "2026-12-23T05:30:28Z",
-   "ringkasan": "SEOUL: Thousands of South Korean university students are set to rally in Seoul on Wednesday to protest parliament’s impeachment of Supreme Court Chief Justice Jo Hee-de, as a campus backlash against the move by the…",
+   "ringkasan": "SEOUL: Thousands of South Korean university students are set to rally in Seoul on Wednesday to protest parliament's impeachment of Supreme Court Chief Justice Jo Hee-de, as a campus backlash against the move by the…",
    "bahasa": "en",
    "kategori": [
     "murid"
    ],
+   "jenis": "berita",
    "luar": "bahagian",
-   "kumpulan": "79487c96e7b4"
+   "disemak": true,
+   "lokasi": "luar",
+   "utama": true,
+   "kumpulan": "a0f87274116b"
+  },
+  {
+   "id": "e9cf27b4c8b2",
+   "tajuk": "Education Ministry opens more fully residential, special school opportunities for FGV employees’ children",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/23/education-ministry-opens-more-fully-residential-special-school-opportunities-for-fgv-employees-children/248207",
+   "sumber": "malaymail",
+   "masa": "2026-12-23T05:28:00Z",
+   "ringkasan": "KUALA LUMPUR, Dec 23 — The Ministry of Education (MOE) is opening up more opportunities for eligible children of FGV Holdings Bhd employees to gain places at fully boarding schools (SBP) and special schools nationwide.",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "kumpulan": "0a506be57e8a"
   },
   {
    "id": "0ae17669defc",
@@ -79,6 +143,10 @@
    "kategori": [
     "ipt"
    ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
    "kumpulan": "0ae17669defc"
   },
   {
@@ -91,7 +159,12 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "0a506be57e8a"
   },
   {
    "id": "5578994d6ef4",
@@ -103,7 +176,25 @@
    "bahasa": "en",
    "kategori": [
     "bantuan"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "6b5450e5d563",
+   "tajuk": "Retired Kuching teacher cheated of RM619,040 in bogus share investment scheme",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/23/retired-kuching-teacher-cheated-of-rm619040-in-bogus-share-investment-scheme/248200",
+   "sumber": "malaymail",
+   "masa": "2026-12-23T04:44:00Z",
+   "ringkasan": "KUCHING, Dec 23 — A 62-year-old retired teacher lost RM619,040 after falling victim to a non-existent share investment scheme online.",
+   "bahasa": "en",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "e116acf710bd",
@@ -115,17 +206,25 @@
    "bahasa": "en",
    "kategori": [
     "kementerian"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "kumpulan": "0a506be57e8a"
   },
   {
-   "id": "de23735db77c",
+   "id": "acef1f518a58",
    "tajuk": "Malaysia has built the foundations for inclusive education. Can MTSS take us further? — Faizanah Abdul Alim Sidique",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNWU9VSER1MjlGQndLTUczZzFEdmJpOW02MG5FLTYxQXhIS1kwS182OE55cmVMQkJqLUVLZ0hjRmRwelY4WVNjdjVtUUhUZ05rSFdqQ1dSVnVRdkp4TUpydDdTbHFIOE9iMFpQd1lZSnEtMlVEeXk4LUZ1TTNGeWNHalh5NTFUTDd5enZ1OTZDMC1hejZoYS1RX29rUENYVVFfRXpITFBNZnF1bG52ZzRtcDYtZUZHcHV5a2s4Sk5OaW1CZ2NHckRCWWJGU0NMRE8ydFp0aWx0dDl6NjlNZTVwR0lHMlo3NFRGbEk2Q2xwODJDRmloQXlwdXo2cnhBM29HSkpFVmxn0gGLAkFVX3lxTE9UU1hDN2d2ZllfOGZvLXd0XzBIYlBPMERPU1hxNFA4eXhabDJIZFFtSVZrWldRQXBjaWdSSEtnejZvRnMwbnhyNUtQNEVkamwwMmV3S2lZRkx0SG9jMV9ZYzBOU0NRN3RYaVhQTTJGWjJQeU9pSlVncEFiZENkdHpKXzRxRWJSMmg2LTR6UTNMcGxmTzRIZktxa0RFdzZDNHZ1bDVMTTFRTVNXelpJaC1UUnhwelRKdTBMWFI3NVUtLUFSV0ozUTlHdXNkWTdjcllvOGZLRzZzdWRVdXEzUnZUYkN3WGsxYWFGMUlxSzJfbElTcWxOUWsxdlkxOEx3eDVFMFF0SHgyN0FSdw?oc=5",
+   "url": "https://www.malaymail.com/news/what-you-think/2026/12/23/malaysia-has-built-the-foundations-for-inclusive-education-can-mtss-take-us-further-faizanah-abdul-alim-sidique/248189",
    "sumber": "malaymail",
-   "masa": "2026-12-23T04:18:45Z",
-   "ringkasan": "",
+   "masa": "2026-12-23T04:07:00Z",
+   "ringkasan": "DECEMBER 23 — Malaysia has already laid important foundations for inclusive education. Through Bahagian Pendidikan Khas, the Ministry of Education (MOE) has developed a range of...",
    "bahasa": "en",
-   "kategori": []
+   "kategori": [],
+   "jenis": "rencana",
+   "disemak": true,
+   "lokasi": "my",
+   "seksyen_rencana": "bahagian rencana"
   },
   {
    "id": "c4f2d56ebefa",
@@ -133,11 +232,14 @@
    "url": "https://www.kosmo.com.my/2026/12/23/inisiatif-penjimatan-air-paab-buat-kolej-vokasional-ampangan/",
    "sumber": "kosmo",
    "masa": "2026-12-23T03:43:49Z",
-   "ringkasan": "WARGA Kolej Vokasional Ampangan, Seremban, Negeri Sembilan kini dapat menikmati penjimatan bekalan air apabila kemudahan itu dinaik taraf oleh Pengurusan Aset Air Berhad (PAAB) baru-baru ini dengan pelbagai inisiatif…",
+   "ringkasan": "Katanya, gangguan bekalan air dalam tempoh lama boleh menjejaskan rutin kehidupan, sekali gus menunjukkan pentingnya penggunaan sumber itu secara berhemah.“Kalau tiada elektrik, kita masih boleh menggunakan beberapa…",
    "bahasa": "ms",
    "kategori": [
+    "sekolah",
     "ipt"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true
   },
   {
    "id": "25458303342f",
@@ -148,8 +250,12 @@
    "ringkasan": "Kuala Lumpur : Usahawan Jason Kee tampil menaja sepenuhnya program Tuition Second Chance bagi menyediakan kelas ulang kaji percuma khusus untuk calon Sijil Pelajaran Malaysia (SPM) 2026 yang terbabit dengan peperiksaan…",
    "bahasa": "ms",
    "kategori": [
+    "murid",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "7906859a820b",
@@ -162,19 +268,26 @@
    "kategori": [
     "ipt"
    ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
    "kumpulan": "0ae17669defc"
   },
   {
-   "id": "824d00eb37b3",
+   "id": "5e35a9040128",
    "tajuk": "Kolej Mara Gerik buka lembaran baharu pendidikan luar bandar",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOXhFSnhvUktaVmpUWmxRV19FN1VtU25WWV93Wkk0eEoxNXVWQkdFTFVKTS1ZWnZaX3N2SWhjcVM0NnpGNWFLc0x1aVp1Q012LWQySk0ydUU0NkV4UkM2X0lfTDl0RXkwdEhTTHFRdDM4Y1BUM2VVY3BDQlZiVHJqQ0N2WUg5cU9CSXNacHhBby1kNzgyeEtoYlNZT3JranlnOGJWTnJQa0lNMFlBeS1TU1dWa0JlV3pjWEpRb1dBYU8ybldObm5UYWdmb0lXQdIBXEFVX3lxTE84UUpQZDctQ0tLVGN4LVVLc3JwTUVOYlMzc3BheXJXQ2JaVnd2NEota0FlejBCb2RienAzQlM3X3l6UmN2aExBclRHZWt5emJ6cVhPY0oxUVM1RXZX?oc=5",
+   "url": "https://www.sinarharian.com.my/article/809719/suara-sinar/analisis-sinar/kolej-mara-gerik-buka-lembaran-baharu-pendidikan-luar-bandar",
    "sumber": "sinar",
    "masa": "2026-12-23T01:30:00Z",
-   "ringkasan": "",
+   "ringkasan": "PELUANG membuat liputan pelancaran pembangunan Kolej Mara Gerik pada 13 Disember lalu membuka mata penulis tentang betapa pentingnya akses pendidikan dalam...",
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "lokasi": "my",
+   "seksyen_rencana": "SUARA SINAR"
   },
   {
    "id": "99b8902daddf",
@@ -182,11 +295,14 @@
    "url": "https://www.utusan.com.my/rencana/forum/2026/12/jangan-hina-pelajar-tahfiz-berbeza-aliran/",
    "sumber": "utusan",
    "masa": "2026-12-23T01:00:21Z",
-   "ringkasan": "DALAM perdebatan mengenai sistem pendidikan negara, muncul suara yang bukan sahaja mempertikaikan kewibawaan pendidikan tahfiz, malah tergamak menghina pelajarnya. Sikap ini membimbangkan kerana memperlihatkan…",
+   "ringkasan": "Pencapaian akademik dan kebolehpasaran graduan boleh dibahaskan secara terbuka tetapi penghinaan terhadap seseorang hanya kerana memilih aliran tahfiz mencerminkan kegagalan menghormati kepelbagaian pendidikan.",
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "seksyen_rencana": "bahagian rencana"
   },
   {
    "id": "013456ee624b",
@@ -196,8 +312,13 @@
    "masa": "2026-12-23T00:51:10Z",
    "ringkasan": "KUALA LUMPUR: Agenda pembaharuan dasar berteraskan kesejahteraan rakyat, daripada peluasan akses pendidikan dan perlindungan ibu bekerja hingga pemberian peluang kedua kepada bekas pesalah, mewarnai persidangan Dewan…",
    "bahasa": "ms",
-   "kategori": [],
-   "kumpulan": "013456ee624b"
+   "kategori": [
+    "akta"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "kumpulan": "c3878a58d6a5"
   },
   {
    "id": "fe012c6bf3db",
@@ -208,8 +329,11 @@
    "ringkasan": "NILAI – Kos persediaan persekolahan yang boleh mencecah RM1,000 bagi seorang anak antara beban yang perlu ditanggung ibu bapa setiap kali menjelang sesi persekolahan baharu. Bagaimanapun, bantuan RM140 menerusi Program…",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "867a3a23ef18",
@@ -219,7 +343,8 @@
    "masa": "2026-12-23T00:45:00Z",
    "ringkasan": "",
    "bahasa": "en",
-   "kategori": []
+   "kategori": [],
+   "jenis": "berita"
   },
   {
    "id": "0a9b0894fe7b",
@@ -229,7 +354,11 @@
    "masa": "2026-12-23T00:42:00Z",
    "ringkasan": "",
    "bahasa": "en",
-   "kategori": []
+   "kategori": [
+    "akta"
+   ],
+   "jenis": "berita",
+   "kumpulan": "c3878a58d6a5"
   },
   {
    "id": "c3878a58d6a5",
@@ -239,8 +368,12 @@
    "masa": "2026-12-23T00:40:00Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": [],
-   "kumpulan": "013456ee624b"
+   "kategori": [
+    "akta"
+   ],
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "c3878a58d6a5"
   },
   {
    "id": "6c6afc16679c",
@@ -250,7 +383,8 @@
    "masa": "2026-12-23T00:40:00Z",
    "ringkasan": "",
    "bahasa": "en",
-   "kategori": []
+   "kategori": [],
+   "jenis": "berita"
   },
   {
    "id": "b9c39359a9e5",
@@ -260,7 +394,8 @@
    "masa": "2026-12-23T00:39:00Z",
    "ringkasan": "",
    "bahasa": "en",
-   "kategori": []
+   "kategori": [],
+   "jenis": "berita"
   },
   {
    "id": "185a97be5b64",
@@ -273,7 +408,8 @@
    "kategori": [
     "guru",
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "7a940f108ae2",
@@ -285,20 +421,8 @@
    "bahasa": "en",
    "kategori": [
     "murid"
-   ]
-  },
-  {
-   "id": "5397a37b90e6",
-   "tajuk": "Empat remaja berdepan tuduhan bunuh pelajar",
-   "url": "https://www.utusan.com.my/terkini/2026/12/empat-remaja-berdepan-tuduhan-bunuh-pelajar/",
-   "sumber": "utusan",
-   "masa": "2026-12-23T00:02:21Z",
-   "ringkasan": "JAKARTA: Pihak berkuasa Indonesia mendakwa empat remaja berusia 16 dan 17 tahun atas tuduhan membunuh dengan niat semalam berhubung kematian seorang pelajar perempuan dalam kes buli yang mencetuskan kemarahan rakyat…",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
    ],
-   "luar": "bahagian"
+   "jenis": "berita"
   },
   {
    "id": "4280140046ce",
@@ -306,11 +430,14 @@
    "url": "https://www.utusan.com.my/artikel-percuma/2026/12/program-jualan-rahmah-madani-kembali-ke-sekolah/",
    "sumber": "utusan",
    "masa": "2026-12-23T00:00:24Z",
-   "ringkasan": "SETIAP ibu bapa pastinya mahu melihat anak-anak melangkah ke sekolah dengan pakaian seragam baharu, kasut yang selesa dan beg yang lengkap. Namun, di sebalik kegembiraan menyambut sesi persekolahan baharu, terselit…",
+   "ringkasan": "Tawar penjimatan, permudah persiapan sesi persekolahan. Bagi keluarga yang mempunyai ramai anak bersekolah, kos menyediakan pakaian seragam, kasut, beg, alat tulis dan kelengkapan lain pastinya memberi kesan kepada…",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "8a44b6430c9e",
@@ -322,7 +449,11 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "lokasi": "my",
+   "seksyen_rencana": "bahagian rencana"
   },
   {
    "id": "3a94382dff49",
@@ -332,7 +463,12 @@
    "masa": "2026-12-22T23:25:35Z",
    "ringkasan": "PETALING JAYA: Peruntukan zakat bagi pendidikan oleh MBSB Berhad (MBSB) meningkat 76 peratus kepada RM2.1 juta pada 2026, dengan tumpuan memperluas peluang pendidikan dan pembangunan kemahiran bagi golongan asnaf serta…",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "897bc2e9d90d",
@@ -344,19 +480,25 @@
    "bahasa": "ms",
    "kategori": [
     "guru"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true
   },
   {
-   "id": "e9522371b490",
+   "id": "cc704b6f6645",
    "tajuk": "150 mahasiswa B40 terima elaun RM1,500 setahun",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVFQwWnowTTZBQzJwUVFTdlVCcmZhSmZNYVBJbG5xWGJoZHJpcFRwOTZOUVBnUTdUMEJXWG9LbXI3ckpnSkdsbzhZazBwek85ZUdSSTVUTDM1MlI0RWVOR3BiQ3JDcFhxbTNkUXJXUzZLZEx5SDFGZmlwMFR2XzY3VjNER1FlLWdRVVFJQlUyZUQ?oc=5",
+   "url": "https://www.utusan.com.my/berita/2026/12/150-mahasiswa-b40-terima-elaun-rm1500-setahun/",
    "sumber": "utusan",
    "masa": "2026-12-22T14:26:00Z",
-   "ringkasan": "",
+   "ringkasan": "KUALA LUMPUR: Seramai 150 mahasiswa daripada keluarga berpendapatan rendah (B40) di Universiti Teknologi MARA (UiTM) bakal menerima bantuan elaun sara hidup sebanyak RM1,500 setahun menerusi satu program rintis bagi…",
    "bahasa": "ms",
    "kategori": [
-    "ipt"
-   ]
+    "ipt",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "bb6140e4182c",
@@ -368,7 +510,10 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "77bc39e60c31",
@@ -379,20 +524,26 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "ipt"
-   ]
+    "ipt",
+    "bantuan"
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "12acb58f9188",
+   "id": "fd49b39efcff",
    "tajuk": "Profesor perangkap 120 pelajar meniru guna AI",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNEFTcGZQS1hLdVNrWGdYbnEyc2JSVDBWZzZfTGk3UUNkM2FqN00wdEFPU1hWeGtBRlRua2ZaS2tZME9wa25zQzN1NUNTUkZhSG1EYjBlM2hRbWJNZDZZaWtETHVXSllQcF80UG9hRm1weFhIYVdDWnMyZlBCYm1jRDN4eWZTQlZianRVb09lV3A2Zw?oc=5",
+   "url": "https://www.utusan.com.my/terkini/2026/12/profesor-perangkap-120-pelajar-meniru-guna-ai/",
    "sumber": "utusan",
    "masa": "2026-12-22T10:06:00Z",
-   "ringkasan": "",
+   "ringkasan": "SEOUL: Seramai 120 pelajar Universiti Korea mengaku meniru ketika peperiksaan akhir dalam talian selepas seorang profesor menggunakan soalan sukar bagi mengesan penyalahgunaan kecerdasan buatan (AI).",
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "lokasi": "luar"
   },
   {
    "id": "bc0c44e11fd7",
@@ -405,31 +556,24 @@
    "kategori": [
     "guru"
    ],
+   "jenis": "berita",
    "luar": "bahagian"
   },
   {
-   "id": "693c06f67fc0",
-   "tajuk": "Pelajar UiTM lemas ketika mandi sungai bersama tiga rakan",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUYwWk5KYTQ1QXVWZUl3WEJGZWVxblhRTEh3cTNmZjRtR2dyVUU2ZHc5YlVOX3lLSHZLTVVxekw1TjNPX2ZfcGJvRndiYTJ0NWdzTEViR18xYWNya2J0OXNLVUY5akZzczB5TFhzY200cklaS0o3WVBWYl9tTW5sMGg5aUVOSTB0allFam1ad1FTa3hQMm1sTllR?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-22T07:01:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ]
-  },
-  {
-   "id": "cd0e89c9a5f6",
+   "id": "c2b85ad786af",
    "tajuk": "1,000 murid di Johor nikmati bilik darjah baharu",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUE1mc1pOaGM0QnB1bkdBVHdIb2xkUktnTVgxVmRoenFvTlNBcEN4ejJPQjA4ejI3T19pLU43WmtESXVUeUpyM2dYZXY4QUZRZDU2cWxRNjFiWVhNMXM0ay1RcU5kTWpSZ3RZV3B4SU1jYm9faEZUZUJjMExZRDJQX1JadUdwdjFQbWJ2NQ?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/22/1000-murid-di-johor-nikmati-bilik-darjah-baharu/",
    "sumber": "kosmo",
    "masa": "2026-12-22T06:47:00Z",
-   "ringkasan": "",
+   "ringkasan": "JOHOR BAHRU – Hampir 1,000 murid di negeri ini bakal menikmati suasana pembelajaran yang lebih selesa susulan siapnya 38 bilik darjah baharu menerusi 11 projek pembangunan infrastruktur pendidikan bernilai lebih RM20.75…",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "b013cd218bb6",
@@ -439,7 +583,8 @@
    "masa": "2026-12-22T06:43:00Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [],
+   "jenis": "berita"
   },
   {
    "id": "4a030ea5fb20",
@@ -450,8 +595,9 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "58c9e5eb5362",
@@ -463,7 +609,8 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "ebf0a4bb573c",
@@ -474,34 +621,25 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "8f89c176a210",
+   "id": "ac02ce675489",
    "tajuk": "38 bilik darjah baharu bernilai RM20.75 juta dibina, tampung hampir 1,000 murid",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPczZHVGJRdENMTkRsRkxTOUhIcHVPTWV0VzNLVi13YVg2VVYzOTVoZ2tzMXVhd1poLXRZM3UwUTR0a3BPLW03Q1AwUnNSSWhhZG9ORkI3Y1FjNkxVYUIxclJHLU5DQWJuQWtuRWFwWlpaX3VPejlLQ21JWVlWanJIZW5qTkVnQVEtcGMxaHU0TEl0bVJYUUFFdEYzejRlYlVRcUJJY3pkTGZtODB5b3lfUkpndmZSRVA5ZWpMQW13?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/38-bilik-darjah-baharu-bernilai-rm20-75-juta-dibina-tampung-hampir-1000-murid/",
    "sumber": "utusan",
    "masa": "2026-12-22T04:05:00Z",
-   "ringkasan": "",
+   "ringkasan": "JOHOR BAHRU: Sebanyak 11 projek pembangunan infrastruktur pendidikan bernilai lebih RM20.75 juta berjaya dilaksanakan bagi menyediakan 38 bilik darjah baharu untuk menampung hampir 1,000 murid.",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
-  },
-  {
-   "id": "223bedd01237",
-   "tajuk": "Ngee Ann Polytechnic Launches Human Edge Programme to Prepare Students for What AI Cannot Replace",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMXR3UkhEd3lYY2ZIbUpUV3hFZkFWdEdXZGp3VUl0UlJaQXJZWG5XVGQ2ZGUweXQtTUtuOVZHZnZJUG1SeUYyQXRpYnJROXZ1Ym16bmV3ODV4NW5TUkx2Y0RJdlpydFE2ZVlxVHlpTTk2YUgxclN4c2M3X2Q2VjJtNk5WNjc3SzliYmF0VG1GdkZrdEVocHVlb3RYWE5SdWxuVVhNOEVYaFpyUHVMTVFuZFJwRERuTnVQb2ZvV2FycXlLVWl5V2tFWk1zZEdibHlrZWJkeVZ2MWdvWUNiVmFDa253SU9meTQ5UXQ2TWJ0Z2NLWjFOMjNhbGhB0gH_AUFVX3lxTE14UV9xSXJVeFRlWVFrcm9uakhHbG1qRFdMd0d1ZjZwVXRXMURlbnFFdFJSeUpuTkJIRkxwRFcyaVR6eHZjUnpUeXpSOGFBOGFBdDlsWGpLbTlQckJjcFBISE5TUGh1Z1RPT295Tm1Nc082TWp4QjFwTmYwRVJUc1ROdThVbWFBUmFOTG5JaEN5U2FvNFV2QzBYd3ltQmNfRS1DaXp5WU1iT29SNFNtR29mRlJ6SE1KdElJcmxDbjY5RzFocWhXc01LWVd4Q1Q1eHhYQ2dDY0FfNXVJc3RzZTFLV3ZTaWRGSnJlX1RFem1GUUtqYlJHS3I0N1RBV3Uwdw?oc=5",
-   "sumber": "malaymail",
-   "masa": "2026-12-22T03:10:06Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
     "murid",
-    "ipt"
+    "sekolah"
    ],
-   "luar": "tajuk"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "d31bc767ec0e",
@@ -513,7 +651,8 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "10da69c4ffb7",
@@ -525,7 +664,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "e0a816540ccd",
@@ -536,8 +676,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "d632660f0aeb",
@@ -548,36 +690,42 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "sekolah"
    ],
-   "kumpulan": "d632660f0aeb"
+   "jenis": "berita",
+   "kumpulan": "c9c85b2b2e7e"
   },
   {
-   "id": "33af3831b2ad",
+   "id": "e6a51bd38408",
    "tajuk": "Empat set soalan perkukuh integriti SPM",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNk9tcGtkVGtibmRUbGdMb0JmemMwQy0yZE5NTEdjZWdpQmdDSVE5TkhySEpLc3E3RmNFQkpDYXNudjRjU0F6Zk45UWIteWZKWmNtZHhqUUdwcXh6WS1NblZQTWRNV081T0dGTktvcUZSSGE2NTVybmZpd3dxWEZNdjJRdTgwdlN0bmQ0?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/empat-set-soalan-perkukuh-integriti-spm/",
    "sumber": "utusan",
    "masa": "2026-12-22T01:00:00Z",
-   "ringkasan": "",
+   "ringkasan": "Pengagihan boleh dilakukan secara berselang-seli, iaitu calon pertama menerima Set 1, diikuti Set 2, Set 3 dan Set 4 sebelum kitaran diulang.",
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true
   },
   {
-   "id": "c18be769452e",
+   "id": "f66e6b8c7a3c",
    "tajuk": "Three teachers in SPM paper leak case get RM30,000 bail each, barred from schools until end of resits",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMTAtZXBudHlOUnBEdzQ4aGV6MFF2ZGE0RGR2RUZEcHFwN0M4blU0LUl1eTN1TV90Tm9QQmNKUmpJT2R0aUFKbTdPX29BeUxsMDRiOGVJVUZCNFFzSHB0a0JDZGZQZXFTd2tPaHJtN0o4aWl6T2FlZHA4cmwwajJZUDVsdWtLVXlocHJ4RC1aUUEzd3RYVFU5bEp4S0VYTlhxekFkTEdrc2Y4ZElISEtxZklaNDd3djdzaWx1ZF9HSkN1V29fNXQ4ck9uSFVpbE9QckZzRWhFRTRFeFFma3VzLVJDS2F5YXhkQlk1WFJB0gHzAUFVX3lxTE90cVRJMThGYmlDM1Z5RTRrd1VoNnpIZ0MwdTNWb1YzNVUyMmFVYmJxbHcyYnlJNWFWcXB5N3IxZ3J5cDVEeVVWQVNmTWxDMzRGSkpDSzZMZTZ6Z2ZFSjR6Z1NCYXZBLTJWSU9ZcFFydDZnR29zYXFkRWxJR2Y3Y003b2h2bzJnSHRxLW96bTlwalJQeWJCd3FtY216bjFVVF9zWXlROEFZY1B0XzluNlpVa0JMYWxWcnJBREs1aDBsTkplNlZTNml0UlRCWHcwYWV4cVZZaGNDVGN6ZUpFazBmWEhKeklEdk9NbVBzOHo5ZDloQQ?oc=5",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/22/three-teachers-in-spm-paper-leak-case-get-rm30000-bail-each-barred-from-schools-until-end-of-resits/248046",
    "sumber": "malaymail",
    "masa": "2026-12-22T00:34:00Z",
-   "ringkasan": "",
+   "ringkasan": "IPOH, Dec 22 — The High Court here yesterday allowed bail applications filed by three male teachers facing charges linked to the 2026 Sijil Pelajaran Malaysia (SPM) examination paper leak pending trial.",
    "bahasa": "en",
    "kategori": [
     "guru",
-    "murid",
+    "sekolah",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "c18be769452e"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "ed8b6773ef95",
@@ -590,7 +738,8 @@
    "kategori": [
     "guru"
    ],
-   "kumpulan": "ed8b6773ef95"
+   "jenis": "berita",
+   "kumpulan": "20881889aa9d"
   },
   {
    "id": "7662bd83230e",
@@ -602,44 +751,57 @@
    "bahasa": "en",
    "kategori": [
     "guru"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "f1aa9372aca2",
+   "id": "1c2e7738a9ca",
    "tajuk": "Kuala Lumpur schools prepare for six-year-olds entering Year One in 2027",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZXVtREw0ZE9ZTHhVN1JKZDd4eWg1VkZPQXlzR1hsOWN6THMwYVozaGV5dWpuTm40NjI5bExBYjlIcmllTjNNY1V6NWNGSWh6V203NkdqaF9ZMEh3Q3VVZDFZRkREb3AzelJkMGRYcGlhLWl5SUd2Zkh0RktPejlhMmhKV1pReGFSSFdHMHgzSDViYnQ1aVkyRmNyTVZBX1RwRVUyV2lBYlhvT0l0aUQ0d0xVRDNCNEdmUjBDbUZ1OG5jaWp6clgwdVdB0gHPAUFVX3lxTE50YWkybmsyeHAyYUVTWGtkaU9Vd182eVlhVEl1NHA3aHdHTTV5WVZMUkRqNFQzOTlFMWRTc21TVDRKbXlaaUdLMXlLVlV2cWZScldmOGIzY1ZiYWg2QW9IMDB2RXhyWnpZOGFYNVBOX2ZmMEFWaGhaZk02ZDE0Qk1DRTNtSXlIZWo2bzFJY0l0T0hjdVVNWEIyUzNnWVhGZFpRRkFmT3pDZTV3ZVY2LU9HNlQzdjZrai1RcHVsZkJjVTNrTkd1Y3dOUmNnMFpKZw?oc=5",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/21/kuala-lumpur-schools-prepare-for-six-year-olds-entering-year-one-in-2027/248027",
    "sumber": "malaymail",
    "masa": "2026-12-21T21:32:34Z",
-   "ringkasan": "",
+   "ringkasan": "KUALA LUMPUR, Dec 21 — The Kuala Lumpur Federal Territory Education Department (JPWPKL) is making comprehensive preparations to welcome six-year-old pupils into Year One for the school session beginning on January 4…",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
-   "id": "aa92d031b91a",
+   "id": "439ba2a930ed",
    "tajuk": "Only 38 out of 269 Penang childcare centres, kindergartens are registered",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZEkwNUlibTY5dVE4NDd5TmdjRlZVRlpvWWx3TnVHdEF3ZWxhUHV5b3ZCeFRMcjdZRWxZVF9xMVlqeUIwT19BazU2eUFKZmVVb05rTzlJb2FSbHh0ZWVyX01UNjYyT1dYUFFNczJYN2RjWE1ZY0JEUWhhbmZaeDcwY1NnX19rMldfcUhZUW0ycHVmVTFkVzYwRk1Dem5ybDVkMDJ5djJxZjZubjhkcVpLVVNSd3MzS0pwNmFPS0RTNkNjSF9UNnN5NUVn0gHPAUFVX3lxTE96NEVVWFRXcm1QYTFNanNIeWZBNVdpT2lhay1lR3R6RVpyN2RteTNYUms3MHh0bUVrT0lyZ2RTMmZCUG8yQUszYUpmaU1kUzlleGI1RDU5Skh6LXFXM1JRbWhKdGUtUmR1UFdfS2dJU2hXVk9nbkpOelM5T0ljSWZSRDIwbUlXQUs1MjAzNjZvUS1RVEdiR1p6ZVZoREdBNUNXbndOSENBWXJCdXZvV3Flanl1aEQ3MTZaeWVoVkUzN0RVQkJFYmlmZTViQnpkOA?oc=5",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/21/only-38-out-of-269-penang-childcare-centres-kindergartens-are-registered/248029",
    "sumber": "malaymail",
    "masa": "2026-12-21T21:32:34Z",
-   "ringkasan": "",
+   "ringkasan": "GEORGE TOWN, Dec 21 — Only 38 out of 269 childcare centres, kindergartens and nurseries have submitted applications for registration as at December 16, said state exco Lim Siew Khim.",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
-   "id": "18cf807261d7",
+   "id": "9493ae17d43a",
    "tajuk": "Three Pahang teachers plead not guilty to sexual assault charges involving students",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSzBhajdPeHhHM2FRQnc3QWprdTFSUUxET1IwM1QzYUlKMmZaWFRFZ1Q3dWhSdjd0eERoVVZHSEF4OVJYaWNmZ1FNRWtIUkpDUHBucXJhLXVfdGsydjdOWXVQZzUzaDFCbkxxSnV2YXFmak82bFJPUGNwQUVDWEdRSmFxZzlHb0N6RWZnd2NGUEc0eXQzQ0ZHY1M2UmtQQU1CX0NNQXdEcmlUazBIOUxhbE42YzNKXy1NQXhXX3ZzOVduVUNSWE9NSGZSOE05dktpSzNINjRrZnDSAd4BQVVfeXFMTTFSWVEtS3I3WGVRalpoNHJyTkpPbjdrNmt2VHlmNEVfVDVNSm5sU1IwX2ozOHlkZGZCZEZUX0lEZ0o3LXNQV0Q3aEt0UlN3blNERkZ3d2J2NThnTWtLay0tQUNzUkdhWHBpOWVsaUdUZVBQdWp6TVo5Q1djWXdDR2V3dGZhb2Z3X2NDWEhJUlpTbVVGMnBwdkVOckZia21tV1M2RUMtXzhJWFdWZlZoaGNUMGJHT1hiMmE0N2ZiRTBnNjE2RXp0NHlTWDM1Q052ZEpEcngweTQwV2ZJa3hR?oc=5",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/21/three-pahang-teachers-plead-not-guilty-to-sexual-assault-charges-involving-students/248043",
    "sumber": "malaymail",
    "masa": "2026-12-21T18:25:08Z",
-   "ringkasan": "",
+   "ringkasan": "TEMERLOH, Dec 21 — Three male teachers were charged at the Magistrate’s Court here today with sexually assaulting school students between January and July this year.",
    "bahasa": "en",
    "kategori": [
     "guru",
-    "murid"
-   ]
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "kumpulan": "78bf3686d18f"
   },
   {
    "id": "87d490f2e52e",
@@ -651,9 +813,11 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "87d490f2e52e"
+   "jenis": "berita",
+   "kumpulan": "20881889aa9d"
   },
   {
    "id": "4ebcfd3b3472",
@@ -665,9 +829,11 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "87d490f2e52e"
+   "jenis": "berita",
+   "kumpulan": "20881889aa9d"
   },
   {
    "id": "cd32a1d49889",
@@ -679,22 +845,28 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "87d490f2e52e"
+   "jenis": "berita",
+   "kumpulan": "20881889aa9d"
   },
   {
-   "id": "04fb1e2da4a2",
+   "id": "1a3e582dfe04",
    "tajuk": "SPM bocor: Jaminan bukan bermakna tiga guru tidak bersalah",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNjVKbjZ1YVFwbVBqU29maUtQRVBPNVh1UkRLM3J6cFJIWTZBTEVpT2d2RHdlLWJsLTd5Wm53dklwWU0zSEhla21hbkdUeWZZV1kyYl9FUDZPdjh6Umc5MFQ0c1hHcW1JVTIyWC1zQ0RaekVUd2pkdjNnRUMzVk96MHB1YmJYM3lfMkNaNjZaWU8wSkc0MHdpWlBTS25XWVJhNzRJ?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/spm-bocor-jaminan-bukan-bermakna-tiga-guru-tidak-bersalah/",
    "sumber": "utusan",
    "masa": "2026-12-21T11:39:00Z",
-   "ringkasan": "",
+   "ringkasan": "IPOH: Keputusan membenarkan jaminan terhadap tiga guru yang didakwa terbabit dalam kes kebocoran kertas soalan Sijil Pelajaran Malaysia (SPM) 2026 bukan bermakna mereka tidak bersalah atau tiada kesalahan berlaku.",
    "bahasa": "ms",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "0503012cb33b",
@@ -706,9 +878,11 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "87d490f2e52e"
+   "jenis": "berita",
+   "kumpulan": "20881889aa9d"
   },
   {
    "id": "e735402f1eff",
@@ -721,21 +895,27 @@
    "kategori": [
     "jpn",
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "49190bd3dc63",
+   "id": "20881889aa9d",
    "tajuk": "SPM bocor: Tiga guru dibenarkan ikat jamin RM30,000 setiap seorang",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSm9VRXpLeTN1YzQyTTZhcmFmTjVSWHNKTEZlTDFMQ2hyN2ZQeks0T0ZEd3F5QklXdUxjaG9sc1B4RVlwSU1DZi1BVzZQYkpnS21PNUFIYVg2b2ZxRHFGQUlxcVN2R3NBT0otbHNKaEhGVFB1SWcydWx1OFdMNWlLcFJzQk04aW5ZR05aN0ZkRDZkZEszOTFyUDhPWGNoT2dNQUQwc0NWd09CN2cw?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/spm-bocor-tiga-guru-dibenarkan-ikat-jamin-rm30000-setiap-seorang/",
    "sumber": "utusan",
    "masa": "2026-12-21T11:23:00Z",
-   "ringkasan": "",
+   "ringkasan": "IPOH: Mahkamah Tinggi di sini hari ini membenarkan permohonan jaminan tiga guru yang didakwa bagi pertuduhan menyimpan dan bersubahat menyimpan lapan kertas soalan Sijil Pelajaran Malaysia (SPM) 2026.",
    "bahasa": "ms",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "87d490f2e52e"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "20881889aa9d"
   },
   {
    "id": "908e03b7f086",
@@ -747,9 +927,11 @@
    "bahasa": "en",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "ed8b6773ef95"
+   "jenis": "berita",
+   "kumpulan": "20881889aa9d"
   },
   {
    "id": "efd1f4eddbd1",
@@ -761,9 +943,11 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "87d490f2e52e"
+   "jenis": "berita",
+   "kumpulan": "20881889aa9d"
   },
   {
    "id": "fe65bcc9b8dc",
@@ -775,9 +959,11 @@
    "bahasa": "en",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "c18be769452e"
+   "jenis": "berita",
+   "kumpulan": "20881889aa9d"
   },
   {
    "id": "4a21087e7545",
@@ -789,9 +975,11 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "87d490f2e52e"
+   "jenis": "berita",
+   "kumpulan": "20881889aa9d"
   },
   {
    "id": "eec6e2a0b225",
@@ -805,7 +993,8 @@
     "kementerian",
     "guru"
    ],
-   "kumpulan": "eec6e2a0b225"
+   "jenis": "berita",
+   "kumpulan": "176f3ba0f3d6"
   },
   {
    "id": "86b30d576815",
@@ -815,7 +1004,8 @@
    "masa": "2026-12-21T08:46:00Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [],
+   "jenis": "berita"
   },
   {
    "id": "84317a5fc7f8",
@@ -826,46 +1016,39 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "sekolah"
    ],
+   "jenis": "berita",
+   "utama": true,
    "kumpulan": "84317a5fc7f8"
   },
   {
-   "id": "304a07bc864e",
+   "id": "e555f3b2b52d",
    "tajuk": "Ayub sasar angkat berat antara sukan pilihan di sekolah",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSzc4cFZGRG1uZGFxQWR6T3Z1WUw5SGloeUhSc3BfVWdyX2kzVHNZdlBlbFNXVldhV0hGVGFCd2hPVWhETWU2ZllGMTZHTTA4YmRJVkt3SEdXZE1sX0d2UTlha1U0a25taDRpM2NtNG05Sm94dndoZ09GTC1sanMtdzlMUzkxSmFVQWFUM3BoT2NWTVdTdzRxR1Ezc1RQd181RTJMZVJtV2NGb24zT0Q3alU2bnpURnpSMzFkWjlHd9IBsgFBVV95cUxQYWFCWlpkZzd3WmItOGxvM2RtMS1IemJfTEg5QzhnQWFaTzRsMDhtWGlrc0NDc01tOE1McUFzbTlyUDEzTzR2UkJuU1dXTFpQbmVfSlFwMlBOVmcyUDVBV3RfYTR5Rk9nRkx4SW1XUlFKdE1rQWJHTEZ3VE9rWGR6WEEzYTVzSjlHWkY2ZlUzODNYM1Q3RW9TZ05OY25hOE5GbV9wWjNxemIydXpfNUkxdTdR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQVE5NDJRdWUzT2N6VnZ1WUdzOThBTFJtOHp3V2dNalZHVlE4UGk3ZkhLbjl6NkJHRFFaZ2tRNTlOSG9ucE5BbENONzBCRlhlcU5YLXRyYnc3MGJJb0QxSWl6bkktbTRVZ1RVdEJ3UTlaNXRPcmp4aEItQThhcUhEd19MWW1BQ3Joa3ZqUFVwMjVvSVNFZ0dKRmVuWERlQ0ZCdW85V0xFNFRGWUJT0gGyAUFVX3lxTFBhYUJaWmRnN3daYi04bG8zZG0xLUh6Yl9MSDlDOGdBYVpPNGwwOG1YaWtzQ0NzTW04TUxxQXNtOXJQMTNPNHZSQm5TV1dMWlBuZV9KUXAyUE5WZzJQNUFXdF9hNHlGT2dGTHhJbVdSUUp0TWtBYkdMRndUT2tYZHpYQTNhNXNKOUdaRjZmVTM4M1gzVDdFb1NnTk5jbmE4TkZtX3BaM3F6YjJ1el81STF1N1E?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-21T08:13:03Z",
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "sekolah"
    ],
+   "jenis": "berita",
    "kumpulan": "84317a5fc7f8"
   },
   {
-   "id": "cc88b9f35b17",
-   "tajuk": "Teacher detained after car rams into motorcycle, killing two teen brothers",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGlMbmZFelAwSF8yWkt1dXFsaWFrV2sxdzRmR1NhMXl6VTRidC1OR19qdjZxWDZXb1ZMb1dVY2hUbmQyNUJvbW54ZXJZN2toN2U5YWJaZFpDQXZCc0R5ek1ybzdHSmZMbFVWblZaeWVaekNSVEpOanREd0xHLU5KRUluMnJNUk1RbnAzQzZvaXN1elY3WWFNYVVSb3hfVU5keXE3QjBGNjBOaGV0SlJjNzlPeVFrZkZMQkFmdUM3Um5lYTcxcmJGR3pxRdIB0AFBVV95cUxQUUlmVzA0Y3pNN2tUaUw1bWs3RS1sckpkSjNIVzJrc1JxbFc2ME4tcm9nZVYxdUFUYTFwLVVQdUpoUFQ5dTl4MXFfdXd2MGgzM3NiTE53bHhURTMyQnlLX2NGcXd2TFBsUXRvcUItXy1rSDRNUzkwYnVudEM5ako4Rnk2T2tqa2pnMFh0ci1FVTBfVmlNaEt4aFJLTWtrbHlYbmVxWThIT3JRazk3RUlVVTJSck5JWWR5WlF3TFhiQWQtNExkODB6ZEx5MTA4NnJl?oc=5",
-   "sumber": "malaymail",
-   "masa": "2026-12-21T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "guru"
-   ]
-  },
-  {
-   "id": "ca636d33dffc",
+   "id": "62f0ee70015b",
    "tajuk": "Kuantan Tamil school pupils to return to makeshift classrooms on Jan 4",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVZDVmRLbnFRQUF2YndlM1IyZ2wyeWtsdFlyMXJnVzNhMFQzcEVWMjMtR3NYeldiVkhKaW1pejZBcjQtLVJONHAyRFBPdnJia21jQ043a0tPNTY4SUptSVBUbUNYd0xObGkyUlFRRXpCUTcwa0lIVmpwWG1GWlVaUlNKQ0JGSUU1Yy11QjZGdTlpdlVBMmhic0JsYnZEY3Y5SE92eWQ4X0l0S0JWVG00Z3k0NDXSAboBQVVfeXFMTmFqazF1SzlIRW12TG9xMjgyRVE1RGdTc2RIZEJGVjhJTlRacnZQUVlhYkFrT0xDYm1Ham5yRk9OWU5yY3dDUTFiR013NDlxRFl1MWxXTUFhemZYa0lBYmhRMVZmZ2FLeVR4RVlfdTRMTnhoUmRDSGFUd2VaOXpVY1pmNDNXWDZMTFFzRmRnMF9oMlFPWEItR2QyX0Foc0xFbU13N3BNb3U2WHFaVVhSZk9kWGFhUjZ3RTRB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR0xmM2ZtTE1zTk9FSHRFQ0FPQlB4NDJ3ajFxRFpWeGZJUGhKMjZaV0xRMlFYbWhLUm9TbGpFcjQ2MVpXSHMwMWFuNnpJMGMtZE9GUDBEc3hzaXkzdXdtc3F6UHZBbXo5T2JJQ3ZpZ3IxeEtGX0hPMnlfbkNOZ0l1T2wxeVdXNktiMXlOald4UllTemVNampxTWM5LXN1VDl6VXMwcFRhMkpxQXVQcVZzdUw1NnJIbFU4TURQcFVmUFRjNkwya3FF0gG6AUFVX3lxTE5hamsxdUs5SEVtdkxvcTI4MkVRNURnU3NkSGRCRlY4SU5UWnJ2UFFZYWJBa09MQ2JtR2puckZPTllOcmN3Q1ExYkdNdzQ5cURZdTFsV01BYXpmWGtJQWJoUTFWZmdhS3lUeEVZX3U0TE54aFJkQ0hhVHdlWjl6VWNaZjQzV1g2TExRc0ZkZzBfaDJRT1hCLUdkMl9BaHNMRW1NdzdwTW91NlhxWlVYUmZPZFhhYVI2d0U0QQ?oc=5",
    "sumber": "nst",
    "masa": "2026-12-21T07:41:20Z",
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "84b0b6b4af47",
@@ -877,8 +1060,11 @@
    "bahasa": "en",
    "kategori": [
     "guru",
-    "murid"
-   ]
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "78bf3686d18f"
   },
   {
    "id": "78bf3686d18f",
@@ -890,21 +1076,13 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
-    "murid"
-   ]
-  },
-  {
-   "id": "12dc9a2ef9bd",
-   "tajuk": "AWS dan Elitery Memperkasa Lebih 17,000 Pelajar di 25 Universiti untuk Membina Penyelesaian AI Generatif bagi Menangani Cabaran Dunia Sebenar dalam CendekiAwan 2026",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOYzlsN3BpaDZsNF84aTE4cWZBd3BrU0kwTTdYMHNPOWJQOEFqNDV0RlBBdGsxUHoza3RJMjFaQ2VBbTFuSEZXc215SHNKWjV2dDlyX3Nlc1JTMFNnNkpfd3RUVzZrTTRoR0RYcjA5YkxkTEJRRDF3MG42a3pLWEZydFVzdXVYVzdoclRhWjNoc2Q2U1ZBUDRzaF9xRHJmR1NKbHRXRzFmRWhVQ2ZNN080eWthdFlOSlZUd2NCeDd0QnREcVQ0bkZqbURjcjJHMU9OR2RvZlJXdzczNm9SNGJOTmFfNkhnQU9sTXJMMlh3TGs5cXhCT1pQd2JXQ19icnNObjV1a0p6VHk3TUhVU1l2SEl5MzgzWTN4M25CaklUV1lmeG1aM2RZ?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-21T06:10:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
     "murid",
-    "ipt"
-   ]
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "78bf3686d18f"
   },
   {
    "id": "a7a86d378adf",
@@ -916,7 +1094,8 @@
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "d10397124dc9",
@@ -928,19 +1107,23 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "953c94df81ef",
+   "id": "9b0502969159",
    "tajuk": "Bapa terkilan anak belum sempat beli kasut sekolah",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcW4xVmtYdXlqU3ZZWW5pazEtQzJFcTRYNTFMRFprMm92STRjUkVxUkhBRlRWX3hrUTRVYkRnaGZpV2RLR1VOVVJoQ3hkM0Vqd2pWXzFNY2FadFJncFlJVk9oTXQ4b2xSTm1xWWU3VVdXdXprTkNyN0pRRjk3NjhJMGV3TUhNZEVHNUNSR2FxNGlTM3c1dnBkcUVR?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/bapa-terkilan-anak-belum-sempat-beli-kasut-sekolah/",
    "sumber": "utusan",
    "masa": "2026-12-21T05:22:00Z",
-   "ringkasan": "",
+   "ringkasan": "ALOR GAJAH: Hasrat seorang bapa untuk membawa anak bongsunya membeli kasut sekolah selepas menerima gaji tidak kesampaian apabila remaja itu bersama abangnya maut dalam kemalangan di Jalan Padang Sebang-Gadek, di sini…",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "cdcf682fc4c5",
@@ -952,8 +1135,11 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
-    "murid"
-   ]
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "78bf3686d18f"
   },
   {
    "id": "ad0cd14607c8",
@@ -964,20 +1150,11 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "guru"
-   ]
-  },
-  {
-   "id": "d1c9ef11de80",
-   "tajuk": "Angkara lembu, drebar lori didakwa cederakan pengawal sekolah",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVNUUWNjYUlJOUo3Z295c3VMSGZvdk81bWU4X2JmNTdtMzNQMnNmVXkxTnJtUXNhNG5xUkpfakNKeWktcFltQTNtOHNsNUlBOXJGSG9fVG94ZUxRRUZtbl9zN19HczdINW5aZHZ3bzVxS0NIcUlwSXdiV0d6cXVUaTRqVVFuWDdfb2NOZXhUTmNucVps?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-21T05:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ]
+    "guru",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "78bf3686d18f"
   },
   {
    "id": "c9c85b2b2e7e",
@@ -988,9 +1165,11 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "sekolah"
    ],
-   "kumpulan": "d632660f0aeb"
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "c9c85b2b2e7e"
   },
   {
    "id": "411929df357c",
@@ -1002,33 +1181,26 @@
    "bahasa": "en",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "kumpulan": "c9c85b2b2e7e"
   },
   {
-   "id": "346962110a99",
-   "tajuk": "Dua beradik maut kemalangan, guru sekolah ditahan",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQazMxUFYxUDJ5SHREelB6c1pIOTZyY1ctVjJkbGsxaG93OTlfa0dXWmZOT2RzZ241QzFlejFib1JYVGxQZUlocmN3T0RJTWZQbnZWQTBZU0xHMTFmVS1lYmxsVElfaldFcnFheWZSZFIzLUpBbFg4aTN5ZFo3b3NXcll4ZzlWVFdneWNaX3Rn?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-21T03:13:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "guru",
-    "murid"
-   ]
-  },
-  {
-   "id": "0d1673529abe",
+   "id": "aa52baf4b281",
    "tajuk": "Murid naik jengkaut redah banjir lahar",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXFJYnRPTkc0UDdkQ3cyemdpZEVGWEJBZzNNaTVNQnBORGZfNUhydHgtbXRrNGx5bTZ2NVJGZEFfOEFibHpQQ2tiY3VfX0REaWdsXzN0cW4yd3JoV01NWVZmRDBPeEZYNV9ZYjdDRzB1QXppWDFfbXBfci0wOTBnSmlQTFZlamRFaVBjQkRB?oc=5",
+   "url": "https://www.utusan.com.my/luar-negara/2026/12/murid-naik-jengkaut-redah-banjir-lahar/",
    "sumber": "utusan",
    "masa": "2026-12-21T02:30:00Z",
-   "ringkasan": "",
+   "ringkasan": "LUMAJANG: Puluhan murid sekolah rendah Desa Jugosari, wilayah Candipuro di Lumajang terpaksa menggunakan jengkaut untuk menyeberangi Sungai Regoyo yang dilanda banjir lahar Gunung Semeru.",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "murid",
+    "keselamatan"
    ],
-   "luar": "bahagian"
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "lokasi": "luar"
   },
   {
    "id": "e2aa0aff7ea0",
@@ -1041,7 +1213,8 @@
    "kategori": [
     "kementerian",
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "d58c8afece9a",
@@ -1053,7 +1226,8 @@
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "325b38c5106d",
@@ -1067,7 +1241,8 @@
     "murid",
     "bantuan"
    ],
-   "kumpulan": "325b38c5106d"
+   "jenis": "berita",
+   "kumpulan": "b26db59118de"
   },
   {
    "id": "6baf3f85b579",
@@ -1078,8 +1253,9 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "62e63d9995e6",
@@ -1091,21 +1267,9 @@
    "bahasa": "en",
    "kategori": [
     "kementerian",
-    "murid"
-   ]
-  },
-  {
-   "id": "f55546b20c5c",
-   "tajuk": "AWS and Elitery Empower 17,000+ Students Across 25 Universities to Build Generative AI Solutions for Real-World Challenges in CendekiAwan 2026",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaUVFcnl0M0FtUnNYbUIxNVlKbDBZX3NnSmNJTURadE9WeThyRUNXaG1BUVAxWmhMRW5iem92MnYxbjBsYXRTWDhqem9CYUJQSXpib3FiMDd2b2xxenR0YmhwUUdqZU5IczFPR3o0UTRxNlNDdFpKX05rQ3ZuaEpwNHRjMHczOEZDVVB6aU9fMkxXN1JGcDBaSWotTlg5WkJOd0VNQ2dROEdZencxX3hGOU9RQ2t4S1NMOHJYdEZ0ZmlLMmVqajF1SVlTNEwzdjA3bmNzZ2VYamFIS2x5YzlGd25Ya1BuVk4tb1VqVTZNQlRlTHBFQ0h4Z3phSF9EZDJITjFSSkxCRFk?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-20T23:01:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid",
-    "ipt"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "5abf45ad5e28",
@@ -1118,6 +1282,8 @@
    "kategori": [
     "ipt"
    ],
+   "jenis": "berita",
+   "utama": true,
    "kumpulan": "5abf45ad5e28"
   },
   {
@@ -1132,21 +1298,26 @@
     "kementerian",
     "guru"
    ],
-   "kumpulan": "eec6e2a0b225"
+   "jenis": "berita",
+   "kumpulan": "176f3ba0f3d6"
   },
   {
-   "id": "40867d0e207c",
+   "id": "176f3ba0f3d6",
    "tajuk": "Poster pengambilan 20,000 guru baharu palsu – KPM",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWXY3VGJLMF9RcFZ5MjZLQWVwTkJneXBNeWpxbk1UN2NiOHVDUV95TEhWSG00aUMtVjM5OWtfTWFvbTgycGdpRDhEWE9nQUFqdGR3Qi1GNThIZ1JUZ0dYcWs4NHhIcE55NG5aYWZCM2l3Vk1RRkpPU2s2NzBwXzZfd3ZnYmx2d19XdGlF?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/20/poster-pengambilan-20000-guru-baharu-palsu-kpm/",
    "sumber": "kosmo",
    "masa": "2026-12-20T13:37:00Z",
-   "ringkasan": "",
+   "ringkasan": "PETALING JAYA- Kementerian Pendidikan (KPM) menafikan satu penerbitan poster yang menjelaskan mengenai pengambilan 20,000 guru baharu di bawah kementerian itu yang tular di media sosial baru-baru ini.",
    "bahasa": "ms",
    "kategori": [
     "kementerian",
     "guru"
    ],
-   "kumpulan": "40867d0e207c"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "176f3ba0f3d6"
   },
   {
    "id": "6bf2bc5ef883",
@@ -1160,7 +1331,8 @@
     "kementerian",
     "guru"
    ],
-   "kumpulan": "40867d0e207c"
+   "jenis": "berita",
+   "kumpulan": "176f3ba0f3d6"
   },
   {
    "id": "b89e89040c41",
@@ -1173,6 +1345,7 @@
    "kategori": [
     "ipt"
    ],
+   "jenis": "berita",
    "kumpulan": "5abf45ad5e28"
   },
   {
@@ -1184,8 +1357,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "keselamatan",
     "ipt"
    ],
+   "jenis": "berita",
    "kumpulan": "5abf45ad5e28"
   },
   {
@@ -1197,8 +1372,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "f20b4a61ac26",
@@ -1210,7 +1387,8 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "baf7a9891a07",
@@ -1222,20 +1400,27 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "7a2cc8a73202",
+   "id": "f33477c930a5",
    "tajuk": "Pelajar tahfiz maut: Keluarga Wan Ahmad Faris saman Yayasan Islam Kelantan, sekolah",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEQ2blRqdTVxWXpKMFdzbGRGN1BIRGtZbGk1MXkxejFocnU5Qy1pM2Q1a2Y1aHlnRGRkSnRzZXhISWJLMHZkVkxWWURnVlN2dGd3emVnU2Nld3BYc2NtTGR2N1FTZGlGTnE2UmdScFE5Si1taWl1M0tBeV9vZ0NrV3pqaF9YMk9Rb0REaklNa2dEOFNYX0ZTMENwYmhEUGY5NVFsZHptaEl2ZFYtR3pYREgtbjdQcFJHMWc?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/20/pelajar-tahfiz-maut-keluarga-wan-ahmad-faris-saman-yayasan-islam-kelantan-sekolah/",
    "sumber": "kosmo",
    "masa": "2026-12-20T10:35:00Z",
-   "ringkasan": "",
+   "ringkasan": "KOTA BHARU – Walaupun kejadian sudah 13 tahun berlalu, keluarga pelajar yang ditemukan tidak bernyawa di sekolah maahad tahfiz di Kok Lanas pada 2013 menyerahkan surat saman kepada Yayasan Islam Kelantan, sekolah dan…",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "murid",
+    "sekolah",
+    "keselamatan"
    ],
-   "kumpulan": "7a2cc8a73202"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "f33477c930a5"
   },
   {
    "id": "11d6b523cb0c",
@@ -1247,7 +1432,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "30d0069abcdb",
@@ -1258,9 +1444,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid",
+    "sekolah",
     "bantuan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "88c9f4138a7c",
@@ -1271,8 +1458,11 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "f38cacbef6ae",
@@ -1284,9 +1474,11 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
-    "murid"
+    "sekolah",
+    "keselamatan"
    ],
-   "kumpulan": "7a2cc8a73202"
+   "jenis": "berita",
+   "kumpulan": "f33477c930a5"
   },
   {
    "id": "bf4002c2f8d8",
@@ -1298,7 +1490,8 @@
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "137e871c1116",
@@ -1309,20 +1502,24 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "17fdd24a1f06",
+   "id": "4df1ad1cdb21",
    "tajuk": "Kias & Kalbu: Denyut jiwa pendidik dalam anyaman pantun warisan",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWXNoWVNqLWRueDQxMXJ6VEFuSXNtZ09TMXpDSzNCSTNVYzNIajZrT2lJeklRcUhUU0ZwNW1VOXNzdm1NY1pfUEREVXJMazVyMzA5X2RqQXMtOGxQMHBpZWl6dERLZWdLNVRHNERDYlZIcEg0ODhvTGJad3FJX2VVSzdHWlAzbVNQTEY3djdfbmN5dzdXT05RTVlVQlpfWFhGRXhuQg?oc=5",
+   "url": "https://www.utusan.com.my/budaya/2026/12/kias-kalbu-denyut-jiwa-pendidik-dalam-anyaman-pantun-warisan/",
    "sumber": "utusan",
    "masa": "2026-12-20T08:04:00Z",
-   "ringkasan": "",
+   "ringkasan": "Kias & Kalbu: Denyut jiwa pendidik dalam anyaman pantun warisan",
    "bahasa": "ms",
    "kategori": [
     "guru"
-   ]
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "55fef07ea2f9",
@@ -1333,18 +1530,10 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
+    "murid",
     "peperiksaan"
-   ]
-  },
-  {
-   "id": "14a5674f9922",
-   "tajuk": "Behind the success of inclusive education: who is still left behind? — Yoong Soo May",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQXBlMlBjMzE1Q3BmRjR0S0VEcHNWY1BKaWZURndLbjAyWEltU0Z6YVlrY2VUZXdIYWhDSmxHTDJfMUNtT1RXYVQxWWhqMWZIMkZpNDJaMzNVbW9yZDBmN3FFSktRWXZhN0syVmZEYnRubDlyNlhRSkZMd1U1eW1WRE02MkE1Uy00OXhUSDZTU21vMWE1QjBuZEE0Y2lEcW01S25nV21RM2Nld2dGSlpyekd1a3hKUHM4bU91SUV3cUg4eS1jT3NlQXVuc1VyYlBXRFAtb3BqRFBwSmJD0gHiAUFVX3lxTE01RlVBUTNsVEFRc0FnSVkwYm9mUWx0ZjJBbWxKMnhMX2tDdzlUZ044cElSWnVqdHF2SmtVaDZ4TlUyR0dWVkxUeDVIUlZ2QlB4enU3NDZTNFI1NUZlMTJTVGwwNXVWYTJIWWJKZXdQMkhSenFZb1NUbk1SZVJKM0Z3RW9QNzJXeXhSeU81VUpMd182R0FSbEx5bEktNzZ3Y0N4b1RnMGg3MlVwYWRTWmFRbC1mTWJuUTdOaXk4a3pOX2Z5dTk0Z0twVGttUnJub1BCS1g5VmxNUWtfU0dSYm5ST3c?oc=5",
-   "sumber": "malaymail",
-   "masa": "2026-12-20T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": []
+   ],
+   "jenis": "berita"
   },
   {
    "id": "8313240ff622",
@@ -1357,6 +1546,7 @@
    "kategori": [
     "ipt"
    ],
+   "jenis": "berita",
    "luar": "tajuk"
   },
   {
@@ -1368,8 +1558,9 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "9ec0a7438dfd",
@@ -1380,8 +1571,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "kementerian"
-   ]
+    "kementerian",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "fe548904851b",
@@ -1393,9 +1586,11 @@
    "bahasa": "en",
    "kategori": [
     "murid",
+    "sekolah",
     "bantuan"
    ],
-   "kumpulan": "325b38c5106d"
+   "jenis": "berita",
+   "kumpulan": "b26db59118de"
   },
   {
    "id": "b26db59118de",
@@ -1407,8 +1602,12 @@
    "bahasa": "ms",
    "kategori": [
     "murid",
+    "sekolah",
     "bantuan"
-   ]
+   ],
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "b26db59118de"
   },
   {
    "id": "b768fba46a99",
@@ -1420,20 +1619,11 @@
    "bahasa": "en",
    "kategori": [
     "guru",
-    "murid"
-   ]
-  },
-  {
-   "id": "e04f9c5538ec",
-   "tajuk": "KPT janji bantu misi pertahan kejuaraan di Kemboja",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQREhEckh0MDJBQTI3OFhtNE9la1FjZHpqcWtyeDMxamViLTVaa21NNGxyc29pWC1VdU5DazBIdTJiR1MzQXhrYTRYYUpMTTdhYmRvWU5USTloQUFYWlBMUGkySUozMHRRdUlFMGdBOWZpU2dtcG80cE9QTGdUVGIwbzFkLS1tUGU5YWJmRDhmYjViQ0tBRTJDaUs5cHdLOXFHMFphVnRYYU4zQjTSAasBQVVfeXFMUERIRHJIdDAyQUEyNzhYbTRPZWtRY2R6anFrcngzMWplYi01WmttTTRscnNvaVgtVXVOQ2swSHUyYkdTM0F4a2E0WGFKTE03YWJkb1lOVEk5aEFBWFpQTFBpMklKMzB0UXVJRTBnQTlmaVNnbXBvNHBPUExnVFRiMG8xZC0tbVBlOWFiZkQ4ZmI1YkNLQUUyQ2lLOXB3SzlxRzBaYVZ0WGFOM0I0?oc=5",
-   "sumber": "hmetro",
-   "masa": "2026-12-20T05:24:52Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "ipt"
-   ]
+    "murid",
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "c85f213c0fe3",
@@ -1446,19 +1636,8 @@
    "kategori": [
     "ipt",
     "bantuan"
-   ]
-  },
-  {
-   "id": "73b118dd65b7",
-   "tajuk": "Anwar ucap tahniah kontinjen Malaysia juarai Sukan Universiti ASEAN",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdlFYNzh3eGJzZWQ2MG5TUkMxS3hSN2JRWnd2R1Z5ODRueVhGYV9lSjdYckdTZGRGOUpDbnVGaWtPVXNsWm9KMzNKb2U1cUJxYXYwbjlYNlNZVkxBZzlRV1RhN2Nha1R1RWFKeVliVDViNEdGQUZhbEtyZFVXUno0V1MxZ2l6VUNXZ0Q1MHgtLWZBMjdQRFBJVHBOOU5hZnZaZ0ppeDA3SnRGRkdIZ1ZfZl9NS1NmNGdxSTFyWXBZLThkdGNHMlNCaUNTR2NaMTJJQmhoZEtib9IBygFBVV95cUxOZ1dnUVh1UVoweFBscVVWN250UTJaYVZVZ3gxTnlmUzNIZGR4SGlLWmpNMUoyNGZXTWE3QlI4OVRkby1yZnBadjBBV3JxVG5MV3p1YVR0UHFyWF9aR29xWm9IWlRXUFFfdFBvc3hWdE1UeVhYdkNuQjJRTEpxNV84NlAyV0JJT3dCRVYtSmJ0cXVzNVpFbTZ0U0JMRGN2RGhjekRyRUFxbGdmSzNob191clNUWVhoc0gwNzI4S2J1YXNHdDhmZ09WVXJR?oc=5",
-   "sumber": "bharian",
-   "masa": "2026-12-20T02:15:46Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "588f86349a6b",
@@ -1469,21 +1648,27 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "murid",
     "peperiksaan",
     "bantuan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "58b9c5a826df",
+   "id": "a9af66a07002",
    "tajuk": "‘Pinjaman buka sekolah’: Jangan masuk jerat along",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ05NMWdldVRJUG9Gd0c5YTF6Tk50RC1pQ08zWjJuUTRPMTl2dkxJS0R3NnpkR1dDYmRBV1JaMDVhUGRQLW5FNnVza1daZlZzQjdJRDdjVHBZSE40OHYydVV4RDFtelpaN09oTDNLeVMteE03dEt1dEZtOC1RU011WjZ3Vk42OVBlSGdUUG16WDloOTQ?oc=5",
+   "url": "https://www.utusan.com.my/rencana/2026/12/pinjaman-buka-sekolah-jangan-masuk-jerat-along/",
    "sumber": "utusan",
    "masa": "2026-12-20T02:09:00Z",
-   "ringkasan": "",
+   "ringkasan": "‘Pinjaman buka sekolah’: Jangan masuk jerat along",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "lokasi": "my",
+   "seksyen_rencana": "bahagian rencana"
   },
   {
    "id": "6cc5d1ef46c8",
@@ -1495,19 +1680,37 @@
    "bahasa": "en",
    "kategori": [
     "guru"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "789171443778",
+   "id": "30320a96d4c7",
+   "tajuk": "Behind the success of inclusive education: who is still left behind? — Yoong Soo May",
+   "url": "https://www.malaymail.com/news/what-you-think/2026/12/20/behind-the-success-of-inclusive-education-who-is-still-left-behind-yoong-soo-may/247853",
+   "sumber": "malaymail",
+   "masa": "2026-12-20T01:17:00Z",
+   "ringkasan": "DECEMBER 20 — According to the Malaysia Education Plan 2026–2035, 93.07 per cent of students with special educational needs participated in the Inclusive Education Programme...",
+   "bahasa": "en",
+   "kategori": [],
+   "jenis": "rencana",
+   "disemak": true,
+   "lokasi": "my",
+   "seksyen_rencana": "bahagian rencana"
+  },
+  {
+   "id": "009f0fdcb094",
    "tajuk": "SPM ulangan: Hanya cuti 2 hari, sebelum sambung ulang kaji",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56ZEpYcW1OUkN5UjZuSVY2WmhHWHVXYzJ0b3VoRjc4cFBkeGxZTFRwRzJMZ1J5bGEyMC1MdVNrVXgtYnk0NUhZSnVIcw?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/20/spm-ulangan-hanya-cuti-2-hari-sebelum-sambung-ulang-kaji/",
    "sumber": "kosmo",
    "masa": "2026-12-20T01:10:00Z",
-   "ringkasan": "",
+   "ringkasan": "SEREMBAN – Seorang calon Sijil Pelajaran Malaysia (SPM) 2026 u­langan akan memujuk diri de­ngan memikirkan mengenai masa depannya setiap kali tertekan apabila perlu menduduki semula peperiksaan itu.",
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "1cf24c8d0b3b",
@@ -1519,31 +1722,39 @@
    "bahasa": "en",
    "kategori": [
     "guru"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "19440ab42a6f",
+   "id": "fd7bffaf4de3",
    "tajuk": "Sekolah selamat: Tiba masa perkukuh peranan OSH Coordinator",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVkZlREZXbkRQNDhReHZHQUotQTNlcWhWNVVfdTV1QWEyMDJkaVNXRk1rbGgzWmp5VTg2N3RUUlRHWVlHQmk2RGVOUzRzU0x1QTFVaXpXNURIODV2N3laYmFpU2FhM3VMN1V6NjRENFh4eDhzWWNoRGlYeEdZNTMtdWZuZHltQk05TFM3WGc1Vm82UDJYV3lTbmZqZw?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/20/sekolah-selamat-tiba-masa-perkukuh-peranan-osh-coordinator/",
    "sumber": "kosmo",
    "masa": "2026-12-20T01:00:00Z",
-   "ringkasan": "",
+   "ringkasan": "SEKOLAH bukan sekadar tempat murid menuntut ilmu. Sekolah juga merupakan tempat kerja yang menempatkan guru, pentadbir sekolah, pembantu makmal, pekerja pembersihan, pengawal keselamatan dan pelbagai kakitangan sokongan.",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true
   },
   {
-   "id": "095716e5dd18",
+   "id": "d62436b895fc",
    "tajuk": "SPM ulangan: Ibu bapa bayar kelas online RM45 sejam",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSDJSYlZtalFROEtIbXJUNnhqeTBHeHBKa1VXck1sLUlGcmhtRk1fTTVwbjU0NmdZbjVSMGJTSDB5N1ZOTW5tZlQ2b3lkZk1PaExzTjU0UGFFVy03d1EyZENSTEZ2VUh4QnFudzBiV25fU1kxc3MtdkdBdWJ3WW5zdU9Fd3dEbENoNUcxYWtHRlQ?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/20/spm-ulangan-ibu-bapa-bayar-kelas-online-rm45-sejam/",
    "sumber": "kosmo",
    "masa": "2026-12-20T01:00:00Z",
-   "ringkasan": "",
+   "ringkasan": "PETALING JAYA – Sebahagian besar daripada lebih 420,000 calon ulangan Sijil Pelajaran Malaysia (SPM) 2026 terpaksa melupakan seketika masa bergembira pada musim cuti sekolah apabila perlu mengulang kaji dan memasuki…",
    "bahasa": "ms",
    "kategori": [
+    "sekolah",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "495fdcd53b47",
@@ -1555,9 +1766,12 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
-    "murid"
+    "murid",
+    "keselamatan"
    ],
-   "kumpulan": "495fdcd53b47"
+   "jenis": "berita",
+   "luar": "laporan lain",
+   "kumpulan": "adc8b303fa9e"
   },
   {
    "id": "1af94fe832e1",
@@ -1569,21 +1783,9 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid"
-   ]
-  },
-  {
-   "id": "fa99bf49f263",
-   "tajuk": "Universiti Islam Madinah Mencapai Lonjakan Terbesar dalam Kalangan Universiti Arab Saudi dalam Kedudukan Universiti Dunia Times Higher Education 2027",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOQlYyZFIwamoxRml4RGdQLTFVaEJWQ3VlV2JlZTkyWExlQWxaOVptdGMyN3NHRFRrbkNoakNUOVlVUUlXVVpWa0NMZTRVcGd4S2R3Q2M1LXB4bGtSVHpkZ2dNY25zYTFPSWhHblBUdlFrdWJRNUFWOFdNMzliSFlIdzZaRlVhY3IzU1d2WE4xN3d3T2ZhRERkaEZkNFRFb01XVmJWcENzN0tOSGRIal9yTlZyTzdpb3pKZXFFTWRxb29oQ2FSemlOZGc1X1F4dGkwSVI5YkpleDR2ZkpsSENLM05MazVRQVdHTmZkTHhCS1VwQnhZWlM5bzFodjF2N3lRTE9FNHJjc21lR05Sd0pyZUFmNExzM0duZEJOWHVMQi1wLUk3ZGc?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-19T15:06:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "ipt"
+    "sekolah"
    ],
-   "luar": "tajuk"
+   "jenis": "berita"
   },
   {
    "id": "9f85be02659c",
@@ -1597,6 +1799,7 @@
     "murid",
     "peperiksaan"
    ],
+   "jenis": "berita",
    "luar": "bahagian"
   },
   {
@@ -1608,21 +1811,29 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "a46802f95343",
+   "id": "8d7bdcb8f020",
    "tajuk": "Pelajar didenda guru lakukan 250 bangun duduk lumpuh",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdHBtOV9EcVR0NmVUVG5qdEQzVFZxb0RQNV9VTllTTFNlSE10VGd1RUdyQVdBR05uZGFaSkJ0bjFsNzczZ0U0Nm45MmZmUU0wMEw4dUJNMmlsMkU3UkktQk9sbVBrQmdFbXdTbU1zQjloQ1A1NG14WGRKaVNtVkJlZG1tUGdFNWZVQjZ3RVF2LXppQzA?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/19/pelajar-didenda-guru-lakukan-250-bangun-duduk-lumpuh/",
    "sumber": "kosmo",
    "masa": "2026-12-19T11:00:00Z",
-   "ringkasan": "",
+   "ringkasan": "HANOI – Seorang budak perempuan berusia 13 tahun yang dimasukkan ke hospital akibat rhabdomyolysis akut selepas mengalami kesakitan teruk pada paha dan hilang keupayaan untuk berjalan, memberitahu doktor bahawa seorang…",
    "bahasa": "ms",
    "kategori": [
     "guru",
-    "murid"
-   ]
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "lokasi": "luar"
   },
   {
    "id": "c5a4d40ef62e",
@@ -1635,7 +1846,8 @@
    "kategori": [
     "guru",
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "160d2c0e5f34",
@@ -1647,8 +1859,10 @@
    "bahasa": "ms",
    "kategori": [
     "murid",
+    "sekolah",
     "bantuan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "6c7e08b1d520",
@@ -1660,7 +1874,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "7e8844cfcf72",
@@ -1673,19 +1888,8 @@
    "kategori": [
     "ipt"
    ],
+   "jenis": "berita",
    "luar": "bahagian"
-  },
-  {
-   "id": "e9ac9dcb74d7",
-   "tajuk": "Malaysia crowned overall champions at Asean University Games",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR2dDZk9qbjlDVjNERmdqSnBIY1JCUjE3anFfRDFZdDdWVkRYdGxZbVpzMDdRS1lDYlhLc0RBcndMNkhoTW5HSmlFNk42ZFRmZWVlc0M3b0toOVJFTVNvYjFOVE1zNHA1MmJuMTMtVVB3ckNnMXVPakx0a0tGWFJKSDhoRFZwdGdkZkJjV3NxUzNiLWljcDUyNkhvdmdzcXo0T1NqS0VYRkhudmd5UVk00gG0AUFVX3lxTE1sdUl0THo1SkxrQjJ0T19pZU9pZFFFc3hBdWZ1SEpCZjRBUGhaaDVxRUlSd2J0cUY3UlU0ZUN0VUhubkRxOFp5WEhzSDBRUmZmS1B6U1U1YXU1bXFYZ2NnY3dMZ2x0ZUsyMTVfWk9JcUkyY09XdmFDSjRBNWdBbUViUzdfbUFkLW1VYWxEaXk2ZVlqNFVUVnJBSVlWOXRJcE1fY2NKTjY3VUtpeTR1YnVwcnFYbQ?oc=5",
-   "sumber": "nst",
-   "masa": "2026-12-19T08:53:55Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "ipt"
-   ]
   },
   {
    "id": "2274a7fda1c9",
@@ -1697,7 +1901,8 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "6ea1d54c83de",
@@ -1708,8 +1913,9 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "292a8f1bb1f6",
@@ -1721,8 +1927,9 @@
    "bahasa": "en",
    "kategori": [
     "kementerian",
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "08c4085e2669",
@@ -1734,7 +1941,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "96d2e561c038",
@@ -1746,21 +1954,24 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "c6a8e16e1450",
+   "id": "8216c726aaa8",
    "tajuk": "KPM beri tumpuan siapkan projek sekolah terbengkalai, tertangguh",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGt2ek1nSW5uQi1OaDVsYUtGZV93RGdwNnQ1VlMyYUQyUjE5R0kxTGctaFo3ZDVGMktlTUxRV20wOWcxZDlfcXFNblhOSlhyYmJ2ald2bUJna3M4TUwxNzVzUnNLNE52VVNXNEZLcElLSDBzZDBfRnpvOVUwX2FHOUhiUDVhXzNPeW1RTVJzdXV2bmVGdFhJWFVXN1lFLVZ0SG1OdE5maEhmckU?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/kpm-beri-tumpuan-siapkan-projek-sekolah-terbengkalai-tertangguh/",
    "sumber": "utusan",
    "masa": "2026-12-19T05:45:00Z",
-   "ringkasan": "",
+   "ringkasan": "GEORGE TOWN: Kementerian Pendidikan (KPM) akan terus memberi tumpuan bagi menyambung semula serta menyiapkan projek pembangunan sekolah terbengkalai atau tertangguh sekian lama.",
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid"
+    "sekolah"
    ],
-   "kumpulan": "c6a8e16e1450"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "c6440b114e39",
@@ -1772,7 +1983,8 @@
    "bahasa": "en",
    "kategori": [
     "kementerian"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "63b0c549250d",
@@ -1784,9 +1996,9 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid"
+    "sekolah"
    ],
-   "kumpulan": "c6a8e16e1450"
+   "jenis": "berita"
   },
   {
    "id": "53c934d1bffc",
@@ -1798,8 +2010,9 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "7355a04228d0",
@@ -1811,8 +2024,9 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "a383643f2f0d",
@@ -1824,8 +2038,9 @@
    "bahasa": "en",
    "kategori": [
     "kementerian",
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "2bea6032a931",
@@ -1837,8 +2052,9 @@
    "bahasa": "en",
    "kategori": [
     "kementerian",
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "99cab97b4204",
@@ -1849,8 +2065,11 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "murid",
+    "sekolah"
    ],
+   "jenis": "berita",
+   "utama": true,
    "kumpulan": "99cab97b4204"
   },
   {
@@ -1862,8 +2081,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "murid",
+    "sekolah"
    ],
+   "jenis": "berita",
    "kumpulan": "99cab97b4204"
   },
   {
@@ -1876,8 +2097,11 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid"
+    "murid",
+    "sekolah"
    ],
+   "jenis": "berita",
+   "utama": true,
    "kumpulan": "0a43fbe39d18"
   },
   {
@@ -1889,8 +2113,11 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "kementerian"
+    "kementerian",
+    "murid",
+    "sekolah"
    ],
+   "jenis": "berita",
    "kumpulan": "0a43fbe39d18"
   },
   {
@@ -1903,8 +2130,9 @@
    "bahasa": "en",
    "kategori": [
     "kementerian",
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "3634284f8b82",
@@ -1915,8 +2143,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "f647489afd57",
@@ -1926,7 +2156,10 @@
    "masa": "2026-12-19T04:10:25Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "69ceb16a8816",
@@ -1939,19 +2172,23 @@
    "kategori": [
     "kementerian"
    ],
-   "kumpulan": "69ceb16a8816"
+   "jenis": "berita",
+   "kumpulan": "a5dc187be208"
   },
   {
-   "id": "208357273393",
+   "id": "6b269899e39b",
    "tajuk": "Siswa jadi kuli, terjerat ‘pakej pelajar’ sindiket along",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ09ham9CcklzclhHN2M2MWRZUXIzOXE1eUJMd1UzeTRHYzlzaEtGVDZoQUYtV2RleTZnc2dqRHVQR0NNeE5jb05Pd3NpdG1ORkloekI2c1pwd2ZIaE0yRUJ2OFYzbXV4X1A5UWtFN1hOaWJVU0w1aTJ0QkNKR2d6aEVxVzFaNEdPWkFTb3EwbzRkMjA2?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/19/siswa-jadi-kuli-terjerat-pakej-pelajar-sindiket-along/",
    "sumber": "kosmo",
    "masa": "2026-12-19T01:00:00Z",
-   "ringkasan": "",
+   "ringkasan": "KUALA LUMPUR – Sindiket pinjaman wang haram atau along semakin licik memasang perangkap mangsa baharu apabila dikesan mula menyasarkan pelajar institusi pengajian tinggi (IPT) yang mendambakan kehidupan mewah menerusi…",
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "55930589115a",
@@ -1962,20 +2199,26 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "guru"
-   ]
+    "guru",
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "104e95504570",
+   "id": "6d30c1f4700f",
    "tajuk": "Pekerja sosial sekolah perlu diwujudkan",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTVd0ZUVHUVFCYW5tblNPaEZLOXRUWXlJVkJzeWxhMlV1MVNZZ0hjSkJNUjFyNnpwanQ3WkFNTktWdF81RHZlLVk1emE5OWRhdlRzWDh1T2xoQ3FWbTgtV3pNdnpuX1pqSTJENVZaMWJHMnlxa1R2alU4UE1vSGEtS3hyd2hrZlozZnFLOXZOc2c4dw?oc=5",
+   "url": "https://www.utusan.com.my/rencana/forum/2026/12/pekerja-sosial-sekolah-perlu-diwujudkan/",
    "sumber": "utusan",
    "masa": "2026-12-19T00:00:00Z",
-   "ringkasan": "",
+   "ringkasan": "Dalam kes buli, pekerja sosial boleh menilai keperluan mangsa dan faktor yang mempengaruhi tingkah laku pelaku.",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "seksyen_rencana": "bahagian rencana"
   },
   {
    "id": "909a0be3a68a",
@@ -1987,20 +2230,27 @@
    "bahasa": "en",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "kumpulan": "13aa689b2517"
   },
   {
-   "id": "0f788868fab4",
+   "id": "4786d7de4683",
    "tajuk": "Keganasan di sekolah berpunca tekanan emosi, buli",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWVjbmp4YlFCVGVIOEw2cFlRYUpYd2RBdVVqbm5ENkhfcFp6V0YxWWFOR1l0OTJFYjcxa1JBQkJfU3ZrTUJpVTRGdElCdzdaY2hNUjh2akNDNG9Md1pjWlJFdDg5QTkwVlprOFFiOUFPQlVCNTY4NW1hOEV2Mzc1UEY3NEgzN3V4bDQ3QWtJM0g0RW5qRGhN?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/keganasan-di-sekolah-berpunca-tekanan-emosi-buli/",
    "sumber": "utusan",
    "masa": "2026-12-18T22:35:00Z",
-   "ringkasan": "",
+   "ringkasan": "PETALING JAYA: Perbuatan keganasan di sekolah dikesan berpunca daripada tekanan emosi dan perbuatan buli sehingga mendorong kanak-kanak melakukan perbuatan di luar kawalan sehingga mencederakan diri sendiri atau orang…",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "a5dc187be208",
@@ -2012,7 +2262,10 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian"
-   ]
+   ],
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "a5dc187be208"
   },
   {
    "id": "0b9f03356a82",
@@ -2023,8 +2276,9 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "bf371989b6ac",
@@ -2037,31 +2291,23 @@
    "kategori": [
     "kementerian"
    ],
-   "kumpulan": "69ceb16a8816"
+   "jenis": "berita",
+   "kumpulan": "a5dc187be208"
   },
   {
-   "id": "8c4a33bf08ec",
-   "tajuk": "Sukan Universiti ASEAN: 59 emas perkukuh dominasi Malaysia",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYXB3cXRRU3A1SkpSUFdsTENEZTRPSWVjcHFUQmRzaW1SX1FodmYwMjc5d2EzcjFpRkR2aVpXVXVYVmJITUJzUFZXRnVFM3RYcktfOF9sb21fNmkyRTdCbEFraW1jVjZRbloxU3FoQTRLSHU2Q0Ewa2lMb2JROEo4V01TMlpaSWNfMEhaZ21OYzhib1RZWFFyd2VLcXptMGw0ak4wdUoxYVkyQV9kYThyU2FMYVNDYlnSAVxBVV95cUxNTTl3ek90Qm1FV21YaFhUUGtjeVp2LUNfazJ4emkxVWYwSjhRN1RlVGlxRWpuRTJ3WWh1bDhFM0hOejFXcVlhN0h6LV9PeDg3cGxCdXhFZXZmeXF3Wg?oc=5",
-   "sumber": "sinar",
-   "masa": "2026-12-18T14:21:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "ipt"
-   ]
-  },
-  {
-   "id": "4accb0d29e5b",
+   "id": "3fe3a36c1425",
    "tajuk": "Kampus baharu Universiti Nilai perkukuh aspirasi Negeri Sembilan lembah ilmu",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0ltdEJKUW9INUo5UzlwUWVCTUVRWFNTaTk2VFA1ZGhQRGl2ejFuQlFDOEFlT1BkaXkxb2VEVlBjUXk0LTNtSFp4UkMzWUhST2xFNnlmX2JLai1hYmltMGduMDZiSnRtSk1KaTRnblZjVmpfMzhXaXFBNE9od0U1TThrVVNTU1BzaDg4SHZLbnc0REZUODFLdWdsVkJPTGIxeHZqMVVQQUtUcl9Qa3dNM3Y4aW1xMmllQ0Excw?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/kampus-baharu-universiti-nilai-perkukuh-aspirasi-negeri-sembilan-lembah-ilmu/",
    "sumber": "utusan",
    "masa": "2026-12-18T12:29:00Z",
-   "ringkasan": "",
+   "ringkasan": "SEREMBAN: Pembangunan institusi pendidikan tinggi di Negeri Sembilan diharapkan dapat memangkin pengukuhan kecemerlangan pendidikan menerusi aspirasi Gagasan Negeri Lembah Ilmu oleh kerajaan negeri.",
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "dc9520d537f9",
@@ -2072,8 +2318,10 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "kumpulan": "a54586f69063"
   },
   {
    "id": "a54586f69063",
@@ -2084,33 +2332,29 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "a54586f69063"
   },
   {
-   "id": "7fba407ac87f",
-   "tajuk": "Syasya guns down birthday gift after winning tense shoot-off at Asean University Games",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMC1HeFhFdG1sNGZVQmhJS1BpWHhrUHEyZVNkclJMRG1mYWdWWW5URDAxMTRucWFRRjFRMnAyWlppWENPQ2NabGN2Q19kMXJZdEpTalBQdzhHV1VOb3pHWFVDQVViTFZsTER1dklKMkc4b1cyYWlzSnpWZFNHTkhkSzNCVnctWV9DU1E2WUpTdDNnVTJOVnU1RXlMa19iTWwyRFVfNm5MSGQ2ZnpucS1RTXQ5TnFOUTd6clB5MURKN3IyS0FncGxWVlc3bzYyZDYwWG5QcjdB?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-18T11:33:08Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "ipt"
-   ]
-  },
-  {
-   "id": "9aba26833d58",
+   "id": "d036bbd29711",
    "tajuk": "Murid 9 tahun maut terperangkap dalam sistem pengudaraan sekolah",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRzhBY0Fzc0JabTRmdFBscVU3Y2s3U0FCMmE1clBuUExVN1prc2h5SzhValcybzJHMHZ3cGpyeGhyQzBGM0lmemtyVEVJNGhXN3lmaGUtUi1jRWluQUJ6MmpVNThFekllQTdFTVQ3Nm1KaktmM3h6UG5ma2E5Szg2UFIxMV9JZlhZRXdBRWFjd3Q4dndDUWFONjZRR1phc0JhM2pOWk9ScVNwMzg?oc=5",
+   "url": "https://www.utusan.com.my/terkini/2026/12/murid-9-tahun-maut-terperangkap-dalam-sistem-pengudaraan-sekolah/",
    "sumber": "utusan",
    "masa": "2026-12-18T11:02:00Z",
-   "ringkasan": "",
+   "ringkasan": "MISSOURI: Seorang kanak-kanak perempuan berusia sembilan tahun meninggal dunia selepas ditemukan terperangkap di dalam sistem pengudaraan sebuah sekolah rendah di Missouri, Amerika Syarikat (AS).",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "murid",
+    "sekolah",
+    "keselamatan"
    ],
-   "luar": "bahagian"
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "lokasi": "luar"
   },
   {
    "id": "20514476dd38",
@@ -2122,9 +2366,11 @@
    "bahasa": "en",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "20514476dd38"
+   "jenis": "berita",
+   "kumpulan": "13aa689b2517"
   },
   {
    "id": "e6fe4ede150a",
@@ -2134,7 +2380,10 @@
    "masa": "2026-12-18T10:28:07Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "c73d4872e268",
@@ -2145,8 +2394,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "ipt"
-   ]
+    "ipt",
+    "bantuan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "f248c47b20eb",
@@ -2156,7 +2407,10 @@
    "masa": "2026-12-18T10:19:44Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "1909d729a2c3",
@@ -2168,7 +2422,8 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "d4de4bbdf3e0",
@@ -2180,9 +2435,11 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "d4de4bbdf3e0"
+   "jenis": "berita",
+   "kumpulan": "13aa689b2517"
   },
   {
    "id": "4e874bf546d7",
@@ -2193,8 +2450,9 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "5fbb9efecb06",
@@ -2205,22 +2463,29 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
+    "akta",
     "kementerian"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "675b6621bcf0",
+   "id": "13aa689b2517",
    "tajuk": "SPM bocor: Mahkamah tetapkan 21 Disember dengar permohonan jaminan tiga guru",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSHUzUlJnd1kySV9mRTk1WFN0ZjZFUVVyVjhxSWwyS2xScXNwUDlFY29tMk9zWmZNMVI5YjdPb2JWTHcycjJpak43SE1FMkZRUjNPTWhTRVJxTzJOaEtlQnlHSVo3bFVyZlNCT3ZEUmVwaE1HWDBGbXZnX3FOTWpKX09LMm51MG5XVmNuNi1ZNVNDRWFOQ3NhWXRVZ0kySm41cGZvMHJVVjF0dlNJTHUyN193?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/18/spm-bocor-mahkamah-tetapkan-21-disember-dengar-permohonan-jaminan-tiga-guru/",
    "sumber": "kosmo",
    "masa": "2026-12-18T08:55:00Z",
-   "ringkasan": "",
+   "ringkasan": "IPOH – Mahkamah Tinggi di sini hari ini menetapkan 21 Dis depan untuk mendengar hujahan kedua-dua pihak berhubung permohonan jaminan tiga guru lelaki yang berdepan pertuduhan berkaitan kes kebocoran kertas soalan…",
    "bahasa": "ms",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "d4de4bbdf3e0"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "13aa689b2517"
   },
   {
    "id": "c0e03dec3979",
@@ -2232,7 +2497,8 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "6e64b1af2172",
@@ -2244,8 +2510,11 @@
    "bahasa": "en",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "kumpulan": "13aa689b2517"
   },
   {
    "id": "146164ba3556",
@@ -2257,9 +2526,11 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "146164ba3556"
+   "jenis": "berita",
+   "kumpulan": "13aa689b2517"
   },
   {
    "id": "0ee60b9e0cea",
@@ -2271,23 +2542,32 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "146164ba3556"
+   "jenis": "berita",
+   "kumpulan": "13aa689b2517"
   },
   {
-   "id": "41d303f9e0f1",
+   "id": "adc8b303fa9e",
    "tajuk": "Guru didenda lekat pita pada mulut murid tadika",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTFpoMkdYSnhFQXpyLVRCUkRZdDN0MEdqTWJ4QWxWNkN0WkZHdzBZd09YZzBGS1VtZVJWWm1qZTI3MnhTbUo3X3YtX1dNaG96WFJDRU9yRUp2blZ5OTVpNWxxXzNnOVdMVHYxb0ZKMUtFcEczSjQ4ekoyX29hQmM4bU9pbVB1YmpuYkRoUlZNZXpXa1hp?oc=5",
+   "url": "https://www.utusan.com.my/terkini/2026/12/guru-didenda-lekat-pita-pada-mulut-murid-tadika/",
    "sumber": "utusan",
    "masa": "2026-12-18T07:12:00Z",
-   "ringkasan": "",
+   "ringkasan": "STOCKHOLM: Tindakan seorang guru di Sweden melekatkan pita pada mulut lima murid berusia lima dan enam tahun mengundang padah apabila dia didapati bersalah atas kesalahan melakukan gangguan.",
    "bahasa": "ms",
    "kategori": [
     "guru",
-    "murid"
+    "murid",
+    "sekolah",
+    "keselamatan"
    ],
-   "kumpulan": "495fdcd53b47"
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "lokasi": "luar",
+   "utama": true,
+   "kumpulan": "adc8b303fa9e"
   },
   {
    "id": "88bb30952381",
@@ -2299,19 +2579,23 @@
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "5d9f17fae9f3",
+   "id": "140a6ba58c49",
    "tajuk": "Faris terima khabar kematian bapa sebaik selesai jawab kertas SPM",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWm9pUUtIMnp1MWF0bjN5Z01UYXJnZmd3RjZJLVpFU3F0dXhlWUlrOXhhSERpOENZcnFuM2JiWmVqMWw2aUw5ZzhZTHlFR3hRN1RDZ3dQVEF6bGVZdUVxTlN0d0ZpVDlhSlp5WHRjcmxEMGpmUEotdm96OWU2Z1JZSDB3cXhIUXIxLTdfaWlaM3JJUGo3WnpEZW1TbGZ0UmhLYkZ1QWJZVlNMbjA?oc=5",
+   "url": "https://www.utusan.com.my/berita/2026/12/faris-terima-khabar-kematian-bapa-sebaik-selesai-jawab-kertas-spm/",
    "sumber": "utusan",
    "masa": "2026-12-18T06:52:00Z",
-   "ringkasan": "",
+   "ringkasan": "TANAH MERAH: Perjuangan seorang calon Sijil Pelajaran Malaysia (SPM) menduduki kertas peperiksaan terakhir semalam bertukar menjadi detik penuh hiba apabila dia menerima berita pemergian bapanya.",
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "949ac6ef6b36",
@@ -2323,9 +2607,11 @@
    "bahasa": "en",
    "kategori": [
     "guru",
+    "keselamatan",
     "peperiksaan"
    ],
-   "kumpulan": "20514476dd38"
+   "jenis": "berita",
+   "kumpulan": "13aa689b2517"
   },
   {
    "id": "bd76630a87a2",
@@ -2335,7 +2621,8 @@
    "masa": "2026-12-18T05:10:00Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [],
+   "jenis": "berita"
   },
   {
    "id": "ea985fa0f354",
@@ -2347,7 +2634,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "ab21c1c85426",
@@ -2358,8 +2646,10 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "aeec6bc5d4c3",
@@ -2370,8 +2660,11 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
+    "keselamatan",
     "ipt"
-   ]
+   ],
+   "jenis": "berita",
+   "kumpulan": "ca9da4915f20"
   },
   {
    "id": "45ed8a3d3aa9",
@@ -2382,34 +2675,45 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "9a6bc8ef745d",
+   "id": "bf52689a7c20",
    "tajuk": "Iran arah semua universiti adakan kelas dalam talian",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVl6SGFXeVlfcHhQR2dneGZJSm1KTHZGVk9saS04WE1sMXNaNy1LMEJ6d016dzlaMko2RUxuQ2N1RWxENXRlR2FNUXdhbkZFWl9fb3FweGVjY2RvR1JaSWh0UFRSZld1LXRUNWM4aGwyc1EzX3BaVmxpYzhOMWFRNGJnOU5jNmQtSmF3RVBzTkd3X2FYNWNKdmp3cw?oc=5",
+   "url": "https://www.utusan.com.my/terkini/2026/12/iran-arah-semua-universiti-adakan-kelas-dalam-talian/",
    "sumber": "utusan",
    "masa": "2026-12-18T03:01:00Z",
-   "ringkasan": "",
+   "ringkasan": "TEHERAN: Iran semalam mengumumkan semua universiti di seluruh negara akan mengendalikan sesi pengajian secara dalam talian sehingga berakhir semester semasa bagi menjimatkan tenaga susulan gelombang cuaca sejuk baharu.",
    "bahasa": "ms",
    "kategori": [
+    "sekolah",
     "ipt"
    ],
-   "luar": "tajuk"
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "lokasi": "luar"
   },
   {
-   "id": "2fd9dbc62f9d",
+   "id": "ca9da4915f20",
    "tajuk": "UiTM siasat ‘podcast’ kontroversi pelajar kolej",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV1FhTFNvM3owU011Mzk1eWFreWRNcmt1aEZocDIzanRXbk9BMnB1TW05YlBXckRxQk9sN0lMRW1Hcm4zVDhuMTlvcmlHTmdhV3daV3RDTVdVVVJ2anFVY0VOQzltcTh2eVhRMEJMdjEzdnpHYmdGOFRHNkF3Q1JCLXN0eTdyZE1Lc0E?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/18/uitm-siasat-podcast-kontroversi-pelajar-kolej/",
    "sumber": "kosmo",
    "masa": "2026-12-18T02:59:00Z",
-   "ringkasan": "",
+   "ringkasan": "SHAH ALAM – Universiti Teknologi MARA (UiTM) akan menjalankan siasatan dalaman secara menyeluruh berhubung penganjuran program audio siar atau podcast melibatkan pelajar di sebuah kolej kediaman di UiTM Shah Alam.",
    "bahasa": "ms",
    "kategori": [
     "murid",
+    "keselamatan",
     "ipt"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "ca9da4915f20"
   },
   {
    "id": "47d8ee0529bd",
@@ -2421,46 +2725,26 @@
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
-  },
-  {
-   "id": "ef07c85a6407",
-   "tajuk": "Islamic University of Madinah Sertai 50 Universiti Arab Terbaik dengan Kemajuan Terbesar dalam Times Higher Education Arab University Rankings 2027",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNNDJXZHZES1l2TTZTcGJMTkFqOG56SWNIVmFMLVVfM2twU2Z5OTNhemdZd2NNWHdzWTVGVVhCRDFmaHFzTmRGQWs0dXBKMmIzenR3UDBSd0diblN4T2Z3R3BjNnkzZVRPTVJ4R09ldktWa0djcXJpMDlUdVFJbGJNR3Z3N1ZSZmJ6WXJCZUpjaWpsajJTS0x1ZXVJNDBzQ3ZzeXdOSWJtZjRzVndpbWpVWDdEWkc2S2ZUbjY0WmhvQ3pielJkTGhLSXFFaURHWG43VFBlSkhnZ2c5aE81U1MzRWxlYWpsN3RrMm02bUwtR21ETVFVLUp5WjFrWUF2S0ZhdDMxVzJYRmpkY2ZQSUFvcmZNcE1xT1hFNzhUR19HTE5KUk0?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-18T02:14:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "ipt"
    ],
-   "luar": "tajuk"
+   "jenis": "berita",
+   "luar": "bahagian"
   },
   {
-   "id": "db2b5645409c",
+   "id": "5ea06e737c47",
    "tajuk": "UiTM siasat penganjuran program audio siar pelajar",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWng2b0JOYXBRMFBrYzh4R1hpSGJsVTZ0Z2xDM0U4UURYczVXXzZhYXNOV2ZBaXJDbmNFNy1PMkNMVS1IMjVidXhiMzQycy1nZ3RBa0FkaE5GSXRsd0ZteVFhaUVQWlJuNmRIVWxaZWNnZi02UndsTUtMaEVZM256OWFfMm5ZMmQ5YzQxWE95NXBjUmlpY3d1VkV3?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/uitm-siasat-penganjuran-program-audio-siar-pelajar/",
    "sumber": "utusan",
    "masa": "2026-12-18T02:03:00Z",
-   "ringkasan": "",
+   "ringkasan": "PETALING JAYA: Universiti Teknologi Mara (UiTM) akan menjalankan siasatan dalaman secara menyeluruh berhubung penganjuran program audio siar membabitkan pelajar sebuah kolej kediaman di UiTM Shah Alam.",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "murid",
+    "keselamatan"
    ],
-   "kumpulan": "db2b5645409c"
-  },
-  {
-   "id": "08ac1fc94f3a",
-   "tajuk": "University of Madinah Catat Keuntungan Terbesar di Arab Saudi dan Kedua Terbesar di Dunia Arab di QS Arab Region University Rankings 2027",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOS3VEZnJ6a09rOUhHQU5GdTJtdU5TRUM0cHNDYXU5UFdsbkFJYkNkN2paNnZ0My1INWR1TUNYZk01ZlltaVJnWll6UmVxS3dDNUg2OTNqTWVYV2JFbFU3LWxFOHBZOHRJTm1pWUF1eERaNmdwbzExWkdUdnRfVWQtZEc1SjZIZ21mWDc2YTV2U2JucjhJWk9VWFFnT19pQ2pmY3QtZUhramVhV1R0bEtwamxBQWdHSnZLU3hQZmxJR2ZQaU1wcVZxTnlNTC1PX1ROQTAxQjlrejZ0UmpDcnNNV3RhazNJQjMyZzdsa0ttQzN6S2Q0OS0xZU84QXYzejRkWmRaeg?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-18T01:59:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "ipt"
-   ],
-   "luar": "tajuk"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "kumpulan": "ca9da4915f20"
   },
   {
    "id": "360a7e8b7883",
@@ -2472,7 +2756,8 @@
    "bahasa": "en",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "6859fb306f72",
@@ -2483,33 +2768,45 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "4d6bab90e0f1",
+   "id": "29db134e2744",
    "tajuk": "Pelajar makin lalai tanpa peperiksaan?",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOEx0WEVxSXlKMFFhQW5ESjhpdGdJVmhuVzVmOVltMy1kVmcwUldNZFo3WTdHZVFrdWhkY2xxZHpLdHFCRmZMbmh5NWVoalZwX0JIbEk1RkVjeGlUamNyUVBTSzJIb252LVBtVXJPck5pWVNRTnlpdTFSN2NEN2x3dmFKSmFCWUJXejRyNHlGUQ?oc=5",
+   "url": "https://www.utusan.com.my/rencana/forum/2026/12/pelajar-makin-lalai-tanpa-peperiksaan/",
    "sumber": "utusan",
    "masa": "2026-12-18T01:00:00Z",
-   "ringkasan": "",
+   "ringkasan": "Peperiksaan bukan satu-satunya ukuran kejayaan pendidikan dan tekanan terhadap murid perlu diambil kira.",
    "bahasa": "ms",
    "kategori": [
     "murid",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "lokasi": "my",
+   "seksyen_rencana": "bahagian rencana"
   },
   {
-   "id": "e3818c22a6b8",
+   "id": "27c19c9a9376",
    "tajuk": "Kepercayaan calon terjejas apabila kertas SPM bocor",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHVmVVJTVUlWSVhONnpIY1ZMd2syRzZOLWxvQlNXeXZuREVKTG1IQ21NQlNBZE5IRjh5V1dFQlBSYzdBcElWS1dVUlNwQTc3Slo3NGJRTVlUcGh3eTBSQ0QxWkVITlU2NkR4NDVDanFRSXE2QmZJLTc3bEpOQ1dmb1VneFN5LW9hNU1vNlB1ZTI1VDJsVTdseXpkc0l0OTV0QXc?oc=5",
+   "url": "https://www.utusan.com.my/rencana/forum/2026/12/kepercayaan-calon-terjejas-apabila-kertas-spm-bocor/",
    "sumber": "utusan",
    "masa": "2026-12-18T01:00:00Z",
-   "ringkasan": "",
+   "ringkasan": "Sokongan kepada calon tidak boleh terhad kepada nasihat supaya bertenang atau poster kesedaran kesihatan mental.",
    "bahasa": "ms",
    "kategori": [
+    "murid",
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "lokasi": "my",
+   "seksyen_rencana": "bahagian rencana"
   },
   {
    "id": "d36672ee1d91",
@@ -2520,9 +2817,11 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "keselamatan",
     "ipt"
    ],
-   "kumpulan": "db2b5645409c"
+   "jenis": "berita",
+   "kumpulan": "ca9da4915f20"
   },
   {
    "id": "2a67c18ed9ef",
@@ -2533,8 +2832,11 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "sekolah",
     "peperiksaan"
    ],
+   "jenis": "berita",
+   "utama": true,
    "kumpulan": "2a67c18ed9ef"
   },
   {
@@ -2546,8 +2848,9 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "4f271bdc44bc",
@@ -2559,7 +2862,8 @@
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "1ff7626e87e8",
@@ -2571,20 +2875,25 @@
    "bahasa": "en",
    "kategori": [
     "kementerian"
-   ]
+   ],
+   "jenis": "berita",
+   "kumpulan": "2e39be2d1fc8"
   },
   {
-   "id": "00f64831fb24",
+   "id": "580999cee906",
    "tajuk": "Anak yatim terima bantuan barang sekolah",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRG1pRzZWUU82SjZ1dHBudUdEMlFIZUNjc241RjFOaF9UT2c2UEt0d0VvR2FteTJVSnVrZmhKNndVR0ZYS3JPWXBHSkU5Tm1jeXN3MTg3ajFyUFlDNy1UcEI2MXhjazVBOFhiZVowemRnUHJWYUxRaXlPeTYtemx2blJNb0tid3NoTFdYZA?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/anak-yatim-terima-bantuan-barang-sekolah/",
    "sumber": "utusan",
    "masa": "2026-12-17T23:40:00Z",
-   "ringkasan": "",
+   "ringkasan": "KUALA TERENGGANU: Jika arwah bapa masih ada, pastinya mereka adik-beradik akan bersama-sama membeli keperluan persekolahan seperti tahun-tahun sebelumnya.",
    "bahasa": "ms",
    "kategori": [
-    "murid",
+    "sekolah",
     "bantuan"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "a1ada99d74a3",
@@ -2595,8 +2904,11 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
+    "murid",
     "peperiksaan"
    ],
+   "jenis": "berita",
+   "utama": true,
    "kumpulan": "a1ada99d74a3"
   },
   {
@@ -2609,8 +2921,9 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "5b23d49a818f",
@@ -2621,8 +2934,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "sekolah",
     "peperiksaan"
    ],
+   "jenis": "berita",
    "kumpulan": "2a67c18ed9ef"
   },
   {
@@ -2636,6 +2951,7 @@
    "kategori": [
     "kementerian"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   },
   {
@@ -2648,7 +2964,9 @@
    "bahasa": "en",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "9d483b97d40b",
@@ -2658,7 +2976,8 @@
    "masa": "2026-12-17T14:43:00Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [],
+   "jenis": "berita"
   },
   {
    "id": "a52538d85a2e",
@@ -2670,7 +2989,8 @@
    "bahasa": "en",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "67c173b89bde",
@@ -2681,9 +3001,11 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "sekolah",
+    "keselamatan"
    ],
-   "kumpulan": "67c173b89bde"
+   "jenis": "berita",
+   "kumpulan": "052bff33218d"
   },
   {
    "id": "b962d7535b91",
@@ -2695,9 +3017,11 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid"
+    "sekolah",
+    "keselamatan"
    ],
-   "kumpulan": "67c173b89bde"
+   "jenis": "berita",
+   "kumpulan": "052bff33218d"
   },
   {
    "id": "560f481f51be",
@@ -2708,8 +3032,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "c63106868e9d",
@@ -2721,7 +3047,8 @@
    "bahasa": "en",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "8e7e50f8c06d",
@@ -2732,9 +3059,11 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "kementerian"
+    "kementerian",
+    "keselamatan"
    ],
-   "kumpulan": "67c173b89bde"
+   "jenis": "berita",
+   "kumpulan": "052bff33218d"
   },
   {
    "id": "82f4de593076",
@@ -2745,9 +3074,11 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "kementerian"
+    "kementerian",
+    "keselamatan"
    ],
-   "kumpulan": "67c173b89bde"
+   "jenis": "berita",
+   "kumpulan": "052bff33218d"
   },
   {
    "id": "febac002d9f6",
@@ -2758,9 +3089,26 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "sekolah",
+    "keselamatan"
    ],
-   "kumpulan": "67c173b89bde"
+   "jenis": "berita",
+   "kumpulan": "052bff33218d"
+  },
+  {
+   "id": "36a775c8aaf9",
+   "tajuk": "MACC probes alleged school cooked food tender cartel",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPak5fVnBjMmlQNkh6ZjREYnFjRXU2dzFFd2lHOFRWc3pNaExncXBCZVBZUFBwZHNCdEtPUjlvQXdkU1huMl9wQ1JTM0RYeWE3UHQ2alRXSkxGOGp1Mk5qOWVDZjJ4WlNZOWg4YUpldHJ4VTI4YW9WclY1XzBIbzhUdENSVDVZTE9XMi0zTV9JQXBQUmZKTU5fb3ByX2pVNFZWX3l4Ug?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-17T12:19:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "052bff33218d"
   },
   {
    "id": "ec09546bd328",
@@ -2771,8 +3119,11 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "052bff33218d"
   },
   {
    "id": "f7820e22ba81",
@@ -2782,7 +3133,13 @@
    "masa": "2026-12-17T12:12:00Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [
+    "akta",
+    "murid"
+   ],
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "f7820e22ba81"
   },
   {
    "id": "78da4023fa0b",
@@ -2794,7 +3151,8 @@
    "bahasa": "en",
    "kategori": [
     "kementerian"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "28459a5d5ac1",
@@ -2804,7 +3162,12 @@
    "masa": "2026-12-17T12:06:00Z",
    "ringkasan": "",
    "bahasa": "en",
-   "kategori": []
+   "kategori": [
+    "akta",
+    "murid"
+   ],
+   "jenis": "berita",
+   "kumpulan": "f7820e22ba81"
   },
   {
    "id": "9ad5e6aaf068",
@@ -2815,33 +3178,28 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "murid",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "a0a125ace85b",
+   "id": "052bff33218d",
    "tajuk": "SPRM siasat dakwaan kartel tender makanan sekolah RM1.32 bilion",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3d0S3JtdlZydjgtdDJXdUoxNEs1ODhrTXU0UEV5MlFxUGF5YlRYNFJScU1uN0RUblRaeUUzTDdpTEJoZnExVlM2UThXSDVWV0t1Y2JKWVhPMldTc2xZZlRtdXpRS3BHbGdEeXJtbzFON2xNTXpaVGFvTUtPN1NQdjFVWnRZdG9VaEo0UGtiSUpMd0dIb3luWFNpM0k3MkxNOHc?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/17/sprm-siasat-dakwaan-kartel-tender-makanan-sekolah-rm1-32-bilion/",
    "sumber": "kosmo",
    "masa": "2026-12-17T11:57:00Z",
-   "ringkasan": "",
+   "ringkasan": "PETALING JAYA – Suruhanjaya Pencegahan Rasuah Malaysia (SPRM) membuka kertas siasatan berhubung dakwaan wujud kartel dalam proses tender bekalan makanan sekolah di bawah Kementerian Pendidikan (KPM) bernilai RM1.32…",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "sekolah",
+    "keselamatan"
    ],
-   "kumpulan": "67c173b89bde"
-  },
-  {
-   "id": "446a4adb592b",
-   "tajuk": "Shooter Nurul on fire at Asean University Games",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV21KX0FfZUdSQzlKbF84MkdmTzJnSlk3eU9LREJ6VVlwYmxYYzMteXZ0YzJYZV9zNkczRFNKQnI3QjBadE9lUU1iZTNnaXJ0bnZpRVV1X1AyelVDOC1ZYmQySk8wVVZEVXBPdzhucU9rMFF2OXhGM2d6ZkxPSDVOMUZWSHRfakN3N1ZWNEpmYlkwblBLVklXdDNB0gGfAUFVX3lxTFB0bUwyOHEyTldNRFpYU1BRVThCYnB4TTdFZzc2VnBRWVFuSE5QWm93Rm9hX0FOb2wxQ3VCcVMyQ1B4cE5ZRU9aaTNfNVBUb2FFZndhZDY0SVUzVXNraXJoNVA0M3FvejZxLXlRNC1UN3RRZjAwb1g2YmpTMEcyUGJIR3p1LVVWRkhCTWR5WC12LWJKZkhuUTdaVU51ZDJXZw?oc=5",
-   "sumber": "nst",
-   "masa": "2026-12-17T11:48:35Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "ipt"
-   ]
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "052bff33218d"
   },
   {
    "id": "743ee9a7e0fb",
@@ -2852,8 +3210,10 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "459046e855af",
@@ -2865,7 +3225,8 @@
    "bahasa": "en",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "26ab47b92405",
@@ -2877,7 +3238,8 @@
    "bahasa": "en",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "1892758e2dd0",
@@ -2888,8 +3250,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "bantuan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "2807572b5b70",
@@ -2901,7 +3265,8 @@
    "bahasa": "en",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "feb2e1d6e88a",
@@ -2912,21 +3277,26 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "efccda577519",
+   "id": "93c0a41b9688",
    "tajuk": "Masjid, sekolah Islam UK terima ancaman keganasan",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSVVhb3dRSVFNTE41cXJaNDdkTVpzcUlNdjB1ck5wdTA5R1VTczJZOWlXcWxxZnJ6OTg2dVJRNEJwamhtUzJXajktd2xDMjJMa3NLa0tXQVJkNWpBNXhQRDJzWndjT0oyMmUwWFZUbGk5dVBmOUlsR1p3b2dHTmNzUGtoeHAzVnhPa1FRMWJLTC11Ylk5UXc?oc=5",
+   "url": "https://www.utusan.com.my/terkini/2026/12/masjid-sekolah-islam-uk-terima-ancaman-keganasan/",
    "sumber": "utusan",
    "masa": "2026-12-17T09:09:00Z",
-   "ringkasan": "",
+   "ringkasan": "LONDON: Masjid dan sekolah Islam di seluruh United Kingdom (UK) menerima emel ugutan yang mengandungi ancaman keganasan serius bagi menimbulkan ketakutan dalam kalangan masyarakat Islam.",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "sekolah",
+    "keselamatan"
    ],
-   "luar": "tajuk"
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "lokasi": "luar"
   },
   {
    "id": "4a858f3fc5f5",
@@ -2937,21 +3307,29 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
+    "murid",
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "54475d0b668f",
+   "id": "3d0066f02ba0",
    "tajuk": "Lebih 70 peratus tawaran MRSM kepada pelajar keluarga berpendapatan rendah",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbnBraDRIU0Q2NGpnck5hV0gzSXRBMWd6dlNhU3Q2T2RzdWVfUFhKSVp6YVBtd1hHUE9nRnNoTnRhSVlfUEtqNmdHTXpYRzBVWVB4enZDb3c0dTdwUFZwazNqT2dnZm00Tl9VNHJiUjlkQjlUblFnazJrYzhyWml2Yk5QQ3NnckZXTENCd0ZidjV1UnUzSDdKOEFFdkx1d3pWTWM1QXRDcjJhT01RUmo3SVhucWp0LTVCMFE?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/lebih-70-peratus-tawaran-mrsm-kepada-pelajar-keluarga-berpendapatan-rendah/",
    "sumber": "utusan",
    "masa": "2026-12-17T07:43:00Z",
-   "ringkasan": "",
+   "ringkasan": "KUALA LUMPUR: Lebih 70 peratus daripada 9,459 tawaran kemasukan ke Maktab Rendah Sains MARA (MRSM) diberikan kepada pelajar daripada keluarga berpendapatan rendah dan sederhana, kata Pengerusi Majis Amanah Rakyat (MARA)…",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "murid",
+    "sekolah"
    ],
-   "kumpulan": "54475d0b668f"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "3d0066f02ba0"
   },
   {
    "id": "038ca4e79ba1",
@@ -2962,8 +3340,10 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "e7e78cfe9164",
@@ -2974,8 +3354,9 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "00f611ec471e",
@@ -2986,9 +3367,11 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "murid",
+    "sekolah"
    ],
-   "kumpulan": "54475d0b668f"
+   "jenis": "berita",
+   "kumpulan": "3d0066f02ba0"
   },
   {
    "id": "9400279961c4",
@@ -2999,8 +3382,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "972eecd22f05",
@@ -3013,7 +3398,8 @@
    "kategori": [
     "murid",
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "2e39be2d1fc8",
@@ -3025,8 +3411,11 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "2e39be2d1fc8"
   },
   {
    "id": "5795b6837e42",
@@ -3037,22 +3426,26 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "455188dab438",
+   "id": "fcbcbdcaefcf",
    "tajuk": "Universiti Jepun perkenal kuota khas pelajar lelaki",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWFh1VXB5LTJwZGl2OGhELWV1VGl4TERoSjcxWmxpbUlDYVhUSWJ2ZFZpRnJhSGxtVExVODFnZjZnWUhrdm5sNXlfZXA2T2xfN2pxX0dDZUoza3d1M2plWTBIcGtCZnBEY3ZhczF5eVhMdFpPbkJzS213Y2VfX3lkX1IxeWo3TTlIMjAxSDJFOFpMZHdkbzRxbDlR?oc=5",
+   "url": "https://www.utusan.com.my/terkini/2026/12/universiti-jepun-perkenal-kuota-khas-pelajar-lelaki/",
    "sumber": "utusan",
    "masa": "2026-12-17T06:07:00Z",
-   "ringkasan": "",
+   "ringkasan": "TOKYO: Beberapa universiti di Jepun mula memperkenalkan kuota khas kemasukan pelajar lelaki dengan memperuntukkan sejumlah tempat khusus kepada calon lelaki dalam proses pengambilan pelajar.",
    "bahasa": "ms",
    "kategori": [
     "murid",
     "ipt"
    ],
-   "luar": "tajuk"
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "lokasi": "luar"
   },
   {
    "id": "1961b556a5be",
@@ -3063,8 +3456,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "dee12596383d",
@@ -3075,8 +3470,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "murid",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "122eab587bea",
@@ -3087,8 +3484,10 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
+    "murid",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "678a109ee09b",
@@ -3099,8 +3498,10 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
+    "murid",
     "peperiksaan"
    ],
+   "jenis": "berita",
    "kumpulan": "a1ada99d74a3"
   },
   {
@@ -3113,35 +3514,46 @@
    "bahasa": "en",
    "kategori": [
     "kementerian",
+    "murid",
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "8b9dfe6eed61",
+   "id": "9a21f914c042",
    "tajuk": "Kes pelajar serang guru ditunda 20 Januari",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa0NDU2QyUmUxdzhnSl9EcEdSekZrdDczMGF0YThYMVEwZmRMLWxROTJQeXB5cWozdGZJVjRyMGVBaGo2bkRJNmN1WjJzM0ZwYWFFem9QOXhXV0pEWUFHamRHRjdrQWNLeTFSTE9lb0x0Nk45NllGaGRsczVmRXVfTE55bm9TUQ?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/17/kes-pelajar-serang-guru-ditunda-20-januari/",
    "sumber": "kosmo",
    "masa": "2026-12-17T05:11:00Z",
-   "ringkasan": "",
+   "ringkasan": "KUCHING – Mahkamah Majistret di sini hari ini menetapkan 20 Januari depan sebagai tarikh sebutan semula kes seorang pelajar lelaki yang berdepan tiga pertuduhan, termasuk mencederakan gurunya di sebuah sekolah…",
    "bahasa": "ms",
    "kategori": [
     "guru",
-    "murid"
+    "murid",
+    "keselamatan"
    ],
-   "kumpulan": "8b9dfe6eed61"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "9a21f914c042"
   },
   {
-   "id": "333dca5fc6d1",
+   "id": "a6f82dd9d23f",
    "tajuk": "Pelajar St John’s Institution kekal bersemangat hadapi SPM",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVFdZVUR5Wk4xRVVjVF9XYl9CVWhwVGEzU1RwTk03NmtCdjRSMGN4X2tvSld4ZF9EQU12Wlh3emF4S3NleHpDa0NUV1lCbE9WeGpUOEhkMFFrekVNZkphM0NhVTZ5SzU1NzhsTUZiQ2RTVFh0bnBESlJBUVRpcWw5MmZQT2xNdHFoclpCLWNiQnZvM3g4OGgwcENIakNFUUVLaWFv?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/pelajar-st-johns-institution-kekal-bersemangat-hadapi-spm/",
    "sumber": "utusan",
    "masa": "2026-12-17T05:00:00Z",
-   "ringkasan": "",
+   "ringkasan": "Pelajar St John's Institution kekal bersemangat hadapi SPM",
    "bahasa": "ms",
    "kategori": [
     "murid",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "e9843d9b74a6",
@@ -3155,31 +3567,23 @@
     "murid",
     "ipt"
    ],
+   "jenis": "berita",
    "luar": "bahagian"
   },
   {
-   "id": "a9fc51149ca8",
-   "tajuk": "Calon SPM maut nahas dua motosikal",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxSGwyTFF4cUwxSzB1aGl0bFVNbzFuajNOdFVvREk0UEt4d1REbVRtcGJkSzJteUYwemNPNE5zcmI4NWh0M1o5TTVQT0tEZlpVbE5FZnFSdjVVOG1aTjBfNW1ZMDlqQ0RCX19fN0l6MTAzUDNoZVBEck5lRQ?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-17T04:05:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "peperiksaan"
-   ]
-  },
-  {
-   "id": "a13656c65f3f",
+   "id": "b84eea312373",
    "tajuk": "Kolej UNITI perkukuh jaringan antarabangsa dengan empat universiti di Indonesia",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYUFHNkpsZ2xxYnlNZGo0ZnhDanplZnpWSFlMZi1mUVVHLVd1enV4WGNvY1R2YkU3ZUR3ZWpXa2l2MXFZQUtlcmh0UWpHRXlSZmQ1VHQ1cnh4Ul8yNDRNdVNOcDRjX2FSenlGTGhEaEdvRjBiYVBONGVrcHNoV2F0OW4xOUlfSVNoS0d1UlE4R0N4Mkc3TVVuUXU2R29HU0o4RlJLMzcyRTRUMFoyUGxQSC1VSWE3M0E?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/17/kolej-uniti-perkukuh-jaringan-antarabangsa-dengan-empat-universiti-di-indonesia/",
    "sumber": "kosmo",
    "masa": "2026-12-17T04:00:00Z",
-   "ringkasan": "",
+   "ringkasan": "PORT DICKSON – Kolej UNITI Port Dickson terus melebarkan sayap di peringkat antarabangsa menerusi pemeteraian persefahaman dan penerokaan peluang kerjasama strategik dengan empat universiti di Indonesia, khususnya dalam…",
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "2fb555484f6f",
@@ -3191,9 +3595,11 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
-    "murid"
+    "murid",
+    "keselamatan"
    ],
-   "kumpulan": "8b9dfe6eed61"
+   "jenis": "berita",
+   "kumpulan": "9a21f914c042"
   },
   {
    "id": "9f57feed0430",
@@ -3206,7 +3612,10 @@
    "kategori": [
     "murid",
     "bantuan"
-   ]
+   ],
+   "jenis": "berita",
+   "rasmi": "c0d41bc72b51",
+   "kumpulan": "ef906c08acbe"
   },
   {
    "id": "94dac5767b9a",
@@ -3217,8 +3626,10 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
+    "murid",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "70cc690b5612",
@@ -3230,7 +3641,8 @@
    "bahasa": "en",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "4c798eaf4a8a",
@@ -3242,7 +3654,8 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "44c1dda98f3e",
@@ -3252,19 +3665,25 @@
    "masa": "2026-12-17T00:30:00Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [
+    "bantuan"
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "6ceb9fe7d12c",
+   "id": "5996757bc93f",
    "tajuk": "SK Giok perlu dinaik taraf sebagai SK Giok K9",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONWhsQVdfdmo2OV9FZ0NpUmw3R0FUa3dYZE5RT01iUmdINWJsZlFSLUtmVXFFRDllTEJDamZDZGdhN3I5SnFsbThVUXhXUWpuT25zU3pSX29nT2dXazJTQjhiVnQ3VW9NNjFIdk9JenpJcjBKanRFY3NKbVA1Z1hZYVhHczVwZ2QxTFpqMFZRWjk?oc=5",
+   "url": "https://www.utusan.com.my/berita/2026/12/sk-giok-perlu-dinaik-taraf-sebagai-sk-giok-k9/",
    "sumber": "utusan",
    "masa": "2026-12-16T19:49:00Z",
-   "ringkasan": "",
+   "ringkasan": "TAMPARULI: Keperluan penduduk di Nabalu di sini terhadap kemudahan pendidikan menengah yang lebih dekat dengan komuniti setempat boleh direalisasikan jika Sekolah Kebangsaan (SK) Giok di sini dinaik taraf kepada SK Giok…",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "191e54466304",
@@ -3276,8 +3695,10 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid"
+    "murid",
+    "sekolah"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   },
   {
@@ -3290,8 +3711,11 @@
    "bahasa": "ms",
    "kategori": [
     "murid",
+    "sekolah",
     "bantuan"
-   ]
+   ],
+   "jenis": "berita",
+   "kumpulan": "ef906c08acbe"
   },
   {
    "id": "510fc4acc78d",
@@ -3302,8 +3726,10 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
+    "sekolah",
+    "keselamatan"
    ],
+   "jenis": "berita",
    "luar": "bahagian"
   },
   {
@@ -3315,9 +3741,12 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
+    "murid",
+    "sekolah"
    ],
-   "kumpulan": "52ada5ba3f50"
+   "jenis": "berita",
+   "rasmi": "c0d41bc72b51",
+   "kumpulan": "ef906c08acbe"
   },
   {
    "id": "6ad550008ec1",
@@ -3329,23 +3758,29 @@
    "bahasa": "en",
    "kategori": [
     "kementerian",
-    "murid"
+    "murid",
+    "sekolah"
    ],
-   "kumpulan": "52ada5ba3f50"
+   "jenis": "berita",
+   "rasmi": "c0d41bc72b51",
+   "kumpulan": "ef906c08acbe"
   },
   {
-   "id": "b4f66b39e0c3",
+   "id": "37f1df9d09b1",
    "tajuk": "BAP 2027: Peruntukan RM1.045 bilion, manfaat 5.23 juta murid",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdGRuVUxIQWttMUdkQ2lid3RWT1BVOGdXVXJMc2taeEJRSkQ0Ukd0T2V4X21nd29xX2tsT0J6MUM1ZFNtd1I4TmxIOFkyYkh2UHQ0MWtBYV9YcUhYZzBWN3MxTEotNjAzaWswWmRGZXpDTWlhSGhRRDIwbjhNbUtlWlFHUlNjQVBLeHdNTm5fZWFQZi1QME1Ub19mNA?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/16/bap-2027-peruntukan-rm1-045-bilion-manfaat-5-23-juta-murid/",
    "sumber": "kosmo",
    "masa": "2026-12-16T14:29:00Z",
-   "ringkasan": "",
+   "ringkasan": "KUALA LUMPUR – Kadar Bantuan Awal Persekolahan (BAP) yang dinaikkan kepada RM200 bagi sesi persekolahan 2027 melibatkan peruntukan berjumlah RM1.045 bilion dan bakal memanfaatkan 5.23 juta murid seluruh negara.",
    "bahasa": "ms",
    "kategori": [
     "murid",
     "bantuan"
    ],
-   "kumpulan": "b4f66b39e0c3"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "kumpulan": "ef906c08acbe"
   },
   {
    "id": "7b4f5e4ccde0",
@@ -3358,21 +3793,11 @@
    "kategori": [
     "kementerian",
     "murid",
+    "sekolah",
     "bantuan"
    ],
-   "kumpulan": "b4f66b39e0c3"
-  },
-  {
-   "id": "2f0ee3dd2c96",
-   "tajuk": "AWANI 7:45 [16/12/2026] – Kertas SPM bocor | Ceroboh Lahad Datu | Kerajaan umum diskaun tol 50% | Ribuan hadir pengebumian Dawud",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVFBGS1F0R2lUTFlzWFplZlJVdlppaWFxaHctcm01c0NyMFF1bGItdkJNWHYxSUhTTWpVT1dXaDB3eVZxdG1ZdUFHT083bF9RZk9PUm90dzAtUUdxWUs0THd0X19seHRKck1wTHl1NTZpQjZfSURHUHN2RkZoaUE0WHQtMjFMdUZjU3N0Z0I3VDRUWk9Lc3F3NUtBaUdIMnpRZkVQRTJPU052WWR1ajROQnZrLURhbFN6UFBubUxsWHRwOENocG1xTWZoUlNQLU00RkhKblpuODFvWlR1T0pWT1JrMmI?oc=5",
-   "sumber": "awani",
-   "masa": "2026-12-16T13:15:24Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "peperiksaan"
-   ]
+   "jenis": "berita",
+   "kumpulan": "ef906c08acbe"
   },
   {
    "id": "976f8453c8b5",
@@ -3383,9 +3808,9 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "kementerian",
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "8e7282d47182",
@@ -3397,8 +3822,10 @@
    "bahasa": "en",
    "kategori": [
     "guru",
-    "murid"
-   ]
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "979ecb3c9347",
@@ -3409,8 +3836,11 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "kumpulan": "ef9490c530fc"
   },
   {
    "id": "1cfb2c1bf352",
@@ -3422,7 +3852,8 @@
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "2553eb728ac0",
@@ -3434,7 +3865,8 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "49be85b25fe8",
@@ -3447,19 +3879,8 @@
    "kategori": [
     "murid",
     "bantuan"
-   ]
-  },
-  {
-   "id": "817d7d7fe2b1",
-   "tajuk": "Five-star Hoe Yean breaks 1,500m record at Asean University Games",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2hEclBsNEhubEhDR2tBZEJ6dGoydTlHRG92QVdOWFVIX3JrVTgxMVVuZEcycGRveG1yaGR6eUpzMnZYQmpNcHN2OXRNZUJqaVhmcTU1NmMwdUNrak5FczY0dFVtNnNHRDJqald6Qk1qX1RDNXU3ekpqMks3NHZhRnFnSHFQVUFhY0FKcWdhanN2Q1ZOdXIyRVBtZVA2SUVLWXN3ZVdWeW04WkZTUENyNXEwdWXSAboBQVVfeXFMTXpXOFBhOEF2S2wxM2hRNDI1MFhiWWtOVlMyRXV2YUwzS2U5bGVaSVJPMXA5SDdHZDY3VUVtWmRzV1BTNW5MZTIxenpXdE9peWpYT1ZpR3UtOV9jYzl5dUtGWW5IWUo3QmpzcVg5NG80MXNYWi1jaVNBRnBTQWtyMl9XcmpqU01jUmZQeUxXRldWYTJ6YVNLM1N6SXEyejJ5WVUzX1p0eG9mWTJYMXZiZjIydTV5ajVWZFB3?oc=5",
-   "sumber": "nst",
-   "masa": "2026-12-16T10:37:51Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "daff21034515",
@@ -3470,8 +3891,12 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "rasmi": "c0d41bc72b51",
+   "kumpulan": "ef906c08acbe"
   },
   {
    "id": "2773fe3c88bf",
@@ -3482,23 +3907,29 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid",
+    "sekolah",
     "bantuan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "c33406e89042",
+   "id": "ef906c08acbe",
    "tajuk": "BAP RM200 setiap murid mula disalur 10 Januari",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMFZHb2Y2QzdsOWZyYk5vZV9YV2x1T2ZWZHBmZEd5MklZc0N3dEdUeHpjNm9CbWpuV0ZKUEdESlRmMEFDOEdINGtsZkt5MWV2M1hJempzUXpyUG5yV0RtTlpHb2JnQnB5TmxFdjlua3RZcUFWUDJhS0xVd0hLM3lJdzRoM0lCRW1KQmNSUUQtRWV3MHlX?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/bap-rm200-setiap-murid-mula-disalur-10-januari/",
    "sumber": "utusan",
    "masa": "2026-12-16T09:38:00Z",
-   "ringkasan": "",
+   "ringkasan": "PUTRAJAYA: Bantuan Awal Persekolahan (BAP) sebanyak RM200 bagi setiap murid akan mula disalurkan pada 10 Januari depan bagi sekolah di negeri Kumpulan A, manakala 11 Januari bagi negeri Kumpulan B.",
    "bahasa": "ms",
    "kategori": [
     "murid",
     "bantuan"
    ],
-   "kumpulan": "c33406e89042"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "rasmi": "c0d41bc72b51",
+   "utama": true,
+   "kumpulan": "ef906c08acbe"
   },
   {
    "id": "9cc057343d2d",
@@ -3510,7 +3941,8 @@
    "bahasa": "ms",
    "kategori": [
     "bantuan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "fb3444e768f4",
@@ -3521,9 +3953,10 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
+    "sekolah"
    ],
-   "kumpulan": "52ada5ba3f50"
+   "jenis": "berita",
+   "kumpulan": "ef906c08acbe"
   },
   {
    "id": "71d49738e2c9",
@@ -3536,9 +3969,11 @@
    "kategori": [
     "jpn",
     "guru",
+    "murid",
     "peperiksaan"
    ],
-   "kumpulan": "71d49738e2c9"
+   "jenis": "berita",
+   "kumpulan": "286d05615aa8"
   },
   {
    "id": "a503916d1cf6",
@@ -3549,21 +3984,28 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "kumpulan": "ef9490c530fc"
   },
   {
-   "id": "5080bd18ed2a",
+   "id": "eb200d23fc6e",
    "tajuk": "Tiga remaja dihantar ke Sekolah Henry Gurney gara-gara belasah rakan sekelas",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMngzSW8xT01TQ2xwTjNBX2tzLVNfcUNId3RLRVZqSVE4Yl9qWHEzQVFVdjJlX0tNeVpIWU9fTEJXSkNPMzlBQ2hQVzMxTmN2TjZ6UGhlUDU4bmxwUjk0MDg0YnJLTm0wQ2NZdTVRNEpEWDdhOEVsRkF3bldtd0QtV2FxT0ZFUnlvYUJsNXBXQnpYSVNkbGZ6ZmtLYThUaTRwU2hDY1V6d2hkYVh4aFpkQTVzQmt0VHdXbHVBVQ?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/tiga-remaja-dihantar-ke-sekolah-henry-gurney-gara-gara-belasah-rakan-sekelas/",
    "sumber": "utusan",
    "masa": "2026-12-16T08:09:00Z",
-   "ringkasan": "",
+   "ringkasan": "TANGKAK: Mahkamah Majistret, di sini memerintahkan tiga pelajar yang didakwa membelasah rakan sekelas di sebuah sekolah menengah di Taman Sri Kesang, di sini, bulan lalu untuk dimasukkan ke Sekolah Henry Gurney, Melaka…",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "sekolah",
+    "keselamatan"
    ],
-   "kumpulan": "5080bd18ed2a"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "kumpulan": "39bbdf5a3f56"
   },
   {
    "id": "da4d1125b71f",
@@ -3577,7 +4019,9 @@
     "murid",
     "bantuan"
    ],
-   "kumpulan": "c33406e89042"
+   "jenis": "berita",
+   "rasmi": "c0d41bc72b51",
+   "kumpulan": "ef906c08acbe"
   },
   {
    "id": "5eb3dbdd5ee8",
@@ -3588,9 +4032,11 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid",
+    "sekolah",
     "bantuan"
-   ]
+   ],
+   "jenis": "berita",
+   "kumpulan": "9a5acd57b9eb"
   },
   {
    "id": "f7168fdc6d10",
@@ -3600,7 +4046,8 @@
    "masa": "2026-12-16T07:16:00Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [],
+   "jenis": "berita"
   },
   {
    "id": "5f51fec4324c",
@@ -3613,20 +4060,27 @@
    "kategori": [
     "murid",
     "bantuan"
-   ]
+   ],
+   "jenis": "berita",
+   "rasmi": "c0d41bc72b51",
+   "kumpulan": "ef906c08acbe"
   },
   {
-   "id": "1ffe06956fbd",
+   "id": "cbeb5a6071b0",
    "tajuk": "Bilik kebal SMK Pinji tidak disita, penggunaan semula terpulang kepada JPN",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN1MtNnZuYUc3VG5Ndk1raVhETGh0cUJyM25xd2VUdGVaUEdsS2hGSjlqbDk4cHZrN3k0RTJfbGI1Nzhrb2gtOE5SYlpSY1Nxb3ZzazhFcVZWaTE4YlVuaEdwdmF5N2Jybjh2VEktbGROTHc2RGVsdks2X25obnN2d0lrSW4wb2s4el92OUxoR3FrQ2JuQ1Y1eWlfT0JTUEx0LTlON2JjQTY0RXNTX0p2am5nY0VfdWxF?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/bilik-kebal-smk-pinji-tidak-disita-penggunaan-semula-terpulang-kepada-jpn/",
    "sumber": "utusan",
    "masa": "2026-12-16T07:11:00Z",
-   "ringkasan": "",
+   "ringkasan": "IPOH: Bilik kebal di Sekolah Menengah Kebangsaan (SMK) Pinji yang dikaitkan dengan kes kebocoran kertas soalan peperiksaan Sijil Pelajaran Malaysia (SPM) tidak disita polis setakat ini.",
    "bahasa": "ms",
    "kategori": [
     "jpn",
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "kumpulan": "a93887be7922"
   },
   {
    "id": "d5a69c8e8917",
@@ -3637,9 +4091,12 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid",
+    "sekolah",
     "bantuan"
-   ]
+   ],
+   "jenis": "berita",
+   "tarikh_lain": true,
+   "kumpulan": "ef906c08acbe"
   },
   {
    "id": "65aee9e2e35d",
@@ -3650,8 +4107,11 @@
    "ringkasan": "",
    "bahasa": "en",
    "kategori": [
-    "murid"
-   ]
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "39bbdf5a3f56"
   },
   {
    "id": "c599434493d0",
@@ -3662,9 +4122,12 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "murid",
+    "sekolah",
+    "keselamatan"
    ],
-   "kumpulan": "5080bd18ed2a"
+   "jenis": "berita",
+   "kumpulan": "39bbdf5a3f56"
   },
   {
    "id": "21695147d5e0",
@@ -3676,20 +4139,28 @@
    "bahasa": "en",
    "kategori": [
     "kementerian",
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "kumpulan": "ef9490c530fc"
   },
   {
-   "id": "8e4877670dd1",
+   "id": "9a5acd57b9eb",
    "tajuk": "Dana RM972,000 bantu 4,860 murid Melaka",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81QUZzNmIweFZuQ2VEcmdBbFljci1BNFkzOWIwWC1CUTdUNWZ3dVNIVlhUdU5KQUVIbm9ObWprMmItNl9NVkxTZGdTNUxhc0FUNFQxaVV6a0FGVVY0UTJPWjhVYVM4ZXFYdE8zVGlpX0hTR2NaTnZWbmhoa0I1OHM?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/16/dana-rm972000-bantu-4860-murid-melaka/",
    "sumber": "kosmo",
    "masa": "2026-12-16T06:27:00Z",
-   "ringkasan": "",
+   "ringkasan": "ALOR GAJAH – Kerajaan negeri meluluskan peruntukan sebanyak RM972,000 bagi membantu 4,860 murid sekolah rendah di seluruh negeri ini menerusi Bantuan Persekolahan Sekolah Rendah Negeri Melaka bagi Sesi Akademik 2027.",
    "bahasa": "ms",
    "kategori": [
     "murid"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "9a5acd57b9eb"
   },
   {
    "id": "a93887be7922",
@@ -3701,9 +4172,12 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid",
+    "sekolah",
+    "keselamatan",
     "peperiksaan"
    ],
+   "jenis": "berita",
+   "utama": true,
    "kumpulan": "a93887be7922"
   },
   {
@@ -3715,21 +4189,28 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "keselamatan",
     "peperiksaan"
    ],
+   "jenis": "berita",
+   "utama": true,
    "kumpulan": "ef9490c530fc"
   },
   {
-   "id": "45c206ac0432",
+   "id": "a1a0b2da2008",
    "tajuk": "SPM bocor: 40 keterangan saksi diambil – Polis",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmZvT2wtUkdvZllvZnFkWjBUaWVuc0Y5UmRfUXNzZXRMZV9TUzlMVkM1OHZqTVJDeDVoQjJNOTczaHNMLThnWFJrTnBOU3VFcnFfUjI0S1YtTjlKMFo3aDlLdlRjZlBENEF0RnVON24tXzlsSndWdEJZUXE0OTdRZzBtdXVRUHc?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/16/spm-bocor-40-keterangan-saksi-diambil-polis/",
    "sumber": "kosmo",
    "masa": "2026-12-16T06:13:00Z",
-   "ringkasan": "",
+   "ringkasan": "IPOH – Polis telah merakam keterangan 40 saksi bagi membantu siasatan kes dakwaan kebocoran kertas soalan peperiksaan Sijil Pelajaran Malaysia (SPM) 2026, yang tular di media sosial baru-baru ini.",
    "bahasa": "ms",
    "kategori": [
+    "keselamatan",
     "peperiksaan"
    ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
    "kumpulan": "ef9490c530fc"
   },
   {
@@ -3742,36 +4223,49 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid",
+    "sekolah",
+    "keselamatan",
     "peperiksaan"
    ],
+   "jenis": "berita",
    "kumpulan": "a93887be7922"
   },
   {
-   "id": "22d99013a4b2",
+   "id": "286d05615aa8",
    "tajuk": "Hampir 200 calon SPM di Melaka alami tekanan",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN0F4YXlZclVwTkxxdGM4QVpiUVhJT0dCNzE3cEpHMU1UOGVlWkNjVU13MHFqNkJTVGIyREJONXQ0ckJ3OWl6UVN4dHZvSW9ySkowOFdDemo3SWRtVEhaaC1wSEEyTjRIajZxbERuR0JkeUtycjZEQjg0ZS05RmNIYmlVT0VybFMz?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/16/hampir-200-calon-spm-di-melaka-alami-tekanan/",
    "sumber": "kosmo",
    "masa": "2026-12-16T05:54:00Z",
-   "ringkasan": "",
+   "ringkasan": "ALOR GAJAH – Hampir 200 calon Sijil Pelajaran Malaysia (SPM) di negeri ini mengalami tekanan emosi ketika membuat persediaan menghadapi peperiksaan itu, kata Pengerusi Jawatankuasa Pendidikan, Pengajian Tinggi dan TVET…",
    "bahasa": "ms",
    "kategori": [
+    "murid",
     "peperiksaan"
    ],
-   "kumpulan": "71d49738e2c9"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "286d05615aa8"
   },
   {
-   "id": "cc72c36306e8",
+   "id": "39bbdf5a3f56",
    "tajuk": "Tiga pelajar pukul rakan dihantar ke Sekolah Henry Gurney",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY0g1RXQzNFlrWGVudFAtYmt2U1RWeGRNRzJ0MFNOai02c21JU0w3alZwT1ZMZEtKeFAzQThaOUpLWHVJQUpoclJ5NUhlb3dtMDZ0YTFqWldDbHlCdnFTWmUxNEc3SnNkNnZMTWN2X0RNbHJOaFFqRTY1UENOd3l1cE5YLThoNlJzdkZRS21WWDJhVHgxVlBReWpn?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/16/tiga-pelajar-pukul-rakan-dihantar-ke-sekolah-henry-gurney/",
    "sumber": "kosmo",
    "masa": "2026-12-16T05:47:00Z",
-   "ringkasan": "",
+   "ringkasan": "TANGKAK – Mahkamah Majistret di sini hari ini memerintahkan tiga pelajar lelaki yang tular selepas memukul rakan sekelas di sebuah sekolah menengah di Taman Sri Kesang, di sini, pada 13 November lalu, menjalani hukuman…",
    "bahasa": "ms",
    "kategori": [
-    "murid"
+    "murid",
+    "sekolah",
+    "keselamatan"
    ],
-   "kumpulan": "5080bd18ed2a"
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "39bbdf5a3f56"
   },
   {
    "id": "110edf5e0c5f",
@@ -3783,9 +4277,11 @@
    "bahasa": "en",
    "kategori": [
     "kementerian",
-    "murid",
+    "sekolah",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita",
+   "kumpulan": "a93887be7922"
   },
   {
    "id": "2121deb9e4ce",
@@ -3797,8 +4293,10 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid"
+    "sekolah",
+    "keselamatan"
    ],
+   "jenis": "berita",
    "kumpulan": "a93887be7922"
   },
   {
@@ -3810,8 +4308,11 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "9f867ce6c37e",
@@ -3821,7 +4322,8 @@
    "masa": "2026-12-16T04:24:17Z",
    "ringkasan": "",
    "bahasa": "en",
-   "kategori": []
+   "kategori": [],
+   "jenis": "berita"
   },
   {
    "id": "4bcd0d506a09",
@@ -3833,20 +4335,26 @@
    "bahasa": "ms",
    "kategori": [
     "guru",
-    "murid"
-   ]
+    "murid",
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "66ee55574396",
+   "id": "ccb6780d5f20",
    "tajuk": "Tiada anak Orang Asli boleh tercicir daripada pendidikan – Fadhlina",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRWVWN0dPMVBZcDFFdEE3c3FUeWVkVzc4LXY1aDVVWnl4YjV2OXBOQWgtdUpGSExRX2pLUVpRcjZDS21uSnBNVi1VS0VDcnFuY3JYZ19BZTFueFJCN01LQ2JmLWtITlk0cTdCM0hITWVwRUFxaFdfRWtaSTRmVHhSeFJGTEdIc0k2cGlBV2YyV0hybXRwcDVTRHExNkk1MDFFNmN5cA?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/16/tiada-anak-orang-asli-boleh-tercicir-daripada-pendidikan-fadhlina/",
    "sumber": "kosmo",
    "masa": "2026-12-16T03:27:00Z",
-   "ringkasan": "",
+   "ringkasan": "PETALING JAYA – Kementerian Pendidikan (KPM) akan memastikan tiada seorang pun anak Orang Asli tercicir daripada pendidikan negara menerusi pendekatan pembelajaran yang mengambil kira budaya dan realiti kehidupan…",
    "bahasa": "ms",
    "kategori": [
     "kementerian"
-   ]
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "ebd270e5df63",
@@ -3858,7 +4366,8 @@
    "bahasa": "en",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "fde6ddadfa86",
@@ -3869,8 +4378,9 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "87acdc51f355",
@@ -3880,19 +4390,24 @@
    "masa": "2026-12-16T02:00:00Z",
    "ringkasan": "",
    "bahasa": "ms",
-   "kategori": []
+   "kategori": [],
+   "jenis": "rencana"
   },
   {
-   "id": "93720e0f2481",
+   "id": "39b0bb5efc28",
    "tajuk": "Murid sekolah Lahad Datu riang disantuni warga UiTM",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdTRjbWhpN1VnOUtjbkFZbEEtdXVXbHUtNFlWdWtJMUNQZlN2WnF0czRxaXpwN2NpVmFaWFpralRKM2FzUGpMbjJCM0FKVlREZFB3S0ZwM1UzRE1aRTkyR1YyNEdSdUFjNjFtUF9aNEVMN0hpWWdSVXRtVzYxZ3BPMEVHVFFfWXlaa0RCQ3dGMFRJZw?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/16/murid-sekolah-lahad-datu-riang-disantuni-warga-uitm/",
    "sumber": "kosmo",
    "masa": "2026-12-16T01:45:00Z",
-   "ringkasan": "",
+   "ringkasan": "Seramai 257 murid Sekolah Kebangsaan (SK) Terusan, Lahad Datu, Sabah menunjukkan keterujaan kala menyertai program kesedaran alam sekitar berkonsepkan didik hibur yang dibawakan khas oleh mahasiswa Persatuan Rakan Alam…",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my"
   },
   {
    "id": "ef76bdffe838",
@@ -3904,19 +4419,24 @@
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
-   "id": "32399cf57e88",
+   "id": "668bb861e5ad",
    "tajuk": "Peluang kerja kampus bina keyakinan mahasiswa",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaW44TmxuRy1aVlg2UTlyR0pqYlRYd1NueS1WVkdTX3FFNTFxZE9mcU51NUY3OS1DM2dUZll3Qmc3SzNYM1Q2ZG9RWXE5T1BBcmd4V0NXMThZLVpCRG1ZNzBQLUMwQ18wbGx2a3U2R21YSnprbnJsbXhod0hfWldMbHY1ZHVBdzdoVTA0bThvZ0NLNzZlbHpoSE9B?oc=5",
+   "url": "https://www.utusan.com.my/rencana/forum/2026/12/peluang-kerja-kampus-bina-keyakinan-mahasiswa/",
    "sumber": "utusan",
    "masa": "2026-12-16T01:00:00Z",
-   "ringkasan": "",
+   "ringkasan": "Peluang kerja kampus bina keyakinan mahasiswa",
    "bahasa": "ms",
    "kategori": [
     "ipt"
-   ]
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "lokasi": "my",
+   "seksyen_rencana": "Forum"
   },
   {
    "id": "86b4853dc05b",
@@ -3930,6 +4450,7 @@
     "kementerian",
     "guru"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   },
   {
@@ -3942,8 +4463,9 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
-    "murid"
+    "sekolah"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   },
   {
@@ -3957,6 +4479,7 @@
    "kategori": [
     "kementerian"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   },
   {
@@ -3970,8 +4493,10 @@
    "kategori": [
     "kementerian",
     "murid",
+    "sekolah",
     "bantuan"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   },
   {
@@ -3983,9 +4508,27 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "kementerian"
+    "kementerian",
+    "akta"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
+  },
+  {
+   "id": "c57c2e8121f8",
+   "tajuk": "Why pursue a PhD when a university advertises RM3,000 for a lecturer position? — Low Kah Choon",
+   "url": "https://www.malaymail.com/news/what-you-think/2026/12/14/why-pursue-a-phd-when-a-university-advertises-rm3000-for-a-lecturer-position-low-kah-choon/247138",
+   "sumber": "malaymail",
+   "masa": "2026-12-14T06:30:00Z",
+   "ringkasan": "DECEMBER 14 — One evening, while I was sitting on my sofa with a cup of coffee, a thought suddenly crossed my mind. How much is a PhD actually worth in Malaysia’s employment...",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "lokasi": "my",
+   "seksyen_rencana": "What You Think"
   },
   {
    "id": "71771640d369",
@@ -3999,6 +4542,7 @@
     "kementerian",
     "murid"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   },
   {
@@ -4010,8 +4554,27 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "81311ec10c24",
+   "tajuk": "Why MOE and MOHE must work together — Faizanah Abdul Alim Sidique",
+   "url": "https://www.malaymail.com/news/what-you-think/2026/12/12/why-moe-and-mohe-must-work-together-faizanah-abdul-alim-sidique/246904",
+   "sumber": "malaymail",
+   "masa": "2026-12-12T01:34:00Z",
+   "ringkasan": "DECEMBER 12 — The Malaysia Education Blueprint 2026–2035 (Rancangan Pendidikan Malaysia, RPM), under Strategic Thrust 3, emphasises strengthening educator competencies through...",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "ipt"
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "lokasi": "my",
+   "seksyen_rencana": "What You Think"
   },
   {
    "id": "0532a1b1d886",
@@ -4024,6 +4587,7 @@
    "kategori": [
     "kementerian"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   },
   {
@@ -4037,6 +4601,7 @@
    "kategori": [
     "kementerian"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   },
   {
@@ -4050,6 +4615,7 @@
    "kategori": [
     "kementerian"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   },
   {
@@ -4063,6 +4629,7 @@
    "kategori": [
     "kementerian"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   },
   {
@@ -4076,6 +4643,7 @@
    "kategori": [
     "kementerian"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   },
   {
@@ -4092,7 +4660,8 @@
     "ppd",
     "guru",
     "murid"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "983c73489682",
@@ -4103,8 +4672,11 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "murid",
+    "keselamatan",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "a5b0441044d2",
@@ -4116,8 +4688,10 @@
    "bahasa": "en",
    "kategori": [
     "jpn",
-    "murid"
-   ]
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "feb46bfaa34b",
@@ -4129,8 +4703,10 @@
    "bahasa": "ms",
    "kategori": [
     "murid",
+    "sekolah",
     "bantuan"
-   ]
+   ],
+   "jenis": "berita"
   },
   {
    "id": "daa4fd723b84",
@@ -4142,8 +4718,10 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
+    "keselamatan",
     "peperiksaan"
    ],
+   "jenis": "kpm",
    "tanpa_jam": true
   }
  ]

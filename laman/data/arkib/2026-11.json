@@ -10,8 +10,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "f56b53cf444e",
@@ -22,8 +24,9 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
-    "murid"
-   ]
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "4d3aee5d82cc",
@@ -34,8 +37,10 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "murid",
     "peperiksaan"
-   ]
+   ],
+   "jenis": "berita"
   }
  ]
 }
