@@ -1,6 +1,6 @@
 @font-face{font-family:Atkinson;src:url(fon/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Atkinson;src:url(fon/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-/* Tema pastel: hijau sage dan krim lembut. Setiap kategori ada warna sendiri (--k-*). */
+/* Tema pastel: hijau sage dan krim lembut; Rasmi KPM biru, Isu Utama jingga pic. Setiap kategori ada warna sendiri (--k-*). */
 :root{color-scheme:only light;--latar:#f6faf7;--sel:#fff;--dakwat:#24382f;--pudar:#55695f;--garis:#d5e3da;
   --kepala:#cfe3d6;--pautan:#2f6650;--kuning:#fbe7a8;--atas-kuning:#4a3a08;
   --k-semua:#cfe3d6;--k-kementerian:#cfe2f3;--k-jpn:#cdeaea;--k-ppd:#f6d9e4;--k-guru:#d3ebcf;--k-murid:#fbdcc8;
