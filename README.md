@@ -15,6 +15,7 @@ Workflow berjadual hanya berjalan daripada branch utama (default branch).
 - Sumber dan kata carian: `skrip/sumber.json`
 - Peraturan tapisan dan kategori: `skrip/tapisan.py`
 - Paparan: `laman/`
+- Label Luar Negara: `skrip/lokasi.py`. Untuk berita yang terlepas, tambah tajuknya dalam `luar_manual` di `skrip/sumber.json`
 
 ## Uji di komputer sendiri
 

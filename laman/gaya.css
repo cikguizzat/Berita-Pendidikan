@@ -12,7 +12,7 @@ body{margin:0;background:var(--latar);color:var(--dakwat);font:1rem/1.5 Atkinson
 h1{margin:0;font-size:clamp(1.6rem,5vw,2.5rem);line-height:1.1;letter-spacing:-.02em}
 #status{margin:.5rem 0 0}
 .penapis{position:sticky;top:0;z-index:2;background:var(--latar);border-bottom:1px solid var(--garis);padding-block:.75rem}
-.baris{display:grid;grid-template-columns:1fr auto auto;gap:.5rem}
+.baris{display:grid;grid-template-columns:1fr auto auto auto;gap:.5rem}
 input,select,button{font:inherit;color:inherit;background:var(--sel);border:1px solid var(--garis);border-radius:6px;min-height:44px;padding:0 .75rem;min-width:0}
 input::placeholder{color:var(--pudar);opacity:1}
 button{cursor:pointer}
@@ -36,6 +36,7 @@ h2{font-size:1.35rem;margin:2rem 0 .6rem;line-height:1.2}
 .tajuk{color:var(--dakwat);font-weight:700;font-size:1.1rem;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
 .tajuk:hover{color:var(--pautan);text-decoration:underline}
 .baharu{background:var(--kuning);color:var(--atas-kuning);font-size:.85rem;font-weight:700;border-radius:3px;padding:.05rem .4rem;margin-right:.5rem;white-space:nowrap}
+.luar{background:#5b4a86;color:#fff;font-size:.85rem;font-weight:700;border-radius:3px;padding:.05rem .4rem;margin-right:.5rem;white-space:nowrap}
 .ringkasan{margin:.3rem 0 0;max-width:70ch}
 .meta{margin:.3rem 0 0;font-size:.92rem;color:var(--pudar);display:flex;flex-wrap:wrap;gap:.25rem .6rem}
 .meta b{color:var(--pautan)}
@@ -45,7 +46,7 @@ h2{font-size:1.35rem;margin:2rem 0 .6rem;line-height:1.2}
 footer{color:var(--pudar);font-size:.92rem;padding-block:1.5rem 3rem}
 footer p{margin:.4rem 0;max-width:75ch}
 @media(max-width:40rem){
-  .baris{grid-template-columns:1fr 1fr}.baris input{grid-column:1/-1}
+  .baris{grid-template-columns:1fr 1fr}.baris input,#sumber{grid-column:1/-1}
   .jam{grid-template-columns:4.6rem 1fr}.jam h3{padding:.85rem .5rem;font-size:.92rem}.jam li{padding:.8rem .75rem}
 }
 @media(max-width:40rem){.penapis{position:static}}

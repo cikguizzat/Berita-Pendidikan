@@ -5,6 +5,7 @@ import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "skrip"))
 from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, url_selamat  # noqa: E402
+from lokasi import luar_negara  # noqa: E402
 from tapisan import bahasa, kategorikan  # noqa: E402
 
 BH = {"id": "bharian", "nama": "Berita Harian", "bahasa": "ms", "domain": ["bharian.com.my"]}
@@ -50,6 +51,27 @@ class Tapisan(unittest.TestCase):
         self.assertEqual(bahasa("Guru akan terima elaun baharu", "en"), "ms")
 
 
+class Lokasi(unittest.TestCase):
+    def test_luar(self):
+        for a in [("Empat remaja berdepan tuduhan bunuh pelajar", "JAKARTA: Pihak berkuasa Indonesia mendakwa"),
+                  ("Universiti Jepun perkenal kuota khas pelajar lelaki",),
+                  ("Pelajar tikam guru", "", "https://www.bharian.com.my/dunia/asia/2026/12/1/x"),
+                  ("Court deals Trump setback in effort to ban foreign students at Harvard",),
+                  ("Google setuju bayar AS$1 bilion, benarkan sekolah sekat ciri AI",)]:
+            self.assertTrue(luar_negara(*a), a)
+
+    def test_malaysia(self):
+        for a in [("UniMAP jalin kerjasama dengan dua universiti terkemuka Korea Selatan",),
+                  ("Murid tahun satu terima bantuan", "KOTA BHARU: Seramai 200 murid"),
+                  ("KPT janji bantu misi pertahan kejuaraan di Kemboja",),
+                  ("Pelajar kaum India terima biasiswa",),
+                  ("Guru Bahasa Jepun diperlukan segera di sekolah",),
+                  ("Teachers tell us what they need",),
+                  ("Dua pelajar Jepun lawat sekolah", "KUANTAN – Dua pelajar"),
+                  ("Teen gives up SPM to care for siblings as father battles cancer",)]:
+            self.assertFalse(luar_negara(*a), a)
+
+
 class Kumpul(unittest.TestCase):
     def test_nama_sumber_dibuang_dari_tajuk(self):
         self.assertEqual(hurai(rss("Guru baharu lapor diri - Berita Harian"), [BH])[0]["tajuk"], "Guru baharu lapor diri")
@@ -87,6 +109,22 @@ class Kumpul(unittest.TestCase):
         self.assertEqual(h[0]["masa"], dt.datetime(2026, 12, 15, 16, tzinfo=UTC))
         with self.assertRaises(ValueError):
             hurai_kpm(b"<html></html>", s)
+
+    def test_kategori_luar_dalam_suapan(self):
+        d = rss("Empat remaja didakwa bunuh pelajar", pautan="https://www.bharian.com.my/a?utm_source=rss").replace(
+            b"<pubDate>", b"<category>LUAR NEGARA</category><pubDate>")
+        h = hurai(d, [], BH)
+        self.assertEqual(h[0]["url"], "https://www.bharian.com.my/a")
+        g = gabung(h + [berita("Kelas baharu di sekolah kami")], dt.datetime(2026, 12, 23, tzinfo=UTC))
+        self.assertEqual({b["tajuk"]: b["luar"] for b in g},
+                         {"Empat remaja didakwa bunuh pelajar": True, "Kelas baharu di sekolah kami": False})
+
+    def test_carian_bahagian_luar_hanya_melabel(self):
+        g = gabung([berita("Murid redah banjir ke sekolah"),
+                    berita("Murid redah banjir ke sekolah", url="https://b.my/2", bahagian_luar=True, tanda_sahaja=True),
+                    berita("Sekolah lain di sana", bahagian_luar=True, tanda_sahaja=True)],
+                   dt.datetime(2026, 12, 23, tzinfo=UTC))
+        self.assertEqual([(b["tajuk"], b["luar"]) for b in g], [("Murid redah banjir ke sekolah", True)])
 
     def test_gabung(self):
         kini = dt.datetime(2026, 12, 23, tzinfo=UTC)

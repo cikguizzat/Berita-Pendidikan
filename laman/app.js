@@ -32,9 +32,9 @@ function namaHari(kunci) {
 
 function sepadan(abaiKategori) {
   const kata = $("cari").value.toLowerCase().split(/\s+/).filter(Boolean);
-  const s = $("sumber").value, bh = $("bahasa").value;
+  const s = $("sumber").value, bh = $("bahasa").value, lok = $("lokasi").value;
   return data.berita.filter((b) =>
-    (!s || b.sumber === s) && (!bh || b.bahasa === bh) &&
+    (!s || b.sumber === s) && (!bh || b.bahasa === bh) && (!lok || (lok === "luar") === Boolean(b.luar)) &&
     (abaiKategori || !tapis.kategori || b.kategori.includes(tapis.kategori)) &&
     kata.every((k) => `${b.tajuk} ${b.ringkasan}`.toLowerCase().includes(k)));
 }
@@ -58,6 +58,7 @@ function lukisKategori() {
 function kad(b, p, namaSumber, namaKategori) {
   const li = el("li");
   if (Date.now() - new Date(b.masa) < (b.tanpa_jam ? 24 : JAM_BAHARU) * 36e5) li.append(el("span", "baharu", "Baharu"));
+  if (b.luar) li.append(el("span", "luar", "Luar Negara"));
   const a = el("a", "tajuk", b.tajuk);
   if (/^https:\/\//.test(b.url)) a.href = b.url;
   a.target = "_blank";
@@ -137,7 +138,7 @@ async function muat() {
 
 let tunda;
 $("cari").oninput = () => { clearTimeout(tunda); tunda = setTimeout(() => data && mula(), 150); };
-$("sumber").onchange = $("bahasa").onchange = () => data && mula();
+$("sumber").onchange = $("bahasa").onchange = $("lokasi").onchange = () => data && mula();
 $("lagi").onclick = () => { tapis.had += SEHALAMAN; lukis(); };
 muat();
 setInterval(muat, 10 * 60e3);

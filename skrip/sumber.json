@@ -11,6 +11,22 @@
       "students OR pupils OR schools OR SPM OR university OR scholarship"
     ]
   },
+  "carian_luar": [
+    ["thestar.com.my/aseanplus", "en"],
+    ["thestar.com.my/news/world", "en"],
+    ["malaymail.com/news/world", "en"],
+    ["nst.com.my/world", "en"],
+    ["astroawani.com/berita-dunia", "ms"],
+    ["utusan.com.my/luar-negara", "ms"],
+    ["bharian.com.my/dunia", "ms"],
+    ["hmetro.com.my/global", "ms"]
+  ],
+  "luar_manual": [
+    "Empat remaja berdepan tuduhan bunuh pelajar",
+    "Murid 9 tahun maut terperangkap dalam sistem pengudaraan sekolah",
+    "Google bayar penalti RM4.18 bilion, benarkan sekolah nyahaktif ciri AI",
+    "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement"
+  ],
   "carian_khas": [
     "\"Jabatan Pendidikan Negeri\" OR \"Pengarah Pendidikan\" OR JPN sekolah",
     "\"Pejabat Pendidikan Daerah\" OR \"Pegawai Pendidikan Daerah\" OR PPD sekolah"
@@ -22,13 +38,17 @@
     {"id": "bernama", "nama": "Bernama", "bahasa": "ms", "domain": ["bernama.com"]},
     {"id": "bharian", "nama": "Berita Harian", "bahasa": "ms", "domain": ["bharian.com.my"],
      "rss": ["https://www.bharian.com.my/feed"], "anjakan_jam": -8, "tolak_huruf_besar": true},
-    {"id": "hmetro", "nama": "Harian Metro", "bahasa": "ms", "domain": ["hmetro.com.my"]},
+    {"id": "hmetro", "nama": "Harian Metro", "bahasa": "ms", "domain": ["hmetro.com.my"],
+     "rss": ["https://www.hmetro.com.my/feed"], "anjakan_jam": -8},
     {"id": "sinar", "nama": "Sinar Harian", "bahasa": "ms", "domain": ["sinarharian.com.my"]},
-    {"id": "utusan", "nama": "Utusan Malaysia", "bahasa": "ms", "domain": ["utusan.com.my"]},
-    {"id": "kosmo", "nama": "Kosmo", "bahasa": "ms", "domain": ["kosmo.com.my"]},
+    {"id": "utusan", "nama": "Utusan Malaysia", "bahasa": "ms", "domain": ["utusan.com.my"],
+     "rss": ["https://www.utusan.com.my/feed/", "https://www.utusan.com.my/feed/?paged=2", "https://www.utusan.com.my/feed/?paged=3"]},
+    {"id": "kosmo", "nama": "Kosmo", "bahasa": "ms", "domain": ["kosmo.com.my"],
+     "rss": ["https://www.kosmo.com.my/feed/", "https://www.kosmo.com.my/feed/?paged=2"]},
     {"id": "awani", "nama": "Astro Awani", "bahasa": "ms", "domain": ["astroawani.com"]},
     {"id": "thestar", "nama": "The Star", "bahasa": "en", "domain": ["thestar.com.my"]},
-    {"id": "nst", "nama": "New Straits Times", "bahasa": "en", "domain": ["nst.com.my"]},
+    {"id": "nst", "nama": "New Straits Times", "bahasa": "en", "domain": ["nst.com.my"],
+     "rss": ["https://www.nst.com.my/feed"]},
     {"id": "malaymail", "nama": "Malay Mail", "bahasa": "en", "domain": ["malaymail.com"]}
   ]
 }

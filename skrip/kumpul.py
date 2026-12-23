@@ -17,6 +17,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
+from lokasi import dari_bahagian, luar_negara
 from tapisan import KATEGORI, bahasa, kategorikan
 
 AKAR = pathlib.Path(__file__).resolve().parent.parent
@@ -76,6 +77,7 @@ def url_selamat(url):
     p = urllib.parse.urlsplit(url)
     if p.scheme == "http":
         url = "https" + url[4:]
+    url = re.sub(r"[?&]utm_[^#]*$", "", url)
     return url if p.scheme in ("http", "https") and p.hostname else None
 
 
@@ -91,8 +93,11 @@ def _tag(el):
     return el.tag.rsplit("}", 1)[-1].lower()
 
 
-def hurai(data, sumber, tetap=None):
-    """Hurai RSS. `tetap` = sumber suapan terus; None = Google News (sumber dibaca daripada <source>)."""
+def hurai(data, sumber, tetap=None, luar=False):
+    """Hurai RSS. `tetap` = sumber suapan terus; None = Google News (sumber dibaca daripada <source>).
+
+    `luar` = suapan ini hanya mengandungi bahagian luar negara.
+    """
     hasil = []
     for item in ET.fromstring(data).iter():
         if _tag(item) != "item":
@@ -117,7 +122,9 @@ def hurai(data, sumber, tetap=None):
             t += dt.timedelta(hours=tetap.get("anjakan_jam", 0))
         if s and tajuk and pautan and t:
             hasil.append({"tajuk": tajuk, "url": pautan, "sumber": s["id"], "ringkasan": ringkasan,
-                          "masa": t, "terus": bool(tetap)})
+                          "masa": t, "terus": bool(tetap), "tanda_sahaja": luar,
+                          "bahagian_luar": luar or dari_bahagian(
+                              pautan, [a.text or "" for a in item if _tag(a) == "category"])})
     return hasil
 
 
@@ -162,14 +169,18 @@ def kunci(tajuk):
     return " ".join(re.findall(r"\w+", tajuk.lower()))
 
 
-def gabung(calon, sekarang):
+def gabung(calon, sekarang, luar_manual=()):
     """Tapis, buang berita berulang dan lama, susun terkini dahulu."""
     had = sekarang - dt.timedelta(days=SIMPAN_HARI)
     diterima, ikut_tajuk, ikut_url, set_sumber = [], set(), set(), {}
+    # Satu salinan dalam bahagian luar negara sudah memadai untuk semua salinan bertajuk sama.
+    luar = {kunci(b["tajuk"]) for b in calon if b.get("bahagian_luar")} | {kunci(t) for t in luar_manual}
     # Pautan terus diutamakan berbanding pautan Google News.
     for b in sorted(calon, key=lambda b: (not b["terus"], b["masa"])):
         b["masa"] = min(b["masa"], sekarang)
         k = kunci(b["tajuk"])
+        if b.get("tanda_sahaja"):  # carian bahagian luar negara hanya melabel, tidak menambah berita
+            continue
         if b["masa"] < had or k in ikut_tajuk or b["url"] in ikut_url:
             continue
         kat = kategorikan(b["tajuk"], b["ringkasan"])
@@ -184,7 +195,9 @@ def gabung(calon, sekarang):
         lama.append(kata)
         ikut_tajuk.add(k)
         ikut_url.add(b["url"])
-        diterima.append({**b, "kategori": kat})
+        bahagian = k in luar
+        diterima.append({**b, "kategori": kat, "bahagian_luar": bahagian, "luar": b["sumber"] not in ("kpm", "kpt") and (
+            bahagian or luar_negara(b["tajuk"], b["ringkasan"], b["url"]))})
     return sorted(diterima, key=lambda b: b["masa"], reverse=True)
 
 
@@ -202,6 +215,9 @@ def senarai_suapan(konfig):
         for i, c in enumerate(konfig["carian"][s["bahasa"]], 1):
             yield f"Google News {s['nama']} {i}", google(c, tapak, konfig["tempoh"], s["bahasa"]), None
     # Topik yang jarang muncul (JPN, PPD): cari di semua media sekali gus, 30 hari ke belakang.
+    for tapak, bhs in konfig["carian_luar"]:
+        c = "students OR schools OR teachers OR university" if bhs == "en" else "pelajar OR murid OR sekolah OR guru OR universiti"
+        yield f"Google News luar negara {tapak}", google(c, "site:" + tapak, konfig["tempoh"], bhs), None
     semua = " OR ".join("site:" + d for s in konfig["sumber"] if s.get("google") is not False for d in s["domain"])
     for i, c in enumerate(konfig["carian_khas"], 1):
         yield f"Google News khas {i}", google(c, semua, f"{SIMPAN_HARI}d", "ms"), None
@@ -210,7 +226,8 @@ def senarai_suapan(konfig):
 def google(c, tapak, tempoh, bahasa):
     hl, ceid = ("ms", "MY:ms") if bahasa == "ms" else ("en-MY", "MY:en")
     return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": f"({c}) ({tapak}) when:{tempoh}", "hl": hl, "gl": "MY", "ceid": ceid})
+        # Google tidak menyokong laluan ("site:domain/bahagian") di dalam kurungan.
+        {"q": f"({c}) {f'({tapak})' if ' OR ' in tapak else tapak} when:{tempoh}", "hl": hl, "gl": "MY", "ceid": ceid})
 
 
 def main():
@@ -225,7 +242,7 @@ def main():
             data = ambil(url)
             if tetap and url == tetap.get("laman"):
                 return nama, hurai_kpm(data, tetap), None
-            return nama, hurai(data, sumber, tetap), None
+            return nama, hurai(data, sumber, tetap, "luar negara" in nama), None
         except Exception as e:  # satu sumber gagal tidak boleh menghentikan yang lain
             return nama, [], f"{type(e).__name__}: {e}"
 
@@ -247,7 +264,8 @@ def main():
         for b in json.loads(FAIL_DATA.read_text("utf-8"))["berita"]:
             if b["sumber"] in sah:
                 calon.append({**b, "masa": masa(b["masa"]),
-                              "terus": "news.google.com" not in b["url"]})
+                              "terus": "news.google.com" not in b["url"],
+                              "bahagian_luar": b.get("luar") == "bahagian"})
 
     berita = [{
         "id": hashlib.sha1(b["url"].encode()).hexdigest()[:12],
@@ -256,8 +274,10 @@ def main():
         "ringkasan": b["ringkasan"],
         "bahasa": bahasa(b["tajuk"], sah[b["sumber"]]["bahasa"]),
         "kategori": b["kategori"],
+        # "bahagian" kekal pada larian berikutnya; "tajuk" dinilai semula setiap kali.
+        **({"luar": "bahagian" if b["bahagian_luar"] else "tajuk"} if b["luar"] else {}),
         **({"tanpa_jam": True} if b.get("tanpa_jam") else {}),
-    } for b in gabung(calon, sekarang)]
+    } for b in gabung(calon, sekarang, konfig["luar_manual"])]
 
     FAIL_DATA.parent.mkdir(parents=True, exist_ok=True)
     FAIL_DATA.write_text(json.dumps({
