@@ -68,7 +68,7 @@ footer li{margin:.35rem 0;overflow-wrap:anywhere}
 #lagi{display:block;margin:1.5rem auto;padding-inline:1.5rem}
 #lagi[hidden]{display:none}
 footer{color:var(--pudar);font-size:.92rem;padding-block:1.5rem 3rem}
-footer p{margin:.4rem 0;max-width:75ch}
+footer p{margin:.4rem 0}
 @media(max-width:40rem){
   .tab a{padding-inline:.7rem;font-size:.95rem}
   .baris{grid-template-columns:1fr 1fr}
@@ -117,6 +117,7 @@ h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
 }
 /* Laptop: dua kolum bagi setiap tarikh, dibaca dari kiri ke kanan. Jurang 1px menjadi garis pemisah. */
 @media(min-width:52rem){
+  .nota-kaki{text-align:justify}
   .hari-senarai{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--garis)}
   .hari-senarai li{background:var(--sel);min-width:0}
   .hari-senarai li+li{border-top:0}
