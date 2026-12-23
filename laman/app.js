@@ -184,22 +184,12 @@ function lukis() {
   const nS = namaSumber();
   const nK = Object.fromEntries(data.kategori.map((k) => [k.id, k.nama]));
   const keping = document.createDocumentFragment();
-  let hari, jam, jadual, ul;
+  let hari, ul;
   for (const g of hasil.slice(0, tapis.had)) {
-    const b = g.terbaharu, p = pecah(new Date(b.masa));
-    if (p.hari !== hari) {
-      hari = p.hari; jam = undefined;
-      keping.append(tajukHari(hari), (jadual = el("div", "jadual")));
-    }
-    if (b.tanpa_jam) p.jam = null;
-    if (p.jam !== jam) {
-      jam = p.jam;
-      const baris = el("section", "jam");
-      ul = el("ul");
-      if (jam === null) baris.classList.add("tanpa"); // laman KPM memberi tarikh sahaja
-      else baris.append(el("h3", "", `${jam12(jam)} ${waktu(jam)}`));
-      baris.append(ul);
-      jadual.append(baris);
+    const h = fmtHari.format(new Date(g.terbaharu.masa));
+    if (h !== hari) {
+      hari = h;
+      keping.append(tajukHari(hari), (ul = el("ul", "hari-senarai")));
     }
     ul.append(kad(g, pecah(new Date(g.b.masa)), nS, nK));
   }

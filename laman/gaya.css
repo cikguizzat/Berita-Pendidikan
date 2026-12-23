@@ -2,7 +2,7 @@
 @font-face{font-family:Atkinson;src:url(fon/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
 /* Tema pastel: hijau sage dan krim lembut. Setiap kategori ada warna sendiri (--k-*). */
 :root{color-scheme:only light;--latar:#f6faf7;--sel:#fff;--dakwat:#24382f;--pudar:#55695f;--garis:#d5e3da;
-  --kepala:#cfe3d6;--jam:#e6f1ea;--pautan:#2f6650;--kuning:#fbe7a8;--atas-kuning:#4a3a08;
+  --kepala:#cfe3d6;--pautan:#2f6650;--kuning:#fbe7a8;--atas-kuning:#4a3a08;
   --k-semua:#cfe3d6;--k-kementerian:#cfe2f3;--k-jpn:#cdeaea;--k-ppd:#f6d9e4;--k-guru:#d3ebcf;--k-murid:#fbdcc8;
   --k-peperiksaan:#faeab4;--k-akta:#dfe3e8;--k-sekolah:#e3eebf;--k-keselamatan:#f7d0cc;--k-ipt:#e2dcf4;--k-bantuan:#e9e2d0}
 *{box-sizing:border-box}
@@ -46,15 +46,9 @@ h2{font-size:1.35rem;margin:2rem 0 .6rem;line-height:1.2}
 .hari span{font-size:1rem;border-radius:6px;padding:.2rem .7rem}
 .kini{background:var(--pautan);color:#fff}
 .semalam{background:var(--kepala)}
-/* Jadual waktu: satu baris bagi setiap jam */
-.jadual{border:1px solid var(--garis);border-radius:8px;overflow:hidden;background:var(--sel)}
-.jam{display:grid;grid-template-columns:7.5rem 1fr}
-.jam.tanpa{grid-template-columns:1fr}
-.jam+.jam{border-top:1px solid var(--garis)}
-.jam h3{margin:0;padding:.9rem;font-size:1rem;background:var(--jam);border-right:1px solid var(--garis)}
-.jam ul{list-style:none;margin:0;padding:0;min-width:0}
-.jam li{padding:.85rem 1rem}
-.jam li+li{border-top:1px solid var(--garis)}
+.hari-senarai{list-style:none;margin:0;padding:0;border:1px solid var(--garis);border-radius:8px;overflow:hidden;background:var(--sel)}
+.hari-senarai li{padding:.85rem 1rem}
+.hari-senarai li+li{border-top:1px solid var(--garis)}
 .tajuk{color:var(--dakwat);font-weight:700;font-size:1.1rem;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
 .tajuk:hover{color:var(--pautan);text-decoration:underline}
 .baharu{background:var(--kuning);color:var(--atas-kuning);font-size:.85rem;font-weight:700;border-radius:3px;padding:.05rem .4rem;margin-right:.5rem;white-space:nowrap}
@@ -78,7 +72,6 @@ footer p{margin:.4rem 0;max-width:75ch}
   .utama{grid-template-columns:1fr}
   .tab a{padding-inline:.7rem;font-size:.95rem}
   .baris{grid-template-columns:1fr 1fr}
-  .jam{grid-template-columns:4.6rem 1fr}.jam h3{padding:.85rem .5rem;font-size:.92rem}.jam li{padding:.8rem .75rem}
 }
 @media(max-width:40rem){.penapis{position:static}}
 @media(min-width:40.01rem){.kategori{flex-wrap:wrap}}
