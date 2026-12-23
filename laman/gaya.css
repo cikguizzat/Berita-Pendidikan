@@ -115,11 +115,24 @@ h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
   .tab a{padding-inline:.55rem;font-size:.92rem;white-space:nowrap}
   .tab span{display:none}
 }
-/* Laptop: dua kolum bagi setiap tarikh, dibaca dari kiri ke kanan. Jurang 1px menjadi garis pemisah. */
+/* Laptop: kotak kiri dan kanan dalam semua tab, dibaca dari kiri ke kanan. Tarikh yang ada satu berita berkongsi baris. */
 @media(min-width:52rem){
   .nota-kaki{text-align:justify}
-  .hari-senarai{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--garis)}
-  .hari-senarai li{background:var(--sel);min-width:0}
-  .hari-senarai li+li{border-top:0}
-  .hari-senarai li:last-child:nth-child(odd){grid-column:1/-1}
+  .hari-grid,.hari-senarai,.garis-masa,.rencana-isu,.utama ul{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .hari-grid{row-gap:0}
+  .hari-blok{grid-column:1/-1;min-width:0}
+  .hari-blok.tunggal{grid-column:auto;display:flex;flex-direction:column}
+  .tunggal .hari{min-height:2.1rem}
+  .tunggal .hari-senarai{grid-template-columns:1fr;flex:1}
+  .hari-senarai{border:0;border-radius:0;overflow:visible;background:none}
+  .hari-senarai li,.garis-masa>li,.rencana-isu li,.utama ul li{min-width:0;margin:0!important;border:1px solid var(--garis);border-radius:8px;padding:.85rem 1rem;background:var(--sel)}
+  .garis-masa{border-left:0;padding-left:0}
+  .garis-masa>li{border-color:#f0d5bb}
+  .utama ul li{border-color:#f0d5bb}
+  /* Seluruh kotak berita boleh diklik; pautan dan butang lain dalam kotak kekal berasingan. */
+  .hari-senarai li{position:relative}
+  .hari-senarai .tajuk::after{content:"";position:absolute;inset:0;border-radius:8px}
+  .hari-senarai li:hover{border-color:var(--pautan);box-shadow:0 1px 6px #24382f22}
+  .hari-senarai li:hover .tajuk{color:var(--pautan);text-decoration:underline}
+  .hari-senarai .lain a,.hari-senarai .rasmi a,.kongsi{position:relative;z-index:1}
 }

@@ -340,14 +340,16 @@ function lukis() {
   const hasil = satukan(sepadan(false)), senarai = $("senarai");
   const nS = namaSumber();
   const nK = Object.fromEntries(data.kategori.map((k) => [k.id, k.nama]));
-  const keping = document.createDocumentFragment();
-  let hari, ul;
+  const keping = el("div", "hari-grid");
+  let hari, ul, blok;
   for (const g of hasil.slice(0, tapis.had)) {
     const h = fmtHari.format(new Date(g.terbaharu.masa));
     if (h !== hari) {
       hari = h;
-      keping.append(tajukHari(hari), (ul = el("ul", "hari-senarai")));
-    }
+      blok = el("section", "hari-blok tunggal");
+      blok.append(tajukHari(hari), (ul = el("ul", "hari-senarai")));
+      keping.append(blok);
+    } else blok.classList.remove("tunggal"); // lebih daripada satu berita: guna lebar penuh
     ul.append(kad(g, pecah(new Date(g.b.masa)), nS, nK));
   }
   if (!hasil.length) {
