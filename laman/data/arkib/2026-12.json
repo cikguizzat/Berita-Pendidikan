@@ -2,6 +2,22 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "39cf951fb86d",
+   "tajuk": "PTANS mahu aktifkan sukan tinju di sekolah",
+   "url": "https://www.hmetro.com.my/arena/lain/2026/12/1452331/ptans-mahu-aktifkan-sukan-tinju-di-sekolah",
+   "sumber": "hmetro",
+   "masa": "2026-12-23T09:51:47Z",
+   "ringkasan": "Seremban: Persatuan Tinju Amatur Negeri Sembilan (PTANS) berhasrat untuk mengaktifkan semula pembangunan sukan tinju di sekolah-sekolah seluruh Negeri Sembilan bermula tahun 2027 sebagai langkah memperkukuh pembangunan…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "6be5f5b13b8a",
    "tajuk": "Yayasan Pekema salur RM900,000 bantu mahasiswa B40 UiTM",
    "url": "https://www.kosmo.com.my/2026/12/23/yayasan-pekema-salur-rm900000-bantu-mahasiswa-b40-uitm/",
@@ -14,6 +30,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "6be5f5b13b8a"
@@ -24,7 +41,7 @@
    "url": "https://www.bharian.com.my/berita/pendidikan/2026/12/1773042/kpm-bangunkan-sistem-jadual-waktu-sekolah",
    "sumber": "bharian",
    "masa": "2026-12-23T08:25:47Z",
-   "ringkasan": "Oleh Mohd Iskandar Ibrahim",
+   "ringkasan": "PUTRAJAYA: Kementerian Pendidikan (KPM) sedang membangunkan sistem penyediaan jadual waktu sekolah sebagai alternatif bagi memudahkan pihak sekolah mengurus dan menyusun jadual waktu pengajaran.",
    "bahasa": "ms",
    "kategori": [
     "kementerian",
@@ -32,6 +49,8 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
    "utama": true,
    "kumpulan": "b0a2eda2338a"
   },
@@ -48,6 +67,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "05bc7a8b854a"
@@ -65,6 +85,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "kumpulan": "05bc7a8b854a"
   },
@@ -82,6 +103,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "b04e0defc766"
@@ -99,6 +121,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "b04e0defc766"
   },
@@ -116,6 +139,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my"
   },
   {
@@ -132,6 +156,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -148,6 +173,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "b0a2eda2338a"
   },
@@ -180,6 +206,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "0a506be57e8a"
   },
@@ -213,6 +240,7 @@
    "jenis": "berita",
    "luar": "bahagian",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "luar",
    "utama": true,
    "kumpulan": "a0f87274116b"
@@ -231,6 +259,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "0a506be57e8a"
   },
@@ -247,6 +276,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "0ae17669defc"
@@ -257,13 +287,14 @@
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1772755/kpm-fgv-teroka-kerjasama-perluas-peluang-pendidikan-anak-warga-kerja",
    "sumber": "bharian",
    "masa": "2026-12-23T05:20:42Z",
-   "ringkasan": "KPM, FGV teroka kerjasama perluas peluang pendidikan anak warga kerja",
+   "ringkasan": "KUALA LUMPUR: Kementerian Pendidikan (KPM) sedia meneroka kerjasama strategik dengan badan korporat, termasuk FGV Holdings Berhad (FGV), bagi memperluas peluang pendidikan anak warga kerja menerusi pelbagai laluan…",
    "bahasa": "ms",
    "kategori": [
     "kementerian"
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "0a506be57e8a"
@@ -281,6 +312,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -296,6 +328,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my"
   },
   {
@@ -311,6 +344,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "kumpulan": "0a506be57e8a"
   },
@@ -325,6 +359,7 @@
    "kategori": [],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "seksyen_rencana": "bahagian rencana"
   },
@@ -341,7 +376,8 @@
     "ipt"
    ],
    "jenis": "berita",
-   "disemak": true
+   "disemak": true,
+   "isi_sokong": false
   },
   {
    "id": "25458303342f",
@@ -357,6 +393,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -372,6 +409,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "kumpulan": "0ae17669defc"
   },
@@ -388,6 +426,7 @@
    ],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "seksyen_rencana": "SUARA SINAR"
   },
@@ -404,6 +443,7 @@
    ],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": true,
    "seksyen_rencana": "bahagian rencana"
   },
   {
@@ -419,6 +459,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "c3878a58d6a5"
   },
@@ -435,6 +476,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -539,6 +581,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -554,6 +597,7 @@
    ],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "seksyen_rencana": "bahagian rencana"
   },
@@ -570,6 +614,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -585,6 +630,8 @@
    ],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
    "seksyen_rencana": "bahagian rencana"
   },
   {
@@ -601,6 +648,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my"
   },
   {
@@ -616,6 +664,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my"
   },
   {
@@ -647,6 +696,7 @@
    "jenis": "berita",
    "luar": "bahagian",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "luar"
   },
   {
@@ -677,6 +727,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -743,6 +794,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -811,7 +863,8 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "disemak": true
+   "disemak": true,
+   "isi_sokong": true
   },
   {
    "id": "f66e6b8c7a3c",
@@ -829,6 +882,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -872,6 +926,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -887,6 +942,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my"
   },
   {
@@ -904,6 +960,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "78bf3686d18f"
   },
@@ -970,6 +1027,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -1017,6 +1075,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "20881889aa9d"
@@ -1227,6 +1286,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -1304,6 +1364,7 @@
    "jenis": "berita",
    "luar": "bahagian",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "luar"
   },
   {
@@ -1419,6 +1480,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "176f3ba0f3d6"
@@ -1522,6 +1584,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "f33477c930a5"
@@ -1623,6 +1686,7 @@
    ],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -1771,6 +1835,7 @@
    ],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "seksyen_rencana": "bahagian rencana"
   },
@@ -1798,6 +1863,7 @@
    "kategori": [],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "seksyen_rencana": "bahagian rencana"
   },
@@ -1814,6 +1880,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my"
   },
   {
@@ -1842,7 +1909,8 @@
     "keselamatan"
    ],
    "jenis": "berita",
-   "disemak": true
+   "disemak": true,
+   "isi_sokong": true
   },
   {
    "id": "d62436b895fc",
@@ -1858,6 +1926,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -1937,6 +2006,7 @@
    "jenis": "berita",
    "luar": "bahagian",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "luar"
   },
   {
@@ -2075,6 +2145,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my"
   },
   {
@@ -2292,6 +2363,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my"
   },
   {
@@ -2322,6 +2394,7 @@
    ],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": true,
    "seksyen_rencana": "bahagian rencana"
   },
   {
@@ -2354,6 +2427,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -2411,6 +2485,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my"
   },
   {
@@ -2458,6 +2533,7 @@
    "jenis": "berita",
    "luar": "bahagian",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "luar"
   },
   {
@@ -2587,6 +2663,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "13aa689b2517"
@@ -2669,6 +2746,7 @@
    "jenis": "berita",
    "luar": "bahagian",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "luar",
    "utama": true,
    "kumpulan": "adc8b303fa9e"
@@ -2699,6 +2777,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -2798,6 +2877,7 @@
    "jenis": "berita",
    "luar": "bahagian",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "luar"
   },
   {
@@ -2815,6 +2895,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "ca9da4915f20"
@@ -2847,6 +2928,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "kumpulan": "ca9da4915f20"
   },
@@ -2891,6 +2973,7 @@
    ],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "seksyen_rencana": "bahagian rencana"
   },
@@ -2909,6 +2992,7 @@
    ],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "seksyen_rencana": "bahagian rencana"
   },
@@ -2997,6 +3081,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -3301,6 +3386,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "052bff33218d"
@@ -3329,6 +3415,20 @@
    "bahasa": "en",
    "kategori": [
     "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "25335b80f2ed",
+   "tajuk": "Shouting match erupts in Dewan Rakyat over proposal to teach Thirukkural, Confucius in schools",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YMF9hMS1ud3dCdUMwLVo2bmFzMFVwVmt2SjJFS1NCMVQ4T1E1UFhvVko3NU9oaHd0cjBPV1VYektMVWpXUmFSRFJuYmNyb3BhQ18tYXlkTDBKUEVLa3hQUVRWYzJlYlhhVkhCX1dxWTAzSVUyeXZXc2V6S0k3ZDQ?oc=5",
+   "sumber": "nst",
+   "masa": "2026-12-17T11:32:42Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "akta",
+    "sekolah"
    ],
    "jenis": "berita"
   },
@@ -3400,6 +3500,7 @@
    "jenis": "berita",
    "luar": "bahagian",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "luar"
   },
   {
@@ -3431,6 +3532,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "3d0066f02ba0"
@@ -3549,6 +3651,7 @@
    "jenis": "berita",
    "luar": "bahagian",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "luar"
   },
   {
@@ -3639,6 +3742,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "9a21f914c042"
@@ -3657,6 +3761,7 @@
    "jenis": "berita",
    "luar": "bahagian",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "luar",
    "utama": true,
    "kumpulan": "cbb1278cb979"
@@ -3675,6 +3780,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -3705,6 +3811,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my"
   },
   {
@@ -3820,6 +3927,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -3867,6 +3975,21 @@
    ],
    "jenis": "berita",
    "kumpulan": "ef906c08acbe"
+  },
+  {
+   "id": "ee48e8adc5e8",
+   "tajuk": "Three teachers to face 24 charges over SPM paper leak",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QdDh1WFk3cXBvc3RidHNkaWVmejhvVXpyaS00cFBfMmtXT0hXNFhUMnBkWjUzMnZ5U1g2Nkg5eVhIVzF6YXVYVFlELTNhZTFDT0dwWVdXcEw5SHI0X0t3OUVmTk5YeUxZRXhZMWQtNE8zN1JjcW5kVWVmZWVNUkk?oc=5",
+   "sumber": "nst",
+   "masa": "2026-12-16T15:25:28Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "guru",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "510fc4acc78d",
@@ -3930,6 +4053,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "ef906c08acbe"
   },
@@ -4077,6 +4201,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "rasmi": "c0d41bc72b51",
    "utama": true,
@@ -4155,6 +4280,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "39bbdf5a3f56"
   },
@@ -4230,6 +4356,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "a93887be7922"
   },
@@ -4309,6 +4436,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "9a5acd57b9eb"
@@ -4361,6 +4489,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "ef9490c530fc"
   },
@@ -4395,6 +4524,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "286d05615aa8"
@@ -4414,6 +4544,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "utama": true,
    "kumpulan": "39bbdf5a3f56"
@@ -4505,6 +4636,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -4558,6 +4690,7 @@
    ],
    "jenis": "berita",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my"
   },
   {
@@ -4586,6 +4719,7 @@
    ],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "seksyen_rencana": "Forum"
   },
@@ -4678,6 +4812,7 @@
    ],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": false,
    "lokasi": "my",
    "seksyen_rencana": "What You Think"
   },
@@ -4724,6 +4859,7 @@
    ],
    "jenis": "rencana",
    "disemak": true,
+   "isi_sokong": true,
    "lokasi": "my",
    "seksyen_rencana": "What You Think"
   },
