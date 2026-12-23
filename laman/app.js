@@ -2,7 +2,7 @@
 const SEHALAMAN = 60, JAM_BAHARU = 3, ZON = "Asia/Kuala_Lumpur";
 const $ = (id) => document.getElementById(id);
 const TAB = [
-  { id: "berita", nama: "Berita" }, { id: "kpm", nama: "KPM" }, { id: "rencana", nama: "Rencana & Pendapat" },
+  { id: "berita", nama: "Berita" }, { id: "kpm", nama: "KPM" }, { id: "rencana", nama: "Rencana" },
 ];
 const dariHash = () => (TAB.some((t) => "#" + t.id === location.hash) ? location.hash.slice(1) : "berita");
 const tapis = { tab: dariHash(), kategori: "", had: SEHALAMAN };
