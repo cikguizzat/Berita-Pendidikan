@@ -3,6 +3,7 @@ const SEHALAMAN = 60, JAM_BAHARU = 3, ZON = "Asia/Kuala_Lumpur";
 const $ = (id) => document.getElementById(id);
 const tapis = { kategori: "", had: SEHALAMAN };
 let data = null;
+let arkib = null; // {bulan, berita} apabila arkib sebulan dipilih
 
 const fmtHari = new Intl.DateTimeFormat("en-CA", { timeZone: ZON });
 const fmtJam = new Intl.DateTimeFormat("en-GB", { timeZone: ZON, hour: "2-digit", minute: "2-digit", hour12: false });
@@ -33,7 +34,7 @@ function namaHari(kunci) {
 function sepadan(abaiKategori) {
   const kata = $("cari").value.toLowerCase().split(/\s+/).filter(Boolean);
   const s = $("sumber").value, bh = $("bahasa").value, lok = $("lokasi").value;
-  return data.berita.filter((b) =>
+  return (arkib || data).berita.filter((b) =>
     (!s || b.sumber === s) && (!bh || b.bahasa === bh) && (!lok || (lok === "luar") === Boolean(b.luar)) &&
     (abaiKategori || !tapis.kategori || b.kategori.includes(tapis.kategori)) &&
     kata.every((k) => `${b.tajuk} ${b.ringkasan}`.toLowerCase().includes(k)));
@@ -124,7 +125,7 @@ function lukis() {
     ul.append(kad(b, lain, p, nS, nK));
   }
   if (!hasil.length) {
-    keping.append(el("p", "kosong", data.berita.length
+    keping.append(el("p", "kosong", (arkib || data).berita.length
       ? "Tiada berita sepadan. Cuba kata carian lain atau pilih Semua."
       : "Belum ada berita. Berita akan masuk selepas kemas kini setiap jam yang pertama."));
   }
@@ -144,13 +145,45 @@ function lukisDitolak() {
 }
 
 function lukisStatus() {
+  $("sumber-info").textContent = `Sumber: ${data.sumber.map((s) => s.nama).join(", ")}.`;
   const t = new Date(data.dikemaskini), p = pecah(t);
   const lewat = Date.now() - t > 3 * 36e5;
   const hari = namaHari(p.hari).split(",")[0].toLowerCase();
   const bila = /^(hari ini|semalam)$/.test(hari) ? hari : namaHari(p.hari);
+  if (arkib) {
+    $("status").textContent = `Arkib ${namaBulan(arkib.bulan)}: ${satukan(arkib.berita).length} berita daripada ${arkib.berita.length} laporan.`;
+    return;
+  }
   $("status").textContent = `${satukan(data.berita).length} berita daripada ${data.berita.length} laporan dalam 30 hari. Dikemas kini ${bila}, ${masaPenuh(p)}.` +
     (lewat ? " Kemas kini terbaharu lewat daripada biasa." : "");
-  $("sumber-info").textContent = `Sumber: ${data.sumber.map((s) => s.nama).join(", ")}.`;
+}
+
+const namaBulan = (k) => `${BULAN[Number(k.slice(5)) - 1]} ${k.slice(0, 4)}`;
+
+function lukisTempoh() {
+  const pilih = $("tempoh"), semasa = pilih.value;
+  pilih.replaceChildren(new Option("30 hari terkini", ""),
+    ...(data.arkib || []).map((a) => new Option(`Arkib ${namaBulan(a.bulan)} (${a.bil})`, a.bulan)));
+  pilih.value = semasa;
+}
+
+async function tukarTempoh() {
+  const bulan = $("tempoh").value;
+  if (!bulan) { arkib = null; lukisStatus(); return mula(); }
+  $("status").textContent = `Memuatkan arkib ${namaBulan(bulan)}…`;
+  try {
+    const r = await fetch(`data/arkib/${bulan}.json`, { cache: "no-cache" });
+    if (!r.ok) throw new Error(r.status);
+    const hasil = await r.json();
+    if ($("tempoh").value !== bulan) return; // pilihan sudah ditukar semasa memuat
+    arkib = hasil;
+    lukisStatus();
+    mula();
+  } catch {
+    if ($("tempoh").value !== bulan) return;
+    $("tempoh").value = arkib ? arkib.bulan : "";
+    $("status").textContent = `Arkib ${namaBulan(bulan)} tidak dapat dimuatkan. Semak sambungan internet, kemudian pilih semula.`;
+  }
 }
 
 function mula() { tapis.had = SEHALAMAN; lukis(); }
@@ -164,6 +197,7 @@ async function muat() {
     const pertama = !data;
     data = baharu;
     if (pertama) for (const s of data.sumber) $("sumber").append(new Option(s.nama, s.id));
+    lukisTempoh();
     lukisStatus();
     lukisDitolak();
     lukis();
@@ -177,6 +211,7 @@ async function muat() {
 let tunda;
 $("cari").oninput = () => { clearTimeout(tunda); tunda = setTimeout(() => data && mula(), 150); };
 $("sumber").onchange = $("bahasa").onchange = $("lokasi").onchange = () => data && mula();
+$("tempoh").onchange = () => data && tukarTempoh();
 $("lagi").onclick = () => { tapis.had += SEHALAMAN; lukis(); };
 muat();
 setInterval(muat, 10 * 60e3);

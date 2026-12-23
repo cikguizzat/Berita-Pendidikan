@@ -24,7 +24,8 @@ from tapisan import KATEGORI, bahasa, nilai
 AKAR = pathlib.Path(__file__).resolve().parent.parent
 FAIL_SUMBER = AKAR / "skrip" / "sumber.json"
 FAIL_DATA = AKAR / "laman" / "data" / "berita.json"
-SIMPAN_HARI = 30
+DIR_ARKIB = AKAR / "laman" / "data" / "arkib"
+SIMPAN_HARI = 30  # paparan utama; berita lebih lama kekal dalam arkib bulanan
 SIMPAN_DITOLAK = 14  # hari; untuk semakan sahaja
 MAKS_BAIT = 5_000_000
 UTC = dt.timezone.utc
@@ -210,6 +211,35 @@ def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None):
     return sorted(diterima, key=lambda b: b["masa"], reverse=True)
 
 
+def simpan_arkib(berita, sekarang, direktori):
+    """Simpan setiap berita dalam fail bulannya (waktu Malaysia) dan pulangkan indeks bulan, terbaharu dahulu.
+
+    Berita yang masih dalam tempoh paparan utama sentiasa mengikut `berita`, supaya pembetulan label dan
+    tapisan turut masuk ke arkib. Berita yang lebih lama tidak lagi diubah.
+    """
+    had = sekarang - dt.timedelta(days=SIMPAN_HARI)
+    bulanan = {}
+    for b in berita:
+        bulanan.setdefault(masa(b["masa"]).astimezone(MYT).strftime("%Y-%m"), []).append(b)
+    direktori.mkdir(parents=True, exist_ok=True)
+    fail = {f.stem: f for f in direktori.glob("????-??.json")}
+    indeks = []
+    for bulan in sorted(set(bulanan) | set(fail), reverse=True):
+        f = direktori / f"{bulan}.json"
+        asal = f.read_text("utf-8") if f.exists() else ""
+        baharu = bulanan.get(bulan, [])
+        ada = {kunci(b["tajuk"]) for b in baharu}
+        lama = [b for b in (json.loads(asal)["berita"] if asal else [])
+                if masa(b["masa"]) < had and kunci(b["tajuk"]) not in ada]
+        semua = sorted(baharu + lama, key=lambda b: b["masa"], reverse=True)
+        teks = json.dumps({"bulan": bulan, "berita": semua}, ensure_ascii=False, indent=1) + "\n"
+        if teks != asal:
+            f.write_text(teks, "utf-8")
+        if semua:
+            indeks.append({"bulan": bulan, "bil": len({b.get("kumpulan") or b["id"] for b in semua})})
+    return indeks
+
+
 def senarai_suapan(konfig):
     for s in konfig["sumber"]:
         for url in s.get("rss", []):
@@ -304,11 +334,13 @@ def main():
                for b in sorted(ditolak, key=lambda b: b["masa"], reverse=True)]
 
     FAIL_DATA.parent.mkdir(parents=True, exist_ok=True)
+    arkib = simpan_arkib(berita, sekarang, DIR_ARKIB)
     FAIL_DATA.write_text(json.dumps({
         "dikemaskini": iso(sekarang),
         "suapan": {"berjaya": berjaya, "gagal": gagal},
         "sumber": [{"id": s["id"], "nama": s["nama"]} for s in sumber],
         "kategori": [{"id": k, "nama": n} for k, n, _ in KATEGORI],
+        "arkib": arkib,
         "berita": berita,
         "ditolak": ditolak,
     }, ensure_ascii=False, indent=1) + "\n", "utf-8")

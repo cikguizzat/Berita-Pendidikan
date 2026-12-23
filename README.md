@@ -17,6 +17,7 @@ Workflow berjadual hanya berjalan daripada branch utama (default branch).
 - Berita yang salah ditapis keluar (lihat senarai di kaki laman): salin tajuknya ke `terima_manual` dalam `skrip/sumber.json`
 - Gabungan laporan berulang: `skrip/kumpulan.py`
 - Paparan: `laman/`
+- Arkib bulanan: `laman/data/arkib/`, ditulis automatik dan tidak dibuang
 - Label Luar Negara: `skrip/lokasi.py`. Untuk berita yang terlepas, tambah tajuknya dalam `luar_manual` di `skrip/sumber.json`
 
 ## Uji di komputer sendiri

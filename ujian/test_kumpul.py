@@ -1,10 +1,12 @@
 import datetime as dt
+import json
 import pathlib
 import sys
+import tempfile
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "skrip"))
-from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, url_selamat  # noqa: E402
+from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, simpan_arkib, url_selamat  # noqa: E402
 from kumpulan import kumpulkan  # noqa: E402
 from lokasi import luar_negara  # noqa: E402
 from tapisan import bahasa, kategorikan, nilai  # noqa: E402
@@ -173,6 +175,28 @@ class Kumpul(unittest.TestCase):
         ], kini)
         self.assertEqual([b["tajuk"] for b in h], ["Kelas masa depan di sekolah", "KPM umum cuti sekolah!"])
         self.assertEqual(h[0]["masa"], kini)
+
+    def test_arkib_bulanan(self):
+        def b(tajuk, masa, **k):
+            return {"id": tajuk, "tajuk": tajuk, "masa": masa, **k}
+
+        with tempfile.TemporaryDirectory() as d:
+            d = pathlib.Path(d)
+
+            def baca(bulan):
+                return json.loads((d / f"{bulan}.json").read_text("utf-8"))["berita"]
+
+            # 31 Disember 17:00 UTC ialah 1 Januari waktu Malaysia.
+            simpan_arkib([b("Berita lama sekolah", "2026-12-02T00:00:00Z"), b("Kini ditapis", "2026-12-28T00:00:00Z"),
+                          b("Tahun baharu", "2026-12-31T17:00:00Z")], dt.datetime(2026, 12, 31, 18, tzinfo=UTC), d)
+            i = simpan_arkib([b("Tahun baharu", "2026-12-31T17:00:00Z", luar="tajuk")],
+                             dt.datetime(2027, 1, 10, tzinfo=UTC), d)
+            self.assertEqual(i, [{"bulan": "2027-01", "bil": 1}, {"bulan": "2026-12", "bil": 1}])
+            self.assertEqual([x["tajuk"] for x in baca("2026-12")], ["Berita lama sekolah"])
+            self.assertEqual(baca("2027-01")[0]["luar"], "tajuk")
+            # Berbulan-bulan kemudian, arkib kekal walaupun tiada lagi berita bulan itu di paparan utama.
+            i = simpan_arkib([], dt.datetime(2027, 6, 1, tzinfo=UTC), d)
+            self.assertEqual([x["bil"] for x in i], [1, 1])
 
 
 if __name__ == "__main__":

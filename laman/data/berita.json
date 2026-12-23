@@ -1,10 +1,8 @@
 {
- "dikemaskini": "2026-12-23T06:08:55Z",
+ "dikemaskini": "2026-12-23T06:12:55Z",
  "suapan": {
-  "berjaya": 48,
-  "gagal": [
-   "Google News KPT 1"
-  ]
+  "berjaya": 49,
+  "gagal": []
  },
  "sumber": [
   {
@@ -90,7 +88,29 @@
    "nama": "Bantuan"
   }
  ],
+ "arkib": [
+  {
+   "bulan": "2026-12",
+   "bil": 283
+  },
+  {
+   "bulan": "2026-11",
+   "bil": 3
+  }
+ ],
  "berita": [
+  {
+   "id": "7ca495466c04",
+   "tajuk": "Mahkamah naikkan jumlah jaminan pelajar Bangladesh dalam kes pandu laju hingga sebabkan kematian kepada RM30,000",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1772829/mahkamah-naikkan-jumlah-jaminan-pelajar-bangladesh-dalam-kes-pandu",
+   "sumber": "bharian",
+   "masa": "2026-12-23T06:09:07Z",
+   "ringkasan": "AYER KEROH: Mahkamah Tinggi di sini hari ini menaikkan jumlah jaminan sekali ganda terhadap remaja perempuan Bangladesh yang berdepan pertuduhan memandu laju hingga menyebabkan kematian seorang pengawal keselamatan awal…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ]
+  },
   {
    "id": "79487c96e7b4",
    "tajuk": "Explainer-Why are South Korean university students protesting a chief justice's impeachment?",
@@ -3284,6 +3304,18 @@
    "kategori": [
     "murid",
     "bantuan"
+   ]
+  },
+  {
+   "id": "94dac5767b9a",
+   "tajuk": "Guan Eng proposes accounting firms for SPM security, RM200 aid to candidates",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3SFRKVjE5Zk9FaE5NTHhjNGpKeTVkbUJqM0VNaWJLaUVkMmo1ZEpTSllPZ3ZqMTVBYWRvMEdCWWNqZk83RVJ3WXZXUXY0SlZmRFJMY0gxSTFQZ2dMdEpqVUZwc01MRkRpbTRYWU1PTy1JZVFSZ0I2bG1FU3ZqSFU?oc=5",
+   "sumber": "nst",
+   "masa": "2026-12-17T03:22:15Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "peperiksaan"
    ]
   },
   {
