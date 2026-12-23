@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-23T00:32:03Z",
+ "dikemaskini": "2026-12-23T00:51:15Z",
  "suapan": {
   "berjaya": 34,
   "gagal": []
@@ -89,6 +89,43 @@
   }
  ],
  "berita": [
+  {
+   "id": "d0dbe7e76869",
+   "tajuk": "Kos persediaan sekolah cecah RM1,000 seorang",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeUZYVEwzTzltZURmR1V3eHp0eHIyWU5RekVubTV1cXlNLS0wS1lKWGlmYmFzSm1LclJjeFdFSXZzeHNCc1pDeThaSE9fenB5S0JfUTNDM2dKa21zQnhTSi1tcy1RUjdmTU1lc1BGUFJUSm1mazVRTW1LVnJMc2VQMTUzV0dIVzQ?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-23T00:45:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ]
+  },
+  {
+   "id": "185a97be5b64",
+   "tajuk": "When teachers learn, students grow",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcXlDTkd5ZmVRZ0VmMFdiXzhMSDF4djktaFg2dUpTem1aY0I0RFFGNkYydEVpM0VrdGNEZFpwcWhaSVRHd19QNzBNMC04MnI1UExudEtwblhxVHRHQVAwWjlpMjhJb2hSLV83LW9JN0RYZWdUVFpwRWVBbl9ldWo4TDlyR2VMZUVq?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-23T00:30:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "guru",
+    "murid"
+   ]
+  },
+  {
+   "id": "7a940f108ae2",
+   "tajuk": "Helping students cope and thrive",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZHlkMFl6NE10NURHcTM0XzVManJwSlU5WUhHcmE4ZTloZ1hDMWJMS0VlS3FkaVk5ZXRHWVYzQ0doOVpxWGFOUmxaMEpHdkx5Q3JaaUhzeUxoeVBuWjZ6MU1WLUkweEczckdZMjFpS0UzeS13dFJEdnRob0xRM2dCeUxtZGlrTUk?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-23T00:24:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ]
+  },
   {
    "id": "c080e1089239",
    "tajuk": "Empat remaja berdepan tuduhan bunuh pelajar",
