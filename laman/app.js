@@ -100,13 +100,22 @@ function lukisUtama() {
   const baris = (b, nota) => {
     const li = el("li"), a = pautan(b, "", b.tajuk);
     a.lang = b.bahasa;
-    li.append(a, el("p", "", nota));
+    const p = el("p");
+    p.append(...[nota].flat());
+    li.append(a, p);
     return li;
   };
   const kumpulan = new Map(satukan(dalamTab("berita")).map((g) => [g.b.kumpulan, g]));
   const isu = (data.isu || []).map((id) => kumpulan.get(id)).filter(Boolean).map((g) => {
-    const portal = [...new Set([g.b, ...g.lain].map((x) => nS[x.sumber]))];
-    return baris(g.b, `${portal.length} portal: ${portal.join(", ")}`);
+    // Satu pautan setiap portal: laporan utama dahulu, kemudian laporan terbaharu portal itu.
+    const portal = new Map([[g.b.sumber, g.b]]);
+    for (const x of g.lain) if (!portal.has(x.sumber)) portal.set(x.sumber, x);
+    return baris(g.b, [`${portal.size} portal: `, ...[...portal.values()].flatMap((x, i) => {
+      const l = pautan(x, "portal", nS[x.sumber]);
+      l.title = x.tajuk;
+      l.setAttribute("aria-label", `${l.textContent}: ${x.tajuk}`);
+      return i ? [", ", l] : [l];
+    })]);
   });
   const rasmi = dalamTab("kpm").slice(0, 3).map((b) => baris(b, namaHari(fmtHari.format(new Date(b.masa)))));
   const panelRasmi = panel("p-rasmi", "Rasmi KPM", rasmi), semua = el("a", "semua", "Lihat semua kenyataan KPM");
