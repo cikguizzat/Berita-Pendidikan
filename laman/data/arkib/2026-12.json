@@ -2,6 +2,137 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "e9ba8cd78640",
+   "tajuk": "Fadhlina: Don't just protect bullying victims, help bullies too",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1605047/fadhlina-dont-just-protect-bullying-victims-help-bullies-too",
+   "sumber": "nst",
+   "masa": "2026-12-23T16:00:02Z",
+   "ringkasan": "KUALA LUMPUR: Bullying interventions must address both victims and perpetrators, rather than focusing solely on protecting victims or punishing those responsible, says Education Minister Datuk Seri Fadhlina Sidek.",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "929599627406",
+   "tajuk": "'It was difficult, but I had no choice,' says Fadhlina on SPM resit",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1605044/it-was-difficult-i-had-no-choice-says-fadhlina-spm-resit",
+   "sumber": "nst",
+   "masa": "2026-12-23T15:53:10Z",
+   "ringkasan": "KUALA LUMPUR: Education Minister Datuk Seri Fadhlina Sidek said the decision to require Sijil Pelajaran Malaysia (SPM) candidates to retake the affected papers following a question paper leak was extremely difficult…",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "54d8c61cce90",
+   "tajuk": "Fire destroys SPM candidate's revision notes days before exams",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1605035/fire-destroys-spm-candidates-revision-notes-days-exams",
+   "sumber": "nst",
+   "masa": "2026-12-23T15:08:30Z",
+   "ringkasan": "PORT DICKSON: An SPM candidate is facing difficulties preparing for his remaining papers after all his textbooks and revision notes were destroyed when his family's home in Taman PD Utama here caught fire on Monday.",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "64133d577fe9",
+   "tajuk": "SESI PERSEKOLAHAN 2027: 4 ATAU 19 JANUARI?",
+   "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/sesi-persekolahan-2027-4-atau-19-januari/",
+   "sumber": "rtm",
+   "masa": "2026-12-23T15:02:01Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "b22c597fd172",
+   "tajuk": "Rumah terbakar, kelengkapan sekolah dan nota SPM anak musnah",
+   "url": "https://www.bharian.com.my/berita/kes/2026/12/1773541/rumah-terbakar-kelengkapan-sekolah-dan-nota-spm-anak-musnah",
+   "sumber": "bharian",
+   "masa": "2026-12-23T14:25:37Z",
+   "ringkasan": "PORT DICKSON: Seorang calon sedang menduduki Sijil Pelajaran Malaysia (SPM) berdepan kesukaran selepas semua buku teks dan nota yang digunakan untuk menghadapi peperiksaan itu musnah apabila rumah didiami bersama…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "b22c597fd172"
+  },
+  {
+   "id": "f48432d06b10",
+   "tajuk": "Calon SPM buntu buku teks, nota musnah dalam kebakaran",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452399/calon-spm-buntu-buku-teks-nota-musnah-dalam-kebakaran",
+   "sumber": "hmetro",
+   "masa": "2026-12-23T13:58:34Z",
+   "ringkasan": "Port Dickson: Seorang calon sedang menduduki Sijil Pelajaran Malaysia (SPM) berdepan kesukaran apabila semua buku teks dan nota yang digunakan untuk menghadapi peperiksaan itu musnah apabila rumah didiami bersama…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "b22c597fd172"
+  },
+  {
+   "id": "d4a31a6fa8d0",
+   "tajuk": "Perkasakan Mobiliti dan TVET Negara, KPT Sempurnakan Penyerahan Kenderaan Baharu JPPKK",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNTNpMTZPU0ZzYmxvNjE3Ri1yclY5bzhVb0hKMUZOc2owOTJqVVpHOHBKVTFvdGFFdmZVSlluZlJ2ekVUa01NT2k0cUx5eUstUGVtUXdzYWFCV0ZOc3NLUjFKOGJ6T2c0Y205bFVuQVJOSW50OXNaY3FmcHFUcmU1cXV4RUFyVUh6RWtsMnlqamJ6Rmh6cDhDai1wcnFScG5oMGhkdHA1TzJiaGp1V0Fid2xmMUV4Vlh4UU4yZmI0VklMUElQNUNSRThnTEhxSzA?oc=5",
+   "sumber": "kpt",
+   "masa": "2026-12-23T11:32:59Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "a787e1fefe74",
+   "tajuk": "Batang Sadong: Isu sekolah daif, guru jadi tumpuan perbincangan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/batang-sadong-isu-sekolah-daif-guru-jadi-tumpuan-perbincangan/",
+   "sumber": "rtm",
+   "masa": "2026-12-23T11:23:48Z",
+   "ringkasan": "KUCHING, 23 Disember – Isu infrastruktur sekolah daif, kekurangan guru serta keperluan kemudahan pembelajaran antara perkara diberi perhatian dalam Sesi Perbincangan Kolaboratif Ahli Parlimen Batang Sadong, Rodiyah…",
+   "bahasa": "ms",
+   "kategori": [
+    "guru",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "39cf951fb86d",
    "tajuk": "PTANS mahu aktifkan sukan tinju di sekolah",
    "url": "https://www.hmetro.com.my/arena/lain/2026/12/1452331/ptans-mahu-aktifkan-sukan-tinju-di-sekolah",
@@ -484,6 +615,20 @@
    "kumpulan": "013456ee624b"
   },
   {
+   "id": "4cc1d1553a60",
+   "tajuk": "Hebahan Permohonan Bantuan Kewangan Orang Kurang Upaya (BKOKU) Bagi Pelajar Baharu Sesi Akademik 2026/2027",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTk5JWWFDeEluQVBJVHhtVmJLZGVvaUNvVXo1UWdtU0h1N0pyUk9QV0l2OWJnTnNhaUVkYjVKZGFuYjkzeTUzVlE3OHlia2JzcmpGcExfOHlqVkxkWXZSU0I0MW9aYWNQVXYzWlRWVmQ3UWVhNHFSaWtjOTFoZ0dJQmRmY005djF4NWlDdUNuVnhObm1SWU54SVROT1lvRTUyQ20tVlRnY2VGMFBRbVcwQkZ4NV9wdDF5R1BWdDRFT0RTMUlOSmxabDFqaW5UZzZGTi1keUw2WEdsNkk?oc=5",
+   "sumber": "kpt",
+   "masa": "2026-12-23T01:30:55Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "5e35a9040128",
    "tajuk": "Kolej Mara Gerik buka lembaran baharu pendidikan luar bandar",
    "url": "https://www.sinarharian.com.my/article/809719/suara-sinar/analisis-sinar/kolej-mara-gerik-buka-lembaran-baharu-pendidikan-luar-bandar",
@@ -738,6 +883,24 @@
    "lokasi": "my"
   },
   {
+   "id": "381227d82324",
+   "tajuk": "PTPTN, MAIM sedia tabungan pendidikan anak asnaf sejak lahir",
+   "url": "https://www.kosmo.com.my/2026/12/22/ptptn-maim-sedia-tabungan-pendidikan-anak-asnaf-sejak-lahir/",
+   "sumber": "kosmo",
+   "masa": "2026-12-22T13:35:00Z",
+   "ringkasan": "MELAKA – Perbadanan Tabung Pendidikan Tinggi Nasional (PTPTN) memperkukuh kerjasama strategik dengan Majlis Agama Islam Melaka (MAIM) bagi menyediakan tabungan pendidikan kepada anak-anak asnaf sejak awal kelahiran.",
+   "bahasa": "ms",
+   "kategori": [
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "381227d82324"
+  },
+  {
    "id": "417a420e77ff",
    "tajuk": "Perolehan kerja awalan kampus tetap Politeknik Kota Belud dijangka bermula 2028",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT2dCRlJ0Qml5Z3dCM19lN29qdGplMmVzZ1lyNnRIbnhXc0JMS1ZJaFVLNmV4UVJuZDY5V2Voc2hyTWQ0MGJtSkxPSGlEY1d1OTRjdFdSV0ZJOThWY0s4UmlOYTlVaFlqYjdaOTNpNmJmSDFTUXdFYktUR2tyUXN1WFdVYXNkNTNkVGNxcjVhV0NoaHlBbmRmaDl6bWJxMC14c09hNzFOZHpJMi1EWXF2ZVV6U0tfWDBCaWFzT0dxN0dFLTVRTzFHZzJWRmZVbnAyemVfdFVuN2x2VFBnQmk4d3ZPcVpOMnl4MHNZ?oc=5",
@@ -809,6 +972,20 @@
     "sekolah"
    ],
    "jenis": "berita"
+  },
+  {
+   "id": "2b4e442e4a2c",
+   "tajuk": "PTPTN-MAIM perkukuh kerjasama sedia tabung pendidikan anak asnaf",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HeGdONFYzeEtfR1pUQVhHbUJYQm9ma1hpQXF0QUhYQmh5LW40LTNPYUY2cGlaOGUzZURDSTZvc1Q0anh4RTE2dzF6Y01LMlBrbW5GSkdVaVBNNUxiMkE?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-22T08:17:14Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "381227d82324"
   },
   {
    "id": "c2b85ad786af",
@@ -2463,9 +2640,9 @@
    "kumpulan": "99cab97b4204"
   },
   {
-   "id": "324a4beccbc2",
+   "id": "6fa3c8a7add0",
    "tajuk": "MARA pastikan pelajar miskin tidak tercicir daftar MRSM",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkNmYUl4YWtUY082VTUteTBKVU1sOHNUTWl5aE95T0JpVWt2YmtaRXJ5ZEMyVWxKY29DaGI5bHVIbTBlQjhvVDJvWEs5MUV0Vm1EcENYSlNSd3A4d2p6M3ljYzB4alZqRWZiOS03UWt2UU5XSnlEd3g0Yzl6RTIwLVFMRXhjWXNzdFBRSUdJS1EtbndKMVVqYnA2V0VpRlRPbUFYaUtVUTdETjRmX3NLTjg1V21HRTYwcTRUZdIBrwFBVV95cUxPLVc3OUNSTHB0bF9DNFR2WE5BRzI4MFpXZnVoUUV4SzZLbjhvRUJnNnpCeWNzYVFqNV9JNEM2Ui1SSWp4clBUbGtvazRmUHA3V0hXc2ZKVzNyUkFMNl9MbEdvOTl4NnBNYWlVVnd2U29LbmQtVmtKT2xjZmd6NldEQWtWWFRMcnJkNWx0ai0xdEszcVpINTdkMkJwTVQzVGtWSVJKSmhRSU1ibWF2cmtJ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1duaXlkZ0dDaEdrUy04blRSVVg3T3hzQllKSk8xUTlyTUs2TjFZcko2TWtOUTU5QjljZUpHejRLRERWbWJ6TEhmNEIzbWppeFo1VG5YN1FnVHYwTE85TVhiYzdHUnhleG9QR2ZETllFM2FDWnl2Tk5raG1aZHhDMXJlQVhKSFVoWmh1Rkl1TE4tTUhuMDFuWGZfclZMeVd5YWVuQ0w1Tm95Z9IBrwFBVV95cUxPLVc3OUNSTHB0bF9DNFR2WE5BRzI4MFpXZnVoUUV4SzZLbjhvRUJnNnpCeWNzYVFqNV9JNEM2Ui1SSWp4clBUbGtvazRmUHA3V0hXc2ZKVzNyUkFMNl9MbEdvOTl4NnBNYWlVVnd2U29LbmQtVmtKT2xjZmd6NldEQWtWWFRMcnJkNWx0ai0xdEszcVpINTdkMkJwTVQzVGtWSVJKSmhRSU1ibWF2cmtJ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-19T05:01:27Z",
    "ringkasan": "",
@@ -3478,6 +3655,20 @@
    ],
    "jenis": "berita",
    "kumpulan": "052bff33218d"
+  },
+  {
+   "id": "3092dd9c53ce",
+   "tajuk": "Fadhlina: Scrapping school sports competitions not the solution",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByY1N6RzNyVE1kSnE0bVkwaTJFcDJwT3pVNG5YTkloZGs2aW1SOTFLRXJkeVBaNUJlNURRQm1MeXFZWThzTkpTMUNLTjRGN0YtXzZpSEFGVC1QYzl0OWg2OXFwYmZER1llZnNlaHpRNnZhaElYbURzbU1VcHpKb00?oc=5",
+   "sumber": "nst",
+   "masa": "2026-12-17T13:31:27Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "b962d7535b91",

@@ -1,8 +1,10 @@
 {
- "dikemaskini": "2026-12-23T11:22:18Z",
+ "dikemaskini": "2026-12-23T16:10:59Z",
  "suapan": {
-  "berjaya": 71,
-  "gagal": []
+  "berjaya": 70,
+  "gagal": [
+   "Suapan Utusan Malaysia"
+  ]
  },
  "sumber": [
   {
@@ -107,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 263
+   "bil": 273
   },
   {
    "bulan": "2026-11",
@@ -118,10 +120,1014 @@
   "20881889aa9d",
   "78bf3686d18f",
   "0a506be57e8a",
-  "013456ee624b",
-  "176f3ba0f3d6"
+  "013456ee624b"
+ ],
+ "jejak": [
+  {
+   "id": "kebocoran-spm",
+   "tajuk": "Kebocoran kertas SPM 2026",
+   "terang": "Dakwaan kebocoran soalan, kes mahkamah dan peperiksaan yang dijadualkan semula.",
+   "laporan": 52,
+   "portal": 12,
+   "hari": [
+    {
+     "tarikh": "2026-12-23",
+     "peristiwa": [
+      {
+       "tajuk": "Tuition Second Chance bantu calon SPM ulangan percuma",
+       "url": "https://www.hmetro.com.my/taxonomy/term/2057/2026/12/1452147/tuition-second-chance-bantu-calon-spm-ulangan-percuma",
+       "sumber": "hmetro",
+       "bahasa": "ms",
+       "lain": []
+      },
+      {
+       "tajuk": "'It was difficult, but I had no choice,' says Fadhlina on SPM resit",
+       "url": "https://www.nst.com.my/news/nation/2026/12/1605044/it-was-difficult-i-had-no-choice-says-fadhlina-spm-resit",
+       "sumber": "nst",
+       "bahasa": "en",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
+    {
+     "tarikh": "2026-12-22",
+     "peristiwa": [
+      {
+       "tajuk": "Three teachers in SPM paper leak case get RM30,000 bail each, barred from schools until end of resits",
+       "url": "https://www.malaymail.com/news/malaysia/2026/12/22/three-teachers-in-spm-paper-leak-case-get-rm30000-bail-each-barred-from-schools-until-end-of-resits/248046",
+       "sumber": "malaymail",
+       "bahasa": "en",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
+    {
+     "tarikh": "2026-12-21",
+     "peristiwa": [
+      {
+       "tajuk": "SPM bocor: Tiga guru dibenarkan ikat jamin RM30,000 setiap seorang",
+       "url": "https://www.utusan.com.my/nasional/2026/12/spm-bocor-tiga-guru-dibenarkan-ikat-jamin-rm30000-setiap-seorang/",
+       "sumber": "utusan",
+       "bahasa": "ms",
+       "lain": [
+        {
+         "tajuk": "SPM bocor: Mahkamah Tinggi benarkan tiga guru diikat jamin RM30,000 seorang",
+         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdlhaajVMcUpvak81czE5TnRpd3N0V1JxaV9XM0o5cVlMVHVUeXlZd29hNGgzbDZBUkRPX3d1elZDN2RkM0NIaVhuaGRCYU5rVWtMU1hVS2NadmVrTnhudUkySlBIeHppLWd3OHhRZE40SUxHcjkxYVQ4NDQyTm0xcjk5WEVPRldTcXI3RS15SHVDcHhpam53NENPZGFNMThWYjdPZkRaMHhTOFpoS1paY3lWOXNvb011dXMwbEp5VzdRa2gtQW5uSFUyTWY1UdIBXEFVX3lxTE1yMnNrc0R1LWV5a1RwUmRxeWhIZ2pERlQySkJ4VDZfZm05cnNQNXdUb3VqVzRsNWM5YzRYWVd4UFhXMVhQczMtVnJsYzNXcGhYRzZBOFBkbFRGOGhX?oc=5",
+         "sumber": "sinar",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "Three teachers in SPM leak case granted RM30,000 bail each [WATCH]",
+         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWHM3TVZENVc2cnhOb3BMcHpVYVd6am9wMnhWSnY1Y0dVcHZSUEdGX01rSHdoUEItTXR2UGo0anR4dm53RzU3ZUh0NDJsb0lheVF2eWE0cm5oSXFGeEJFcFVLaEx0S1pCbDNraW9URFB3djRhN0ZnUENXaE9hbk56QUlkc29tMUtReDBNMjhsZFIxYWpkWTcxRUhDbFY2XzNIV2VXYzBabWhzc0VmZzVUNtIBtgFBVV95cUxPRXp3ck1iSWY5dDVoMmtzQ2lYWllZTWNnNkFkbXY4UThFa01USzhlRmc5QnEtXzB3LVhWQWRMdmppbzFoM1ZQTFA2SVNBTEV1eWZ3clJEZWlXd3o3ZmJQcHIyelVFQVdhUTJqUjlIeGE1clRmOGtOcEo5UG1iWVFOSW9QLUlFMFRDTGlBZmRZTFRzeWZRUFRidElCb1RZZXlkT1FmQktPR1JhSGMydFozTE5uaUoxZw?oc=5",
+         "sumber": "nst",
+         "bahasa": "en"
+        },
+        {
+         "tajuk": "Kes bocor kertas SPM: Tiga guru dibenar ikat jamin RM30,000 seorang",
+         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT2hnRFBUT3pWTVNXVmZPaEV4QzVpTHlLTjQtWlhOa1NtSnZfdzQzLTJ4X2Z1R2lfcEM0LTFMR2phRl9RWHdncmZRT1BhdFJOQlY4WUxvZHdUNVdxczd1MUU3LUZ3a0lzUjVyOFdfRXdBRkwya0dCNDJEa1NnTExNRksxbU9jUUNPV2NHYnlobFlwWGZ2cXpvVGlQNmIxRXJ2UU9qRnd4VjhIdlNCazloN2p3Wk8zb1E0SFFkOWpaVEV2aFk0NmNyYkR3dVoxUVdGNlZOOFRCMGY?oc=5",
+         "sumber": "rtm",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "3 guru kes kertas soalan SPM bocor dibenarkan diikat jamin RM30,000 seorang",
+         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQTZKaWhTRVU3Sy1rZlhJV3dMbktqcmZMYVJmbVF1V25NYWFMRXJvMVQwdU5CMENTSTFYMFpKcmpXZTF6ZTRBeGptWTNIVVpRa21yLWtsbDlDUUlKNlg4cUR2V01nWTFlVjE0N0ZTVEJRR19fY0xpZndYbmJfREFHZkJGM3AzRUJ5OXJJT1BCWjV4SVgwOW9CYzVGQnBzQ1ZGaVFWUzlFZFBKTmpCSWFhT0wwTVpOeXlzd09CQ1VFX0V5YU3SAcgBQVVfeXFMTWtPWDQ5dElCUm1xTWU0TlB1UlVNUGhsN2lEQko5M0xZejZ0RkV2c01ZSFd2NFVzeFRvSElBekYwQ3UzbGptdjU0NFB4WFNoWWFRazByam1RQzNZTld6UVR5aWxJS0RsTWx6MmNiNUd3ek1BcWhzdktCdkIyMEs2bTcteXBRbUZqa3luNFh0dG1RMVRKNVpIdGw3ejl6Sy1jZ3Q5VDczOHlkcnV2T3RXNEdTVkNwX290bTdVZjhNYllfUlZFY1FXSHc?oc=5",
+         "sumber": "bharian",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "Ipoh court grants bail to three teachers in SPM leak case",
+         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHlwQWJNWDVCdE94YVpzMk1UUnNNVi1idFMxbmJDRFNITWJaNjFDN0ozZU5xMl8xekg3NGJxam1GZWJ0azhIV2RxMlZTSWtZRTZkYWR2aUN6U0ZTUUVpaDRGQUdPcnNtbnRjamhaYy1Jd2NyamVzUFZmaUszN19TeExTREJRQ1NEUm9FdldiSmhRZEw2dkVScUFMQ0psdW9LZFpYeHZLdnR4RjQ?oc=5",
+         "sumber": "thestar",
+         "bahasa": "en"
+        },
+        {
+         "tajuk": "Kes soalan SPM bocor: Tiga guru dibenar ikat jamin RM30,000",
+         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHlnQTNNWHlwYXlkV2hPMlh5eDFfZ2dsUjJBVk9WN1ZEMWpJdGJKOUszOEhDZ2NGWGdwcEN3UjNDQjd0b3Fxa3FPMzV5SkVZMTJZSU1CY3NoeTVsSUMwdkVqNnFJd2NoRFozUjBlNHZfR1BFb2hENVpkVXBERjI1cEJENEJ2MUZ0cGhqM0t6YjBlcHF3U2hQQVVjN0RHeXk1LWRrWjdtSzNOSExOdjZwWkF3SXVBY0JNMWROWTJFRdIBsgFBVV95cUxPRFlEX201cDktdWZmRW5TdHFuZHpXT0RPS2FvY3pyX2tiTDEycEJQczNYQzB6TUdSLXVvZVNBcmNaUFJBWVZsUjN4ampHSlF3VE9xN3NqMXQ3UFYtcXBBLW12Y1BjWG9VOHdSal9fSmd5WmFxajlKSkpRTy1TWUJXdmV5MUtmZjdRTWVVVWQ0aDF3TURHOVN4VXd0NTVYcmhZMm9NUjNzX0stYW1fY29pcWdn?oc=5",
+         "sumber": "hmetro",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "Kes SPM Bocor: Tiga guru dibenar ikat jamin RM30,000 seorang",
+         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHBxT3lESlVlSzM0bHFLcVlLMndBWjVwbWY1cnZGMTkzWl9KNVR2bzh3STJKenFFUUxXUlJsenZHd1ktQmV3b3FvOVVlMllRT21YM0RpVzlDZE1VUjdZRVZEQ3hmaFhhYVp2WlprX3BKYzloaGprRW9DcmxlSi1QZlJyUmN0OWpTel9yV2tjMUozZE13TVlBV2FyTy1DdFZzUGFhdENzUWlDbkJnbmlSbQ?oc=5",
+         "sumber": "awani",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "SPM bocor: 3 guru dibenar diikat jamin RM30,000 seorang",
+         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcElpYUlYQWtKRXBKOS1OZGhmSmQ1NzhDUmtoNkRZWGZBNklVbVVBenNrdm5xSmMyYkJHeXpjTmlSeTlkWGlONVp1VkFDWkdiTEpUZFFOamU0VjRTT1FfOWhqdmloS0RndFowVDQteDl0MTU0V3hmWERLN0JiRGZMR2pFbkZhUXlSUEs3Z3VMWVh6VjdQYXc?oc=5",
+         "sumber": "kosmo",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "SPM Bocor: Mahkamah Tinggi Benar Tiga Guru Masing-masing Diikat Jamin RM30,000",
+         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01UjRGN05BemtMWU9kT1c3OWdpdWJOV1BWS1pHTE0zeFFxc240MjBoUVpINVR3RDJKcFVZQjhMbUxqSlJjcm8ySmJENF94UTRVN21VR3lnU3RkQmJyUlFVU2Eyazhkb0hhYm5fXzluRkU?oc=5",
+         "sumber": "bernama",
+         "bahasa": "ms"
+        }
+       ]
+      },
+      {
+       "tajuk": "Usah panik, jadikan SPM ulangan peluang kedua",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclRNUWlaOFBNQUxwQVctQnNiNEp0cnlGMGdibTVZblJLejNNTmRsLUEwd3RuT1RlcE5ldkdnMmxNQmRFeDcxRC1ZSGgxRDBMN2R6RGc3S1VYMUt6eTN6c2kzdnd5ZjF2N0FUanlwUmZGQ3dZQk5sV09ZWVVqdENkX0lLMGNFV04xdTdCYWcybTl0WXVSMlNZZURMcFBSa1B0d1lLSVZR0gGrAUFVX3lxTE0wWUE2bndOU3JfRjBFN0l2WjRzbmVYNjVleHRUeHhpSFpSRkQ1UzNhR1R2dUExc2RzZGtWOU40R3ZrUElhN1VOTUtFejRYYXlyYThzWEN4SnYwTmZMQlh0aV9BNGZIT0hDZlFJUjdXc0RsYVNIdDBzZFNJSm9Ca2trbGJ2dXBWLVlDTmFRbHR2SVNyOTlDcUpOTEJQa1ljbHVXT0I4NkRKNmFubw?oc=5",
+       "sumber": "bharian",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 1
+    },
+    {
+     "tarikh": "2026-12-20",
+     "peristiwa": [
+      {
+       "tajuk": "SPM ulangan: Ibu bapa bayar kelas online RM45 sejam",
+       "url": "https://www.kosmo.com.my/2026/12/20/spm-ulangan-ibu-bapa-bayar-kelas-online-rm45-sejam/",
+       "sumber": "kosmo",
+       "bahasa": "ms",
+       "lain": []
+      },
+      {
+       "tajuk": "SPM ulangan: Hanya cuti 2 hari, sebelum sambung ulang kaji",
+       "url": "https://www.kosmo.com.my/2026/12/20/spm-ulangan-hanya-cuti-2-hari-sebelum-sambung-ulang-kaji/",
+       "sumber": "kosmo",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
+    {
+     "tarikh": "2026-12-18",
+     "peristiwa": [
+      {
+       "tajuk": "SPM bocor: Mahkamah tetapkan 21 Disember dengar permohonan jaminan tiga guru",
+       "url": "https://www.kosmo.com.my/2026/12/18/spm-bocor-mahkamah-tetapkan-21-disember-dengar-permohonan-jaminan-tiga-guru/",
+       "sumber": "kosmo",
+       "bahasa": "ms",
+       "lain": [
+        {
+         "tajuk": "High Court sets Dec 21 to hear bail appeals of three teachers in SPM leak case",
+         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaEhCZW5jaVBYVENsUDJhVFpMd3Q2VlloanJZS0xfclZ3dlRDdXlKa2FTdnUwc2trWG43ZWR5ZXBGT3d5ZVRyd3dVS3ZrVnM2cDMxNncxOUJfbUFOd0tRMThHRnVSSk5KVTVyMG9TeFZVcTljMGNlcXNHamNtZ1BNQ2YybXJ6QXZDSGF5Z0ZJZEJObWhUWGdGNUxxWi1PTDVIdnBaeHlFdGl2R05EYVNRODF4d0ppcmxjSWVHWnNDSFJ3T01RTEE0?oc=5",
+         "sumber": "thestar",
+         "bahasa": "en"
+        },
+        {
+         "tajuk": "Permohonan ikat jamin tiga guru terkait soalan SPM bocor didengar Mahkamah Tinggi Isnin ini",
+         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOa1l3MnpudUw2a0JrMkFqdHVFY0J0Y3NEUVVYWVJueU5fRWFwSzFWSTVtODRUcm5BdFNFcDdmX3lDRXVzZ0J3UGdRTS1YQmExT3prZWNBWHJnUUhNeHM4eXRrak1ycmxHa1FGdGptZDFwSlFQU1ZEMTc1di1LaWtUS0VFZHZNeC1Y?oc=5",
+         "sumber": "bharian",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "Kes kebocoran kertas SPM, tiga guru mohon jaminan di mahkamah tinggi",
+         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZUZXV0lzSlEzVm1PeC1sV0xYaEM0T3E4VDdDTXRfbWZ3VVQ3MWxpM1JkbDJtSVZaMTlPaU81NVJlbHVoRmRhV3ZtTDRaZFItS0pZRzVOSThKYkpLcjhIUEpVbUl3dzJQeDNuU0I0RzFhSUdWQ1dMbWF3YmtZemtKaHloTENZUks1TFNhVmJDWXhmbXAzMG9QTnlSd2pEMXpNM3RkRGJIN0VJNGVpZ0JheWpQTlRkU3VPTnBybkdWUmxZWjlkbmVGWG1mZEFlUQ?oc=5",
+         "sumber": "rtm",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "Kertas SPM bocor: Permohonan jaminan tiga guru didengar Isnin depan",
+         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVM5VnhWVFJFSlVUSHByUXdpekpOUng3ZllFZkE1cnV4NXJJdUxGeF9LVzFSTHNxamphaXltTVFlcUQyZ2pMbHZocnNEb0k5Zm9VVFduRExMMkdSd3JtR18yanQ4bzRPM3lWOE9GUGl1QWNDRXVHRm9wQi13S1pxS001VDlQcEVQZE1kRXhCWmtfekFMa3BLWjBQdlNQb2lvZGVqMmVGMkdlMFZSN2UyVE4wUV9pWmFS0gG-AUFVX3lxTE5GZUUwcmJ0akJKd0d5aFpDbkJCZUROTU9KbW5pdk8yNXlMa1J4U0RmamFXc05aTDN4QTFENk54VVB4TEpFY21SSVVfRmVoZFZlMDNILTRxYTgxank0dXBtdDVpTGMzWjBvWXFqc3JtTkdHWDEtVmFTRi0yUjFMWjktS3Rsb01JNm5VMXJ4dHN4V0NSUDdjSHNkRExOY09PRVRBaVVuWnZhNlZHdldOTFFNRUdlODRzclFGZ3dhd3c?oc=5",
+         "sumber": "hmetro",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "SPM paper leak: Three teachers' bail applications to be heard on Monday",
+         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHZoRVIyOXJPc2FpZXBhYkN4RzlkMk0xa0MtYXlSZkhBSTcxSElydVJVUFk0ZmxhNU1SMGJEcWJTalJ2WFprdlMzMDYxNTFIblVBQXMtc2U1SnhpUUt2RHZFWGE3eGlHR18yenRqUEtuWUdDRVVmMEswb2pSekdKeVNzWjlVQ2dPM3VrRFVTa0xncFlFVGkwX0VDeEpfX09DeEN3ZUpNd1BCdGVXSVJrTkhXdTbSAboBQVVfeXFMT2ZlSmFMNTc4OC11aHFhNUZfVnZXbG1VZU5BTXBsU0l3QUpCWjh0MGRVeFViOHJZNXpYTXBwdWxqUEFCZnVONXo1OWRzblRmS2Q1RndOaVI0ZUNyU2V5U191aXVwSUhpbmFDY0tTX3BiVWotZDhFRmdoWncyTWZjaDBOTkdNN2I5ZU03d2tyMVBGeUxqaHVzazBJSUM3YVR5cWJGdFNBcVlUbDJIRU5vZGM3ME5xZktfRmJn?oc=5",
+         "sumber": "nst",
+         "bahasa": "en"
+        },
+        {
+         "tajuk": "SPM bocor: Mahkamah tetapkan 21 Dis dengar permohonan jaminan tiga guru",
+         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdnhGZnp4SWF3cTF0NGxwd3hwVWdmRUJuenJvNHY3YUF3OHpOa1FiX092RGJYTG9lU010WjEwN0lYWllSQ29tTURUZzJlS2hlX2swMUhCbnl0X1JCOG5QaW03S0ExTkFOSEZHekRxbThlVnNibUNsbFlLRkM1Y090Nlk0N2dkR1BLNEtMOFJFRFFpOVd1UlBVdzdPa05OMm13NUViOFNZdnJfVjJIZ2VSaVI1QQ?oc=5",
+         "sumber": "awani",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "SPM paper leak: High Court in Perak to hear three teachers’ bail bids on Dec 21",
+         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY2FSR2NheGpmamo3Zi1RYUpmYzc1RlJIMTRsaW9JbERyd3p3V0lSblRNZ3BnaTd0Sy1fX3NRSXFUcm1VRl9za0hZcFJ1S1pSQ0dlVGdld21DbmRkRk1pVEZrZ1ZSeWp4QlhpQW1fdlpyNTR2UG9wSnMwS3V3Qkh4U2VaMnpqOVA3UnBhNkxxbkhqc2VBQ0NiVnRrc1UxQ2dHVzRfdkh0T25iSV9CYzF0c2RNRTlPbzVTSHZaWjhLa0h1RkI5VUJSYzhSY1BIQXdj0gHWAUFVX3lxTFB1TkhlZ0NyeUkzQ0k0N3Q3SVVMVTc0MkFYVmlrSmZGVUhjUFlMVlo3eGY5ZWJGdjJoWjhjdjhUeFR5emhwUk0xM251V2RqSVhfeHdfdTdmU0dDMVpqVlVzZGhfRE5lLTZLYTI1TXk2ekFVS1cxZ01SVWFvdWFuaDZGX1BXS2ZQVzRiZ1oxbThEaWVqNkVjUWY2TmdNMllnRUJYX0ZNQ291MjRHY2hJT25ETlVnMTFtOU42bWtnTmhTaXdGajRTb0Q0aW1EZ0daT0pTemhnRnc?oc=5",
+         "sumber": "malaymail",
+         "bahasa": "en"
+        }
+       ]
+      },
+      {
+       "tajuk": "#NSTviral: Police-escorted lorries spark speculation over SPM resit papers",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamdjcjMtdjNTemxNVmdBZlBGOGpxN3FnRlFWU1JfRjdBTXp6b2piZm1xalVlcTRycG43dkNsaFhlSE9XdVhRaFZ4Ti1qczZDT0p6QXVra2VZUWMtTWJfN2U0WG1IWGRaX0FQMjJ6RmZyLUJnTm1JNE0ydjhDTU9iRUd2TXhaNlk4Mkk3N0ducGhVbktvMWhyTFhPZS1SZ1lsX2NVclE5UWVSTFMyRm9CT09oY1RfbFBzLXhV0gHAAUFVX3lxTFBLMTlOTDNPaFkzSXY0R1pFU2VTRmpCS0JybFMwdjg3aVhFSFR2Y2FwT3BxQTQzUUZwamdmdzRBSjBBX3kzNVJQZXYwTWUxTTZNZUMzZmlHTVFoVVA1OFhuN3NYTTFIM1VSNnFMSHgyNE1LdXRxaTlZdTBXUlhuOTBYdmdDU2xjMkdzUWdQMVV1bGR2N25TeWcwYS16akpxVG5ZcEdaU0M3M2trdVFjVWQyWGR6bklMV3otWWdaSklWZQ?oc=5",
+       "sumber": "nst",
+       "bahasa": "en",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
+    {
+     "tarikh": "2026-12-17",
+     "peristiwa": [
+      {
+       "tajuk": "Fadhlina: SPM candidates must not let paper leak derail their dreams",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83bElmY19Sek15RFhvX2FIVTliQmpPSnE2MG9PdFdWMG1STWk2a3NlbGlOdG9XUXJxZDFzSW0xZFFwd2QwWDNtYjBkQllXMU5jOGRzeG42MXNUUzdhYjFQVEV6WjljMGd0bkwxRDUzRDFyWWRkWGplbjFzN2t2eW8?oc=5",
+       "sumber": "nst",
+       "bahasa": "en",
+       "lain": []
+      },
+      {
+       "tajuk": "More support for Perak SPM candidates ahead of resit",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcGMyeE1IVXZTYWc0Z1BIWjRCWnlrSFotZ3RTUVFPbjVfZDVZdWVhR0RQb0hvNUNIV1dFVTVjWmZJMDhRblU0RGlINlBiU0lHalkwV0pWU2JJYzhETXp2MXhRQVNveGpPUUEyMUpGN2FNamxqU3hjNnJpVEl6ZklvdzhNaW5UNWxVNEkwX3dkU0xwd3JPaUtSN09vWmnSAaIBQVVfeXFMTm5Cc0x5MVJ4YXhkNHhoSUxTUEFyeUkzbXZsbVpEajBPdWJnQzNkdGg5MUVpektydFpFYUpsaXdoUEgzUVVfazQwV1BncW1Jbm1DLVhXem9FbDB0RloyYkRCYmQ4blRlOTNzb1dCUllvaEhHU3NNZ0lSLWl2WHptV1dMSktzZDBDLUJCMkZ5TmxXcjdmdFE3SHV2Sms5ZEE3enBn?oc=5",
+       "sumber": "nst",
+       "bahasa": "en",
+       "lain": []
+      }
+     ],
+     "lagi": 6
+    },
+    {
+     "tarikh": "2026-12-16",
+     "peristiwa": [
+      {
+       "tajuk": "SPM bocor: 40 keterangan saksi diambil – Polis",
+       "url": "https://www.kosmo.com.my/2026/12/16/spm-bocor-40-keterangan-saksi-diambil-polis/",
+       "sumber": "kosmo",
+       "bahasa": "ms",
+       "lain": [
+        {
+         "tajuk": "SPM bocor: Polis telah rakam keterangan 40 saksi",
+         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbHdCRXJaZHJRTmtRR0ZSWG5MWUtxYnowOTNmOENkTlhHWWNFS1JhdTBtT0JzODJRQk5LakppNnpoeUdNdlZzM1FiVGF4aHdCalhSVzBRbGg1Yndpek9ZdE9abUxWZGR0SjhKVjdrOUxockpLR2dSQmljMUhSUHB5NVZjWTh6Z0hJODA4UzUwWGRtdTlv?oc=5",
+         "sumber": "awani",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "SPM paper leak: Police record statements from 40 witnesses, say Education Ministry to decide on exam vault",
+         "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaTFpMm1JcFNOMG1UUmFuR1diRkFwb1ZhSDJsNHZvWmN4a2ZXSlpXZGtRQkd1a2JndURpUTBoTUFodFF2WmM0S0kxVFM1a1pQSVNJUjlYWm0ybC1lSTRmbWxQQjg2bEVodGJSY3JrSk0yN2pnT0RyN1FqNEhyakY5VmtQY1M5MzNRa0c2WE43ZFhYRUhFVnJ0LU0weDJheU1wOVZUa0FwdkpsOEJoN2ZPcnFOREFMSVlRRlBjSnR0elhLSlo5aTlUdEdsM1NFaVFSaE8yalk0NWRvbXcxRENPR3RZelY3Y0pzZlRBUEVFSEN4Rlgt0gH6AUFVX3lxTE1FS0o0VVhleTYtVi1RMUhoTkFFU2xEYTRKa2U3RHVXYVdaSFpzdV8wN0ljQno0a2Y4SWU3YmwxZHpwMGhBMjF3UUtVV2wwYi12czZ4TFNzVGhYSzB1Snc3WEN4ZDJ3dDFpZUZQVjNsLXR6YWplNFRLcl9PdnEzY2pxMk8xb0FBNTJjVTNVU2ZXS2lENG5iY0ZSNkF5bGl3N2poVWpaaG5neS1vN0w4TmZodUZUbnZJOUxmUzdtMkxZdDZHcU5kM0RHeFdFVUg1Y2FhSmZrTUZCakRRX1RQX0pITVJBajBGOGxVeE1XODJIS0xjSWVoOFN1bWc?oc=5",
+         "sumber": "malaymail",
+         "bahasa": "en"
+        },
+        {
+         "tajuk": "Cops record 40 statements in SPM paper leak probe, investigating alleged sales",
+         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNd0FUT2ZMNTVVUS12aDFvRThSV0NSekFqWUtWWXZsUm5sLTNvOGZVeGpLdHBTZklfRkFCTkJqdTc5ZWFYd0VyZlZHcl9ycXVIQUdJWEpnSEhEd0N1dVBvVmJQUDNQZFJPazVYbnoyRkNnZy1DTEwyM0UwRVFrTUZ4WjZuMVlVcy1WbG9PbW5ubjE4Yzk0UTBJSkx4SFM5eDdHQjg1UkxkMlNVRFhkbU5VN0FqSG5ha3VHSDEzNFRBV1JxLVJVZUE?oc=5",
+         "sumber": "thestar",
+         "bahasa": "en"
+        }
+       ]
+      },
+      {
+       "tajuk": "Education Ministry to decide fate of SMK Pinji exam vault",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTXJPUTliRTBZcGdraHBWalB0Tk9zQXlrVVRnUzQ4dEdNdnkxVi0ybzQwM0JyQjVESzh1ZVZiOGlSYTRYMU5UVTJXQjU5dGlFWkJFZV9ySHh0LVV4bXVNZU45SUFCcjZ4T3h6dnpTVWFsVk05YzFiNzRHaG0zV0pfVTdEaUhPVWJfVDNKOVdDS2hsUEZWLXh2OHZicW52V0NjWWhfTtIBqgFBVV95cUxOclUtTF9zZFhjVHd3Q05GcE1wdG1WbVZHRGRFc2lkdklTUjVDM3g4Umw3UGlRcjd2eHNwUUNxQW96RTE5SUVxM1BOcHQ4d201aWVCVkRZcUx3eWZ0em1EX2p2ajFOMWpsWTRVZFRrNFpwTm8xUGxZZWNIUUdqVHJ1ZE5lczEzNl92WWY1dklBQmJvYVJ2OVRvUGhfYWdNU3RjelB6bTVrY1pMQQ?oc=5",
+       "sumber": "nst",
+       "bahasa": "en",
+       "lain": [
+        {
+         "tajuk": "KPM akan tentukan status bilik kebal SPM SMK Pinji - Polis Perak",
+         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdV9YUVlTYmo2SnJiOVozd1FtTmd6cFBuTkQ0dWxZQzdSVEN5M29lMV9VaWVlWmZja2dmVjFsQnhuOTJrRTREeTRYMU5lZnBTTU1Ubm9HUVBTdWtnNEF3MnJUbUtjWDRMbl9jZjRfYkpUNTNyOFBpYUp5VUJTQjV2QTZDTnFjVEszN19nSWp6WWZDeVJlMWVURGVfME8xUUxvdUxYaVZqOUZZaEt5U1BtWmVtUEhzVHNvajR0VmRNMU81VmpySmNUcW9zeXVlazFn0gHDAUFVX3lxTFBvQzUxVjNJMzdvRGItNnNJdTJfdWxjVGliNHBLQ1JEeE9EQ2FYU19TOHdSc2RaSy1YeTRiY1JMLTRvVXRJWFViX1JnamhHdnY0Rk5GMERVM0huWjNtTVp0SW9wVGRObS1Oa1NTams3N19kdzZGSWpuM3hrUkxSM2NuOTk4cmxVV2NvQTEyY2tKTF9MWG95cUFCOHZIMkZDWEZKS29PaWRXWVdWZFdlSlQxTUE3X080SExra1AzeU5yYjhnRQ?oc=5",
+         "sumber": "bharian",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "KPM tentukan status penggunaan bilik kebal peperiksaan SMK Pinji, polis tidak sita",
+         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZGdhMmlqdXo4eVNMRW93Wk9TUV9JV0dZbklDSG1qV1hOODgzZjREdU8wYU5IOS1GNTVIOGY0UGd0MGtqNWJnaVRibmZldXUwY05VeUFYOWw3QVc3SjFBOXE3NFVjUk5VZ09feHNCaHZ4YU1Ld01fREFpbEJUYVZZZEV1T19IWUlRU1lvVkJ0dFBZajRreGlrd1RGQTdfaWxxY0VsSkcyNS0tX1RnZndaNmhuU3lFYVpoT1R6YmJB0gHDAUFVX3lxTFBFc3lxY3FPZTJXeHNqYmZDMl9TMmdXUjV6SENMRnJGMVFjX2JaNE9Fa3hFZE9LVkZGM0R1VHhxd2lLMGhfOGVuVkRoZDQxMVRVQ3k3em9zcXNvZ0lRZnFyQzdpaHpPSThxY0pxV3FmNHhyNmxVNzNtTjZSNkw0b2xuS3JXNEFIaVQycVFid2I0dWM4V1dLVXZueWRqbWJaeUhCdnFJdVpLdURHZzFDdW5aaVNjZk9EamdwSHJMZGM3TnNsNA?oc=5",
+         "sumber": "hmetro",
+         "bahasa": "ms"
+        }
+       ]
+      }
+     ],
+     "lagi": 1
+    },
+    {
+     "tarikh": "2026-12-05",
+     "peristiwa": [
+      {
+       "tajuk": "SPM 2026 dijadualkan semula pada 11 hingga 18 Jan 2027 - Lembaga Peperiksaan",
+       "url": "https://www.bernama.com/bm/am/news.php?id=2644250",
+       "sumber": "bernama",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
+    {
+     "tarikh": "2026-12-03",
+     "peristiwa": [
+      {
+       "tajuk": "Kertas SPM bocor: Pesalah wajar berdepan pendakwaan jenayah - Anuar",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTdYUmZUTUswazJPQW9qSnR0akx3OWs0X3dnTDRmWFZ4amtTS09kOFZFeFFSYVlKVTRNcXVoa0RPb0tuTmg5REtQMVhWYjFjei1nYjRfRDF6eGtfbU1peUZrWlBPNzZPeHp1MUpRa1RIRUJmN0VsVjRGZ25hVkNlbDFWSTE4NWpVWHZHN3ZXMjIzVUZHa0V6ZzlUNUNHdEh6clBaMTR1SDJKUUE?oc=5",
+       "sumber": "awani",
+       "bahasa": "ms",
+       "lain": []
+      },
+      {
+       "tajuk": "Kertas SPM bocor: Pengkhianatan amanah, kegagalan integriti individu",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzU1N09oVDNWbUpRbU1xQjVQYkZrcmVwV0pzNUd2V2YzNXYtSkxzUGhoLUFvemhQMnRYXy10M0Mwa1hyMG0zdTVGbHpqVFFZOHRUeERjemNMd1VkQkU2ZnFyQmY3dWItSFZTZjd4dmltYlpWdkcxdnB0cXFubU5HSUtaMktwQVF6V0F4cUROamhGVGk3YjdocTBWY3dIczF0Ql9rSmJLY2x4NjluM3VGRjJPTFVLS2l1eU4taDctZ0hHQTB40gFcQVVfeXFMUFhkQm5maElLNE5yQkYtYUhUTjk0ZWZGcFU4SGQtNnVzZldmS1lSeTJTM29QMlRQN3A5eEV4b1lFejEzT1NETnhaV0ttQ1pDbi1XbVd1MERXc080UTI?oc=5",
+       "sumber": "sinar",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 1
+    },
+    {
+     "tarikh": "2026-12-02",
+     "peristiwa": [
+      {
+       "tajuk": "Kertas SPM bocor bukan salah SOP, tapi pengkhianatan amanah",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2VOOXNiQnZNWUlCeHVia09YdUNkOGdmNFhZWEUyaHMwQXRyWi0zb21UZlE0QlFmRnNYRG9BVjN3TUwxUGt2M2drcTdSX0VudlFkNk1nQXRUbGdWb3ZvOWlkeXpJOF85Z2s2M01qc2NXbTctTmdMbHBVZ3VkVUNLU0hUY1ZXS0ZjLWdTblNLUDZZUVY1aHlXTHNsSWVIYVhmTURWN2hLcm1CbjNfd3fSAbMBQVVfeXFMUFhvbGU0cWpRRUEwVXVaYXlVbVhZLWlKYjkwSXlTSnA3TzhtVmZhbFVucTkwb2JQSWRoWjFaVEplbHRhaGs0RVpEcDFyMEh3SlFYM0RnOEZDNUZNOG1KbzRuek1vV21nNHR4akMxZmM2QVo4N1Nqd3FBY1VIbk5mOEhyeFltQXBSNWRVbjlmTXFWeGZQNEhsZnRuMExublZZa0xRRTFrVm5pQlpKUERvM2VTWmc?oc=5",
+       "sumber": "hmetro",
+       "bahasa": "ms",
+       "lain": []
+      },
+      {
+       "tajuk": "Pelanggaran SOP Bilik Kebal Punca Kertas SPM Bocor, 420,828 Calon Terkesan - Pengarah LP",
+       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EYXBHOXJaRnhheEJMV3BZbjhtNlJhSjY4UU5YMTYwQ00wRjNneDFYcU1meTE2bzdVOFk3TUNYbUpOckJOcjZ5bnNQM1RVMm82UjNPSA?oc=5",
+       "sumber": "bernama",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
+    {
+     "tarikh": "2026-12-01",
+     "peristiwa": [
+      {
+       "tajuk": "Kenyataan Media KPM Berhubung Isu Dakwaan Kebocoran Soalan Peperiksaan Sijil Pelajaran Malaysia (SPM) Tahun 2026",
+       "url": "https://www.moe.gov.my/kenyataan-media-kpm-berhubung-isu-dakwaan-kebocoran-soalan-spm-2026",
+       "sumber": "kpm",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    }
+   ],
+   "rencana": [
+    {
+     "tajuk": "Kepercayaan calon terjejas apabila kertas SPM bocor",
+     "url": "https://www.utusan.com.my/rencana/forum/2026/12/kepercayaan-calon-terjejas-apabila-kertas-spm-bocor/",
+     "sumber": "utusan",
+     "bahasa": "ms",
+     "tarikh": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "tahun-satu-enam-tahun",
+   "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
+   "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
+   "laporan": 16,
+   "portal": 10,
+   "hari": [
+    {
+     "tarikh": "2026-12-23",
+     "peristiwa": [
+      {
+       "tajuk": "Labuan sedia terima murid tahun satu 2027, tambahan 23 bilik darjah",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObHNldkRFQWhUY2VVVVVmTzVpUlFpNUVEY0UtcE95MzdFaXp2XzdCREVPc2U0QWQtV1M4dGJhZlhYa3I4RlhOMUFZSG5Kdkczd01FWS1pTW9mZFhwQVhla1JsTUxSRnc2Y3BlZ2R4SHRQLWU2eE91bk95bmJrVXViTC1Ndm4zakZIR2lwTWVPdnkxZzRKdFVwbEJIV0N0dXBSMVhrOVhJQjBYWUtIX3pBSER0RmRkUDI4MlJCY1k1N1lXckY0MkVuZno2azM2TS0ybU1lcENaOUViUQ?oc=5",
+       "sumber": "rtm",
+       "bahasa": "ms",
+       "lain": []
+      },
+      {
+       "tajuk": "Lebih 2,500 murid enam tahun masuk tahun satu 2027 di Kedah",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeHlncW5uTTZlT1BtZG5Wd0NVazlYRUNGT09FX0ZRdl9vUHdCTkhZNmdDTlNZWmVVelhJaUpUdzhHandjc215Vlg3OWg4VWVTR3FRTzJPTHRXSzZkN3JieWcyYzBrRGtVcXUtUXZhblM4RGtTeXlDVzZFSTZiSDFyeVFPZlpUOVlyaUhwMkJuUlpKejZHZEJzNWhGNlJiUzEzeFg2U3Z4RDVSanpwNTM0eVdLN0dFMmI4U3AteTNBS0lHT01paUp3UkpmdXVHcUE?oc=5",
+       "sumber": "rtm",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 2
+    },
+    {
+     "tarikh": "2026-12-22",
+     "peristiwa": [
+      {
+       "tajuk": "Kuala Lumpur schools prepare for six-year-olds entering Year One in 2027",
+       "url": "https://www.malaymail.com/news/malaysia/2026/12/21/kuala-lumpur-schools-prepare-for-six-year-olds-entering-year-one-in-2027/248027",
+       "sumber": "malaymail",
+       "bahasa": "en",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
+    {
+     "tarikh": "2026-12-21",
+     "peristiwa": [
+      {
+       "tajuk": "JPWPKL sedia terima 28,432 murid tahun satu bagi sesi 2027",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkZ4dzNqTVNIRVRQRjc0bFdpSGxwaU9HanRMQ2RvQTcxNTNiX2txQndNU0FDRF8xQ0NRc2oxQy05dWF4M3o0dDU0M01FVDMwWTdWR2NDa1p1SWNQRTVsWFJLMVFvMXdoTEhiMUpSdWZtN0JHaEhWeTJFejdKX2FTcEM5NFBRRmhYY0FpT0R6OTRPSG5hT05KdWdTbUlLemNkZmc?oc=5",
+       "sumber": "awani",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
+    {
+     "tarikh": "2026-12-19",
+     "peristiwa": [
+      {
+       "tajuk": "Infrastruktur sekolah siap, KPM sedia terima murid enam tahun",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeV9XLVAtXzIySFlqWHpwdkxkWllQbld4Zmk5WU5KSGNFUkUtRVBsS2dWZDZfeWNTZVUyZE5UYzczS2ItSUxubXk5RjdHeGVpMU9ELTZsMlo3OEhxaVlVWmZucTVYdGlFSDRiMDVxcE9jY013R3dkZ1l3NGNtaEx1bFc0LVVGT1dkZE92RV9LQ3ZjWE80eEJhdVhxejlrQVVKSEFjd29lUHdnVWFZOHJqSQ?oc=5",
+       "sumber": "hmetro",
+       "bahasa": "ms",
+       "lain": [
+        {
+         "tajuk": "Infrastruktur siap, KPM sedia terima kanak-kanak enam tahun masuk Tahun Satu tahun depan",
+         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVmZCSmlpR2tCQmxaS0RQVUlDRTdkTjlpZmo5Q0hrcmNaOHlTbHlYX2RyU1VKSzlSQnNnby1kc0tSVDVrTWdkVXJueklBc2RUSGZvWlJVWXF2dU90QXlXclJjMjh0cG56TC1oUUc5RnNNSFc5cFJOTlQ3VWJPWElyY0VqdEg2Z1JUREw1ci1SY3pBbDl0NTRQUmR2eGxDSGJIWnd5UlVNZG9sME1FMVhqNE1ZTXRpWV9hUHdVSTBJMVTSAcYBQVVfeXFMTVBLcHNfRVJub3pPSDhmSnNBbkl0RGw4c1V1SWhXelBJVmE2SmxQajRJY1JObHRrUk5KZHhEYzR3TF9tTWJzZ3l0SnN4b2IwOHN6d0lfUDRZUUR3UEVMRUh2QjF6V3B5QWIxbDdXYmpIa2wxWlZuVXNJZ0Rqd015bzQ2MUZSTHE1MDkwdWRGdS0xaWxmbGtyXzFVVVZmNmNRSF96dko0SHBRQk0tVzRIX2pKaDZnWXVZTW9XMDJmbjZuRzduWUl3?oc=5",
+         "sumber": "bharian",
+         "bahasa": "ms"
+        }
+       ]
+      },
+      {
+       "tajuk": "Completed school projects demonstrate readiness for 6-year-olds entering Year One, says Fadhlina",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLTFRazZpWWMtWklUczhmaDNZSUdmeDJ0S05FQTlLdkhqVmUyZmhiVnNncWhxa01LTEs5bXZaaTRwRHl3V1VoUFFaZWN4akFrU2ExdFE1Mkt5bmp5elM3d3l5WUc0ZlJpWHN1OWcwVFIzLXB0S1VBckxhbjlUOWdtM2Nyb3JaM1h3dVpvcjhlbXl4M0ZibzBlOGZZNXZjbkdpdmdDREN5SWdMNWpwZEVJZG1EZGxZRHQxblVsdlAwb29nYXM1RDJ3eUxZUkdPQdIBwAFBVV95cUxQNjUyTC1wcTlGYjJWRFBxYkEybFdOczRHTkxrWm9MdHh0bWpFel9rNktsdzBoRnB4RnBYeWo1ZjV3RUZmYXJDUkZtbENzNWRsVFY1cXJLaU5wUVVMTnI5VEMzenQ2VEhVeUJya3lpaXR6MElDOW9oZG5ZblhVejhaR1NkdkxUSEtObFVZSUMzVUc3a2FyRHNnNkI3MEZsakpLT0d1bTVxQ3BIVVRCT0NUcVpjS3R3UGQtTVAzM1pEZ3Q?oc=5",
+       "sumber": "nst",
+       "bahasa": "en",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
+    {
+     "tarikh": "2026-12-18",
+     "peristiwa": [
+      {
+       "tajuk": "Surat Siaran Kementerian Pendidikan Bilangan 2 Tahun 2026: Pelaksanaan Program Transisi Tahun Satu Mulai Kalendar Akadem…",
+       "url": "https://www.moe.gov.my/ss-kpm-bil2-2026-pelaksanaan-prpgram-transisi-tahun1-2027",
+       "sumber": "kpm",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
+    {
+     "tarikh": "2026-12-17",
+     "peristiwa": [
+      {
+       "tajuk": "Dewan Negara lulus pindaan Akta Pendidikan bagi kemasukan kohort enam tahun",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZ1I4X2xhb1RkMURybDJFVWJ4U3NVZnFqZ1NnMEFzSlV5bWxXWU9aRlJfYWVZaHNrODRUVHd2Mk1ZVmUxb25VSzVVODJkLTM1bEdpdW5DSVFoVmJKM1p4aHhYOEY2NkhRbmtGd1J5OE05ZXA5cTNKaGYxcEZtcWFpU3F1SVBkVldsNnJhU3RlcDRSajd3R1FxbW1KY1FnQ0tIcDFCcmZDZzlhUjhIVW1jTWY1R0JBTExpQmNWZlR0TWRPd25kdXYxOHpnUVIxMkppS2ZF0gFcQVVfeXFMTlo4elJVT3hwMFVIN2pOM0dPQTVyS1hldzY4WU1FWUxDM3hDdEVjMWFWX21lZ1NPSlpqZE5RWV9SNTg4YjB2My1pUjlUSnZZUjh2eUlyUk1MRkJXNU0?oc=5",
+       "sumber": "sinar",
+       "bahasa": "ms",
+       "lain": [
+        {
+         "tajuk": "Dewan Negara passes Education Act amendments allowing six-year-old cohort to enter Year One",
+         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUTlJR2wyMEhFQXpsQjFDOGI2T3dyWVducGtreGUyOHRybDBrUjlEVXRDbjU4UmNjSUtqczkzMFVxTlN1STI2b0x5TmlGcUhBQlpUaTdkVnlUcmZoazZyRWtaNU0wOG5ZODRxRTFTS0FlYlRmcTBXNEM2UzA4WUNGSlFVY2xMX3ZJbjJDTndiYnRqUnJXOWRBOWt4X0ozc3VyaXZxNzZOQ2pWWDZ3Q0hfakRGR3BzODhBVVp2RVpKS2J2RnFoWjdXS3ByVElOWmw1ZnFwVzFYWlo?oc=5",
+         "sumber": "thestar",
+         "bahasa": "en"
+        }
+       ]
+      },
+      {
+       "tajuk": "Langkah kecil, harapan besar: Menyantuni anak enam tahun ke alam persekolahan",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPelJaTUU4ODlMTmx2T3N2d3JUMmM2NE10Sjh6WUJYU2M0a3ZERHFSYlBZN2VSUjJ6OU9XT2VzQTVfVUFVMXZBd1NsQ3lDOHpzQXhEUnd3MWNfWXFpTWNKWjBNdmVId1V5OHdzdS1yYXZhXzE0alYzXzJWRWNuZUx1U0tLLV9GcGR3RVQ3YzRQWjNwbU5FUzJwam1HOXlhd1N5SmRmc2dDUmE4WnRIOEtER2l2ajZ3Skhnamo4ek9ZYlBmYmhzU0ZKcGlPZ2ZvWnlfVS1xYtIBaEFVX3lxTE5QanB4d1VDbTVqX3lmMS00VlpJclFRVFlVeGI1V0ZLblNHQVRYaFdDR0tpb0lMaW9PbFp6Z2VXR290dEdPX1BwVVNPdzIyTkZpWDNPZDVJWHo1TFNjMWt2akZ3RU9mZ0pp?oc=5",
+       "sumber": "sinar",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 1
+    },
+    {
+     "tarikh": "2026-11-25",
+     "peristiwa": [
+      {
+       "tajuk": "Kelas Tahun Satu perlu dihadkan kepada 25 murid",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHYxX2V3LVVJLURxQ0lWR21pOEQ3bXJNTTV4alpZNHQ1ZndyNEFoeEZrdUpKY09ncGxNU3ZyZmJtSU55cHR0SGM0QUY0QS02TTE0dHVCT2lMaTFVT2NqSV9kR1lZR1Buenhhd0tYUVJxeHhHd0N0UnVXeXktS2VqU2toc284T0JsTExjVmFHRWtoQ3U0akE?oc=5",
+       "sumber": "utusan",
+       "bahasa": "ms",
+       "lain": [
+        {
+         "tajuk": "Hadkan 25 murid setiap kelas Tahun Satu - Anuar",
+         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY2hIRU04OER5aW90WExBZHdFZUlUSHRjQi00ai04aFBwaUxGbk9MS09WbW1FLWNuTWJVMUhLczlwampncnVOR1A5ZVdBYTNmSkYteUt4ek12WG5YakF2SDNBdUFtdVRjYnotT0gxMnFad25RYjNybHg2VTdYWlY0Y1FrQlY0NU1oejRSTDMtSFlULWN5ZnVscGdDV3lNVlJNdjAzTU5xb9IBrAFBVV95cUxOdjZ0cVJybTVfY1M2WmN6MWRvRkJleWpDX3dBYWEyT3NGZlQ5YXVOX2FZcGxrVEZGYlhxQjE0STJkMHRXZmlYZ2tLRFZZWWY3S0JoWThsZzVjZHFDU295WTB2QkMtWVRJckJUdDNDc1kxYTlrYjhLMTFnQWpnT0xfa2VNRWNrUlRHZUpITXNicmJ5WVNjQkdTLXdtN0pJd2R0UUdsMWptTFIwZ2F6?oc=5",
+         "sumber": "bharian",
+         "bahasa": "ms"
+        }
+       ]
+      }
+     ],
+     "lagi": 0
+    }
+   ],
+   "rencana": []
+  },
+  {
+   "id": "bantuan-awal-persekolahan",
+   "tajuk": "Bantuan Awal Persekolahan 2027",
+   "terang": "Kadar baharu RM200 seorang murid dan tarikh penyaluran.",
+   "laporan": 11,
+   "portal": 9,
+   "hari": [
+    {
+     "tarikh": "2026-12-16",
+     "peristiwa": [
+      {
+       "tajuk": "Kenyataan Media Penyaluran Bantuan Awal Persekolahan (BAP) Tahun 2027 Dengan Kadar Baharu RM200 Seorang Murid",
+       "url": "https://www.moe.gov.my/kenyataan-media-penyaluran-bantuan-awal-persekolah",
+       "sumber": "kpm",
+       "bahasa": "ms",
+       "lain": []
+      },
+      {
+       "tajuk": "BAP RM200 setiap murid mula disalur 10 Januari",
+       "url": "https://www.utusan.com.my/nasional/2026/12/bap-rm200-setiap-murid-mula-disalur-10-januari/",
+       "sumber": "utusan",
+       "bahasa": "ms",
+       "lain": [
+        {
+         "tajuk": "Bantuan awal persekolahan mula diagihkan 4 Januari 2027",
+         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVBQbWp2WUlkMWRQNEF1TE5SaXM4VHlFQldCUkh5TXhXX3B6Q196anREZmhhVWtyWkw1bkRYTmUxQ18tejRBLVotaUtOQXpWWUtSb0x4ZGFzdFN0NEUwOU1CQ21PdTZLcDBZdnY3SFkxM0tLLWlSVFNEYnNIejRyVWQySGF3WTRNYXlfUmdyRkFWUQ?oc=5",
+         "sumber": "awani",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "BAP RM200 untuk murid, pelajar mula disalurkan 10 dan 11 Januari 2027",
+         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTHR3amdsbXJ6M1RKUl9lT2QyZ2tzei1SUDBBdkNnd1BkclhjNHBwM3I2LXVjVHUyX21sRHYxRGJuZDcxMHR4WlFJaVFTQXRmdUtka0lyRlB3SFFNX0F3RzVka1VzOEpRUUhjbXhNZmFCYzNxYmM3eTdjUF8tT1phYVJZUHRJZzZqUmpVVWJrYXh6dnRDbmp5dlYySDFxZVdjT0pDSmlxM0thUDN4S2lMeEhrUWF2a0dYaWVZ0gHAAUFVX3lxTE1JRmEtVU9VcXk3NGh1ZGt5LVVRcWJjVExfS0V1LXhKSDRfcXlyVi1oWk5aLXQyR0xabHVyM1hPcWw4UzdNQ25ZNC16QUZZQld4ckJNc2QyRjVRSmRVekNyUndIYjJTQllvUEVJaTNLVHBXeGk5Q29sWjVZenlfU2U1bUc1bi1XYTdtcHJhTFFKWnNvODFpU1pjZUJHNTRWMWVrNmJxeDJHUWdjYVdNcVA4bVMwVzhnUEhtN0MtM1BLVA?oc=5",
+         "sumber": "hmetro",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "[UPDATED] RM200 Early Schooling Aid to be distributed from Jan 10, says Fahmi",
+         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPenRCVG9xbmlsMU1vc09UcUFMYlhFMEtyNEw3a0g3Ukg3MkdJSWpnZlJuSF93VTdIWVRnOGg3UzBwOTRqTEc5Q1NIUXVselBEaTFVY2JpZ21LYzRZWW5Nb3pPWDZhVGFzbkRMUWpNOGtpcE50cmJFZ0NMbUhQMEVzX3FQVFNnLXdjemk2em0yVGVBTE5INTFuRHdlaTVrdVV5QnFTNHg2akJyNFl6anpKX1hCMC1VRW5a0gG-AUFVX3lxTE42Z1NwazBVM1dzdXg2WHZFV1dJa052Yk9WVnpEaXlDaldIVzB6QWRCT1J5bVlnUEhfdE5OWmdMM1B1em9SUk1KZndSVk1EQTNLa3hMZ0trSktpbGtwd3VSVXJQZnpRblZsWEVSUGpoTjBXZEVfaHQ1S19SREpXVmVKRDN4cU5XcjA2aGNzM1NTT0VOZEdJbzZteWlaOGhTOWRwQmloaGVmbkJ3ZFpsWFp5cjJjSTV5MTdWY1B0ZEE?oc=5",
+         "sumber": "nst",
+         "bahasa": "en"
+        },
+        {
+         "tajuk": "Peruntukan RM1.045 Bilion Bagi Bantuan Awal Persekolahan 2027, Manfaat 5.23 Juta Murid - KPM",
+         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvWGtkSWVQaXlieGVGWUExZURqamNnMnRaNndranFhODhyVW1hSEVUaHNDa0JncG5ySFFlTWlGSEtUa2hzN05jd05PVjVOMXJnQktKQWE3enAwaWRmbEE?oc=5",
+         "sumber": "bernama",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "BAP 2027: Peruntukan RM1.045 bilion, manfaat 5.23 juta murid",
+         "url": "https://www.kosmo.com.my/2026/12/16/bap-2027-peruntukan-rm1-045-bilion-manfaat-5-23-juta-murid/",
+         "sumber": "kosmo",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "5.23 million pupils to receive RM200 early schooling aid from Jan 10, says Education Ministry",
+         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZFN4ZGx1elo5Sko3S04zYUpHRUJoMllGY203RmxqYjRhSjJCTDV1SlNXWGRfZXV0STY2RmhBcmRLWUJJZWFCY195bEhCdjVOWERvdTN2S0FvTEQwZzZlX3RVTG5LYnUxWGNWNUYtb0tIOVRkOGg4YUVKNUJJcm5pek1mLVRNMGt4WmhVOGQ2Vm9CbjhOMzVLVVVrU0RfdDNaZkFTeWQ4RFROOXhUUmhiWWQ0VVhaTGpjMjhCaDRyYzJNZUo1TzJCVTAwMnVXdldfSE1tTHRqbVM?oc=5",
+         "sumber": "thestar",
+         "bahasa": "en"
+        },
+        {
+         "tajuk": "BAP 2027 naik RM200! 5.23 juta murid bakal terima manfaat, ini senarai institusi yang layak",
+         "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYk80OTJpRGhpN250a1NXNE1wTXp6a2o2REsyZWdaUHoyNEgxZ3dXZVh3OWFVUGFmWlo5Y2Z4WEJFRmh0R0cxOXA3Ykt5eWM0UDFqQ2Vmc0ZycE13Mmp5UUdCTGQzZW56TEZ5VE1LaV9vYWtmZUFPMGo3aG96SW1IMDF2Y1ZhUE00VFpnaWU4Um5MNjh6SEp0UFpJQTdhQXJycWRNTmtpNlpQbXNFc1k5NUFzbFk4X05tNGwyNUlzTzZRLU5ZTjhEOGhSM0E3UUhSeWVPVTNpeXNkU000Vnp0dkMtcml4Z9IBaEFVX3lxTFBSY3dnTEJER1BuNTlfZWUzdHprd3JsQTEyNUJYblpJLWd0OGY1VkdxYnpJV2JZbHF6aFBHdF9Gd1NSUDhYZzQ5VG9iaG5yQ1A0RW96WW9pRWlKamRKdTBwVklIazl4MG1U?oc=5",
+         "sumber": "sinar",
+         "bahasa": "ms"
+        }
+       ]
+      }
+     ],
+     "lagi": 0
+    }
+   ],
+   "rencana": []
+  },
+  {
+   "id": "upsr-pt3",
+   "tajuk": "Cadangan mengembalikan UPSR dan PT3",
+   "terang": "Perbahasan tentang peperiksaan berpusat di sekolah rendah dan menengah rendah.",
+   "laporan": 6,
+   "portal": 5,
+   "hari": [
+    {
+     "tarikh": "2026-12-18",
+     "peristiwa": [
+      {
+       "tajuk": "Kembalikan UPSR, PT3? Kerajaan utamakan kualiti pendidikan",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV2FmU2Njam1YeHlwUzA1X202c1VmdUR0c1JnQ2owU2N1RUc3ZTNkczlRblhwVkZmOUNyMzdUMVVHT1NyZ1IyT2MwSVpZUHNsS3pTUVZtR1FBU3RFYWVXZTlCZkJ4OWNuSlBHYUhSWGN6SWdGb3pYV0h3WjQyVnVuaVVHeU9CLU91YmlUNnlsUXJqbUJ5NjFzUmxUdEhLVzRNUHdKTnZyWTVMUHFua2c0ekxSYWZBU0l2TFNaTjVmRmwtMXNHSXJoSUlVN08?oc=5",
+       "sumber": "rtm",
+       "bahasa": "ms",
+       "lain": []
+      },
+      {
+       "tajuk": "Pengembalian UPSR, PT3 perlu penilaian teliti - PM",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMnd5b2NMNHRUUV91OENQa3NlekFicTBlYlZQWmJCTVBOODAyMTVhVFNINGJRTGV1RWswSzFHaUN6ZFV5alZ4d2pIN0FWQVdlSWJZS0xLMzc5V1NuTDJodzBoWWdpdjZYNnRKTG8yM1huaklWaVRZRU13Y2Z6RHpTbVlTYnQ4WVU?oc=5",
+       "sumber": "awani",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 1
+    },
+    {
+     "tarikh": "2026-12-17",
+     "peristiwa": [
+      {
+       "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
+       "sumber": "hmetro",
+       "bahasa": "ms",
+       "lain": [
+        {
+         "tajuk": "Our children are not Guinea pigs: Anwar cautions against hasty return of UPSR, PT3",
+         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQlV3OUhVa2I5RXp5Rjk5MXF6MUloLWgtcGNxX3I0MzJIdDdFZzNNOTRNNkhXTkVFMVRIWHRaR3k0dWFUTFozOE10TmxTQ0RnU25yMVdBd0FqeTJxaFBzdkFFT0ROVnVHcTZKN0Z0Mll5S0EybW0welR0Tk56Rk1ZcnQySDk3MDVxYS1DQlZuX3BCNVpwVVZGWmlzUXhINjFHZUpFbVZXODlxUzV4QlFrT0lRRUNrb3hmNjRaRW1vRS1DTzNqampyT1Jn?oc=5",
+         "sumber": "thestar",
+         "bahasa": "en"
+        },
+        {
+         "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR dan PT3",
+         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGN6U1ZKZGJJMU9XSjdWeGNEUUtXM0Zua1FXNTRRamhwN01FTWJxb3FmWm5Nc3VoVHZYVWg3WVlYbFRTNUxfdllhSGtUemJwNTgxNm96Z1lkNnVZSFhOaExDTU5ZUHNOaHBUZFlXUUVwbG1tZWFBUzVJN0xQNW5wU0M3M1c1ZVVFTS1EWFUwYm5GOEFzOGwwTjhsV1VEOGdMWjZzdWZ5TUdxSHhjUGx1U2ZXNVBsTUNkaXc?oc=5",
+         "sumber": "awani",
+         "bahasa": "ms"
+        }
+       ]
+      }
+     ],
+     "lagi": 0
+    }
+   ],
+   "rencana": []
+  }
+ ],
+ "ringkasan": {
+  "mula": "2026-12-18",
+  "tamat": "2026-12-24",
+  "utama": [
+   {
+    "tajuk": "SPM bocor: Tiga guru dibenarkan ikat jamin RM30,000 setiap seorang",
+    "url": "https://www.utusan.com.my/nasional/2026/12/spm-bocor-tiga-guru-dibenarkan-ikat-jamin-rm30000-setiap-seorang/",
+    "sumber": "utusan",
+    "bahasa": "ms",
+    "tarikh": "2026-12-21",
+    "lain": [
+     {
+      "tajuk": "Court grants teachers bail",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd0U1SFZLRjhwS3gxeHBqRWdpOHdqc3ItNG1waHlhSzE3MmZreDFpeEhfVVU2Y25WdzVNY2VObUFhOWh0VTgtbWF0T1RUMmV3em5OeHBzMGh0MlhadkU3aVBZc3phZHVldHFZelc2ZUNYNkFYcUpVc2ZmUEJUa1FWaUlB?oc=5",
+      "sumber": "thestar",
+      "bahasa": "en"
+     },
+     {
+      "tajuk": "SPM Bocor: Mahkamah Tinggi Benar Tiga Guru Masing-masing Diikat Jamin RM30,000",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01UjRGN05BemtMWU9kT1c3OWdpdWJOV1BWS1pHTE0zeFFxc240MjBoUVpINVR3RDJKcFVZQjhMbUxqSlJjcm8ySmJENF94UTRVN21VR3lnU3RkQmJyUlFVU2Eyazhkb0hhYm5fXzluRkU?oc=5",
+      "sumber": "bernama",
+      "bahasa": "ms"
+     },
+     {
+      "tajuk": "SPM bocor: 3 guru dibenar diikat jamin RM30,000 seorang",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcElpYUlYQWtKRXBKOS1OZGhmSmQ1NzhDUmtoNkRZWGZBNklVbVVBenNrdm5xSmMyYkJHeXpjTmlSeTlkWGlONVp1VkFDWkdiTEpUZFFOamU0VjRTT1FfOWhqdmloS0RndFowVDQteDl0MTU0V3hmWERLN0JiRGZMR2pFbkZhUXlSUEs3Z3VMWVh6VjdQYXc?oc=5",
+      "sumber": "kosmo",
+      "bahasa": "ms"
+     },
+     {
+      "tajuk": "Kes SPM Bocor: Tiga guru dibenar ikat jamin RM30,000 seorang",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVHBxT3lESlVlSzM0bHFLcVlLMndBWjVwbWY1cnZGMTkzWl9KNVR2bzh3STJKenFFUUxXUlJsenZHd1ktQmV3b3FvOVVlMllRT21YM0RpVzlDZE1VUjdZRVZEQ3hmaFhhYVp2WlprX3BKYzloaGprRW9DcmxlSi1QZlJyUmN0OWpTel9yV2tjMUozZE13TVlBV2FyTy1DdFZzUGFhdENzUWlDbkJnbmlSbQ?oc=5",
+      "sumber": "awani",
+      "bahasa": "ms"
+     },
+     {
+      "tajuk": "Kes soalan SPM bocor: Tiga guru dibenar ikat jamin RM30,000",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHlnQTNNWHlwYXlkV2hPMlh5eDFfZ2dsUjJBVk9WN1ZEMWpJdGJKOUszOEhDZ2NGWGdwcEN3UjNDQjd0b3Fxa3FPMzV5SkVZMTJZSU1CY3NoeTVsSUMwdkVqNnFJd2NoRFozUjBlNHZfR1BFb2hENVpkVXBERjI1cEJENEJ2MUZ0cGhqM0t6YjBlcHF3U2hQQVVjN0RHeXk1LWRrWjdtSzNOSExOdjZwWkF3SXVBY0JNMWROWTJFRdIBsgFBVV95cUxPRFlEX201cDktdWZmRW5TdHFuZHpXT0RPS2FvY3pyX2tiTDEycEJQczNYQzB6TUdSLXVvZVNBcmNaUFJBWVZsUjN4ampHSlF3VE9xN3NqMXQ3UFYtcXBBLW12Y1BjWG9VOHdSal9fSmd5WmFxajlKSkpRTy1TWUJXdmV5MUtmZjdRTWVVVWQ0aDF3TURHOVN4VXd0NTVYcmhZMm9NUjNzX0stYW1fY29pcWdn?oc=5",
+      "sumber": "hmetro",
+      "bahasa": "ms"
+     },
+     {
+      "tajuk": "3 guru kes kertas soalan SPM bocor dibenarkan diikat jamin RM30,000 seorang",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQTZKaWhTRVU3Sy1rZlhJV3dMbktqcmZMYVJmbVF1V25NYWFMRXJvMVQwdU5CMENTSTFYMFpKcmpXZTF6ZTRBeGptWTNIVVpRa21yLWtsbDlDUUlKNlg4cUR2V01nWTFlVjE0N0ZTVEJRR19fY0xpZndYbmJfREFHZkJGM3AzRUJ5OXJJT1BCWjV4SVgwOW9CYzVGQnBzQ1ZGaVFWUzlFZFBKTmpCSWFhT0wwTVpOeXlzd09CQ1VFX0V5YU3SAcgBQVVfeXFMTWtPWDQ5dElCUm1xTWU0TlB1UlVNUGhsN2lEQko5M0xZejZ0RkV2c01ZSFd2NFVzeFRvSElBekYwQ3UzbGptdjU0NFB4WFNoWWFRazByam1RQzNZTld6UVR5aWxJS0RsTWx6MmNiNUd3ek1BcWhzdktCdkIyMEs2bTcteXBRbUZqa3luNFh0dG1RMVRKNVpIdGw3ejl6Sy1jZ3Q5VDczOHlkcnV2T3RXNEdTVkNwX290bTdVZjhNYllfUlZFY1FXSHc?oc=5",
+      "sumber": "bharian",
+      "bahasa": "ms"
+     },
+     {
+      "tajuk": "Kes bocor kertas SPM: Tiga guru dibenar ikat jamin RM30,000 seorang",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT2hnRFBUT3pWTVNXVmZPaEV4QzVpTHlLTjQtWlhOa1NtSnZfdzQzLTJ4X2Z1R2lfcEM0LTFMR2phRl9RWHdncmZRT1BhdFJOQlY4WUxvZHdUNVdxczd1MUU3LUZ3a0lzUjVyOFdfRXdBRkwya0dCNDJEa1NnTExNRksxbU9jUUNPV2NHYnlobFlwWGZ2cXpvVGlQNmIxRXJ2UU9qRnd4VjhIdlNCazloN2p3Wk8zb1E0SFFkOWpaVEV2aFk0NmNyYkR3dVoxUVdGNlZOOFRCMGY?oc=5",
+      "sumber": "rtm",
+      "bahasa": "ms"
+     },
+     {
+      "tajuk": "Three teachers in SPM leak case granted RM30,000 bail each [WATCH]",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWHM3TVZENVc2cnhOb3BMcHpVYVd6am9wMnhWSnY1Y0dVcHZSUEdGX01rSHdoUEItTXR2UGo0anR4dm53RzU3ZUh0NDJsb0lheVF2eWE0cm5oSXFGeEJFcFVLaEx0S1pCbDNraW9URFB3djRhN0ZnUENXaE9hbk56QUlkc29tMUtReDBNMjhsZFIxYWpkWTcxRUhDbFY2XzNIV2VXYzBabWhzc0VmZzVUNtIBtgFBVV95cUxPRXp3ck1iSWY5dDVoMmtzQ2lYWllZTWNnNkFkbXY4UThFa01USzhlRmc5QnEtXzB3LVhWQWRMdmppbzFoM1ZQTFA2SVNBTEV1eWZ3clJEZWlXd3o3ZmJQcHIyelVFQVdhUTJqUjlIeGE1clRmOGtOcEo5UG1iWVFOSW9QLUlFMFRDTGlBZmRZTFRzeWZRUFRidElCb1RZZXlkT1FmQktPR1JhSGMydFozTE5uaUoxZw?oc=5",
+      "sumber": "nst",
+      "bahasa": "en"
+     },
+     {
+      "tajuk": "SPM bocor: Mahkamah Tinggi benarkan tiga guru diikat jamin RM30,000 seorang",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdlhaajVMcUpvak81czE5TnRpd3N0V1JxaV9XM0o5cVlMVHVUeXlZd29hNGgzbDZBUkRPX3d1elZDN2RkM0NIaVhuaGRCYU5rVWtMU1hVS2NadmVrTnhudUkySlBIeHppLWd3OHhRZE40SUxHcjkxYVQ4NDQyTm0xcjk5WEVPRldTcXI3RS15SHVDcHhpam53NENPZGFNMThWYjdPZkRaMHhTOFpoS1paY3lWOXNvb011dXMwbEp5VzdRa2gtQW5uSFUyTWY1UdIBXEFVX3lxTE1yMnNrc0R1LWV5a1RwUmRxeWhIZ2pERlQySkJ4VDZfZm05cnNQNXdUb3VqVzRsNWM5YzRYWVd4UFhXMVhQczMtVnJsYzNXcGhYRzZBOFBkbFRGOGhX?oc=5",
+      "sumber": "sinar",
+      "bahasa": "ms"
+     }
+    ],
+    "isu": "kebocoran-spm"
+   },
+   {
+    "tajuk": "Tiga guru didakwa lakukan amang seksual fizikal terhadap pelajar sekolah",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbnJiTmQ5SjdoNzA4ZlNnZ0hPakRJMXBlWVZVa1pyaVUtVlZxdXVYU0t6TkJsV0xJSzVWTlhWZEdaMUN5cTRqLTl6X2h2TkN5RjFBNWFxbm5XNFF5OFpWOFZ1R2dJaXBWVVlvdUxfVUlEeGdBTHRTWFhvZWU0SF9HYU94c1pGVm5sMGZoUnZnYWFqYm5aWndjSURrdlZobWR0RUZFbzNON05BYUdEc2oxQTlEcFdfRFZ5ZWloZmFYTldVY29HRkdZc2xsZlrSAVxBVV95cUxNUVVIQnRlWVlRelRHN19ONEdlYlVZWTZjemxNVVJPYlh0ZnlaS3dkV1g5eUltQTdPTDhFcjM0M2FTaGtSdDJjdHpROGFuOEpDcDk0STZ3TXY4NmJKNA?oc=5",
+    "sumber": "sinar",
+    "bahasa": "ms",
+    "tarikh": "2026-12-21",
+    "lain": [
+     {
+      "tajuk": "Three Pahang teachers plead not guilty to sexual assault charges involving students",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/21/three-pahang-teachers-plead-not-guilty-to-sexual-assault-charges-involving-students/248043",
+      "sumber": "malaymail",
+      "bahasa": "en"
+     },
+     {
+      "tajuk": "Three school teachers face physical sexual assault charges",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkZmR2JnVVZNQmVLUWk4OWNfd2xJVUNDbGgwQXc1UTFDZXB5Sk9NOWxsdG9tLW5lUDlHbTdYVkxSQ0pQdkhXQU1ub041UGQtdmRiSlc4Q1ZlTkxJYnF4NzF5U0F5ZS1KdTdGR0IwcnV2bmU2ekxWTnZ4VHZTdlQ1N1ZnZHhjYjBlTndTRk5yUUtRQWpzR3luZUhhc1otNmc3U2dYUHNDMjYzUVVG?oc=5",
+      "sumber": "thestar",
+      "bahasa": "en"
+     },
+     {
+      "tajuk": "3 guru hadapi tuduhan amang pelajar lelaki dan perempuan",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeHRONDlDclJQV3BtYnNXeU1uMm1CLTJDeU5zSnBBX0JQTHIzOTJ2a1JERVBPTFhmeGN0OW1oNlBYRmx5bkNZd05hUFlPRXV1T296YTNOVWtLb2xjS2FvRmtfSjI3OVhCV21IbndfQVlhQVRTMFl2elpvOU5DZWs2Y3BzTVBiMFdPM3J4U3RZX0J4Wmo4cl81cU42MDA0R0NURGRnRW41Rkwyal9ZcXdF0gG0AUFVX3lxTFBPNl9iOU9aQnprdE5qT3NHc2V3T2NZR2NsUzZxeXk4WjRPSUVGZVEyRVRYbnlxbzlTTmkwUEdpdEh5cXZQSnktY05qSGJXNnVfZUg0NFIxdm5meDVubGIwT1pYRUxfeE5YUVdOdVIzXy14SzU2ZlB5TW1EMzMxYWo0Z3BKRHY4SnYtcXpQWm5DY0hLMmhtc2pGMHZUOTJreUZjdGxDM2I1NnRWZklWOTVJS2JTaQ?oc=5",
+      "sumber": "bharian",
+      "bahasa": "ms"
+     },
+     {
+      "tajuk": "Three teachers charged with sexually assaulting children, teenagers",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTkhMd3R4dWJRLURnMGxBZS1teERodXBWdEx3RWFwUlJiWlozSy0xMTR2dUlET1NfazFUMjNJZVNMMTVnNmdJU3d5aERiNkZqUUNPYXNxTEM5UEZtR1g2RkxjMHk1U0pzOVpFcHUtMzFGZUtsMlp2NllKSS10bERuOVNVeGI5Z3V4RUJOd1hndkg2dENEdXI2VkhjOFNoRVYwTy1fdmNReVAxdzVKVnVXY2xQY3bSAboBQVVfeXFMTmloakZvVjNmX0pEWV9PUjdjRkVTRVZXUy1CR09hVGlwV3JUZHdIS2dWQjh4ZEpIOU85MFRKLUp5X1ZKeHJWUF9vNEg3Z3duOUR1d1gtVFhCdVIteHJoRjVqYWJnVDBIWkVTd3ZybWc4Rmp2TWNYdm9mbkYwX1JfNTQzaEd6WUVNSllOOTNILWhKOExOcnQ1RmJuT3VuWjZ5NzN6ZkllRUpvYm5aRExOQmQxZGNaTlFSeHRR?oc=5",
+      "sumber": "nst",
+      "bahasa": "en"
+     }
+    ]
+   },
+   {
+    "tajuk": "KPM, FGV teroka kerjasama perluas peluang pendidikan anak warga kerja",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1772755/kpm-fgv-teroka-kerjasama-perluas-peluang-pendidikan-anak-warga-kerja",
+    "sumber": "bharian",
+    "bahasa": "ms",
+    "tarikh": "2026-12-23",
+    "lain": [
+     {
+      "tajuk": "KPM buka peluang anak warga FGV ke SBP, sekolah khusus",
+      "url": "https://www.utusan.com.my/nasional/2026/12/kpm-buka-peluang-anak-warga-fgv-ke-sbp-sekolah-khusus/",
+      "sumber": "utusan",
+      "bahasa": "ms"
+     },
+     {
+      "tajuk": "Education Ministry opens more fully residential, special school opportunities for FGV employees’ children",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/23/education-ministry-opens-more-fully-residential-special-school-opportunities-for-fgv-employees-children/248207",
+      "sumber": "malaymail",
+      "bahasa": "en"
+     },
+     {
+      "tajuk": "Education Ministry, FGV explore partnership to boost educational access for staff's children",
+      "url": "https://www.nst.com.my/news/nation/2026/12/1604638/education-ministry-fgv-explore-partnership-boost-educational-access",
+      "sumber": "nst",
+      "bahasa": "en"
+     }
+    ]
+   },
+   {
+    "tajuk": "Belanjawan 2027, pendidikan tumpuan sidang Dewan Negara",
+    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1772423/belanjawan-2027-pendidikan-tumpuan-sidang-dewan-negara",
+    "sumber": "bharian",
+    "bahasa": "ms",
+    "tarikh": "2026-12-23",
+    "lain": [
+     {
+      "tajuk": "Belanjawan 2027, pendidikan, perlindungan sosial fokus sidang akhir Dewan Negara 2026",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMm1MOWJsMkZQamVIMFZkY2lod0hhZDJJdkxFS1cxa1FIN1RSN2toV2V1c0VFLS1mYjhCUjlNU25GWGwyQTBmNENnS1BqYmloNEVLOXVZbm5NRTMzNDItRGlXRXN2QWZyZUYwZ1o5cE90c0NIVkhNbFc1dmRsQ1B0aDh6c2ptT042LVVKaDZhVktjSGhFSThvVFhnMGFhLU03VlliY2dXUzE4THJiaVBielFfZ3VydWMtU1RTdzFDalFHYTdsdXNjSmFud0NGR3A4VkszQ1BqZWk5aTRkajdzLUZjVEI1S0VDVWV4RlBWaVM?oc=5",
+      "sumber": "rtm",
+      "bahasa": "ms"
+     },
+     {
+      "tajuk": "Budget 2027, education, social protection dominate Dewan Negara's final sitting",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNHR4TWFyS1NwZWtlRW5TWGN1aU1ENkQ4b1dDSG1GSGtScTJ6SV80MlBmMnFSS0t0WVdUZ3lvNUxFMEduUkpmelRRYlRWdzhEd0w4VThwbTNWR1NyUDY3czJZMDJhUVdIaU1aVG1ZX2NoRU5vU1hIcy1OV3VuS2JmODhHX2s2Yl9jOXZ4TTBFVngyTWpKYzZPcGlscWd0RkE5SE9ET012d1FEM0xUaGpncFZTNF9sUG9fMUdDVllIOUM1SVJhNVRPcw?oc=5",
+      "sumber": "thestar",
+      "bahasa": "en"
+     },
+     {
+      "tajuk": "Belanjawan 2027, pendidikan dan perlindungan sosial fokus sidang akhir Dewan Negara 2026",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdDJzMlNod1A1Y29IOWp0OXVNcWtqSjZndUtsQzJmUllyVEZNZnVFME54Z2lKUkhkV3VVajRjaEhHbllubjNmRVd3U2laNmlBc1pPQWc2ZUVuQjlmNnpMNE5EUHpJbG1YX1NOUTV6WFFIaUJMWDU1TWdUNXc2OWpGTEJoWTd3cldXYzVqZWZmMzk2cnZERVJEbXBFNDVhY09qLXVfcmxoRlV0SXdUTW1yQjBQNmJISlU1d2NqT3ZvWFdQT1FZUDRBZGJn?oc=5",
+      "sumber": "awani",
+      "bahasa": "ms"
+     }
+    ]
+   },
+   {
+    "tajuk": "Poster pengambilan 20,000 guru baharu palsu – KPM",
+    "url": "https://www.kosmo.com.my/2026/12/20/poster-pengambilan-20000-guru-baharu-palsu-kpm/",
+    "sumber": "kosmo",
+    "bahasa": "ms",
+    "tarikh": "2026-12-20",
+    "lain": [
+     {
+      "tajuk": "QuickCheck: Is the Education Ministry recruiting 20,000 new teachers?",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNU9DaHpBRVYyLU1ud2FBV3BPRExxVERUTVRqZGRVTHlqY05SeHlNUklOUkJ6TUlxMkNuaWpTSkdXVzRYYVBMQUhVc213QXFHS25qSGdWYUI1UzVNVWRKQ3ZfUGp0WXZkZHp1Yk5Rc204WDZreUptQTU0dVpua1FiaTNpcE1WZ3c5OTgzZ1Q0TzJHaEhjME9hYkNZVTY2ckNkdzVnTTc5dFRkcDducHd0MkFQTE8taUFXd1ZkbUJB?oc=5",
+      "sumber": "thestar",
+      "bahasa": "en"
+     },
+     {
+      "tajuk": "Education Ministry: Viral poster on recruitment of 20,000 new teachers is fake",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTXNGLVRUbkJENkljdnJjV3Y2RkNScE05NFhnX3VPQWFRVEVoYkl4UWRWdkx2YlhNZ2NoLTNMdVk4OXJWLTZCSkpmVHlnMmNJRXAxUWU1eUQ3em9XS2s0UXRxajJGVHJFNWVTbkF1bDNwUjZZTTFfemtWU3NtVXdYOExyUHI3dnRzcDJQbWY2WU03cDNTMVJNUy0zTDZvLTlKZ084NTRMN3dLU0tsOHFBc2ZnMXZER2FqSWfSAb8BQVVfeXFMUDJMRXFKQ3VEYnIwcDZfd2FWcVNBbjZLQ3E0bDQ0UlRmYU5vWnVhWTRNelcwTERJSEh5cUNlX1N2THFETEROaTdvZ0NYQ211WkdxUTRBdDM1UGdFTTdzWHNRSk00a2JfcVhTQ1Y0VXpmRm9OUnVLbW8tWF95TVdPOWVFR25vQjZQYVhQa2h5UGh6N2dxSDBDc3VJTEFueFk3UGFRUHhJaDcxMFJQOGhwcGQtZmR3aVdEdWN4TTRFa0U?oc=5",
+      "sumber": "nst",
+      "bahasa": "en"
+     },
+     {
+      "tajuk": "Poster pengambilan 20,000 guru adalah palsu - KPM",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUk9YVnFXYk83STFRdzI4VnJ4WXZ4Vk5mRVR1OXQzLVFDeTBBdTI0MFIwR0pYb3ZSVmN0TVVRcXpZQnQzVHFZSV92NnNIcW1qWHQwaHdCR1F0Ym1UQ2JfMi00X01SZ1duNmZwSkNwMG56a1NxWXZraWd0Nm5PNkowS01aV2ZRNXZGQ2pGMlU0NkJyYUlBakpHN000Q3RZbDJzUW9neDZ6ckZqWkp1TDd6ZdIBowFBVV95cUxQWVNVMmxqaU5LbElySk9Ic3VVWE9WWWtvV3FJUFd4M1JhdWgxb2xWZVZGSDUyZWVBWVAzeFE0aTVHaDdfbGdpckloTkM1NERhSE9sODdXVUgydnlURVczcjFtNVk5WmZXaVMzWUxTN2Q4c0tybnJTbHNTc2s2cHFVMk0wUU84cTlGR1FwTXpOaUZMQ0hzWXpYdWVuaDJ6TGdtOXRj?oc=5",
+      "sumber": "hmetro",
+      "bahasa": "ms"
+     }
+    ]
+   }
+  ],
+  "kpm": [
+   {
+    "tajuk": "Surat Siaran Kementerian Pendidikan Bilangan 2 Tahun 2026: Pelaksanaan Program Transisi Tahun Satu Mulai Kalendar Akadem…",
+    "url": "https://www.moe.gov.my/ss-kpm-bil2-2026-pelaksanaan-prpgram-transisi-tahun1-2027",
+    "sumber": "kpm",
+    "bahasa": "ms",
+    "tarikh": "2026-12-18"
+   }
+  ],
+  "rencana": [
+   {
+    "tajuk": "Kolej Mara Gerik buka lembaran baharu pendidikan luar bandar",
+    "url": "https://www.sinarharian.com.my/article/809719/suara-sinar/analisis-sinar/kolej-mara-gerik-buka-lembaran-baharu-pendidikan-luar-bandar",
+    "sumber": "sinar",
+    "bahasa": "ms",
+    "tarikh": "2026-12-23"
+   },
+   {
+    "tajuk": "Jangan hina pelajar tahfiz berbeza aliran",
+    "url": "https://www.utusan.com.my/rencana/forum/2026/12/jangan-hina-pelajar-tahfiz-berbeza-aliran/",
+    "sumber": "utusan",
+    "bahasa": "ms",
+    "tarikh": "2026-12-23"
+   },
+   {
+    "tajuk": "Empat anjakan baharu hidupkan daya insan mahasiswa di kolej",
+    "url": "https://www.bharian.com.my/rencana/lain-lain/2026/12/1772352/empat-anjakan-baharu-hidupkan-daya-insan-mahasiswa-di-kolej",
+    "sumber": "bharian",
+    "bahasa": "ms",
+    "tarikh": "2026-12-23"
+   },
+   {
+    "tajuk": "Guru pembina insan tidak hanya penghabis silibus",
+    "url": "https://www.hmetro.com.my/addin/2026/12/1452051/guru-pembina-insan-tidak-hanya-penghabis-silibus",
+    "sumber": "hmetro",
+    "bahasa": "ms",
+    "tarikh": "2026-12-23"
+   },
+   {
+    "tajuk": "Kias & Kalbu: Denyut jiwa pendidik dalam anyaman pantun warisan",
+    "url": "https://www.utusan.com.my/budaya/2026/12/kias-kalbu-denyut-jiwa-pendidik-dalam-anyaman-pantun-warisan/",
+    "sumber": "utusan",
+    "bahasa": "ms",
+    "tarikh": "2026-12-20"
+   }
+  ]
+ },
+ "cadangan_tarikh": [
+  {
+   "tajuk": "Bantuan awal persekolahan mula diagihkan 4 Januari 2027",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVBQbWp2WUlkMWRQNEF1TE5SaXM4VHlFQldCUkh5TXhXX3B6Q196anREZmhhVWtyWkw1bkRYTmUxQ18tejRBLVotaUtOQXpWWUtSb0x4ZGFzdFN0NEUwOU1CQ21PdTZLcDBZdnY3SFkxM0tLLWlSVFNEYnNIejRyVWQySGF3WTRNYXlfUmdyRkFWUQ?oc=5",
+   "sumber": "awani",
+   "bahasa": "ms",
+   "tarikh": "2027-01-04"
+  },
+  {
+   "tajuk": "BAP RM200 setiap murid mula disalur 10 Januari",
+   "url": "https://www.utusan.com.my/nasional/2026/12/bap-rm200-setiap-murid-mula-disalur-10-januari/",
+   "sumber": "utusan",
+   "bahasa": "ms",
+   "tarikh": "2027-01-10"
+  },
+  {
+   "tajuk": "BAP RM200 setiap murid mula disalur 10 Januari",
+   "url": "https://www.utusan.com.my/nasional/2026/12/bap-rm200-setiap-murid-mula-disalur-10-januari/",
+   "sumber": "utusan",
+   "bahasa": "ms",
+   "tarikh": "2027-01-11"
+  }
  ],
  "berita": [
+  {
+   "id": "e9ba8cd78640",
+   "tajuk": "Fadhlina: Don't just protect bullying victims, help bullies too",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1605047/fadhlina-dont-just-protect-bullying-victims-help-bullies-too",
+   "sumber": "nst",
+   "masa": "2026-12-23T16:00:02Z",
+   "ringkasan": "KUALA LUMPUR: Bullying interventions must address both victims and perpetrators, rather than focusing solely on protecting victims or punishing those responsible, says Education Minister Datuk Seri Fadhlina Sidek.",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "929599627406",
+   "tajuk": "'It was difficult, but I had no choice,' says Fadhlina on SPM resit",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1605044/it-was-difficult-i-had-no-choice-says-fadhlina-spm-resit",
+   "sumber": "nst",
+   "masa": "2026-12-23T15:53:10Z",
+   "ringkasan": "KUALA LUMPUR: Education Minister Datuk Seri Fadhlina Sidek said the decision to require Sijil Pelajaran Malaysia (SPM) candidates to retake the affected papers following a question paper leak was extremely difficult…",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "54d8c61cce90",
+   "tajuk": "Fire destroys SPM candidate's revision notes days before exams",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1605035/fire-destroys-spm-candidates-revision-notes-days-exams",
+   "sumber": "nst",
+   "masa": "2026-12-23T15:08:30Z",
+   "ringkasan": "PORT DICKSON: An SPM candidate is facing difficulties preparing for his remaining papers after all his textbooks and revision notes were destroyed when his family's home in Taman PD Utama here caught fire on Monday.",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "64133d577fe9",
+   "tajuk": "SESI PERSEKOLAHAN 2027: 4 ATAU 19 JANUARI?",
+   "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/sesi-persekolahan-2027-4-atau-19-januari/",
+   "sumber": "rtm",
+   "masa": "2026-12-23T15:02:01Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "b22c597fd172",
+   "tajuk": "Rumah terbakar, kelengkapan sekolah dan nota SPM anak musnah",
+   "url": "https://www.bharian.com.my/berita/kes/2026/12/1773541/rumah-terbakar-kelengkapan-sekolah-dan-nota-spm-anak-musnah",
+   "sumber": "bharian",
+   "masa": "2026-12-23T14:25:37Z",
+   "ringkasan": "PORT DICKSON: Seorang calon sedang menduduki Sijil Pelajaran Malaysia (SPM) berdepan kesukaran selepas semua buku teks dan nota yang digunakan untuk menghadapi peperiksaan itu musnah apabila rumah didiami bersama…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "b22c597fd172"
+  },
+  {
+   "id": "f48432d06b10",
+   "tajuk": "Calon SPM buntu buku teks, nota musnah dalam kebakaran",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452399/calon-spm-buntu-buku-teks-nota-musnah-dalam-kebakaran",
+   "sumber": "hmetro",
+   "masa": "2026-12-23T13:58:34Z",
+   "ringkasan": "Port Dickson: Seorang calon sedang menduduki Sijil Pelajaran Malaysia (SPM) berdepan kesukaran apabila semua buku teks dan nota yang digunakan untuk menghadapi peperiksaan itu musnah apabila rumah didiami bersama…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "b22c597fd172"
+  },
+  {
+   "id": "d4a31a6fa8d0",
+   "tajuk": "Perkasakan Mobiliti dan TVET Negara, KPT Sempurnakan Penyerahan Kenderaan Baharu JPPKK",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNTNpMTZPU0ZzYmxvNjE3Ri1yclY5bzhVb0hKMUZOc2owOTJqVVpHOHBKVTFvdGFFdmZVSlluZlJ2ekVUa01NT2k0cUx5eUstUGVtUXdzYWFCV0ZOc3NLUjFKOGJ6T2c0Y205bFVuQVJOSW50OXNaY3FmcHFUcmU1cXV4RUFyVUh6RWtsMnlqamJ6Rmh6cDhDai1wcnFScG5oMGhkdHA1TzJiaGp1V0Fid2xmMUV4Vlh4UU4yZmI0VklMUElQNUNSRThnTEhxSzA?oc=5",
+   "sumber": "kpt",
+   "masa": "2026-12-23T11:32:59Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "a787e1fefe74",
+   "tajuk": "Batang Sadong: Isu sekolah daif, guru jadi tumpuan perbincangan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/batang-sadong-isu-sekolah-daif-guru-jadi-tumpuan-perbincangan/",
+   "sumber": "rtm",
+   "masa": "2026-12-23T11:23:48Z",
+   "ringkasan": "KUCHING, 23 Disember – Isu infrastruktur sekolah daif, kekurangan guru serta keperluan kemudahan pembelajaran antara perkara diberi perhatian dalam Sesi Perbincangan Kolaboratif Ahli Parlimen Batang Sadong, Rodiyah…",
+   "bahasa": "ms",
+   "kategori": [
+    "guru",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
   {
    "id": "39cf951fb86d",
    "tajuk": "PTANS mahu aktifkan sukan tinju di sekolah",
@@ -605,6 +1611,20 @@
    "kumpulan": "013456ee624b"
   },
   {
+   "id": "4cc1d1553a60",
+   "tajuk": "Hebahan Permohonan Bantuan Kewangan Orang Kurang Upaya (BKOKU) Bagi Pelajar Baharu Sesi Akademik 2026/2027",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTk5JWWFDeEluQVBJVHhtVmJLZGVvaUNvVXo1UWdtU0h1N0pyUk9QV0l2OWJnTnNhaUVkYjVKZGFuYjkzeTUzVlE3OHlia2JzcmpGcExfOHlqVkxkWXZSU0I0MW9aYWNQVXYzWlRWVmQ3UWVhNHFSaWtjOTFoZ0dJQmRmY005djF4NWlDdUNuVnhObm1SWU54SVROT1lvRTUyQ20tVlRnY2VGMFBRbVcwQkZ4NV9wdDF5R1BWdDRFT0RTMUlOSmxabDFqaW5UZzZGTi1keUw2WEdsNkk?oc=5",
+   "sumber": "kpt",
+   "masa": "2026-12-23T01:30:55Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "5e35a9040128",
    "tajuk": "Kolej Mara Gerik buka lembaran baharu pendidikan luar bandar",
    "url": "https://www.sinarharian.com.my/article/809719/suara-sinar/analisis-sinar/kolej-mara-gerik-buka-lembaran-baharu-pendidikan-luar-bandar",
@@ -859,6 +1879,24 @@
    "lokasi": "my"
   },
   {
+   "id": "381227d82324",
+   "tajuk": "PTPTN, MAIM sedia tabungan pendidikan anak asnaf sejak lahir",
+   "url": "https://www.kosmo.com.my/2026/12/22/ptptn-maim-sedia-tabungan-pendidikan-anak-asnaf-sejak-lahir/",
+   "sumber": "kosmo",
+   "masa": "2026-12-22T13:35:00Z",
+   "ringkasan": "MELAKA – Perbadanan Tabung Pendidikan Tinggi Nasional (PTPTN) memperkukuh kerjasama strategik dengan Majlis Agama Islam Melaka (MAIM) bagi menyediakan tabungan pendidikan kepada anak-anak asnaf sejak awal kelahiran.",
+   "bahasa": "ms",
+   "kategori": [
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "381227d82324"
+  },
+  {
    "id": "417a420e77ff",
    "tajuk": "Perolehan kerja awalan kampus tetap Politeknik Kota Belud dijangka bermula 2028",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT2dCRlJ0Qml5Z3dCM19lN29qdGplMmVzZ1lyNnRIbnhXc0JMS1ZJaFVLNmV4UVJuZDY5V2Voc2hyTWQ0MGJtSkxPSGlEY1d1OTRjdFdSV0ZJOThWY0s4UmlOYTlVaFlqYjdaOTNpNmJmSDFTUXdFYktUR2tyUXN1WFdVYXNkNTNkVGNxcjVhV0NoaHlBbmRmaDl6bWJxMC14c09hNzFOZHpJMi1EWXF2ZVV6U0tfWDBCaWFzT0dxN0dFLTVRTzFHZzJWRmZVbnAyemVfdFVuN2x2VFBnQmk4d3ZPcVpOMnl4MHNZ?oc=5",
@@ -930,6 +1968,20 @@
     "sekolah"
    ],
    "jenis": "berita"
+  },
+  {
+   "id": "2b4e442e4a2c",
+   "tajuk": "PTPTN-MAIM perkukuh kerjasama sedia tabung pendidikan anak asnaf",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HeGdONFYzeEtfR1pUQVhHbUJYQm9ma1hpQXF0QUhYQmh5LW40LTNPYUY2cGlaOGUzZURDSTZvc1Q0anh4RTE2dzF6Y01LMlBrbW5GSkdVaVBNNUxiMkE?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-22T08:17:14Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "381227d82324"
   },
   {
    "id": "c2b85ad786af",
@@ -2584,9 +3636,9 @@
    "kumpulan": "99cab97b4204"
   },
   {
-   "id": "324a4beccbc2",
+   "id": "6fa3c8a7add0",
    "tajuk": "MARA pastikan pelajar miskin tidak tercicir daftar MRSM",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkNmYUl4YWtUY082VTUteTBKVU1sOHNUTWl5aE95T0JpVWt2YmtaRXJ5ZEMyVWxKY29DaGI5bHVIbTBlQjhvVDJvWEs5MUV0Vm1EcENYSlNSd3A4d2p6M3ljYzB4alZqRWZiOS03UWt2UU5XSnlEd3g0Yzl6RTIwLVFMRXhjWXNzdFBRSUdJS1EtbndKMVVqYnA2V0VpRlRPbUFYaUtVUTdETjRmX3NLTjg1V21HRTYwcTRUZdIBrwFBVV95cUxPLVc3OUNSTHB0bF9DNFR2WE5BRzI4MFpXZnVoUUV4SzZLbjhvRUJnNnpCeWNzYVFqNV9JNEM2Ui1SSWp4clBUbGtvazRmUHA3V0hXc2ZKVzNyUkFMNl9MbEdvOTl4NnBNYWlVVnd2U29LbmQtVmtKT2xjZmd6NldEQWtWWFRMcnJkNWx0ai0xdEszcVpINTdkMkJwTVQzVGtWSVJKSmhRSU1ibWF2cmtJ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1duaXlkZ0dDaEdrUy04blRSVVg3T3hzQllKSk8xUTlyTUs2TjFZcko2TWtOUTU5QjljZUpHejRLRERWbWJ6TEhmNEIzbWppeFo1VG5YN1FnVHYwTE85TVhiYzdHUnhleG9QR2ZETllFM2FDWnl2Tk5raG1aZHhDMXJlQVhKSFVoWmh1Rkl1TE4tTUhuMDFuWGZfclZMeVd5YWVuQ0w1Tm95Z9IBrwFBVV95cUxPLVc3OUNSTHB0bF9DNFR2WE5BRzI4MFpXZnVoUUV4SzZLbjhvRUJnNnpCeWNzYVFqNV9JNEM2Ui1SSWp4clBUbGtvazRmUHA3V0hXc2ZKVzNyUkFMNl9MbEdvOTl4NnBNYWlVVnd2U29LbmQtVmtKT2xjZmd6NldEQWtWWFRMcnJkNWx0ai0xdEszcVpINTdkMkJwTVQzVGtWSVJKSmhRSU1ibWF2cmtJ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-19T05:01:27Z",
    "ringkasan": "",
@@ -3599,6 +4651,20 @@
    ],
    "jenis": "berita",
    "kumpulan": "052bff33218d"
+  },
+  {
+   "id": "3092dd9c53ce",
+   "tajuk": "Fadhlina: Scrapping school sports competitions not the solution",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByY1N6RzNyVE1kSnE0bVkwaTJFcDJwT3pVNG5YTkloZGs2aW1SOTFLRXJkeVBaNUJlNURRQm1MeXFZWThzTkpTMUNLTjRGN0YtXzZpSEFGVC1QYzl0OWg2OXFwYmZER1llZnNlaHpRNnZhaElYbURzbU1VcHpKb00?oc=5",
+   "sumber": "nst",
+   "masa": "2026-12-17T13:31:27Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "b962d7535b91",
@@ -6324,6 +7390,14 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my"
+  },
+  {
+   "tajuk": "South Korean students march on parliament for democracy over judge impeachment",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMHlZelZwR2VkMmhwQnUxeHVqRTRXV25ZUzVic0pCTGZXWnYyenFWa0RLS19HX2FkTjByN1plOHhDaUw3eFM3cGtxUTV0Ql9jb3FxOHFYanlHMzhQcTAzUVdNNW1GTm0wSU51V0lIREJjQkdrdF9sQldTT2U5NkxvbXk1bHhhemgtaDNud3d6d05zMEdubHg2YUduN3Y2OXhmY2JhclJ0OHpEbnlFb1lGX2JGQjdPNGFucHFQRDNmUVM5QWZTdXFJ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-23T04:30:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
   },
   {
    "tajuk": "ECRL adds 6,800 extra seats for school, New Year holiday rush",
