@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-23T07:16:35Z",
+ "dikemaskini": "2026-12-23T07:38:23Z",
  "suapan": {
   "berjaya": 59,
   "gagal": []
@@ -103,7 +103,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 232
+   "bil": 233
   },
   {
    "bulan": "2026-11",
@@ -118,6 +118,40 @@
   "c3878a58d6a5"
  ],
  "berita": [
+  {
+   "id": "b04e0defc766",
+   "tajuk": "KPT tuntut penjelasan UTeM isu 5 pensyarah didakwa dipecat",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452268/kpt-tuntut-penjelasan-utem-isu-5-pensyarah-didakwa-dipecat",
+   "sumber": "hmetro",
+   "masa": "2026-12-23T07:22:59Z",
+   "ringkasan": "Melaka: Kementerian Pendidikan Tinggi (KPT) sedang mengatur pertemuan dengan lima ahli akademik yang dipecat Universiti Teknikal Malaysia Melaka (UTeM) serta pihak pengurusan universiti itu bagi mendapatkan penjelasan…",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "b04e0defc766"
+  },
+  {
+   "id": "28287ba2dfda",
+   "tajuk": "KPT tuntut penjelasan UTeM isu pecat pensyarah",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1772932/kpt-tuntut-penjelasan-utem-isu-pecat-pensyarah",
+   "sumber": "bharian",
+   "masa": "2026-12-23T07:19:30Z",
+   "ringkasan": "MELAKA: Kementerian Pendidikan Tinggi (KPT) sedang mengatur pertemuan dengan lima ahli akademik yang dipecat Universiti Teknikal Malaysia Melaka (UTeM) serta pihak pengurusan universiti itu bagi mendapatkan penjelasan…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "lokasi": "my",
+   "kumpulan": "b04e0defc766"
+  },
   {
    "id": "47be0666566d",
    "tajuk": "Bajet Melaka 2027: Guru KAFA, tadika dan sambilan terima BKK RM1,500",
