@@ -288,21 +288,24 @@ function barisBerita(b, nS, tambahan) {
   }
   return li;
 }
-let isuMenaik = false; // susunan garis masa ikut tarikh laporan
-function pilihSusunan() {
+const isuMenaik = new Set(); // id isu yang garis masanya disusun terlama dahulu
+function pilihSusunan(id, garisMasa) {
   const kotak = el("div", "susun"), label = el("label", "", "Susun ikut tarikh laporan"), pilih = el("select");
-  pilih.id = "susun-isu";
+  pilih.id = `susun-${id}`;
   label.htmlFor = pilih.id;
   pilih.append(new Option("Terbaharu dahulu", "turun"), new Option("Terlama dahulu", "naik"));
-  pilih.value = isuMenaik ? "naik" : "turun";
-  pilih.onchange = () => { isuMenaik = pilih.value === "naik"; lukis(); $("susun-isu").focus(); };
+  pilih.value = isuMenaik.has(id) ? "naik" : "turun";
+  pilih.onchange = () => {
+    if (pilih.value === "naik") isuMenaik.add(id); else isuMenaik.delete(id);
+    garisMasa.append(...[...garisMasa.children].reverse());
+  };
   kotak.append(label, pilih);
   return kotak;
 }
 function lukisIsu() {
   const nS = namaSumber(), pilihan = location.hash.split("/")[1];
   const lama = [...document.querySelectorAll("details.isu")], terbuka = new Set(lama.filter((d) => d.open).map((d) => d.id));
-  return [pilihSusunan()].concat((data.jejak || []).map((isu, i) => {
+  return (data.jejak || []).map((isu, i) => {
     const d = el("details", "isu"), s = el("summary"), badan = el("div");
     d.id = `isu-${isu.id}`;
     d.open = lama.length ? terbuka.has(d.id) : pilihan ? pilihan === isu.id : i === 0;
@@ -310,13 +313,14 @@ function lukisIsu() {
       el("p", "meta", `${isu.laporan} laporan daripada ${isu.portal} sumber. Terkini: ${tarikhPendek(isu.hari[0].tarikh)}.`));
     badan.append(butangKongsi(`Jejak isu: ${isu.tajuk}`, "", `${LAMAN}#isu/${isu.id}`, "Kongsi isu ini"));
     const ol = el("ol", "garis-masa");
-    for (const h of isuMenaik ? [...isu.hari].reverse() : isu.hari) {
+    for (const h of isuMenaik.has(isu.id) ? [...isu.hari].reverse() : isu.hari) {
       const li = el("li"), ul = el("ul");
       ul.append(...h.peristiwa.map((b) => barisBerita(b, nS)));
       li.append(el("h3", "", namaHari(h.tarikh)), ul);
       if (h.lagi) li.append(el("p", "lain", `${h.lagi} laporan lain pada hari ini.`));
       ol.append(li);
     }
+    if (isu.hari.length > 1) badan.append(pilihSusunan(isu.id, ol));
     badan.append(ol);
     if (isu.rencana.length) {
       const ul = el("ul", "rencana-isu");
@@ -325,7 +329,7 @@ function lukisIsu() {
     }
     d.append(s, badan);
     return d;
-  }), el("p", "nota", "Garis masa dibina daripada laporan yang dikumpul sejak 25 November 2026. Laporan yang lebih awal mungkin tiada."));
+  }).concat(el("p", "nota", "Garis masa dibina daripada laporan yang dikumpul sejak 25 November 2026. Laporan yang lebih awal mungkin tiada."));
 }
 function lukis() {
   lukisTab();

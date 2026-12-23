@@ -95,7 +95,7 @@ footer p{margin:.4rem 0;max-width:75ch}
 .tarikh a{color:var(--pautan)}
 .tarikh .nota{margin-block:.8rem}
 /* Jejak isu */
-.susun{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin-top:1.25rem}
+.susun{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin-top:1rem}
 .isu{margin-top:1.25rem;background:var(--sel);border:1px solid var(--garis);border-radius:8px}
 .isu summary{cursor:pointer;padding:1rem;background:#fdf1e6;border-radius:8px;position:relative;padding-right:3rem;list-style:none}
 .isu summary::-webkit-details-marker{display:none}
