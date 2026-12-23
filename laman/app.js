@@ -249,7 +249,7 @@ function barisTarikh(t) {
   for (const x of t.tempoh) li.append(el("p", "", (x.untuk ? `${x.untuk}: ` : "") + julat(x)));
   if (t.nota) li.append(el("p", "", t.nota));
   const p = el("p", "", "Sumber: ");
-  p.append(pautan(t.sumber, "", t.sumber.nama));
+  t.sumber.forEach((s, i) => p.append(i ? ", " : "", pautan(s, "", s.nama)));
   li.append(p);
   return li;
 }

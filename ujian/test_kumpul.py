@@ -323,7 +323,9 @@ class Kumpul(unittest.TestCase):
 
     def test_fail_tarikh_penting(self):
         for t in json.loads((pathlib.Path(__file__).resolve().parent.parent / "laman" / "tarikh.json").read_text("utf-8")):
-            self.assertTrue(t["tajuk"] and t["sumber"]["nama"] and t["sumber"]["url"].startswith("https://") and isinstance(t["sah"], bool))
+            self.assertTrue(t["tajuk"] and t["sumber"] and isinstance(t["sah"], bool))
+            for s in t["sumber"]:
+                self.assertTrue(s["nama"] and s["url"].startswith("https://"), t["tajuk"])
             for x in t["tempoh"]:
                 mula = dt.date.fromisoformat(x["mula"])
                 self.assertLessEqual(mula, dt.date.fromisoformat(x.get("tamat", x["mula"])), t["tajuk"])

@@ -8,11 +8,13 @@
    }
   ],
   "nota": "Tingkatan 1 dan 4, dalam talian sahaja.",
-  "sumber": {
-   "nama": "Soalan lazim rayuan KPM",
-   "url": "https://www.moe.gov.my/soalan-lazim-faq-rayuan-kemasukan-murid-ke-sekolah-khusus-dan-mrsm-tahun-2027"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Soalan lazim rayuan KPM",
+    "url": "https://www.moe.gov.my/soalan-lazim-faq-rayuan-kemasukan-murid-ke-sekolah-khusus-dan-mrsm-tahun-2027"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Sesi persekolahan 2027 bermula",
@@ -22,11 +24,13 @@
    }
   ],
   "nota": "Semua negeri.",
-  "sumber": {
-   "nama": "Surat Siaran KPM, kalendar akademik 2027",
-   "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Surat Siaran KPM, kalendar akademik 2027",
+    "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Bantuan Awal Persekolahan RM200 mula disalurkan",
@@ -42,11 +46,17 @@
     "tamat": "2027-02-28"
    }
   ],
-  "sumber": {
-   "nama": "Kenyataan media KPM",
-   "url": "https://www.moe.gov.my/kenyataan-media-penyaluran-bantuan-awal-persekolah"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Kenyataan media KPM",
+    "url": "https://www.moe.gov.my/kenyataan-media-penyaluran-bantuan-awal-persekolah"
+   },
+   {
+    "nama": "Utusan Malaysia",
+    "url": "https://www.utusan.com.my/nasional/2026/12/bap-rm200-setiap-murid-mula-disalur-10-januari/"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "SPM 2026 ulangan: Matematik Kertas 2",
@@ -55,11 +65,13 @@
     "mula": "2027-01-11"
    }
   ],
-  "sumber": {
-   "nama": "Lembaga Peperiksaan melalui Bernama",
-   "url": "https://www.bernama.com/bm/am/news.php?id=2644250"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Lembaga Peperiksaan melalui Bernama",
+    "url": "https://www.bernama.com/bm/am/news.php?id=2644250"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "SPM 2026 ulangan: Sains Kertas 1 dan 2, Fizik Kertas 1",
@@ -68,11 +80,13 @@
     "mula": "2027-01-12"
    }
   ],
-  "sumber": {
-   "nama": "Lembaga Peperiksaan melalui Bernama",
-   "url": "https://www.bernama.com/bm/am/news.php?id=2644250"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Lembaga Peperiksaan melalui Bernama",
+    "url": "https://www.bernama.com/bm/am/news.php?id=2644250"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "SPM 2026 ulangan: Sejarah Kertas 1, Perniagaan Kertas 2",
@@ -81,11 +95,13 @@
     "mula": "2027-01-13"
    }
   ],
-  "sumber": {
-   "nama": "Lembaga Peperiksaan melalui Bernama",
-   "url": "https://www.bernama.com/bm/am/news.php?id=2644250"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Lembaga Peperiksaan melalui Bernama",
+    "url": "https://www.bernama.com/bm/am/news.php?id=2644250"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "SPM 2026 ulangan: Biologi Kertas 1 dan 2",
@@ -94,11 +110,13 @@
     "mula": "2027-01-18"
    }
   ],
-  "sumber": {
-   "nama": "Lembaga Peperiksaan melalui Bernama",
-   "url": "https://www.bernama.com/bm/am/news.php?id=2644250"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Lembaga Peperiksaan melalui Bernama",
+    "url": "https://www.bernama.com/bm/am/news.php?id=2644250"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Semakan keputusan rayuan sekolah khusus dan MRSM",
@@ -108,11 +126,13 @@
     "tamat": "2027-02-16"
    }
   ],
-  "sumber": {
-   "nama": "Soalan lazim rayuan KPM",
-   "url": "https://www.moe.gov.my/soalan-lazim-faq-rayuan-kemasukan-murid-ke-sekolah-khusus-dan-mrsm-tahun-2027"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Soalan lazim rayuan KPM",
+    "url": "https://www.moe.gov.my/soalan-lazim-faq-rayuan-kemasukan-murid-ke-sekolah-khusus-dan-mrsm-tahun-2027"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Cuti tambahan Tahun Baharu Cina",
@@ -129,11 +149,13 @@
    }
   ],
   "nota": "Kumpulan B: 5 dan 9 hingga 12 Februari. Kumpulan A: 9 hingga 11 Februari, dan 8 Februari bagi Kelantan dan Terengganu.",
-  "sumber": {
-   "nama": "Surat Siaran KPM, kalendar akademik 2027",
-   "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Surat Siaran KPM, kalendar akademik 2027",
+    "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Cuti Penggal 1",
@@ -149,11 +171,13 @@
     "tamat": "2027-03-14"
    }
   ],
-  "sumber": {
-   "nama": "Surat Siaran KPM, kalendar akademik 2027",
-   "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Surat Siaran KPM, kalendar akademik 2027",
+    "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Cuti tambahan Hari Raya Puasa",
@@ -163,11 +187,13 @@
     "mula": "2027-03-14"
    }
   ],
-  "sumber": {
-   "nama": "Surat Siaran KPM, kalendar akademik 2027",
-   "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Surat Siaran KPM, kalendar akademik 2027",
+    "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Cuti tambahan Hari Raya Korban",
@@ -184,11 +210,13 @@
    }
   ],
   "nota": "Kumpulan A: 16 dan 19 Mei, dan 18 Mei bagi Kedah.",
-  "sumber": {
-   "nama": "Surat Siaran KPM, kalendar akademik 2027",
-   "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Surat Siaran KPM, kalendar akademik 2027",
+    "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Cuti tambahan Hari Wesak",
@@ -198,11 +226,13 @@
     "mula": "2027-05-21"
    }
   ],
-  "sumber": {
-   "nama": "Surat Siaran KPM, kalendar akademik 2027",
-   "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Surat Siaran KPM, kalendar akademik 2027",
+    "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Cuti pertengahan tahun",
@@ -218,11 +248,13 @@
     "tamat": "2027-06-06"
    }
   ],
-  "sumber": {
-   "nama": "Surat Siaran KPM, kalendar akademik 2027",
-   "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Surat Siaran KPM, kalendar akademik 2027",
+    "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Cuti Penggal 2",
@@ -238,11 +270,13 @@
     "tamat": "2027-09-05"
    }
   ],
-  "sumber": {
-   "nama": "Surat Siaran KPM, kalendar akademik 2027",
-   "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Surat Siaran KPM, kalendar akademik 2027",
+    "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Cuti tambahan Deepavali",
@@ -258,11 +292,13 @@
    }
   ],
   "nota": "Kumpulan B: 27 dan 29 Oktober. Sarawak: 28 Oktober sahaja.",
-  "sumber": {
-   "nama": "Surat Siaran KPM, kalendar akademik 2027",
-   "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Surat Siaran KPM, kalendar akademik 2027",
+    "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Cuti akhir persekolahan 2027",
@@ -278,11 +314,13 @@
     "tamat": "2027-12-31"
    }
   ],
-  "sumber": {
-   "nama": "Surat Siaran KPM, kalendar akademik 2027",
-   "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Surat Siaran KPM, kalendar akademik 2027",
+    "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
+   }
+  ],
+  "sah": true
  },
  {
   "tajuk": "Sesi persekolahan 2028 bermula",
@@ -292,10 +330,12 @@
    }
   ],
   "nota": "Semua negeri.",
-  "sumber": {
-   "nama": "Surat Siaran KPM, kalendar akademik 2027",
-   "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
-  },
-  "sah": false
+  "sumber": [
+   {
+    "nama": "Surat Siaran KPM, kalendar akademik 2027",
+    "url": "https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik"
+   }
+  ],
+  "sah": true
  }
 ]
