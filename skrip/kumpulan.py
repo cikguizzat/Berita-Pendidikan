@@ -150,7 +150,7 @@ def kumpulkan(berita):
 
     Purata persamaan antara dua kumpulan mesti mencapai had, dan tiada pasangan yang jauh berbeza, supaya dua
     perkembangan berlainan tidak bercantum secara berantai. Laporan utama ialah yang paling menyerupai majoriti
-    laporan lain; BM dan laporan yang ada ringkasan diutamakan apabila hampir sama.
+    laporan lain; BM, laporan yang ada ringkasan dan laporan yang isinya sudah dibaca diutamakan.
     """
     for b in berita:
         b.pop("kumpulan", None)
@@ -197,7 +197,7 @@ def kumpulkan(berita):
 
         def wakil(i):
             return (-bool(berita[i].get("tarikh_lain")) + sum(nilai(i, j) for j in g if j != i) / (len(g) - 1) + 0.25 * (berita[i]["bahasa"] == "ms")
-                    + 0.15 * bool(berita[i].get("ringkasan")))
+                    + 0.15 * bool(berita[i].get("ringkasan")) + 0.2 * bool(berita[i].get("disemak")))
         utama = max(g, key=wakil)
         berita[utama]["utama"] = True
         for i in g:

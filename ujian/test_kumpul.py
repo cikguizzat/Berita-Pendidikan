@@ -238,6 +238,13 @@ class Kumpul(unittest.TestCase):
         self.assertEqual(h[0]["kumpulan"], h[1]["kumpulan"])
         self.assertEqual(h[3]["luar"], "laporan lain")
 
+    def test_laporan_dibaca_diutamakan(self):
+        def b(i, tajuk, **k):
+            return {"id": i, "tajuk": tajuk, "sumber": i, "bahasa": "ms", "masa": dt.datetime(2026, 12, 21, tzinfo=UTC), **k}
+        h = kumpulkan([b("awani", "Tiga guru kes SPM bocor dibenar ikat jamin RM30,000"),
+                       b("kosmo", "Tiga guru kes SPM bocor dibenar ikat jamin RM30,000 seorang", disemak=True)])
+        self.assertEqual([bool(x.get("utama")) for x in h], [False, True])
+
     def test_percanggahan_ikut_kpm_dan_majoriti(self):
         def b(i, tajuk, sumber):
             return {"id": i, "tajuk": tajuk, "sumber": sumber, "bahasa": "ms", "masa": dt.datetime(2026, 12, 16, tzinfo=UTC)}
