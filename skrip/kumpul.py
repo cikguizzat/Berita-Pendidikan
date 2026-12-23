@@ -18,6 +18,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 from artikel import Pembaca
+from isu import cadangan_tarikh, jejak, ringkasan
 from jenis import rencana, seksyen_rencana
 from kumpulan import isu_utama, kaitkan_kpm, kumpulkan, samakan_lokasi
 from lokasi import dari_bahagian, luar_negara
@@ -26,6 +27,7 @@ from tapisan import KATEGORI, TIADA_SOKONGAN, bahasa, nilai
 AKAR = pathlib.Path(__file__).resolve().parent.parent
 FAIL_SUMBER = AKAR / "skrip" / "sumber.json"
 FAIL_PILIHAN = AKAR / "skrip" / "rencana_pilihan.json"
+FAIL_ISU = AKAR / "skrip" / "isu.json"
 FAIL_DATA = AKAR / "laman" / "data" / "berita.json"
 DIR_ARKIB = AKAR / "laman" / "data" / "arkib"
 SIMPAN_HARI = 30  # paparan utama; berita lebih lama kekal dalam arkib bulanan
@@ -405,6 +407,9 @@ def main():
     FAIL_DATA.parent.mkdir(parents=True, exist_ok=True)
     arkib = simpan_arkib(berita, sekarang, DIR_ARKIB)
     berita = tambah_pilihan(berita, json.loads(FAIL_PILIHAN.read_text("utf-8")))
+    senarai_isu = json.loads(FAIL_ISU.read_text("utf-8"))
+    # Garis masa isu dibina daripada arkib juga, supaya permulaan isu tidak hilang selepas 30 hari.
+    lama = [b for f in sorted(DIR_ARKIB.glob("????-??.json")) for b in json.loads(f.read_text("utf-8"))["berita"]]
     FAIL_DATA.write_text(json.dumps({
         "dikemaskini": iso(sekarang),
         "suapan": {"berjaya": berjaya, "gagal": gagal},
@@ -412,6 +417,9 @@ def main():
         "kategori": [{"id": k, "nama": n} for k, n, _ in KATEGORI],
         "arkib": arkib,
         "isu": isu,
+        "jejak": jejak(berita + lama, senarai_isu),
+        "ringkasan": ringkasan(berita, senarai_isu, sekarang),
+        "cadangan_tarikh": cadangan_tarikh(berita, sekarang),
         "berita": berita,
         "ditolak": ditolak,
     }, ensure_ascii=False, indent=1) + "\n", "utf-8")

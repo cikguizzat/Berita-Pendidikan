@@ -21,6 +21,9 @@ Workflow berjadual hanya berjalan daripada branch utama (default branch).
 - Pembacaan artikel untuk mengesahkan lokasi: `skrip/artikel.py`. `"baca": false` dalam `skrip/sumber.json` bermaksud artikel laman itu tidak dibaca (The Star melarangnya dalam terma lamannya)
 - Percanggahan fakta: kenyataan KPM dipaut sebagai rujukan rasmi; tajuk utama mengikut majoriti sumber dan tarikh yang berbeza ditandakan
 - Tulisan pilihan yang kekal dalam tab Rencana: `skrip/rencana_pilihan.json`. Tulisan baharu oleh nama dalam `penulis_pilihan` (`skrip/sumber.json`) dikesan daripada halaman artikel
+- Tarikh Penting: `laman/tarikh.json`. Hanya tarikh dengan `"sah": true` dipaparkan; yang lain, dan tarikh yang dikesan dalam berita, disenaraikan di `#semakan`
+- Tab Isu: `skrip/isu.json`. Laporan masuk ke garis masa jika tajuknya sepadan dengan semua corak dalam `mesti`
+- Tab Minggu Ini: dibina automatik daripada berita tujuh hari terakhir
 - Paparan: `laman/`. Perubahan di sini sahaja diterbitkan terus tanpa mengumpul berita semula
 - Arkib bulanan: `laman/data/arkib/`, ditulis automatik dan tidak dibuang
 - Label Luar Negara: `skrip/lokasi.py`. Untuk berita yang terlepas, tambah tajuknya dalam `luar_manual` di `skrip/sumber.json`

@@ -80,3 +80,43 @@ footer p{margin:.4rem 0;max-width:75ch}
 }
 @media(max-width:40rem){.penapis{position:static}}
 @media(min-width:40.01rem){.kategori{flex-wrap:wrap}}
+[hidden]{display:none!important}
+/* Kongsi */
+.kongsi{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.3rem .8rem}
+.kongsi button{min-height:0;padding:.1rem .6rem;color:var(--pautan);font-size:.92rem}
+.kongsi a{color:var(--pautan)}
+/* Tarikh Penting */
+.tarikh{margin-top:1.25rem;padding:1rem;background:#f1edf9;border:1px solid #d6cdea;border-radius:8px}
+.tarikh h2{margin:0 0 .5rem;font-size:1.2rem}
+.tarikh ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.5rem}
+.tarikh li b,.kira{display:block}
+.kira{color:#5b4a86;font-weight:700}
+.tarikh li p,.nota{margin:.1rem 0 0;font-size:.92rem;color:var(--pudar)}
+.tarikh a{color:var(--pautan)}
+.tarikh .nota{margin-block:.8rem}
+/* Jejak isu dan ringkasan mingguan */
+.isu{margin-top:1.25rem;background:var(--sel);border:1px solid var(--garis);border-radius:8px}
+.isu summary{cursor:pointer;padding:1rem;background:#fdf1e6;border-radius:8px;position:relative;padding-right:3rem;list-style:none}
+.isu summary::-webkit-details-marker{display:none}
+.isu summary::after{content:"+";position:absolute;right:1.1rem;top:.6rem;font-size:1.6rem;line-height:1.2;color:var(--pautan)}
+.isu[open] summary::after{content:"\2212"}
+.isu summary h2{margin:0;font-size:1.2rem}
+.isu summary p{margin:.2rem 0 0}
+.isu>div{padding:1rem}
+h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
+.garis-masa{list-style:none;margin:1rem 0 0;padding:0 0 0 1rem;border-left:3px solid #f0d5bb}
+.garis-masa h3{margin:0 0 .3rem}
+.garis-masa>li+li{margin-top:1.4rem}
+.garis-masa ul,.rencana-isu{list-style:none;margin:0;padding:0}
+.garis-masa ul li+li,.rencana-isu li+li{margin-top:.7rem}
+.garis-masa .tajuk,.rencana-isu .tajuk{font-size:1rem}
+.ke-isu{display:inline-block;padding-block:.4rem;color:var(--pautan)}
+.nota{max-width:75ch}
+#senarai>.nota{margin-block:1.25rem}
+#cadangan li{margin:.6rem 0}
+@media(max-width:40rem){
+  .tarikh ul{grid-template-columns:1fr}
+  .tab{gap:.2rem;margin-inline:-.4rem}
+  .tab a{padding-inline:.55rem;font-size:.92rem;white-space:nowrap}
+  .tab span{display:none}
+}

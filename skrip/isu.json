@@ -1,0 +1,13 @@
+[
+ {"id": "kebocoran-spm", "tajuk": "Kebocoran kertas SPM 2026", "terang": "Dakwaan kebocoran soalan, kes mahkamah dan peperiksaan yang dijadualkan semula.",
+  "mesti": ["bocor|leak|jadual(?:kan)? semula|jadual baharu|resched|re-?sits?\\b|re-?take|ulangan|bilik kebal|exam vault", "SPM|kertas|soalan|peperiksaan|exam|paper"],
+  "tambah": [
+   {"tajuk": "SPM 2026 dijadualkan semula pada 11 hingga 18 Jan 2027 - Lembaga Peperiksaan", "url": "https://www.bernama.com/bm/am/news.php?id=2644250", "sumber": "bernama", "masa": "2026-12-05T11:01:00Z", "bahasa": "ms"}
+  ]},
+ {"id": "tahun-satu-enam-tahun", "tajuk": "Kemasukan Tahun Satu pada umur enam tahun", "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
+  "mesti": ["(?:enam|6|six)[ -]?(?:tahun|years?)\\b|tahun (?:satu|1)\\b|year one|Akta Pendidikan|Education Act"]},
+ {"id": "bantuan-awal-persekolahan", "tajuk": "Bantuan Awal Persekolahan 2027", "terang": "Kadar baharu RM200 seorang murid dan tarikh penyaluran.",
+  "mesti": ["\\bBAP\\b|bantuan awal persekolahan|early schooling (?:aid|assistance)"]},
+ {"id": "upsr-pt3", "tajuk": "Cadangan mengembalikan UPSR dan PT3", "terang": "Perbahasan tentang peperiksaan berpusat di sekolah rendah dan menengah rendah.",
+  "mesti": ["\\bUPSR\\b|\\bPT3\\b"]}
+]
