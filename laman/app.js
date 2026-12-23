@@ -29,10 +29,17 @@ function pecah(t) {
 const masaPenuh = (p) => `${jam12(p.jam)}.${p.minit} ${waktu(p.jam)}`;
 function namaHari(kunci) {
   const [y, b, h] = kunci.split("-").map(Number);
-  const tarikh = `${HARI[new Date(Date.UTC(y, b - 1, h)).getUTCDay()]}, ${h} ${BULAN[b - 1]}`;
-  if (kunci === fmtHari.format(new Date())) return `Hari ini, ${tarikh}`;
-  if (kunci === fmtHari.format(new Date(Date.now() - 864e5))) return `Semalam, ${tarikh}`;
-  return `${tarikh} ${y}`;
+  return `${h} ${BULAN[b - 1]} ${y}, ${HARI[new Date(Date.UTC(y, b - 1, h)).getUTCDay()]}`;
+}
+function hariDekat(kunci) {
+  if (kunci === fmtHari.format(new Date())) return "Hari Ini";
+  if (kunci === fmtHari.format(new Date(Date.now() - 864e5))) return "Semalam";
+  return "";
+}
+function tajukHari(kunci) {
+  const h = el("h2", "hari", namaHari(kunci)), dekat = hariDekat(kunci);
+  if (dekat) h.append(" ", el("span", dekat === "Hari Ini" ? "kini" : "semalam", dekat));
+  return h;
 }
 
 // Arkib lama belum ada medan "jenis".
@@ -182,7 +189,7 @@ function lukis() {
     const b = g.terbaharu, p = pecah(new Date(b.masa));
     if (p.hari !== hari) {
       hari = p.hari; jam = undefined;
-      keping.append(el("h2", "", namaHari(hari)), (jadual = el("div", "jadual")));
+      keping.append(tajukHari(hari), (jadual = el("div", "jadual")));
     }
     if (b.tanpa_jam) p.jam = null;
     if (p.jam !== jam) {
@@ -222,8 +229,7 @@ function lukisStatus() {
   $("lokasi-info").textContent = `Lokasi ${portal.filter((b) => b.disemak).length} daripada ${portal.length} laporan portal disahkan dengan membaca isi artikel. Lokasi yang lain ditentukan daripada tajuk dan bahagian laman.`;
   const t = new Date(data.dikemaskini), p = pecah(t);
   const lewat = Date.now() - t > 3 * 36e5;
-  const hari = namaHari(p.hari).split(",")[0].toLowerCase();
-  const bila = /^(hari ini|semalam)$/.test(hari) ? hari : namaHari(p.hari);
+  const bila = hariDekat(p.hari).toLowerCase() || namaHari(p.hari);
   if (arkib) {
     $("status").textContent = `Arkib ${namaBulan(arkib.bulan)}: ${satukan(arkib.berita).length} berita daripada ${arkib.berita.length} laporan.`;
     return;
