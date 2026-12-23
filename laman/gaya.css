@@ -33,10 +33,14 @@ button{cursor:pointer}
 .utama{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.25rem}
 .utama[hidden],select[hidden]{display:none}
 .utama section{background:var(--sel);border:1px solid var(--garis);border-radius:8px;padding:1rem}
+.utama .p-rasmi{background:#e8f1fa;border-color:#c3d9ec}
+.utama .p-isu{background:#fdf1e6;border-color:#f0d5bb}
+.utama .p-rasmi li+li{border-color:#c3d9ec}
+.utama .p-isu li+li{border-color:#f0d5bb}
 .utama h2{margin:0 0 .3rem;font-size:1.2rem}
 .utama ul{list-style:none;margin:0;padding:0}
 .utama li{padding:.55rem 0}
-.utama li+li{border-top:1px solid var(--garis)}
+.utama li+li{border-top:1px solid}
 .utama li a{color:var(--dakwat);font-weight:700;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
 .utama li a:hover{color:var(--pautan);text-decoration:underline}
 .utama p{margin:.15rem 0 0;font-size:.92rem;color:var(--pudar)}

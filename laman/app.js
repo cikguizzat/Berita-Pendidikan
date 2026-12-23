@@ -91,8 +91,8 @@ function lukisUtama() {
   const ditapis = $("cari").value.trim() || $("sumber").value || $("bahasa").value || $("lokasi").value || tapis.kategori;
   kotak.hidden = tapis.tab !== "berita" || Boolean(arkib) || Boolean(ditapis);
   if (kotak.hidden) return;
-  const panel = (tajuk, item) => {
-    const s = el("section"), ul = el("ul");
+  const panel = (kelas, tajuk, item) => {
+    const s = el("section", kelas), ul = el("ul");
     ul.append(...item);
     s.append(el("h2", "", tajuk), ul);
     return s;
@@ -109,10 +109,10 @@ function lukisUtama() {
     return baris(g.b, `${portal.length} portal: ${portal.join(", ")}`);
   });
   const rasmi = dalamTab("kpm").slice(0, 3).map((b) => baris(b, namaHari(fmtHari.format(new Date(b.masa)))));
-  const panelRasmi = panel("Rasmi KPM", rasmi), semua = el("a", "semua", "Lihat semua kenyataan KPM");
+  const panelRasmi = panel("p-rasmi", "Rasmi KPM", rasmi), semua = el("a", "semua", "Lihat semua kenyataan KPM");
   semua.href = "#kpm";
   panelRasmi.append(semua);
-  kotak.replaceChildren(...(rasmi.length ? [panelRasmi] : []), ...(isu.length ? [panel("Isu utama", isu)] : []));
+  kotak.replaceChildren(...(rasmi.length ? [panelRasmi] : []), ...(isu.length ? [panel("p-isu", "Isu Utama", isu)] : []));
 }
 
 const namaSumber = () => Object.fromEntries(data.sumber.map((s) => [s.id, s.nama]));
