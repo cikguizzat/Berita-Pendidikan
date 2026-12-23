@@ -43,7 +43,7 @@ function lukisKategori() {
   const semua = sepadan(true), kotak = $("kategori");
   const fokus = document.activeElement?.dataset?.id, skrol = kotak.scrollLeft;
   kotak.replaceChildren(...[{ id: "", nama: "Semua" }, ...data.kategori].map((k) => {
-    const b = el("button", "", k.nama);
+    const b = el("button", `k-${k.id || "semua"}`, k.nama);
     b.type = "button";
     b.dataset.id = k.id;
     b.setAttribute("aria-pressed", String(tapis.kategori === k.id));
@@ -68,7 +68,7 @@ function kad(b, p, namaSumber, namaKategori) {
   const meta = el("p", "meta");
   meta.append(el("b", "", namaSumber[b.sumber] || b.sumber));
   if (!b.tanpa_jam) { const t = el("time", "", masaPenuh(p)); t.dateTime = b.masa; meta.append(t); }
-  if (b.kategori.length) meta.append(el("span", "", b.kategori.map((k) => namaKategori[k]).join(", ")));
+  for (const k of b.kategori) meta.append(el("span", `label k-${k}`, namaKategori[k]));
   li.append(meta);
   return li;
 }

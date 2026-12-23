@@ -1,13 +1,18 @@
 @font-face{font-family:Atkinson;src:url(fon/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Atkinson;src:url(fon/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{color-scheme:light dark;--latar:#f3f7f9;--sel:#fff;--dakwat:#14213d;--pudar:#52617a;--garis:#cfdae2;
-  --seragam:#0b5563;--atas-seragam:#fff;--pautan:#0b5563;--kuning:#ffd23f}
-@media(prefers-color-scheme:dark){:root{--latar:#101b26;--sel:#172634;--dakwat:#e8eff5;--pudar:#a3b4c4;--garis:#2c3f50;
-  --seragam:#0b4753;--pautan:#7fd0dd}}
+/* Tema pastel: hijau sage dan krim lembut. Setiap kategori ada warna sendiri (--k-*). */
+:root{color-scheme:light dark;--latar:#f6faf7;--sel:#fff;--dakwat:#24382f;--pudar:#55695f;--garis:#d5e3da;
+  --kepala:#cfe3d6;--jam:#e6f1ea;--pautan:#2f6650;--kuning:#fbe7a8;--atas-kuning:#4a3a08;
+  --k-semua:#cfe3d6;--k-kementerian:#cfe2f3;--k-jpn:#cdeaea;--k-ppd:#f6d9e4;--k-guru:#d3ebcf;--k-murid:#fbdcc8;
+  --k-peperiksaan:#faeab4;--k-ipt:#e2dcf4;--k-bantuan:#e9e2d0}
+@media(prefers-color-scheme:dark){:root{--latar:#18211d;--sel:#212c27;--dakwat:#e3ece6;--pudar:#a9bab0;--garis:#35443c;
+  --kepala:#2c4337;--jam:#28362f;--pautan:#a9d6bd;--kuning:#e8d48f;--atas-kuning:#33290a;
+  --k-semua:#38543f;--k-kementerian:#2f475c;--k-jpn:#2b4e50;--k-ppd:#573a47;--k-guru:#37532f;--k-murid:#5c4030;
+  --k-peperiksaan:#554a22;--k-ipt:#453d60;--k-bantuan:#4c4634}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--latar);color:var(--dakwat);font:1rem/1.5 Atkinson,system-ui,sans-serif}
 .lebar{max-width:62rem;margin:0 auto;padding-inline:1rem}
-.kepala{background:var(--seragam);color:var(--atas-seragam);padding-block:1.5rem 1.25rem}
+.kepala{background:var(--kepala);padding-block:1.5rem 1.25rem}
 h1{margin:0;font-size:clamp(1.6rem,5vw,2.5rem);line-height:1.1;letter-spacing:-.02em}
 #status{margin:.5rem 0 0}
 .penapis{position:sticky;top:0;z-index:2;background:var(--latar);border-bottom:1px solid var(--garis);padding-block:.75rem}
@@ -18,22 +23,26 @@ button{cursor:pointer}
 :focus-visible{outline:3px solid var(--pautan);outline-offset:2px}
 .kategori{display:flex;gap:.4rem;margin-top:.6rem;overflow-x:auto;padding:3px;scrollbar-width:none}
 .kategori button{flex:none;white-space:nowrap}
-.kategori button[aria-pressed=true]{background:var(--seragam);border-color:var(--seragam);color:var(--atas-seragam)}
-.kategori span{opacity:.75;margin-left:.35rem;font-variant-numeric:tabular-nums}
+.kategori button{background:var(--k,var(--sel));border-color:transparent}
+.kategori button[aria-pressed=true]{border:2px solid var(--pautan);font-weight:700}
+.k-semua{--k:var(--k-semua)}.k-kementerian{--k:var(--k-kementerian)}.k-jpn{--k:var(--k-jpn)}.k-ppd{--k:var(--k-ppd)}.k-guru{--k:var(--k-guru)}.k-murid{--k:var(--k-murid)}.k-peperiksaan{--k:var(--k-peperiksaan)}.k-ipt{--k:var(--k-ipt)}.k-bantuan{--k:var(--k-bantuan)}
+.label{background:var(--k);color:var(--dakwat);border-radius:4px;padding:0 .45rem}
+.kategori span{margin-left:.35rem;font-variant-numeric:tabular-nums}
 h2{font-size:1.35rem;margin:2rem 0 .6rem;line-height:1.2}
 /* Jadual waktu: satu baris bagi setiap jam */
 .jadual{border:1px solid var(--garis);border-radius:8px;overflow:hidden;background:var(--sel)}
 .jam{display:grid;grid-template-columns:7.5rem 1fr}
 .jam+.jam{border-top:1px solid var(--garis)}
-.jam h3{margin:0;padding:.9rem;font-size:1rem;background:color-mix(in srgb,var(--pautan) 9%,var(--sel));border-right:1px solid var(--garis)}
+.jam h3{margin:0;padding:.9rem;font-size:1rem;background:var(--jam);border-right:1px solid var(--garis)}
 .jam ul{list-style:none;margin:0;padding:0;min-width:0}
 .jam li{padding:.85rem 1rem}
 .jam li+li{border-top:1px solid var(--garis)}
 .tajuk{color:var(--dakwat);font-weight:700;font-size:1.1rem;line-height:1.35;text-decoration:none;overflow-wrap:anywhere}
 .tajuk:hover{color:var(--pautan);text-decoration:underline}
-.baharu{background:var(--kuning);color:#14213d;font-size:.85rem;font-weight:700;border-radius:3px;padding:.05rem .4rem;margin-right:.5rem;white-space:nowrap}
+.baharu{background:var(--kuning);color:var(--atas-kuning);font-size:.85rem;font-weight:700;border-radius:3px;padding:.05rem .4rem;margin-right:.5rem;white-space:nowrap}
 .ringkasan{margin:.3rem 0 0;max-width:70ch}
-.meta{margin:.3rem 0 0;font-size:.92rem;color:var(--pudar);display:flex;flex-wrap:wrap;gap:0 1rem}
+.meta{margin:.3rem 0 0;font-size:.92rem;color:var(--pudar);display:flex;flex-wrap:wrap;gap:.25rem .8rem}
+.label+.label{margin-left:-.4rem}
 .meta b{color:var(--pautan)}
 .kosong{padding:2.5rem 0}
 #lagi{display:block;margin:1.5rem auto;padding-inline:1.5rem}
