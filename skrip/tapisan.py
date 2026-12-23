@@ -13,21 +13,47 @@ def _re(corak):
 BUANG = _re(r"guru silat|guru spiritual|guru yoga|guru zumba|guru nanak|mahaguru|gurudwara|"
             r"old[- ]school|bekas guru besar umno|sekolah memandu|driving school")
 
-# Kata kunci yang jelas pendidikan: satu sudah memadai.
-KUAT = _re(
+# Singkatan jabatan pendidikan negeri dan wilayah, contohnya JPNS, JPNPP dan JPWPKL.
+JPN = r"jpn(?:j|k|m|ns|p|pk|pn|pp|ps|s|swk|t)?|jpwp(?:kl|l|p)?"
+
+# Kata tegas: satu dalam tajuk sudah memadai.
+TEGAS = _re(
     r"kementerian pendidikan|kpm|menteri pendidikan|ministry of education|education minist(?:er|ry)|moe|"
-    r"kementerian pendidikan tinggi|kpt|mohe|"
+    r"pendidikan tinggi|kpt|mohe|higher education|fadhlina|"
     r"jabatan pendidikan|pejabat pendidikan(?: daerah)?|education department|district education office|"
-    r"pendidikan|pendidik|persekolahan|sekolah|sk|smk|sjkc|sjkt|tadika|prasekolah|tabika|"
-    r"murid|pelajar|mahasiswa|siswazah|guru besar|perguruan|"
+    r"pendidik|sk|smk|sjkc|sjkt|tadika|prasekolah|tabika|murid|mahasiswa|siswazah|guru besar|perguruan|"
     r"universiti|politeknik|kolej|matrikulasi|asasi|ptptn|"
     r"spm|stpm|stam|pt3|upsr|pbs|muet|peperiksaan|silibus|kurikulum|"
-    r"education|educators?|schools?|schooling|pupils?|students?|undergraduates?|"
-    r"teachers?|teaching|universit(?:y|ies)|college|polytechnic|matriculation|kindergartens?|preschools?|"
-    r"syllabus|curriculum")
+    r"educators?|pupils?|undergraduates?|teachers?|teaching|universit(?:y|ies)|college|polytechnic|"
+    r"matriculation|kindergartens?|preschools?|syllabus|curriculum")
 
-# Kata kunci samar: perlu konteks (KUAT atau KONTEKS) untuk diterima.
-SAMAR = _re(r"guru|guru-guru|cikgu|pengetua|jpn|ppd")
+# Kata longgar: muncul juga dalam iklan, trafik dan perniagaan, jadi perlu kata SOKONGAN.
+LONGGAR = _re(r"pendidikan|persekolahan|sekolah|pelajar|education|schools?|schooling|students?")
+SOKONGAN = _re(
+    # dasar dan pentadbiran
+    r"dasar|sistem pendidikan|akta|act|belanjawan|budget|peruntuk(?:an)?|kemasukan|pendaftaran|daftar|takwim|"
+    r"kalendar|penggal|timetable|perubahan|sesi|malaysian education|future of education|hope for education|"
+    r"tahun (?:satu|enam)|enam tahun|six-year-olds?|year one|cohort|kohort|tingkatan|form (?:six|one|four|five)|"
+    r"mrsm|sbp|tahfiz|uec|tvet|stem|robotics|inklusif|inclusive|" + JPN + r"|ppd|"
+    # pembelajaran dan kehidupan sekolah
+    r"kelas|sekelas|bilik darjah|class(?:room|mate)s?|mengajar|diajar|didik|exams?|meniru|kampus|campus|asrama|"
+    r"kokurikulum|sukan pilihan|pilihan sukan|perpustakaan|stres|cope|academic|akademik|cemerlang|anugerah|"
+    # kebajikan dan bantuan
+    r"bantuan|bantu|aid|assistance|vouchers?|baucar|biasiswa|scholarships?|sumbangan|zakat|elaun|yuran|asnaf|"
+    r"b40|miskin|tercicir|berhenti sekolah|sambung belajar|kos persediaan|kelengkapan|(?:baju|kasut|barang) sekolah|"
+    r"kembali ke sekolah|jom ke sekolah|buka sekolah|boost for students|back[- ]to[- ]school|"
+    # keselamatan, disiplin dan kes
+    r"disiplin|buli|bullying|keganasan|violence|keselamatan|selamat|safety|sekolah henry gurney|henry gurney school|"
+    r"maut|death|lemas|bunuh|cederakan|rusuhan|saman|banjir|siasat|sindiket|perkauman|"
+    r"kantin|makanan sekolah|school food|pekerja sosial|kaunselor|"
+    r"uitm|uum|ukm|usm|upm|utm|ums|unimas|upsi|unimap|uthm|utem|umt|umk|uiam|uptm")
+# Dibuang sebelum padanan: "cuti sekolah" sahaja biasanya berita trafik, promosi atau pelancongan.
+CUTI = _re(r"(?:musim |sempena )?cuti sekolah|school holidays?")
+PROMOSI = _re(r"takaful|insurans|insurance|pakej percutian|promosi|business forum|forum perniagaan|"
+              r"biotec\w*|smartphones?|telefon pintar baharu|honor pad.*")
+
+# Kata kunci samar: perlu konteks (kata pendidikan atau KONTEKS) untuk diterima.
+SAMAR = _re(r"guru|guru-guru|cikgu|pengetua|" + JPN + r"|ppd")
 KONTEKS = _re(
     r"mengajar|kelas|bilik darjah|gred|opsyen|penempatan|pertukaran|pelantikan|dilantik|interim|"
     r"kontrak|gaji|elaun|persaraan|bersara|beban tugas|tugas|perkeranian|nutp|kesatuan|"
@@ -41,7 +67,7 @@ KATEGORI = [
         r"kementerian pendidikan(?! tinggi)|kpm|menteri pendidikan(?! tinggi)|timbalan menteri pendidikan|"
         r"ketua pengarah pendidikan|ministry of education|education minist(?:er|ry)|moe|fadhlina(?: sidek)?")),
     ("jpn", "JPN", _re(
-        r"jabatan pendidikan(?: negeri)?|jpn|pengarah pendidikan (?:negeri|" + NEGERI + r")|"
+        r"jabatan pendidikan(?: negeri| wilayah persekutuan)?|" + JPN + r"|pengarah pendidikan (?:negeri|" + NEGERI + r")|"
         r"(?:state )?education department")),
     ("ppd", "PPD", _re(r"pejabat pendidikan(?: daerah)?|ppd|pegawai pendidikan daerah|district education office")),
     ("guru", "Guru", _re(
@@ -67,28 +93,35 @@ EN = _re(r"the|and|of|to|in|for|with|on|at|is|are|by|from|as|says?|will|not|over
          r"schools?|students?|teachers?|education|ministry|minister|university")
 
 
-def kategorikan(tajuk, ringkasan=""):
-    """Pulangkan senarai id kategori, [] jika tiada kategori khusus, atau None jika bukan pendidikan.
+def nilai(tajuk, ringkasan="", paksa=False):
+    """Pulangkan (kategori, sebab_ditolak).
 
+    kategori ialah senarai id, atau None jika berita tidak diterima. sebab_ditolak hanya diisi apabila tajuk
+    ada kata pendidikan yang longgar tetapi gagal tapisan, supaya berita itu boleh disemak semula.
     Tajuk menentukan sama ada berita diterima; ringkasan hanya membantu sebagai konteks.
+    `paksa` = terima tanpa tapisan (senarai terima_manual).
     """
     t = BUANG.sub(" ", tajuk)
     semua = t + " \n " + BUANG.sub(" ", ringkasan)
     bukan_jpn = bool(BUKAN_JPN.search(semua))
-    kuat = KUAT.search(t)
-    samar = SAMAR.search(t)
-    if not kuat:
-        if not samar or bukan_jpn:
-            return None
-        if not (KUAT.search(semua) or KONTEKS.search(semua)):
-            return None
-    hasil = []
-    for kid, _, corak in KATEGORI:
-        if kid == "jpn" and bukan_jpn:
-            continue
-        if corak.search(t):
-            hasil.append(kid)
-    return hasil
+    if not paksa and not TEGAS.search(t):
+        if LONGGAR.search(t) and (bukan_jpn or not SAMAR.search(t)):
+            if PROMOSI.search(t):
+                return None, "promosi atau perniagaan"
+            tanpa_cuti = CUTI.sub(" ", t)
+            if not LONGGAR.search(tanpa_cuti) and not re.search(r"takwim|kalendar|penggal", t, re.I):
+                return None, "hanya menyebut cuti sekolah"
+            if not SOKONGAN.search(tanpa_cuti + " \n " + CUTI.sub(" ", ringkasan)):
+                return None, "tiada kata sokongan"
+        elif not SAMAR.search(t) or bukan_jpn:
+            return None, None
+        elif not (TEGAS.search(semua) or LONGGAR.search(semua) or KONTEKS.search(semua)):
+            return None, None
+    return [kid for kid, _, corak in KATEGORI if not (kid == "jpn" and bukan_jpn) and corak.search(t)], None
+
+
+def kategorikan(tajuk, ringkasan=""):
+    return nilai(tajuk, ringkasan)[0]
 
 
 def bahasa(teks, lalai):

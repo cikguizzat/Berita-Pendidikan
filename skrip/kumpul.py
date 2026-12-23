@@ -17,13 +17,15 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
+from kumpulan import kumpulkan
 from lokasi import dari_bahagian, luar_negara
-from tapisan import KATEGORI, bahasa, kategorikan
+from tapisan import KATEGORI, bahasa, nilai
 
 AKAR = pathlib.Path(__file__).resolve().parent.parent
 FAIL_SUMBER = AKAR / "skrip" / "sumber.json"
 FAIL_DATA = AKAR / "laman" / "data" / "berita.json"
 SIMPAN_HARI = 30
+SIMPAN_DITOLAK = 14  # hari; untuk semakan sahaja
 MAKS_BAIT = 5_000_000
 UTC = dt.timezone.utc
 MYT = dt.timezone(dt.timedelta(hours=8))
@@ -169,8 +171,12 @@ def kunci(tajuk):
     return " ".join(re.findall(r"\w+", tajuk.lower()))
 
 
-def gabung(calon, sekarang, luar_manual=()):
-    """Tapis, buang berita berulang dan lama, susun terkini dahulu."""
+def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None):
+    """Tapis, buang berita berulang dan lama, susun terkini dahulu.
+
+    Berita longgar yang gagal tapisan ditambah ke senarai `ditolak` (jika diberi) bersama sebabnya.
+    """
+    terima = {kunci(t) for t in terima_manual}
     had = sekarang - dt.timedelta(days=SIMPAN_HARI)
     diterima, ikut_tajuk, ikut_url, set_sumber = [], set(), set(), {}
     # Satu salinan dalam bahagian luar negara sudah memadai untuk semua salinan bertajuk sama.
@@ -183,10 +189,13 @@ def gabung(calon, sekarang, luar_manual=()):
             continue
         if b["masa"] < had or k in ikut_tajuk or b["url"] in ikut_url:
             continue
-        kat = kategorikan(b["tajuk"], b["ringkasan"])
+        kat, sebab = nilai(b["tajuk"], b["ringkasan"], k in terima)
         if b["sumber"] == "kpm":  # laman rasmi: sentiasa diterima
             kat = ["kementerian"] + [k for k in kat or [] if k != "kementerian"]
         if kat is None:
+            if sebab and ditolak is not None and b["masa"] >= sekarang - dt.timedelta(days=SIMPAN_DITOLAK):
+                ikut_tajuk.add(k)
+                ditolak.append({**b, "sebab": sebab})
             continue
         kata = set(k.split())
         lama = set_sumber.setdefault(b["sumber"], [])
@@ -230,6 +239,10 @@ def google(c, tapak, tempoh, bahasa):
         {"q": f"({c}) {f'({tapak})' if ' OR ' in tapak else tapak} when:{tempoh}", "hl": hl, "gl": "MY", "ceid": ceid})
 
 
+def iso(t):
+    return t.isoformat().replace("+00:00", "Z")
+
+
 def main():
     konfig = json.loads(FAIL_SUMBER.read_text("utf-8"))
     sumber = konfig["sumber"]
@@ -261,33 +274,45 @@ def main():
         return 1
 
     if FAIL_DATA.exists():
-        for b in json.loads(FAIL_DATA.read_text("utf-8"))["berita"]:
+        lama = json.loads(FAIL_DATA.read_text("utf-8"))
+        # Berita yang ditolak dinilai semula setiap kali, supaya pembetulan peraturan terus berkesan.
+        for b in lama["berita"] + lama.get("ditolak", []):
             if b["sumber"] in sah:
                 calon.append({**b, "masa": masa(b["masa"]),
                               "terus": "news.google.com" not in b["url"],
                               "bahagian_luar": b.get("luar") == "bahagian"})
 
+    ditolak = []
+    diterima = gabung(calon, sekarang, konfig["luar_manual"], konfig.get("terima_manual", ()), ditolak)
     berita = [{
         "id": hashlib.sha1(b["url"].encode()).hexdigest()[:12],
         "tajuk": b["tajuk"], "url": b["url"], "sumber": b["sumber"],
-        "masa": b["masa"].isoformat().replace("+00:00", "Z"),
+        "masa": b["masa"],
         "ringkasan": b["ringkasan"],
         "bahasa": bahasa(b["tajuk"], sah[b["sumber"]]["bahasa"]),
         "kategori": b["kategori"],
         # "bahagian" kekal pada larian berikutnya; "tajuk" dinilai semula setiap kali.
         **({"luar": "bahagian" if b["bahagian_luar"] else "tajuk"} if b["luar"] else {}),
         **({"tanpa_jam": True} if b.get("tanpa_jam") else {}),
-    } for b in gabung(calon, sekarang, konfig["luar_manual"])]
+    } for b in diterima]
+    kumpulkan(berita)
+    for b in berita:
+        b["masa"] = iso(b["masa"])
+    ditolak = [{"tajuk": b["tajuk"], "url": b["url"], "sumber": b["sumber"], "masa": iso(b["masa"]),
+                "ringkasan": b["ringkasan"], "sebab": b["sebab"],
+                **({"luar": "bahagian"} if b.get("bahagian_luar") else {})}
+               for b in sorted(ditolak, key=lambda b: b["masa"], reverse=True)]
 
     FAIL_DATA.parent.mkdir(parents=True, exist_ok=True)
     FAIL_DATA.write_text(json.dumps({
-        "dikemaskini": sekarang.isoformat().replace("+00:00", "Z"),
+        "dikemaskini": iso(sekarang),
         "suapan": {"berjaya": berjaya, "gagal": gagal},
         "sumber": [{"id": s["id"], "nama": s["nama"]} for s in sumber],
         "kategori": [{"id": k, "nama": n} for k, n, _ in KATEGORI],
         "berita": berita,
+        "ditolak": ditolak,
     }, ensure_ascii=False, indent=1) + "\n", "utf-8")
-    print(f"{len(berita)} berita disimpan.")
+    print(f"{len(berita)} berita disimpan, {len(ditolak)} ditapis keluar.")
     return 0
 
 

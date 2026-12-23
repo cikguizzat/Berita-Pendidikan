@@ -39,6 +39,17 @@ function sepadan(abaiKategori) {
     kata.every((k) => `${b.tajuk} ${b.ringkasan}`.toLowerCase().includes(k)));
 }
 
+// Satu kad bagi setiap berita: laporan portal lain disenaraikan di bawahnya.
+function satukan(senarai) {
+  const ikut = new Map();
+  for (const b of senarai) {
+    const k = b.kumpulan || b.id;
+    if (ikut.has(k)) ikut.get(k).lain.push(b);
+    else ikut.set(k, { b, lain: [] });
+  }
+  return [...ikut.values()];
+}
+
 function lukisKategori() {
   const semua = sepadan(true), kotak = $("kategori");
   const fokus = document.activeElement?.dataset?.id, skrol = kotak.scrollLeft;
@@ -47,7 +58,7 @@ function lukisKategori() {
     b.type = "button";
     b.dataset.id = k.id;
     b.setAttribute("aria-pressed", String(tapis.kategori === k.id));
-    b.append(el("span", "", k.id ? semua.filter((x) => x.kategori.includes(k.id)).length : semua.length));
+    b.append(el("span", "", satukan(k.id ? semua.filter((x) => x.kategori.includes(k.id)) : semua).length));
     b.onclick = () => { tapis.kategori = k.id; mula(); };
     return b;
   }));
@@ -55,14 +66,19 @@ function lukisKategori() {
   if (fokus !== undefined) [...kotak.children].find((b) => b.dataset.id === fokus)?.focus({ preventScroll: true });
 }
 
-function kad(b, p, namaSumber, namaKategori) {
-  const li = el("li");
-  if (Date.now() - new Date(b.masa) < (b.tanpa_jam ? 24 : JAM_BAHARU) * 36e5) li.append(el("span", "baharu", "Baharu"));
-  if (b.luar) li.append(el("span", "luar", "Luar Negara"));
-  const a = el("a", "tajuk", b.tajuk);
+function pautan(b, kelas, teks) {
+  const a = el("a", kelas, teks);
   if (/^https:\/\//.test(b.url)) a.href = b.url;
   a.target = "_blank";
   a.rel = "noopener noreferrer";
+  return a;
+}
+
+function kad(b, lain, p, namaSumber, namaKategori) {
+  const li = el("li");
+  if (Date.now() - new Date(b.masa) < (b.tanpa_jam ? 24 : JAM_BAHARU) * 36e5) li.append(el("span", "baharu", "Baharu"));
+  if (b.luar) li.append(el("span", "luar", "Luar Negara"));
+  const a = pautan(b, "tajuk", b.tajuk);
   a.lang = b.bahasa;
   li.append(a);
   if (b.ringkasan) { const r = el("p", "ringkasan", b.ringkasan); r.lang = b.bahasa; li.append(r); }
@@ -71,17 +87,27 @@ function kad(b, p, namaSumber, namaKategori) {
   if (!b.tanpa_jam) { const t = el("time", "", masaPenuh(p)); t.dateTime = b.masa; meta.append(t); }
   for (const k of b.kategori) meta.append(el("span", `label k-${k}`, namaKategori[k]));
   li.append(meta);
+  if (lain.length) {
+    const j = el("p", "lain", "Juga dilaporkan: ");
+    lain.forEach((x, i) => {
+      const l = pautan(x, "", namaSumber[x.sumber] || x.sumber);
+      l.title = x.tajuk;
+      l.setAttribute("aria-label", `${l.textContent}: ${x.tajuk}`);
+      j.append(i ? ", " : "", l);
+    });
+    li.append(j);
+  }
   return li;
 }
 
 function lukis() {
   lukisKategori();
-  const hasil = sepadan(false), senarai = $("senarai");
+  const hasil = satukan(sepadan(false)), senarai = $("senarai");
   const nS = Object.fromEntries(data.sumber.map((s) => [s.id, s.nama]));
   const nK = Object.fromEntries(data.kategori.map((k) => [k.id, k.nama]));
   const keping = document.createDocumentFragment();
   let hari, jam, jadual, ul;
-  for (const b of hasil.slice(0, tapis.had)) {
+  for (const { b, lain } of hasil.slice(0, tapis.had)) {
     const p = pecah(new Date(b.masa));
     if (p.hari !== hari) {
       hari = p.hari; jam = undefined;
@@ -95,7 +121,7 @@ function lukis() {
       baris.append(el("h3", "", jam === null ? "Tiada jam" : `${jam12(jam)} ${waktu(jam)}`), ul);
       jadual.append(baris);
     }
-    ul.append(kad(b, p, nS, nK));
+    ul.append(kad(b, lain, p, nS, nK));
   }
   if (!hasil.length) {
     keping.append(el("p", "kosong", data.berita.length
@@ -106,12 +132,23 @@ function lukis() {
   $("lagi").hidden = hasil.length <= tapis.had;
 }
 
+function lukisDitolak() {
+  const d = data.ditolak || [], nS = Object.fromEntries(data.sumber.map((s) => [s.id, s.nama]));
+  $("ditolak").hidden = !d.length;
+  $("ditolak-tajuk").textContent = `Berita yang ditapis keluar dalam 14 hari (${d.length})`;
+  $("ditolak-senarai").replaceChildren(...d.map((b) => {
+    const li = el("li");
+    li.append(pautan(b, "", b.tajuk), el("span", "", ` ${nS[b.sumber] || b.sumber}, ${b.sebab}`));
+    return li;
+  }));
+}
+
 function lukisStatus() {
   const t = new Date(data.dikemaskini), p = pecah(t);
   const lewat = Date.now() - t > 3 * 36e5;
   const hari = namaHari(p.hari).split(",")[0].toLowerCase();
   const bila = /^(hari ini|semalam)$/.test(hari) ? hari : namaHari(p.hari);
-  $("status").textContent = `${data.berita.length} berita dalam 30 hari. Dikemas kini ${bila}, ${masaPenuh(p)}.` +
+  $("status").textContent = `${satukan(data.berita).length} berita daripada ${data.berita.length} laporan dalam 30 hari. Dikemas kini ${bila}, ${masaPenuh(p)}.` +
     (lewat ? " Kemas kini terbaharu lewat daripada biasa." : "");
   $("sumber-info").textContent = `Sumber: ${data.sumber.map((s) => s.nama).join(", ")}.`;
 }
@@ -128,6 +165,7 @@ async function muat() {
     data = baharu;
     if (pertama) for (const s of data.sumber) $("sumber").append(new Option(s.nama, s.id));
     lukisStatus();
+    lukisDitolak();
     lukis();
   } catch {
     $("status").textContent = data

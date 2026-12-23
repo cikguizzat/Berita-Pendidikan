@@ -5,8 +5,9 @@ import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "skrip"))
 from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, url_selamat  # noqa: E402
+from kumpulan import kumpulkan  # noqa: E402
 from lokasi import luar_negara  # noqa: E402
-from tapisan import bahasa, kategorikan  # noqa: E402
+from tapisan import bahasa, kategorikan, nilai  # noqa: E402
 
 BH = {"id": "bharian", "nama": "Berita Harian", "bahasa": "ms", "domain": ["bharian.com.my"]}
 
@@ -33,6 +34,22 @@ class Tapisan(unittest.TestCase):
     def test_jpn_pendaftaran_ditolak(self):
         self.assertIsNone(kategorikan("JPN buka kaunter MyKad hujung minggu"))
         self.assertNotIn("jpn", kategorikan("JPN bantu pelajar tiada MyKad"))
+
+    def test_singkatan_jpn(self):
+        self.assertIn("jpn", kategorikan("JPWPKL sedia terima 28,432 murid tahun satu bagi sesi 2027"))
+        self.assertIn("jpn", kategorikan("JPNS Urges Schools To Strengthen Preparedness Amid Flood Risks"))
+        self.assertIsNone(kategorikan("JPN proses permohonan dalam sehari"))
+
+    def test_kata_longgar_perlu_sokongan(self):
+        for t in ("Takaful IKHLAS tawar perlindungan perjalanan sempena cuti sekolah, musim perayaan",
+                  "America Business Forum: Shakira mengumumkan 33 sekolah untuk Colombia",
+                  "WCE jangka lebih 160,000 kenderaan sempena Krismas, cuti sekolah"):
+            kat, sebab = nilai(t)
+            self.assertIsNone(kat, t)
+            self.assertTrue(sebab, t)
+        for t in ("Kos persediaan sekolah cecah RM1,000 seorang", "KPM umum cuti sekolah",
+                  "Kes pelajar serang guru ditunda 20 Januari", "400 kanak-kanak terima baucar persekolahan"):
+            self.assertIsNotNone(kategorikan(t), t)
 
     def test_guru_samar(self):
         self.assertIsNone(kategorikan("Guru silat menang pingat emas"))
@@ -126,15 +143,35 @@ class Kumpul(unittest.TestCase):
                    dt.datetime(2026, 12, 23, tzinfo=UTC))
         self.assertEqual([(b["tajuk"], b["luar"]) for b in g], [("Murid redah banjir ke sekolah", True)])
 
+    def test_ditolak_disimpan_dan_boleh_diterima_manual(self):
+        kini, t = dt.datetime(2026, 12, 23, tzinfo=UTC), "Sekolah pilihan ramai"
+        tolak = []
+        self.assertEqual(gabung([berita(t), berita(t, url="https://b.my/9")], kini, ditolak=tolak), [])
+        self.assertEqual([b["sebab"] for b in tolak], ["tiada kata sokongan"])
+        self.assertEqual(len(gabung([berita(t)], kini, terima_manual=[t])), 1)
+
+    def test_kumpulkan_laporan_sama(self):
+        def b(i, tajuk, sumber="kosmo", jam=0, bhs="ms"):
+            return {"id": str(i), "tajuk": tajuk, "sumber": sumber, "bahasa": bhs,
+                    "masa": dt.datetime(2026, 12, 21, tzinfo=UTC) + dt.timedelta(hours=jam)}
+        h = kumpulkan([
+            b(1, "SPM bocor: 3 guru dibenar diikat jamin RM30,000 seorang", jam=2),
+            b(2, "Kes SPM Bocor: Tiga guru dibenar ikat jamin RM30,000 seorang", "awani"),
+            b(3, "SPM bocor: Mahkamah tetapkan 21 Dis dengar permohonan jaminan tiga guru", "sinar"),
+            b(4, "SPM bocor: 3 guru dibenar diikat jamin RM30,000 seorang", "utusan", 72),
+            b(5, "Surat Siaran Kementerian Pendidikan Bilangan 3 Tahun 2026", "kpm"),
+            b(6, "Surat Siaran Kementerian Pendidikan Bilangan 4 Tahun 2026", "kpm")])
+        self.assertEqual([x.get("kumpulan") for x in h], ["1", "1", None, None, None, None])
+
     def test_gabung(self):
         kini = dt.datetime(2026, 12, 23, tzinfo=UTC)
         h = gabung([
             berita("KPM umum cuti sekolah"),
             berita("KPM umum cuti sekolah!", url="https://b.my/1", terus=True),
             berita("Sekolah lama", masa=kini - dt.timedelta(days=31)),
-            berita("Sekolah masa depan", masa=kini + dt.timedelta(hours=8)),
+            berita("Kelas masa depan di sekolah", masa=kini + dt.timedelta(hours=8)),
         ], kini)
-        self.assertEqual([b["tajuk"] for b in h], ["Sekolah masa depan", "KPM umum cuti sekolah!"])
+        self.assertEqual([b["tajuk"] for b in h], ["Kelas masa depan di sekolah", "KPM umum cuti sekolah!"])
         self.assertEqual(h[0]["masa"], kini)
 
 

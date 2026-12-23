@@ -40,6 +40,11 @@ h2{font-size:1.35rem;margin:2rem 0 .6rem;line-height:1.2}
 .ringkasan{margin:.3rem 0 0;max-width:70ch}
 .meta{margin:.3rem 0 0;font-size:.92rem;color:var(--pudar);display:flex;flex-wrap:wrap;gap:.25rem .6rem}
 .meta b{color:var(--pautan)}
+.lain{margin:.3rem 0 0;font-size:.92rem;color:var(--pudar)}
+.lain a,footer a{color:var(--pautan)}
+.lain a{display:inline-block;padding-block:.15rem}
+footer summary{cursor:pointer;padding-block:.6rem}
+footer li{margin:.35rem 0;overflow-wrap:anywhere}
 .kosong{padding:2.5rem 0}
 #lagi{display:block;margin:1.5rem auto;padding-inline:1.5rem}
 #lagi[hidden]{display:none}
