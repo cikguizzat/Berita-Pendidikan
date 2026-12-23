@@ -18,6 +18,22 @@
    "lokasi": "my"
   },
   {
+   "id": "51b6e5213fc1",
+   "tajuk": "KP2027: Hampir 20,000 guru dilatih sebagai jurulatih utama",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/kp2027-hampir-20000-guru-dilatih-sebagai-jurulatih-utama/",
+   "sumber": "rtm",
+   "masa": "2026-12-23T09:34:27Z",
+   "ringkasan": "PUTRAJAYA, 23 Disember – Kementerian Pendidikan (KPM) memberi jaminan guru Tahun Satu dan Tingkatan Satu mempunyai persediaan mencukupi untuk melaksanakan Kurikulum Persekolahan 2027 (KP2027) yang bermula tahun hadapan.",
+   "bahasa": "ms",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "6be5f5b13b8a",
    "tajuk": "Yayasan Pekema salur RM900,000 bantu mahasiswa B40 UiTM",
    "url": "https://www.kosmo.com.my/2026/12/23/yayasan-pekema-salur-rm900000-bantu-mahasiswa-b40-uitm/",
@@ -126,6 +142,19 @@
    "kumpulan": "b04e0defc766"
   },
   {
+   "id": "90f982c4fae6",
+   "tajuk": "FGV salur RM2.28 juta, bantu persediaan persekolahan",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeHpzZ3gzNTI0YnRiNW9hWWFRNENpVXJrN09aYllOUmpiMWd6TVJ6SGRQekhlYXIxaFZ5dl9VSVhlNjg5Y0x5eW5wQThHSDhWWnFzVkhIZDNsbjZ4SElEMl9EdFpTWnhFSkpSOEFhS1pHenV2c3hFRVE2RDZNNmZsdE5DR0pOckV2SWctNTNXaW1VWjhFVXBhcTFzckN2ei1BV2M2d1ZmX3MzMk56TTZMZ0U0UUpvNVJVV3U5T1pmZHBJSHZGWmc?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-23T07:14:52Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "47be0666566d",
    "tajuk": "Bajet Melaka 2027: Guru KAFA, tadika dan sambilan terima BKK RM1,500",
    "url": "https://www.sinarharian.com.my/article/809769/edisi/melaka-ns/bajet-melaka-2027-guru-kafa-tadika-dan-sambilan-terima-bkk-rm1500",
@@ -209,6 +238,19 @@
    "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "0a506be57e8a"
+  },
+  {
+   "id": "80072d0a9a11",
+   "tajuk": "Lebih 2,500 murid enam tahun masuk tahun satu 2027 di Kedah",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeHlncW5uTTZlT1BtZG5Wd0NVazlYRUNGT09FX0ZRdl9vUHdCTkhZNmdDTlNZWmVVelhJaUpUdzhHandjc215Vlg3OWg4VWVTR3FRTzJPTHRXSzZkN3JieWcyYzBrRGtVcXUtUXZhblM4RGtTeXlDVzZFSTZiSDFyeVFPZlpUOVlyaUhwMkJuUlpKejZHZEJzNWhGNlJiUzEzeFg2U3Z4RDVSanpwNTM0eVdLN0dFMmI4U3AteTNBS0lHT01paUp3UkpmdXVHcUE?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-23T06:19:50Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "79487c96e7b4",
@@ -380,6 +422,20 @@
    "isi_sokong": false
   },
   {
+   "id": "a235c4878aa3",
+   "tajuk": "Labuan sedia terima murid tahun satu 2027, tambahan 23 bilik darjah",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObHNldkRFQWhUY2VVVVVmTzVpUlFpNUVEY0UtcE95MzdFaXp2XzdCREVPc2U0QWQtV1M4dGJhZlhYa3I4RlhOMUFZSG5Kdkczd01FWS1pTW9mZFhwQVhla1JsTUxSRnc2Y3BlZ2R4SHRQLWU2eE91bk95bmJrVXViTC1Ndm4zakZIR2lwTWVPdnkxZzRKdFVwbEJIV0N0dXBSMVhrOVhJQjBYWUtIX3pBSER0RmRkUDI4MlJCY1k1N1lXckY0MkVuZno2azM2TS0ybU1lcENaOUViUQ?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-23T03:05:25Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "25458303342f",
    "tajuk": "Tuition Second Chance bantu calon SPM ulangan percuma",
    "url": "https://www.hmetro.com.my/taxonomy/term/2057/2026/12/1452147/tuition-second-chance-bantu-calon-spm-ulangan-percuma",
@@ -412,6 +468,20 @@
    "isi_sokong": false,
    "lokasi": "my",
    "kumpulan": "0ae17669defc"
+  },
+  {
+   "id": "5eba07650890",
+   "tajuk": "Belanjawan 2027, pendidikan, perlindungan sosial fokus sidang akhir Dewan Negara 2026",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMm1MOWJsMkZQamVIMFZkY2lod0hhZDJJdkxFS1cxa1FIN1RSN2toV2V1c0VFLS1mYjhCUjlNU25GWGwyQTBmNENnS1BqYmloNEVLOXVZbm5NRTMzNDItRGlXRXN2QWZyZUYwZ1o5cE90c0NIVkhNbFc1dmRsQ1B0aDh6c2ptT042LVVKaDZhVktjSGhFSThvVFhnMGFhLU03VlliY2dXUzE4THJiaVBielFfZ3VydWMtU1RTdzFDalFHYTdsdXNjSmFud0NGR3A4VkszQ1BqZWk5aTRkajdzLUZjVEI1S0VDVWV4RlBWaVM?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-23T01:38:02Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "akta"
+   ],
+   "jenis": "berita",
+   "kumpulan": "013456ee624b"
   },
   {
    "id": "5e35a9040128",
@@ -668,6 +738,19 @@
    "lokasi": "my"
   },
   {
+   "id": "417a420e77ff",
+   "tajuk": "Perolehan kerja awalan kampus tetap Politeknik Kota Belud dijangka bermula 2028",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT2dCRlJ0Qml5Z3dCM19lN29qdGplMmVzZ1lyNnRIbnhXc0JMS1ZJaFVLNmV4UVJuZDY5V2Voc2hyTWQ0MGJtSkxPSGlEY1d1OTRjdFdSV0ZJOThWY0s4UmlOYTlVaFlqYjdaOTNpNmJmSDFTUXdFYktUR2tyUXN1WFdVYXNkNTNkVGNxcjVhV0NoaHlBbmRmaDl6bWJxMC14c09hNzFOZHpJMi1EWXF2ZVV6U0tfWDBCaWFzT0dxN0dFLTVRTzFHZzJWRmZVbnAyemVfdFVuN2x2VFBnQmk4d3ZPcVpOMnl4MHNZ?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-22T10:59:31Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "77bc39e60c31",
    "tajuk": "Yayasan PEKEMA perkenal projek rintis elaun sara hidup, bantu 150 mahasiswa B40 UiTM",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGk4RnYwa3d0OGRfUWZLVWdaMkpDbktPaEF5UzU2d1dvY0pId0M2dkhyRV8yVGxQX0pHSGlTaXM3dHlpNEdzRVpDQXJyYW1YR19FdHlFUkNxWU5vYnRsOGdRX25OZm44TS1tSkw2SFNlQlRiTk1nc21CMXFEMGcxWmJEMnNQZzItbTFxNi0wRzJheWRkVjBELUxmcUZWV1JwcTRmTFNndjFiQkY2YWxqMTNsZ0lQUmxTU3diNnM1WUNoWGxV?oc=5",
@@ -712,6 +795,20 @@
    ],
    "jenis": "berita",
    "luar": "bahagian"
+  },
+  {
+   "id": "a819f2d3d05a",
+   "tajuk": "11 projek bilik darjah tambahan di Johor siap, manfaat 680 murid",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWG1QSk9JTHBmZmxtcHI5am1mZy00V3F6Q3prY0diYXV1M2dud1JsNDM0SjY0QjNNdGp3c2JxeGdDVmRkMFV6eXVYNUxza2otNG5pQnFYeWxhSnBkTE1JMWxRTElQU0gxOHBKZGhsWEZYY0l2QVgybjVPRmtqa1N6ekJ4U1hGa1dCMTVFRE1VNDJxcTFha09OZUNycTkwMmFQalBSZnZCWXlZT3lVWXoxZGlJdDhSQ1BKR1NiLV9ucXdEaHl1bGluV1g5MjBIM21TVTdXTjRR?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-22T08:58:51Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "c2b85ad786af",
@@ -981,6 +1078,20 @@
    "kumpulan": "20881889aa9d"
   },
   {
+   "id": "4d1c69e430b9",
+   "tajuk": "SISTEM MYSP AI: BANTU PENGECAMAN WAJAH, PERKUKUH KESELAMATAN PELAJAR.",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMllwaUFpLWMzTEVEak9NZ0o0b0hOMWctQ0Z2dGZLTzd6cGxUZUdHZUhvQzVWMWt3aEF5ajJsV2xNY1pMLWkyNXhrMk1SX2xyZVkzVzh3UWhhOFpWeHdvc2k1emlyeVZoY0t1TDBtdVBfS3VyUjJmdjBZNkZXcjVCZWtwS3RSRFRiZFpBRjBUbFBzRFY3SDVIV1VOZVpYUV8tSzVPRV9OMlk2VmtHcTN4cV9SOVV1elFfVzlXWHJTSkZsRHl0RVVaQ0pvem1tTzBaTkdxZzU2aTRxNTVyTEI2c0p6OENfSndLMF9WSE5RMVdwQmJQ?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-21T13:37:32Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "4ebcfd3b3472",
    "tajuk": "SPM bocor: 3 guru dibenar diikat jamin RM30,000 seorang",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcElpYUlYQWtKRXBKOS1OZGhmSmQ1NzhDUmtoNkRZWGZBNklVbVVBenNrdm5xSmMyYkJHeXpjTmlSeTlkWGlONVp1VkFDWkdiTEpUZFFOamU0VjRTT1FfOWhqdmloS0RndFowVDQteDl0MTU0V3hmWERLN0JiRGZMR2pFbkZhUXlSUEs3Z3VMWVh6VjdQYXc?oc=5",
@@ -1113,6 +1224,22 @@
    "kumpulan": "20881889aa9d"
   },
   {
+   "id": "15e3fa97214e",
+   "tajuk": "Kes bocor kertas SPM: Tiga guru dibenar ikat jamin RM30,000 seorang",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT2hnRFBUT3pWTVNXVmZPaEV4QzVpTHlLTjQtWlhOa1NtSnZfdzQzLTJ4X2Z1R2lfcEM0LTFMR2phRl9RWHdncmZRT1BhdFJOQlY4WUxvZHdUNVdxczd1MUU3LUZ3a0lzUjVyOFdfRXdBRkwya0dCNDJEa1NnTExNRksxbU9jUUNPV2NHYnlobFlwWGZ2cXpvVGlQNmIxRXJ2UU9qRnd4VjhIdlNCazloN2p3Wk8zb1E0SFFkOWpaVEV2aFk0NmNyYkR3dVoxUVdGNlZOOFRCMGY?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-21T10:59:05Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "guru",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "20881889aa9d"
+  },
+  {
    "id": "fe65bcc9b8dc",
    "tajuk": "Three teachers in SPM leak case granted RM30,000 bail each [WATCH]",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWHM3TVZENVc2cnhOb3BMcHpVYVd6am9wMnhWSnY1Y0dVcHZSUEdGX01rSHdoUEItTXR2UGo0anR4dm53RzU3ZUh0NDJsb0lheVF2eWE0cm5oSXFGeEJFcFVLaEx0S1pCbDNraW9URFB3djRhN0ZnUENXaE9hbk56QUlkc29tMUtReDBNMjhsZFIxYWpkWTcxRUhDbFY2XzNIV2VXYzBabWhzc0VmZzVUNtIBtgFBVV95cUxPRXp3ck1iSWY5dDVoMmtzQ2lYWllZTWNnNkFkbXY4UThFa01USzhlRmc5QnEtXzB3LVhWQWRMdmppbzFoM1ZQTFA2SVNBTEV1eWZ3clJEZWlXd3o3ZmJQcHIyelVFQVdhUTJqUjlIeGE1clRmOGtOcEo5UG1iWVFOSW9QLUlFMFRDTGlBZmRZTFRzeWZRUFRidElCb1RZZXlkT1FmQktPR1JhSGMydFozTE5uaUoxZw?oc=5",
@@ -1143,6 +1270,19 @@
    ],
    "jenis": "berita",
    "kumpulan": "20881889aa9d"
+  },
+  {
+   "id": "9e7f5781b234",
+   "tajuk": "Asrama khas murid Orang Asli dilengkapi kemudahan",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM1cwVkVsbWZjQ3FkeGpMUHpqT1JKeEUzOFBZc1MzNXdKNm9qZDkzQXR4NThHZlU4SHprLWM4bVJZMkhNVm54QVZDYWVkaWNKaW9QZmdvallTZjNDMXNLUHBUYzFlWGZLTWVMYktCVGdqcV92LXJjRl9JME96RUtPMlZhOThYdEtYN3RMNlhRTVlfcXBpeldCdkExM1RsUEJXX2REbEp2dGRBdHdYMlJaTjVzTlNDR1BFMEZvSVBBdUxtbzA?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-21T08:58:49Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "eec6e2a0b225",
@@ -1184,6 +1324,19 @@
    "jenis": "berita",
    "utama": true,
    "kumpulan": "84317a5fc7f8"
+  },
+  {
+   "id": "ec92313d154d",
+   "tajuk": "RM15 juta diperuntuk bina asrama murid orang asli di Kinta",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLXUtZlNDdzBBUlBhdXpfbXZQVTNlVXlMNk9oTmdhcG1OeXlBMnNvN1hmMndMbmY5Y1RiZzF5MHFhZlhmNVVIRUZxTTdySU9wM01JZlRUanRFTnBBQnZzTnpwVzN1Ulpua0xCZ0tVRmlWMTA4YzhxaE1nYnlyTE9wb3NycWUxb2lPWVh3eG9jcWlxWDg1YkR3QnhScnV0SllNclRiaWhHMGROY0NSV2g3MU52TTl6ZGxtV0xFd0pVV01ILUQyUi1LNll1NW5TdlE?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-21T08:13:47Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "e555f3b2b52d",
@@ -1794,6 +1947,21 @@
    "jenis": "berita"
   },
   {
+   "id": "9f844e0a22b8",
+   "tajuk": "35 pelajar hidap kanser terima bantuan persekolahan di Melaka",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUjBmdEVwS1RIN1ozTE1LTjlzakdqZkVkZ1lsTVhlVW9pUFBZUUItYldCMTl3djRPQ3VLUU5mQnVPV3lKbWUyQ3FJTnd5UWlzOEwxcGdHZTQwUmQza2NUNUowS2NkbGFZWjEyN2JjU1RpTm4yVDhVWGF0ajZaWmpsT050cjVYTUtWZjlSMjdmeklHVzhrZy1yUGFkcU1VWVlXUkQtY09oRHNLNFZyYlNzaE95NDJuc3pVYlcyOTNneFFqUHBWX2VGZ0NiSERCRFNRZ0RZ?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-20T05:42:50Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "c85f213c0fe3",
    "tajuk": "Junior player Nickhileswar lands University of Pennsylvania scholarship",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNktnMEM3ZTVpWmxidFNSQTg0cEFNRG5ocFNmTk9KNzFMZHI1Y0c0SC1IUG9FbEdCWE5KeWtfbmJCUXpsMUluQ0VWdG1xVHRQQ2Z4ck1jOE4xNEJzby1ucVBQNmhxUzdhczNsb2N5VWFwNjlFamQ0RVljdFNJSThlcnZUQjU5NnY0Qjg3TzZodWFTNEg4MWxOWW5oOEJVZnpFc2g3ZmZuZDU3OXdBZDRwb2VkYXV6Ujhi0gG-AUFVX3lxTE05cmdZT1BOc3o1amlLRzdpOC1GbUNXbjRKbFNIMkpQci1MSGc3NC13QVZfTU5GTHdFQ1Exa2JyVlh3YWEwTm9WVVFzWVZCeXlReXpNSjlwRlZWay15VDg5aXNZUkJEbGhZb05uZld0SklaZjNISTJKNFF3T1M2S05Uc3QtT3pKRDltYVZmWnJEcTI3ZVdiSDhNeUtPSTZqN05DcEJ2NHR1b2l0TjRFR3dEWTJTUlVINEJiMzRpNGc?oc=5",
@@ -1961,6 +2129,19 @@
    "jenis": "berita"
   },
   {
+   "id": "ce34dc5a86f7",
+   "tajuk": "AUG 2026: Menteri Pendidikan Tinggi ucap tahniah Malaysia raih kemenangan bergaya",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYjZhaTlJTXRYdmQzblA5ODkwN1Z4OXZqWnAtOTlkSW81TVhhNUZXYlRGVzF3Nm0xSzIzVjZvWWVRQnJzMmFLQ2hyWGhNcUN4VS1rN0diQVFBNEpqRkcxOENxUlRLbUx3dUV0aDI0NDB5ZnNjempNNDFnMWNreXU4UnpIaDBwQjllSmFVMkRsbHNtYi1IWS1WQWNRaDltX2w2OVZaTE45cTd2UVJXQmRhRndjQ1psYjJ5a2lIbGxIX2U1YkctTkZYLXBGc0lOblUwLTNCNDFNSk05cnBVcExiakZtVHE?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-19T14:45:32Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "9f85be02659c",
    "tajuk": "Hong Kong’s CityU investigates reports of students using smart glasses in exams",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPXzhvNjRUbWpmTV84a0RBc2dlN3RTeFpxaTZRNHRNMkRvQ0RfSHQxRk55WFBmbU83aTB6ajdBUk56Q2luYVpreURmUWRUb0RSTlF5ZHlNMjFMOGRyRVloRTlJY3Mwc1JvYnFuR3JRWTZEQ3V5ZWRzRGQ0MDdVRHZzd2J0RE1QS0NJNUZEcGt1ZzdQekhwaDU5UDVjdC1mejNrVlRlT3I4QnBYbGlnNGNHc1lSdlhPMWI5djJYNkJYNURLMjFwcFhjWWRyMURRYXhUWnI1UHdwNnU?oc=5",
@@ -2036,7 +2217,9 @@
     "sekolah",
     "bantuan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "160d2c0e5f34"
   },
   {
    "id": "6c7e08b1d520",
@@ -2049,7 +2232,9 @@
    "kategori": [
     "murid"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "6c7e08b1d520"
   },
   {
    "id": "7e8844cfcf72",
@@ -2079,6 +2264,22 @@
    "jenis": "berita"
   },
   {
+   "id": "31e411e7fa7e",
+   "tajuk": "400 murid Lembah Pantai terima baucar persekolahan",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZW90M0szNnFSSzNKVVFqMWlZT0ZrRUZpUmlvMWlJb3hfWmZrZ285eDlydEt0Q3NyRDZscUdIQXJjV3BfRlgyNXBQQngyZlRpU2ROSHU2VmswSUhTTlBQQVlqb2NEWkJOZ1hEQ3U1MWNEWFU1S0R2TmlqNWdiSFc1NllzZWxJQXRxeXpTdlQxbGZIX2ZZZ1h0allXWG4xQU1PWXp4UVh0TFFoaGNRVWNhSnhrM2ZGdzlOWnlSWUttLTZPOElP?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-19T08:35:10Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "160d2c0e5f34"
+  },
+  {
    "id": "6ea1d54c83de",
    "tajuk": "Belanjawan Negeri Sembilan 2027: Dua ADUN DAP persoal tiada peruntukan SJKC, SJKT dan swasta",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLWdBc0w1Ymg3MHR0V19YM1hPSjA4bGtqakZFXzhOYXR2VE9sejJwV1ZlLS1hVkt2cDVPVEFsU2cwYThpQ0ROUE9EeUJQLTlTOXV4M1JjTmZWQ2ZITnlQZW9McjNycjB0WGFpZXRkZXVYN1JrNFJIZDlMeHQyYnJBczZZMnRPZ2p5dzg1cEItc0kxbXFrd0xVOTFHS1Y2SXF4UDVKMTNJRjlENHhKUnI4dXBYRTVZTXJJcEdnNWR6eHNRR0FHS3dJWXBCejdDTk1YaW1ZdUtiTEtrWTg0Sk1vTlVvaG9EdGfSAVxBVV95cUxNNGR2Z3g4S3Zjc1lxc0hyclI1ZWsxVHlSSVM1ZmkyN1NYem9MemNKNGMxNXZXWGxiX1hTbWdXRThIRWJ3ajd5ZVQwckdYb1Q5c2xGanlXY2NGT2l5cg?oc=5",
@@ -2090,6 +2291,20 @@
     "sekolah"
    ],
    "jenis": "berita"
+  },
+  {
+   "id": "cc2d9b5bc315",
+   "tajuk": "103 pelajar tingkatan tiga, jadi perintis ADTEC JTM",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc0hBakZjNm9ZaENSTVo2VEhGaElkUkdlYWxzZ3I3QTlkQW9SbFlrQWlRa3NTaHllTnZ2Yy1zUi12NzhJSUdVajI0emVoU0hYNXZoaHdKRjZMT2E0OEo4enc4d0UtcTYzMlZJc2lkWDFuZFo2TFdzYXlFRDM2c0o4SW1iUGlYS1hXUFlPR0JGS0NZS2FXSmJ5VXBhRHVoc1BmSHJtQ0RYejN4TElqaVpwLWhRMzJ6b29LRTZ0a2IzV01CUVVP?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-19T07:33:57Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "kumpulan": "6c7e08b1d520"
   },
   {
    "id": "292a8f1bb1f6",
@@ -2446,6 +2661,19 @@
    "kumpulan": "a5dc187be208"
   },
   {
+   "id": "705d90637bfe",
+   "tajuk": "Kuala Lumpur berpotensi jadi pusat perdagangan hak cipta serantau – Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPakpJRjBEa0VTajZHRHZ0czhaOGtUa1VuVHNLWUpuZ1U1VHU1aDk5MXJMQXlLOThXdGtwbHl4ZWFXaWlFQUt6bzlZZjAzZ3Zoa25Dd0ljM3Zxc1UwYVR1Y2swUmtOMEZ1YTJPVVd0a1FtNHRTUUpxWHdZWnpDczZuRGFuWS1GbmJvOEEzSzkzeDFDRm90dktwTDNaUWpNT1YxUmRoczRRVGJORFp6M0VrS0JKSHdXN2FjdktSakhzODJNYXhjTjlnc0R6dF83THgtLUhoTFZ3aWdheXZDdVZhV1hBeHE?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-18T18:45:21Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "0b9f03356a82",
    "tajuk": "Anwar lulus peruntukan segera baik pulih SMK Taman Tasik",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2xlOF82ZmoyRDJqMUVlNUlnSER2WnJXbTl5NFdWMGlsZlVZcGh1M3dHa05mOFJpOURXanRRNUJibXBRekV3cG42Snd5Wk1UOFFJYmtmN3ZtT1VRTWJFVHdZMUdZejJPeDNGRC1YWTNfSXUzUllYZmJ2MEZWZW9LRWh0czlLRHNtdDJNLW9nZFBnblU?oc=5",
@@ -2455,6 +2683,19 @@
    "bahasa": "ms",
    "kategori": [
     "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "b723f385dfae",
+   "tajuk": "Kampus baharu Universiti Nilai pacu ekonomi setempat",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd25XOVNlZ2ZtdDdsaURaMFVxWkZHOFVCQWJic3ZXR2JNOGloRFdWVHoxaExEZVBYNDllZkFNT2FMNm5KOW42bkUxYXRKZGJQb3pmcUk2R3lKck5VVmV3Q2x4Qk84S25iSllzdDZPMVIyLTRLZ29YejBwQmpsUFczR1Q2VjVyZTNvX0xXa2E5Y2hYUDc3dTFFMW5MX3VuZGlScUI1d3lBemM1T3ZfX09IU1hrZURoNHl6elpiX25kVW5Yd2NZLVBF?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-18T15:44:21Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
    ],
    "jenis": "berita"
   },
@@ -2698,11 +2939,40 @@
    "kumpulan": "13aa689b2517"
   },
   {
+   "id": "db67230e477c",
+   "tajuk": "MakerLab pertingkat bakat STEM, sedia pelajar untuk industri semikonduktor",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORTZtNU5LbTFGRHBIV1RCSmh2OXJ5UWNsX2M5ekZqbU1BT0xkM0tESk9RNm1IanJHV3k2OWpnUmJOVzRHd3FNNkJrY01tT0d2SXpnU2RkcHhDdC04alVFN25STHlFR3puMFB0eC1JZHZybVZuZk1jU1Z1REgxMTl3NW1GMXR6VWdRaFFiT3pRbE0zb2VvdFFkWkVBaGl6bENRb0ZzTzV3RWhkU1h1NWR2NmNJbEo5TlBvblpuV1hMZndLTnprWW94cGNsNUZLdXNiTGJtR0RSQ3R2RmZaOThYOXFVOA?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-18T08:24:47Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "146164ba3556",
    "tajuk": "Kertas SPM bocor: Permohonan jaminan tiga guru didengar Isnin depan",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVM5VnhWVFJFSlVUSHByUXdpekpOUng3ZllFZkE1cnV4NXJJdUxGeF9LVzFSTHNxamphaXltTVFlcUQyZ2pMbHZocnNEb0k5Zm9VVFduRExMMkdSd3JtR18yanQ4bzRPM3lWOE9GUGl1QWNDRXVHRm9wQi13S1pxS001VDlQcEVQZE1kRXhCWmtfekFMa3BLWjBQdlNQb2lvZGVqMmVGMkdlMFZSN2UyVE4wUV9pWmFS0gG-AUFVX3lxTE5GZUUwcmJ0akJKd0d5aFpDbkJCZUROTU9KbW5pdk8yNXlMa1J4U0RmamFXc05aTDN4QTFENk54VVB4TEpFY21SSVVfRmVoZFZlMDNILTRxYTgxank0dXBtdDVpTGMzWjBvWXFqc3JtTkdHWDEtVmFTRi0yUjFMWjktS3Rsb01JNm5VMXJ4dHN4V0NSUDdjSHNkRExOY09PRVRBaVVuWnZhNlZHdldOTFFNRUdlODRzclFGZ3dhd3c?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T08:13:52Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "guru",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "13aa689b2517"
+  },
+  {
+   "id": "ef755f88e0f8",
+   "tajuk": "Kes kebocoran kertas SPM, tiga guru mohon jaminan di mahkamah tinggi",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZUZXV0lzSlEzVm1PeC1sV0xYaEM0T3E4VDdDTXRfbWZ3VVQ3MWxpM1JkbDJtSVZaMTlPaU81NVJlbHVoRmRhV3ZtTDRaZFItS0pZRzVOSThKYkpLcjhIUEpVbUl3dzJQeDNuU0I0RzFhSUdWQ1dMbWF3YmtZemtKaHloTENZUks1TFNhVmJDWXhmbXAzMG9QTnlSd2pEMXpNM3RkRGJIN0VJNGVpZ0JheWpQTlRkU3VPTnBybkdWUmxZWjlkbmVGWG1mZEFlUQ?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-18T07:59:44Z",
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
@@ -3115,6 +3385,19 @@
    "jenis": "berita"
   },
   {
+   "id": "9ed0555a77ad",
+   "tajuk": "Kembalikan UPSR, PT3? Kerajaan utamakan kualiti pendidikan",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV2FmU2Njam1YeHlwUzA1X202c1VmdUR0c1JnQ2owU2N1RUc3ZTNkczlRblhwVkZmOUNyMzdUMVVHT1NyZ1IyT2MwSVpZUHNsS3pTUVZtR1FBU3RFYWVXZTlCZkJ4OWNuSlBHYUhSWGN6SWdGb3pYV0h3WjQyVnVuaVVHeU9CLU91YmlUNnlsUXJqbUJ5NjFzUmxUdEhLVzRNUHdKTnZyWTVMUHFua2c0ekxSYWZBU0l2TFNaTjVmRmwtMXNHSXJoSUlVN08?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-17T19:07:25Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "5b23d49a818f",
    "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR dan PT3",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGN6U1ZKZGJJMU9XSjdWeGNEUUtXM0Zua1FXNTRRamhwN01FTWJxb3FmWm5Nc3VoVHZYVWg3WVlYbFRTNUxfdllhSGtUemJwNTgxNm96Z1lkNnVZSFhOaExDTU5ZUHNOaHBUZFlXUUVwbG1tZWFBUzVJN0xQNW5wU0M3M1c1ZVVFTS1EWFUwYm5GOEFzOGwwTjhsV1VEOGdMWjZzdWZ5TUdxSHhjUGx1U2ZXNVBsTUNkaXc?oc=5",
@@ -3298,6 +3581,19 @@
    ],
    "jenis": "berita",
    "kumpulan": "052bff33218d"
+  },
+  {
+   "id": "6a16b830c78c",
+   "tajuk": "JPA BERI KELONGGARAN SYARAT TAMBANG ZIARAH WILAYAH SUSULAN PENJADUALAN SEMULA SPM 2026",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZkVLVFp6YVNCS0luMGtmTG8yMTQ2elg5UV96SGdaaDl3QVBIcW0xdVVzUEhvbjdjUzJ4ekd6eHBYOEJNZ1VUWU5ULWtORFBCTE5MdUpJekdVTWRyNW9PN2ViQzhnNm4yOVp1WjdYOUFpNnpMdUFxWFBNYlB2bDJLaDRaelR6RkhYQlpDV0FiTGFWNVZTX2tPazdvdDlrM1Z3UFFrYjlIZWVnSDIzN2E5ZmUzbnNvTzlpZmVGckhvWDFZTnVKLWUzSlBGal9UaFZJYXJ6YnJqT0E1NThOTWdzS2JLYm5jVE5CTmtEQ19LUnZsNUdBbVRZdm1jazZ3UmdWQVVUMzliR0ZLemc0YU4w?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-17T12:15:12Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "ec09546bd328",
@@ -4021,6 +4317,20 @@
    "jenis": "berita",
    "rasmi": "c0d41bc72b51",
    "kumpulan": "ef906c08acbe"
+  },
+  {
+   "id": "67f6a8f25369",
+   "tajuk": "Sokongan pelajar miskin antara ukuran prestasi universiti – Dr Zambry",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaVBTWUwzQ1lPNldac2c4MzBHamgzUXlIZUR4dG43Q3VZZG9RZGlvTTVwdS1WdmxyMGVoZXFTVEV4a1pxcFkxMkJ3VzJxNWxRaTNEaERpX1hDVmQ2NE5EUW1OOEZTcVJIREZ2Q0p1aFBMb1R1aXFUR0F6b1YxRWxLYmNWTFQ1VlhqOHgzN2FkX3M3SVRhQjdhWTB3MTJwcDFmM19nb1lnWjZQSVYzc2tINWt2OGE2R3NpcFVteHBrM3dTUUFRMXFLTGlxVExVVkx0LWNvc2I4M0dibVE?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-16T15:10:06Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "ipt"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "6ad550008ec1",
