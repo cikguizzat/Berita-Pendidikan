@@ -1,62 +1,217 @@
-"""Kumpulkan laporan pelbagai portal tentang berita yang sama."""
+"""Kumpulkan laporan pelbagai portal tentang berita yang sama, termasuk merentas BM dan Inggeris."""
 import datetime as dt
 import math
 import re
 from collections import Counter
 
 JURANG = dt.timedelta(hours=48)
-HAD = 0.5
+HAD = 0.5          # bahasa sama
+HAD_SILANG = 0.44  # BM dengan Inggeris: glosari tidak menangkap semua kata
+ISU_JAM, ISU_MIN, ISU_MAKS = 72, 3, 5
 ABAI = set("""dan yang di ke untuk dengan pada dari daripada kepada dalam ini itu oleh bagi telah akan jadi adalah
 kes seorang setiap masing kata katanya the and of to in for with on at is are by from as says said a an over after
-each watch updated video berita terkini""".split())
-SAMA = {"tiga": "3", "three": "3", "dua": "2", "two": "2", "empat": "4", "four": "4", "lima": "5", "five": "5",
-        "enam": "6", "six": "6", "disember": "dis", "december": "dec", "januari": "jan", "january": "jan",
-        "dibenarkan": "benar", "dibenar": "benar", "benarkan": "benar", "diikat": "ikat", "teachers": "teacher",
-        "students": "student", "schools": "school", "pelajar": "murid"}
+each watch updated video berita terkini its their his her it be will has have been not but more than that this into
+seramai sebanyak lebih hingga sehingga ialah serta atau para tidak masih baharu new case datuk seri dr sri""".split())
+
+# Frasa dan kata BM/Inggeris yang membawa maksud sama, ditukar kepada satu konsep.
+FRASA = [(re.compile(rf"\b(?:{p})\b"), f" {k} ") for p, k in [
+    (r"kementerian pendidikan tinggi|menteri pendidikan tinggi|higher education (?:ministry|minister)", "kpt"),
+    (r"kementerian pendidikan|menteri pendidikan|education (?:ministry|minister)|ministry of education|moe", "kpm"),
+    (r"bantuan awal persekolahan|early schooling aid|schooling aid|school assistance|bap", "bap"),
+    (r"kertas soalan spm|kertas spm|soalan spm|spm papers?", "spm"), (r"bilik kebal|exam vaults?|vaults?", "bilikkebal"),
+    (r"ikat jamin|jaminan|jamin|bails?|bids", "jamin"), (r"amang seksual(?: fizikal)?|(?:physical )?sexual(?:ly)? assault(?:ing)?", "amang"),
+    (r"enam tahun|six[- ]year[- ]olds?|6[- ]year[- ]olds?|at six", "6tahun"), (r"tahun satu|year one", "tahun1"),
+    (r"mahkamah tinggi|high court", "mahkamah"), (r"dewan negara", "dewannegara"),
+    (r"makanan sekolah|school(?: cooked)? food", "makanansekolah"), (r"tahun depan|next year", "2027"),
+    (r"bilik darjah|classrooms?", "bilikdarjah"), (r"pembentukan karakter|character (?:building|development)", "karakter"),
+    (r"sukan universiti asean|asean university games", "sua"), (r"anak warga|staff'?s? children|employees'? children", "anakwarga"),
+    (r"tikus makmal|guinea pigs?", "tikusmakmal"), (r"back[- ]to[- ]school|kembali ke sekolah", "sekolah"),
+    (r"ketua hakim|chief justice'?s?", "ketuahakim"), (r"pindaan|amendments?", "pinda"), (r"smk taman tasik", "tamantasik"),
+    (r"perlindungan sosial|social protection", "perlindungansosial"), (r"berhenti sekolah|gives? up spm|lupakan spm", "berhentispm"),
+    (r"sciences?|sains", "sains"), (r"projek infrastruktur|infrastruktur", "projek"), (r"\bbil(?:ion)?\b", "bilion"),
+    (r"juta|million|mil", "juta"), (r"kaedah buli", "buli"),
+]]
+SAMA = {}
+for baris in """1 satu one|2 dua two|3 tiga three|4 empat four|5 lima five|6 enam six|7 tujuh seven|8 lapan eight|9 sembilan nine
+|dis disember december dec|jan januari january|feb februari february|nov november|okt oktober october
+|guru teacher teachers cikgu|murid pelajar student students pupil pupils siswa|sekolah school schools schooling persekolahan
+|mahasiswa undergraduate undergraduates|universiti university universities varsity ipt|bocor kebocoran leak leaked leaks
+|benar dibenar dibenarkan benarkan grant grants granted allow allows allowed lulus passes passed|jamin diikat
+|dakwa didakwa charge charged charges tuduhan pertuduhan dituduh plead mendakwa|mahkamah court courts
+|palsu fake false|poster posters|pengambilan recruitment recruiting recruit|siasat siasatan probe probes investigates investigate investigating launches
+|sprm macc|kartel cartel|tender tenders|bekalan supply|buku books book karya|melayu malay berbahasa|teknologi technology
+|dakwaan alleged dakwa|aid bantuan bantu assistance help support baucar voucher vouchers|zakat|belanjawan budget bajet
+|pendidikan education educational|akta act acts|kohort cohort|peluang opportunities opportunity access|perluas boost expand opens buka
+|anak children child kanak|karakter character|kurikulum curriculum timetable|minit minutes|siap completed completes early
+|kebenaran|projek project projects|tertangguh delayed terbengkalai|calon candidates candidate|ulangan resit resits
+|banjir flood floods|saman sue sues action suit|keluarga family|maut death dies died kematian dead killing|tahfiz religious
+|polis police cops|saksi witnesses witness|keterangan statements statement|rekod rekam record rakam|tawaran offers offer
+|kembali kembalikan pengembalian return bring|podcast siar audio program|kerjasama partnership collaboration teroka explore exploring kerja
+|warga employees staff|jaga care adik siblings|bapa father ayah|protes protesting protest march rally|pemakzulan impeachment impeach
+|korea korean|selatan south|sidang sitting|akhir final penghujung|fokus dominate tumpuan|pulau|pinang penang|johor|lebih
+|bangunan|dengar hear heard didengar hearing|isnin monday|permohonan application applications appeal appeals|tetapkan sets set
+|pengantin|anwar pm perdana|melawat tinjau visits visit lawat|aduan complaint keluhan|makan|belasah pukul assaulting assault
+|remaja teen teens teenager teenagers|henry|gurney|dihantar sent|rakan classmate sekelas|peruntukan allocation allocated peruntuk
+|manfaat receive benefit terima|mula start starts begin disalur diagihkan distributed disalurkan|percuma free|ringankan""".replace("\n", "").split("|"):
+    k = baris.split()
+    for x in k:
+        SAMA.setdefault(x, k[0])
 
 
-def kata(tajuk):
-    t = re.sub(r"(?<=\d)[,.](?=\d)", "", tajuk.lower())
-    return {SAMA.get(k, k) for k in re.findall(r"\w+", t) if k not in ABAI and (len(k) > 1 or k.isdigit())}
+def kata(teks):
+    t = re.sub(r"(?<=\d)[,.](?=\d)", "", teks.lower().replace("’", "'"))
+    for corak, ganti in FRASA:
+        t = corak.sub(ganti, t)
+    t = re.sub(r"'s\b", "", re.sub(r"(rm)?(\d+)(juta|bil)\b", r"\1\2 \3", re.sub(r"(\d)(bilion|mil)\b", r"\1 \2", t)))
+    hasil = set()
+    for k in re.findall(r"\w+", t):
+        if k in ABAI or (len(k) < 2 and not k.isdigit()):
+            continue
+        hasil.add(SAMA.get(k, k))
+    return hasil
+
+
+class Banding:
+    def __init__(self, berita):
+        self.berita = berita
+        self.kata = [kata(b["tajuk"]) for b in berita]
+        self.isi = [s | kata(b.get("ringkasan") or "") for s, b in zip(self.kata, berita)]
+        kerap = Counter(k for s in self.kata for k in s)
+        self.berat = {k: math.log(1 + len(berita) / n) for k, n in kerap.items()}
+        self.lazim = math.log(1 + len(berita))
+
+    def _dice(self, a, b):
+        j = lambda s: sum(self.berat.get(k, self.lazim) for k in s)
+        return 2 * j(a & b) / (j(a) + j(b)) if a and b else 0
+
+    def skor(self, i, j, abai_lokasi=False):
+        """Nisbah persamaan dibahagi had yang berkenaan: 1 atau lebih bermaksud berita yang sama."""
+        a, b = self.berita[i], self.berita[j]
+        if abs(a["masa"] - b["masa"]) > JURANG or (
+                not abai_lokasi and bool(a.get("luar")) != bool(b.get("luar"))):
+            return 0
+        if len(self.kata[i] & self.kata[j]) < 3:
+            return 0
+        s = self._dice(self.kata[i], self.kata[j])
+        if a.get("ringkasan") and b.get("ringkasan"):
+            s = max(s, (s + self._dice(self.isi[i], self.isi[j])) / 2 * 1.1)
+        return s / (HAD if a["bahasa"] == b["bahasa"] else HAD_SILANG)
+
+
+def samakan_lokasi(berita):
+    """Laporan yang belum dibaca mengikut lokasi laporan sama yang sudah disahkan daripada isi artikel."""
+    ukur = Banding(berita)
+    sah = [i for i, b in enumerate(berita) if b.get("lokasi")]
+    for i, b in enumerate(berita):
+        if b.get("lokasi") or b["sumber"] in ("kpm", "kpt") or b.get("luar") == "bahagian":
+            continue
+        s, j = max(((ukur.skor(i, j, True), j) for j in sah), default=(0, 0))
+        if s >= 1:
+            b.pop("luar", None)
+            if berita[j].get("luar"):
+                b["luar"] = "laporan lain"
+    return berita
+
+
+BULAN = r"jan(?:uari|uary)?|feb(?:ruari|ruary)?|mac|march|apr(?:il)?|mei|may|june?|jun|julai|july|ogos|aug(?:ust)?|" \
+        r"sept?(?:ember)?|okt(?:ober)?|oct(?:ober)?|nov(?:ember)?|dis(?:ember)?|dec(?:ember)?"
+TARIKH = re.compile(rf"\b(\d{{1,2}})(?:(?: dan | hingga |-)(\d{{1,2}}))? ({BULAN})\b|\b({BULAN}) (\d{{1,2}})\b", re.I)
+SAMA_BULAN = {"mar": "mac", "may": "mei", "aug": "ogo", "oct": "okt", "dec": "dis"}
+
+
+def tarikh(teks):
+    hasil = set()
+    for m in TARIKH.finditer(teks):
+        b = (m[3] or m[4]).lower()[:3]
+        hasil |= {(int(h), SAMA_BULAN.get(b, b)) for h in (m[1], m[2], m[5]) if h}
+    return hasil
+
+
+def kaitkan_kpm(berita):
+    """Tambah "rasmi" (id kenyataan KPM) pada berita portal yang melaporkan kenyataan itu."""
+    umum = set("kenyataan statement media surat siaran kpm tahun 2026 2027 2028 pendidikan sekolah guru spm".split())
+    rasmi = [(b, kata(b["tajuk"]) - umum) for b in berita if b["sumber"] == "kpm"]
+    lazim = Counter(k for b in berita for k in kata(b["tajuk"]))
+    berat = lambda s: sum(math.log(1 + len(berita) / max(1, lazim[k])) for k in s)
+    for b in berita:
+        b.pop("rasmi", None)
+        if b["sumber"] == "kpm" or b.get("jenis") == "rencana" or b.get("luar"):
+            continue
+        t = kata(b["tajuk"]) - umum
+        padan = [(berat(t & r) / min(berat(t), berat(r)), k["id"]) for k, r in rasmi if len(t & r) >= 2
+                 and berat(t & r) >= 5 and abs(b["masa"] - k["masa"]) <= dt.timedelta(days=4)]
+        if padan and max(padan)[0] >= 0.35:
+            b["rasmi"] = max(padan)[1]
+    return berita
 
 
 def kumpulkan(berita):
-    """Tambah b["kumpulan"] = id laporan terbaharu bagi berita yang dilaporkan lebih daripada sekali.
+    """Tambah "kumpulan" (id laporan utama) dan "utama" bagi berita yang dilaporkan lebih daripada sekali.
 
-    Tajuk dibanding mengikut perkataan, jadi laporan BM dan Inggeris kekal berasingan. Setiap laporan mesti
-    menyerupai SEMUA ahli kumpulan, supaya dua perkembangan berlainan tidak bercantum secara berantai.
+    Purata persamaan antara dua kumpulan mesti mencapai had, dan tiada pasangan yang jauh berbeza, supaya dua
+    perkembangan berlainan tidak bercantum secara berantai. Laporan utama ialah yang paling menyerupai majoriti
+    laporan lain; BM dan laporan yang ada ringkasan diutamakan apabila hampir sama.
     """
-    set_kata = [kata(b["tajuk"]) for b in berita]
-    kerap = Counter(k for s in set_kata for k in s)
-    berat = {k: math.log(1 + len(berita) / n) for k, n in kerap.items()}
-
-    def jumlah(s):
-        return sum(berat[k] for k in s)
-
-    def sama(i, j):
-        a, b = set_kata[i], set_kata[j]
-        if berita[i]["bahasa"] != berita[j]["bahasa"] or abs(berita[i]["masa"] - berita[j]["masa"]) > JURANG:
-            return 0
-        if "kpm" in (berita[i]["sumber"], berita[j]["sumber"]):  # setiap surat siaran KPM berdiri sendiri
-            return 0
-        if len(a & b) < 3:
-            return 0
-        return 2 * jumlah(a & b) / (jumlah(a) + jumlah(b))
-
-    kumpulan = [[i] for i in range(len(berita))]
-    skor = {(i, j): x for i in range(len(berita)) for j in range(i + 1, len(berita)) if (x := sama(i, j)) >= HAD}
-    milik = {i: g for i, g in enumerate(kumpulan)}
-    for (i, j), _ in sorted(skor.items(), key=lambda x: -x[1]):
+    for b in berita:
+        b.pop("kumpulan", None)
+        b.pop("utama", None)
+        b.pop("tarikh_lain", None)
+    calon = [i for i, b in enumerate(berita) if b["sumber"] != "kpm" and b.get("jenis") != "rencana"]
+    ukur = Banding(berita)
+    skor = {}
+    for x, i in enumerate(calon):
+        for j in calon[x + 1:]:
+            if (s := ukur.skor(i, j)) >= 0.55:
+                skor[i, j] = s
+    nilai = lambda i, j: skor.get((min(i, j), max(i, j)), 0)
+    milik = {i: [i] for i in calon}
+    for (i, j), s in sorted(skor.items(), key=lambda x: -x[1]):
         a, b = milik[i], milik[j]
-        if a is not b and all((min(x, y), max(x, y)) in skor for x in a for y in b):
+        if s < 1 or a is b:
+            continue
+        silang = [nilai(x, y) for x in a for y in b]
+        if min(silang) >= 0.55 and sum(silang) / len(silang) >= 0.85:
             a += b
             for x in b:
                 milik[x] = a
-    for b in berita:
-        b.pop("kumpulan", None)
+    # Semua laporan tentang kenyataan KPM yang sama menjadi satu berita.
+    ikut_rasmi = {}
+    for i in calon:
+        if r := berita[i].get("rasmi"):
+            a, b = ikut_rasmi.setdefault(r, milik[i]), milik[i]
+            if a is not b:
+                a += b
+                for x in b:
+                    milik[x] = a
     for g in {id(g): g for g in milik.values()}.values():
-        if len(g) > 1:
-            utama = max(g, key=lambda i: berita[i]["masa"])
+        if len(g) < 2:
+            continue
+        # Jika tarikh dalam tajuk bercanggah, ikut majoriti sumber dan tandakan yang berbeza.
+        sebut = {i: tarikh(berita[i]["tajuk"]) for i in g}
+        undi = Counter(t for t, _ in {(t, berita[i]["sumber"]) for i in g for t in sebut[i]}).most_common(2)
+        if undi and undi[0][1] >= 2 and (len(undi) < 2 or undi[0][1] > undi[1][1] or undi[1][0] in
+                                         set.union(*(s for s in sebut.values() if undi[0][0] in s))):
             for i in g:
-                berita[i]["kumpulan"] = berita[utama]["id"]
+                if sebut[i] and undi[0][0] not in sebut[i]:
+                    berita[i]["tarikh_lain"] = True
+
+        def wakil(i):
+            return (-bool(berita[i].get("tarikh_lain")) + sum(nilai(i, j) for j in g if j != i) / (len(g) - 1) + 0.25 * (berita[i]["bahasa"] == "ms")
+                    + 0.15 * bool(berita[i].get("ringkasan")))
+        utama = max(g, key=wakil)
+        berita[utama]["utama"] = True
+        for i in g:
+            berita[i]["kumpulan"] = berita[utama]["id"]
     return berita
+
+
+def isu_utama(berita, sekarang):
+    """Id kumpulan yang dilaporkan paling banyak portal dalam tiga hari terakhir."""
+    portal, akhir = {}, {}
+    for b in berita:
+        k = b.get("kumpulan")
+        if k and not b.get("luar") and sekarang - b["masa"] <= dt.timedelta(hours=ISU_JAM):
+            portal.setdefault(k, set()).add(b["sumber"])
+            akhir[k] = max(akhir.get(k, b["masa"]), b["masa"])
+    layak = [k for k in portal if len(portal[k]) >= ISU_MIN]
+    return sorted(layak, key=lambda k: (len(portal[k]), akhir[k]), reverse=True)[:ISU_MAKS]

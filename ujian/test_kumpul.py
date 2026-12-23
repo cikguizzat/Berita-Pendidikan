@@ -7,8 +7,10 @@ import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "skrip"))
 from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, simpan_arkib, url_selamat  # noqa: E402
-from kumpulan import kumpulkan  # noqa: E402
-from lokasi import luar_negara  # noqa: E402
+from artikel import cari, hurai_artikel, peta_pautan  # noqa: E402
+from jenis import rencana  # noqa: E402
+from kumpulan import kaitkan_kpm, kumpulkan, samakan_lokasi, tarikh  # noqa: E402
+from lokasi import lokasi_isi, luar_negara  # noqa: E402
 from tapisan import bahasa, kategorikan, nilai  # noqa: E402
 
 BH = {"id": "bharian", "nama": "Berita Harian", "bahasa": "ms", "domain": ["bharian.com.my"]}
@@ -68,6 +70,48 @@ class Tapisan(unittest.TestCase):
     def test_bahasa(self):
         self.assertEqual(bahasa("Teachers to get new allowance", "ms"), "en")
         self.assertEqual(bahasa("Guru akan terima elaun baharu", "en"), "ms")
+
+
+    def test_tragedi_tanpa_kaitan_ditolak(self):
+        for t in ("Mahkamah naikkan jumlah jaminan pelajar Bangladesh dalam kes pandu laju hingga sebabkan kematian",
+                  "Pelajar UiTM lemas ketika mandi sungai bersama tiga rakan",
+                  "Guru ditahan polis selepas nahas rempuh mati dua beradik",
+                  "Malaysia crowned overall champions at Asean University Games",
+                  "AWS dan Elitery Memperkasa Lebih 17,000 Pelajar di 25 Universiti"):
+            self.assertIsNone(kategorikan(t), t)
+        for t in ("Pelajar tahfiz maut: Keluarga saman sekolah", "SPM bocor: 3 guru dibenar diikat jamin RM30,000 seorang",
+                  "Murid maut nahas bas sekolah", "Ayub mahu angkat berat jadi pilihan sukan di sekolah",
+                  "MACC probes alleged school cooked food tender cartel"):
+            self.assertIsNotNone(kategorikan(t), t)
+
+    def test_akta_dan_perundangan(self):
+        for t in ("Dewan Negara lulus pindaan Akta Pendidikan bagi kemasukan kohort enam tahun",
+                  "Dewan Negara passes Education Act amendments allowing six-year-old cohort to enter Year One"):
+            self.assertIn("akta", kategorikan(t), t)
+        self.assertNotIn("akta", kategorikan("6,000 Pelajar Dalam Parlimen Tambun Terima Bantuan"))
+
+    def test_rencana(self):
+        for t, s, u in (("Pelajar makin lalai?", "utusan", "https://a.my/rencana/x/"),
+                        ("[KOLUMNIS] Pendidikan 2027", "awani", "https://a.my/x"),
+                        ("Why MOE must act — Faizanah Abdul Alim Sidique", "malaymail", "https://a.my/x")):
+            self.assertTrue(rencana({"tajuk": t, "sumber": s, "url": u}), t)
+        self.assertFalse(rencana({"tajuk": "Poster palsu – KPM", "sumber": "kosmo", "url": "https://a.my/x"}))
+
+
+class Artikel(unittest.TestCase):
+    def test_cari_pautan(self):
+        p = peta_pautan(b"<urlset><url><loc>https://a.my/nasional/2026/12/guru-baharu-lapor-diri-esok/</loc></url></urlset>", "")
+        self.assertEqual(cari("Guru baharu lapor diri esok", p), "https://a.my/nasional/2026/12/guru-baharu-lapor-diri-esok/")
+        self.assertIsNone(cari("Guru lama lapor diri esok", p))
+
+    def test_lokasi_daripada_isi(self):
+        h = hurai_artikel(b"<p>SEOUL: Thousands of South Korean students are set to rally in Seoul on Wednesday.</p>", "x")
+        self.assertEqual(h["lokasi"], "luar")
+        self.assertTrue(h["petikan"].startswith("SEOUL"))
+        self.assertEqual(lokasi_isi("", "TUMPAT: Seorang guru dari Kelantan melawat Jakarta"), "my")
+        self.assertIsNone(lokasi_isi("", "Nilai murni perlu diterapkan dalam kalangan pelajar"))
+        self.assertEqual(gabung([berita("Murid terima anugerah", lokasi="luar", disemak=True)],
+                                dt.datetime(2026, 12, 23, tzinfo=UTC))[0]["luar"], "isi")
 
 
 class Lokasi(unittest.TestCase):
@@ -130,20 +174,20 @@ class Kumpul(unittest.TestCase):
             hurai_kpm(b"<html></html>", s)
 
     def test_kategori_luar_dalam_suapan(self):
-        d = rss("Empat remaja didakwa bunuh pelajar", pautan="https://www.bharian.com.my/a?utm_source=rss").replace(
+        d = rss("Empat remaja didakwa pukul murid sekolah", pautan="https://www.bharian.com.my/a?utm_source=rss").replace(
             b"<pubDate>", b"<category>LUAR NEGARA</category><pubDate>")
         h = hurai(d, [], BH)
         self.assertEqual(h[0]["url"], "https://www.bharian.com.my/a")
         g = gabung(h + [berita("Kelas baharu di sekolah kami")], dt.datetime(2026, 12, 23, tzinfo=UTC))
-        self.assertEqual({b["tajuk"]: b["luar"] for b in g},
-                         {"Empat remaja didakwa bunuh pelajar": True, "Kelas baharu di sekolah kami": False})
+        self.assertEqual({b["tajuk"]: bool(b["luar"]) for b in g},
+                         {"Empat remaja didakwa pukul murid sekolah": True, "Kelas baharu di sekolah kami": False})
 
     def test_carian_bahagian_luar_hanya_melabel(self):
         g = gabung([berita("Murid redah banjir ke sekolah"),
                     berita("Murid redah banjir ke sekolah", url="https://b.my/2", bahagian_luar=True, tanda_sahaja=True),
                     berita("Sekolah lain di sana", bahagian_luar=True, tanda_sahaja=True)],
                    dt.datetime(2026, 12, 23, tzinfo=UTC))
-        self.assertEqual([(b["tajuk"], b["luar"]) for b in g], [("Murid redah banjir ke sekolah", True)])
+        self.assertEqual([(b["tajuk"], b["luar"]) for b in g], [("Murid redah banjir ke sekolah", "bahagian")])
 
     def test_ditolak_disimpan_dan_boleh_diterima_manual(self):
         kini, t = dt.datetime(2026, 12, 23, tzinfo=UTC), "Sekolah pilihan ramai"
@@ -164,6 +208,32 @@ class Kumpul(unittest.TestCase):
             b(5, "Surat Siaran Kementerian Pendidikan Bilangan 3 Tahun 2026", "kpm"),
             b(6, "Surat Siaran Kementerian Pendidikan Bilangan 4 Tahun 2026", "kpm")])
         self.assertEqual([x.get("kumpulan") for x in h], ["1", "1", None, None, None, None])
+
+        # Dwibahasa, dan laporan yang belum dibaca mengikut lokasi laporan yang sudah disahkan.
+        h = kumpulkan(samakan_lokasi([
+            b(1, "Tiga guru didakwa lakukan amang seksual fizikal terhadap pelajar sekolah", "sinar"),
+            b(2, "Three school teachers face physical sexual assault charges", "thestar", bhs="en"),
+            {**b(3, "Guru didenda lekat pita pada mulut murid tadika", "utusan"), "lokasi": "luar", "luar": "isi"},
+            b(4, "Guru lekat pita pelekat pada mulut murid didenda", "sinar")]))
+        self.assertEqual([bool(x.get("kumpulan")) for x in h], [True] * 4)
+        self.assertEqual(h[0]["kumpulan"], h[1]["kumpulan"])
+        self.assertEqual(h[3]["luar"], "laporan lain")
+
+    def test_percanggahan_ikut_kpm_dan_majoriti(self):
+        def b(i, tajuk, sumber):
+            return {"id": i, "tajuk": tajuk, "sumber": sumber, "bahasa": "ms", "masa": dt.datetime(2026, 12, 16, tzinfo=UTC)}
+        h = kumpulkan(kaitkan_kpm([
+            b("awani", "Bantuan awal persekolahan mula diagihkan 4 Januari 2027", "awani"),
+            b("utusan", "BAP RM200 setiap murid mula disalur 10 Januari", "utusan"),
+            b("hmetro", "BAP RM200 untuk murid mula disalurkan 10 dan 11 Januari 2027", "hmetro"),
+            b("kpm", "Kenyataan Media Penyaluran Bantuan Awal Persekolahan (BAP) Dengan Kadar RM200 Seorang Murid", "kpm")]
+            + [b(f"x{i}", f"Perkara lain {i} tentang topik{i}", "nst") for i in range(40)]))
+        d = {x["id"]: x for x in h}
+        self.assertTrue(d["awani"]["tarikh_lain"])
+        self.assertFalse(d["awani"].get("utama"))
+        self.assertEqual(d["utusan"]["rasmi"], "kpm")
+        self.assertNotIn("kumpulan", d["kpm"])
+        self.assertEqual(tarikh("mula Jan 10"), tarikh("mula 10 Januari"))
 
     def test_gabung(self):
         kini = dt.datetime(2026, 12, 23, tzinfo=UTC)

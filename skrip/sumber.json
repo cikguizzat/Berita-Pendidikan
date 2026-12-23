@@ -21,8 +21,19 @@
     ["bharian.com.my/dunia", "ms"],
     ["hmetro.com.my/global", "ms"]
   ],
+  "carian_rencana": [
+    ["thestar.com.my/opinion", "en"],
+    ["nst.com.my/opinion", "en"],
+    ["malaymail.com/news/what-you-think", "en"],
+    ["bharian.com.my/rencana", "ms"],
+    ["hmetro.com.my/rencana", "ms"],
+    ["utusan.com.my/rencana", "ms"],
+    ["sinarharian.com.my/suara-sinar", "ms"],
+    ["astroawani.com/kolumnis", "ms"]
+  ],
   "terima_manual": [],
   "luar_manual": [
+    "Skandal manipulasi keputusan peperiksaan peguam: Mahkamah gantung tugas Ketua Hakim",
     "Empat remaja berdepan tuduhan bunuh pelajar",
     "Murid 9 tahun maut terperangkap dalam sistem pengudaraan sekolah",
     "Google bayar penalti RM4.18 bilion, benarkan sekolah nyahaktif ciri AI",
@@ -34,22 +45,30 @@
   ],
   "sumber": [
     {"id": "kpm", "nama": "KPM", "bahasa": "ms", "domain": ["moe.gov.my"],
-     "laman": "https://www.moe.gov.my/", "google": false},
-    {"id": "kpt", "nama": "KPT", "bahasa": "ms", "domain": ["mohe.gov.my"]},
-    {"id": "bernama", "nama": "Bernama", "bahasa": "ms", "domain": ["bernama.com"]},
+     "laman": "https://www.moe.gov.my/", "google": false, "baca": false},
+    {"id": "kpt", "nama": "KPT", "bahasa": "ms", "domain": ["mohe.gov.my"], "baca": false},
+    {"id": "bernama", "nama": "Bernama", "bahasa": "ms", "domain": ["bernama.com"],
+     "senarai_url": ["https://www.bernama.com/news-sitemap.xml"]},
     {"id": "bharian", "nama": "Berita Harian", "bahasa": "ms", "domain": ["bharian.com.my"],
      "rss": ["https://www.bharian.com.my/feed"], "anjakan_jam": -8, "tolak_huruf_besar": true},
     {"id": "hmetro", "nama": "Harian Metro", "bahasa": "ms", "domain": ["hmetro.com.my"],
      "rss": ["https://www.hmetro.com.my/feed"], "anjakan_jam": -8},
-    {"id": "sinar", "nama": "Sinar Harian", "bahasa": "ms", "domain": ["sinarharian.com.my"]},
+    {"id": "sinar", "nama": "Sinar Harian", "bahasa": "ms", "domain": ["sinarharian.com.my"],
+     "senarai_url": ["https://www.sinarharian.com.my/terkini", "https://www.sinarharian.com.my/berita",
+                     "https://www.sinarharian.com.my/edisi", "https://www.sinarharian.com.my/suara-sinar",
+                     "https://www.sinarharian.com.my/global"]},
     {"id": "utusan", "nama": "Utusan Malaysia", "bahasa": "ms", "domain": ["utusan.com.my"],
-     "rss": ["https://www.utusan.com.my/feed/", "https://www.utusan.com.my/feed/?paged=2", "https://www.utusan.com.my/feed/?paged=3"]},
+     "rss": ["https://www.utusan.com.my/feed/", "https://www.utusan.com.my/feed/?paged=2", "https://www.utusan.com.my/feed/?paged=3"],
+     "senarai_url": ["https://www.utusan.com.my/sitemap_index.xml"]},
     {"id": "kosmo", "nama": "Kosmo", "bahasa": "ms", "domain": ["kosmo.com.my"],
-     "rss": ["https://www.kosmo.com.my/feed/", "https://www.kosmo.com.my/feed/?paged=2"]},
+     "rss": ["https://www.kosmo.com.my/feed/", "https://www.kosmo.com.my/feed/?paged=2"],
+     "senarai_url": ["https://www.kosmo.com.my/sitemap_index.xml"]},
     {"id": "awani", "nama": "Astro Awani", "bahasa": "ms", "domain": ["astroawani.com"]},
-    {"id": "thestar", "nama": "The Star", "bahasa": "en", "domain": ["thestar.com.my"]},
+    {"id": "thestar", "nama": "The Star", "bahasa": "en", "domain": ["thestar.com.my"], "baca": false},
     {"id": "nst", "nama": "New Straits Times", "bahasa": "en", "domain": ["nst.com.my"],
      "rss": ["https://www.nst.com.my/feed"]},
-    {"id": "malaymail", "nama": "Malay Mail", "bahasa": "en", "domain": ["malaymail.com"]}
+    {"id": "malaymail", "nama": "Malay Mail", "bahasa": "en", "domain": ["malaymail.com"],
+     "rss": ["https://www.malaymail.com/feed/rss/malaysia", "https://www.malaymail.com/feed/rss/what-you-think"],
+     "senarai_url": ["https://www.malaymail.com/sitemap.xml"]}
   ]
 }

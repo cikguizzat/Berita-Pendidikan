@@ -17,7 +17,9 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
-from kumpulan import kumpulkan
+from artikel import Pembaca
+from jenis import rencana, seksyen_rencana
+from kumpulan import isu_utama, kaitkan_kpm, kumpulkan, samakan_lokasi
 from lokasi import dari_bahagian, luar_negara
 from tapisan import KATEGORI, bahasa, nilai
 
@@ -26,6 +28,7 @@ FAIL_SUMBER = AKAR / "skrip" / "sumber.json"
 FAIL_DATA = AKAR / "laman" / "data" / "berita.json"
 DIR_ARKIB = AKAR / "laman" / "data" / "arkib"
 SIMPAN_HARI = 30  # paparan utama; berita lebih lama kekal dalam arkib bulanan
+MASA_BACA = 240  # saat setiap larian untuk membaca artikel; bakinya disambung pada larian berikutnya
 SIMPAN_DITOLAK = 14  # hari; untuk semakan sahaja
 MAKS_BAIT = 5_000_000
 UTC = dt.timezone.utc
@@ -96,10 +99,10 @@ def _tag(el):
     return el.tag.rsplit("}", 1)[-1].lower()
 
 
-def hurai(data, sumber, tetap=None, luar=False):
+def hurai(data, sumber, tetap=None, tanda=""):
     """Hurai RSS. `tetap` = sumber suapan terus; None = Google News (sumber dibaca daripada <source>).
 
-    `luar` = suapan ini hanya mengandungi bahagian luar negara.
+    `tanda` = "luar" atau "rencana": suapan ini hanya melabel berita bahagian itu, tidak menambah berita.
     """
     hasil = []
     for item in ET.fromstring(data).iter():
@@ -121,13 +124,14 @@ def hurai(data, sumber, tetap=None, luar=False):
             if s and not artikel(tajuk, s):
                 continue
         t = masa(teks("pubdate") or teks("date"))
+        kategori = [a.text or "" for a in item if _tag(a) == "category"]
         if t and tetap:
             t += dt.timedelta(hours=tetap.get("anjakan_jam", 0))
         if s and tajuk and pautan and t:
             hasil.append({"tajuk": tajuk, "url": pautan, "sumber": s["id"], "ringkasan": ringkasan,
-                          "masa": t, "terus": bool(tetap), "tanda_sahaja": luar,
-                          "bahagian_luar": luar or dari_bahagian(
-                              pautan, [a.text or "" for a in item if _tag(a) == "category"])})
+                          "masa": t, "terus": bool(tetap), "tanda_sahaja": bool(tanda),
+                          "bahagian_luar": tanda == "luar" or dari_bahagian(pautan, kategori),
+                          "seksyen_rencana": "bahagian rencana" if tanda == "rencana" else seksyen_rencana(kategori)})
     return hasil
 
 
@@ -172,6 +176,17 @@ def kunci(tajuk):
     return " ".join(re.findall(r"\w+", tajuk.lower()))
 
 
+def asal_luar(b, manual=False):
+    """Bukti berita ini berlaku di luar negara: "bahagian", "isi" atau "tajuk"; None bagi berita Malaysia."""
+    if b["sumber"] in ("kpm", "kpt"):
+        return None
+    if b.get("bahagian_luar") or manual:
+        return "bahagian"
+    if b.get("lokasi"):  # isi artikel sudah dibaca dan memberi jawapan
+        return "isi" if b["lokasi"] == "luar" else None
+    return "tajuk" if luar_negara(b["tajuk"], b["ringkasan"], b["url"]) else None
+
+
 def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None):
     """Tapis, buang berita berulang dan lama, susun terkini dahulu.
 
@@ -182,8 +197,10 @@ def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None):
     diterima, ikut_tajuk, ikut_url, set_sumber = [], set(), set(), {}
     # Satu salinan dalam bahagian luar negara sudah memadai untuk semua salinan bertajuk sama.
     luar = {kunci(b["tajuk"]) for b in calon if b.get("bahagian_luar")} | {kunci(t) for t in luar_manual}
-    # Pautan terus diutamakan berbanding pautan Google News.
-    for b in sorted(calon, key=lambda b: (not b["terus"], b["masa"])):
+    manual = {kunci(t) for t in luar_manual}
+    pendapat = {kunci(b["tajuk"]): b["seksyen_rencana"] for b in calon if b.get("seksyen_rencana")}
+    # Artikel yang sudah dibaca, kemudian pautan terus, diutamakan berbanding pautan Google News.
+    for b in sorted(calon, key=lambda b: (not b.get("disemak"), not b["terus"], b["masa"])):
         b["masa"] = min(b["masa"], sekarang)
         k = kunci(b["tajuk"])
         if b.get("tanda_sahaja"):  # carian bahagian luar negara hanya melabel, tidak menambah berita
@@ -205,9 +222,10 @@ def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None):
         lama.append(kata)
         ikut_tajuk.add(k)
         ikut_url.add(b["url"])
-        bahagian = k in luar
-        diterima.append({**b, "kategori": kat, "bahagian_luar": bahagian, "luar": b["sumber"] not in ("kpm", "kpt") and (
-            bahagian or luar_negara(b["tajuk"], b["ringkasan"], b["url"]))})
+        b = {**b, "kategori": kat, "bahagian_luar": k in luar, "seksyen_rencana": pendapat.get(k)}
+        b["luar"] = asal_luar(b, k in manual)
+        b["jenis"] = "kpm" if b["sumber"] == "kpm" else "rencana" if rencana(b) else "berita"
+        diterima.append(b)
     return sorted(diterima, key=lambda b: b["masa"], reverse=True)
 
 
@@ -253,10 +271,12 @@ def senarai_suapan(konfig):
         tapak = " OR ".join("site:" + d for d in s["domain"])
         for i, c in enumerate(konfig["carian"][s["bahasa"]], 1):
             yield f"Google News {s['nama']} {i}", google(c, tapak, konfig["tempoh"], s["bahasa"]), None
+    for tanda in ("luar", "rencana"):
+        for tapak, bhs in konfig["carian_" + tanda]:
+            c = ("students OR schools OR teachers OR university OR education" if bhs == "en"
+                 else "pelajar OR murid OR sekolah OR guru OR universiti OR pendidikan")
+            yield f"Tanda {tanda} {tapak}", google(c, "site:" + tapak, konfig["tempoh"], bhs), None
     # Topik yang jarang muncul (JPN, PPD): cari di semua media sekali gus, 30 hari ke belakang.
-    for tapak, bhs in konfig["carian_luar"]:
-        c = "students OR schools OR teachers OR university" if bhs == "en" else "pelajar OR murid OR sekolah OR guru OR universiti"
-        yield f"Google News luar negara {tapak}", google(c, "site:" + tapak, konfig["tempoh"], bhs), None
     semua = " OR ".join("site:" + d for s in konfig["sumber"] if s.get("google") is not False for d in s["domain"])
     for i, c in enumerate(konfig["carian_khas"], 1):
         yield f"Google News khas {i}", google(c, semua, f"{SIMPAN_HARI}d", "ms"), None
@@ -285,7 +305,7 @@ def main():
             data = ambil(url)
             if tetap and url == tetap.get("laman"):
                 return nama, hurai_kpm(data, tetap), None
-            return nama, hurai(data, sumber, tetap, "luar negara" in nama), None
+            return nama, hurai(data, sumber, tetap, nama.split()[1] if nama.startswith("Tanda ") else ""), None
         except Exception as e:  # satu sumber gagal tidak boleh menghentikan yang lain
             return nama, [], f"{type(e).__name__}: {e}"
 
@@ -312,8 +332,16 @@ def main():
                               "terus": "news.google.com" not in b["url"],
                               "bahagian_luar": b.get("luar") == "bahagian"})
 
-    ditolak = []
-    diterima = gabung(calon, sekarang, konfig["luar_manual"], konfig.get("terima_manual", ()), ditolak)
+    ditolak, manual = [], (konfig["luar_manual"], konfig.get("terima_manual", ()))
+    diterima = gabung(calon, sekarang, *manual, ditolak)
+    # Baca artikel yang belum disemak, kemudian nilai semula dengan maklumat daripada isinya.
+    belum = [b for b in diterima if not b.get("disemak") and sah[b["sumber"]].get("baca", True)]
+    Pembaca(ambil).baca(belum, sah, MASA_BACA)
+    for b in belum:
+        b["ringkasan"] = bersih(b["ringkasan"], 220)
+        b["seksyen_rencana"] = b.get("seksyen_rencana") or seksyen_rencana(b.get("seksyen"))
+        b["bahagian_luar"] = b["bahagian_luar"] or dari_bahagian(b["url"], b.get("seksyen", ()))
+    diterima = gabung(diterima, sekarang, *manual, ditolak)
     berita = [{
         "id": hashlib.sha1(b["url"].encode()).hexdigest()[:12],
         "tajuk": b["tajuk"], "url": b["url"], "sumber": b["sumber"],
@@ -321,11 +349,18 @@ def main():
         "ringkasan": b["ringkasan"],
         "bahasa": bahasa(b["tajuk"], sah[b["sumber"]]["bahasa"]),
         "kategori": b["kategori"],
-        # "bahagian" kekal pada larian berikutnya; "tajuk" dinilai semula setiap kali.
-        **({"luar": "bahagian" if b["bahagian_luar"] else "tajuk"} if b["luar"] else {}),
+        "jenis": b["jenis"],
+        # "bahagian" kekal pada larian berikutnya; yang lain dinilai semula setiap kali.
+        **({"luar": b["luar"]} if b["luar"] else {}),
+        **({"disemak": True} if b.get("disemak") else {}),
+        **({"lokasi": b["lokasi"]} if b.get("lokasi") else {}),
+        **({"seksyen_rencana": b["seksyen_rencana"]} if b.get("seksyen_rencana") else {}),
         **({"tanpa_jam": True} if b.get("tanpa_jam") else {}),
     } for b in diterima]
+    samakan_lokasi(berita)
+    kaitkan_kpm(berita)
     kumpulkan(berita)
+    isu = isu_utama(berita, sekarang)
     for b in berita:
         b["masa"] = iso(b["masa"])
     ditolak = [{"tajuk": b["tajuk"], "url": b["url"], "sumber": b["sumber"], "masa": iso(b["masa"]),
@@ -341,10 +376,11 @@ def main():
         "sumber": [{"id": s["id"], "nama": s["nama"]} for s in sumber],
         "kategori": [{"id": k, "nama": n} for k, n, _ in KATEGORI],
         "arkib": arkib,
+        "isu": isu,
         "berita": berita,
         "ditolak": ditolak,
     }, ensure_ascii=False, indent=1) + "\n", "utf-8")
-    print(f"{len(berita)} berita disimpan, {len(ditolak)} ditapis keluar.")
+    print(f"{len(berita)} berita disimpan ({sum(bool(b.get('disemak')) for b in berita)} dibaca), {len(ditolak)} ditapis keluar.")
     return 0
 
 

@@ -45,12 +45,26 @@ SOKONGAN = _re(
     # keselamatan, disiplin dan kes
     r"disiplin|buli|bullying|keganasan|violence|keselamatan|selamat|safety|sekolah henry gurney|henry gurney school|"
     r"maut|death|lemas|bunuh|cederakan|rusuhan|saman|banjir|siasat|sindiket|perkauman|"
-    r"kantin|makanan sekolah|school food|pekerja sosial|kaunselor|"
+    r"kantin|makanan sekolah|school (?:cooked )?food|kartel|cartel|tenders?|pekerja sosial|kaunselor|"
     r"uitm|uum|ukm|usm|upm|utm|ums|unimas|upsi|unimap|uthm|utem|umt|umk|uiam|uptm")
 # Dibuang sebelum padanan: "cuti sekolah" sahaja biasanya berita trafik, promosi atau pelancongan.
 CUTI = _re(r"(?:musim |sempena )?cuti sekolah|school holidays?")
 PROMOSI = _re(r"takaful|insurans|insurance|pakej percutian|promosi|business forum|forum perniagaan|"
               r"biotec\w*|smartphones?|telefon pintar baharu|honor pad.*")
+
+# Tragedi dan jenayah yang kebetulan melibatkan pelajar atau guru, tanpa kaitan langsung dengan pendidikan.
+NAHAS = _re(r"nahas|kemalangan|langgar(?: lari)?|dilanggar|melanggar|dirempuh|merempuh|pandu laju|lori|lorry|crash(?:es)?|"
+            r"accident|rams?|hit[- ]and[- ]run|lemas|drown(?:s|ed)?|motosikal|motorcycles?|road rage")
+JENAYAH = _re(r"bunuh|rogol|dadah|drugs?|rompak|samun|curi|culik|tikam|tembak|maut|mati|jaminan|ikat jamin|bail|murder|"
+              r"rape[ds]?|stab(?:s|bed|bing)?|shot|robbery|scam|kidnap\w*|penyakit kelamin|kahwin lari")
+KAITAN_NAHAS = _re(r"bas sekolah|van sekolah|school (?:bus|van)|(?:kawasan|perkarangan|depan|dalam|luar) sekolah|asrama|hostel|"
+                   r"rombongan|lawatan|kokurikulum|kpm|kementerian pendidikan|education ministry|keselamatan (?:murid|pelajar)")
+KAITAN = _re(r"sekolah|sekelas|schools?|classmates?|guru|cikgu|teachers?|pengetua|asrama|hostel|tahfiz|kpm|kementerian pendidikan|"
+             r"education|pendidikan|spm|stpm|peperiksaan|buli|bully\w*|bullied|kampus|campus|pensyarah|lecturers?|jpn|ppd")
+SUKAN = _re(r"sukan universiti|university games|sukma|sukan sea|sea games|kejuaraan|kejohanan|championships?|pingat (?:emas|perak|"
+            r"gangsa)|(?:gold|silver|bronze) medals?|medal tally|bola sepak|football|badminton|futsal|petanque|pencak silat")
+SUKAN_SEKOLAH = _re(r"kokurikulum|pilihan sukan|sukan pilihan|sekolah sukan|sports school|kolej kediaman|kurikulum")
+SIARAN = re.compile(r"^awani \d|\belitery\b|(?:universit\w+ (?:islam |of )*|islamic university of )madinah|ngee ann polytechnic", re.I)
 
 # Kata kunci samar: perlu konteks (kata pendidikan atau KONTEKS) untuk diterima.
 SAMAR = _re(r"guru|guru-guru|cikgu|pengetua|" + JPN + r"|ppd")
@@ -63,9 +77,13 @@ BUKAN_JPN = _re(r"pendaftaran negara|mykad|mykid|kad pengenalan|sijil kelahiran|
                 r"kewarganegaraan|citizenship")
 
 KATEGORI = [
+    ("akta", "Akta dan Perundangan", _re(
+        r"akta|acts?(?= (?:19|20)\d\d| amendments?| 5\d\d)|education act|(?:rang )?undang-undang|perundangan|ruu|bills?|"
+        r"pindaan|amendments?|dewan (?:negara|rakyat)|parlimen(?! [A-Z])|perlembagaan|constitution|legislation|legal(?:ly)?|"
+        r"law|laws|peraturan-peraturan|enakmen|ordinan")),
     ("kementerian", "Kementerian Pendidikan", _re(
         r"kementerian pendidikan(?! tinggi)|kpm|menteri pendidikan(?! tinggi)|timbalan menteri pendidikan|"
-        r"ketua pengarah pendidikan|ministry of education|education minist(?:er|ry)|moe|fadhlina(?: sidek)?")),
+        r"ketua pengarah pendidikan|ministry of education|(?<!higher )education minist(?:er|ry)|moe|fadhlina(?: sidek)?")),
     ("jpn", "JPN", _re(
         r"jabatan pendidikan(?: negeri| wilayah persekutuan)?|" + JPN + r"|pengarah pendidikan (?:negeri|" + NEGERI + r")|"
         r"(?:state )?education department")),
@@ -73,17 +91,25 @@ KATEGORI = [
     ("guru", "Guru", _re(
         r"guru|guru-guru|guru besar|cikgu|pendidik|pengetua|perguruan|nutp|teachers?|educators?|headmasters?|"
         r"headmistress|principals?")),
-    ("murid", "Murid & Sekolah", _re(
-        r"murid|murid-murid|pelajar|sekolah|persekolahan|sk|smk|sjkc|sjkt|tadika|prasekolah|tabika|pupils?|"
-        r"students?|schools?|schooling|kindergartens?|preschools?|schoolchildren")),
+    ("murid", "Murid", _re(
+        r"murid|murid-murid|pelajar|kanak-kanak|calon|kohort|enam tahun|six-year-olds?|pupils?|students?|schoolchildren|"
+        r"candidates?|cohort")),
+    ("sekolah", "Sekolah & Kemudahan", _re(
+        r"sekolah|persekolahan|sk|smk|sjkc|sjkt|tadika|prasekolah|tabika|mrsm|sbp|kolej vokasional|bilik darjah|kelas|"
+        r"kantin|makmal(?! )|infrastruktur|schools?|schooling|kindergartens?|preschools?|classrooms?|childcare")),
+    ("keselamatan", "Keselamatan & Disiplin", _re(
+        r"keselamatan|selamat|safety|disiplin|buli|bully\w*|bullied|belasah|pukul|serang|assault\w*|amang|seksual|sexual\w*|"
+        r"rogol|bunuh|maut|mati|cedera\w*|death|dies|died|dadah|vape|keganasan|violence|jenayah|didakwa|charged|dituduh|"
+        r"ditahan|detained|saman|sues?|lawsuit|bocor|kebocoran|leak(?:ed|s)?|henry gurney|banjir|floods?|siasat|siasatan|"
+        r"probes?|polis|police|macc|sprm|kartel|cartel|ancaman|threats?|rotan|denda|didenda")),
     ("peperiksaan", "Peperiksaan", _re(
         r"peperiksaan|spm|stpm|stam|pt3|upsr|pbs|muet|uasa|exams?|examinations?")),
     ("ipt", "IPT", _re(
         r"universiti|politeknik|kolej|ipta?|ipts|mahasiswa|siswazah|matrikulasi|kementerian pendidikan tinggi|"
         r"menteri pendidikan tinggi|kpt|mohe|upu|universit(?:y|ies)|college|polytechnic|undergraduates?|"
-        r"higher education|varsit(?:y|ies)|matriculation")),
+        r"higher education|pendidikan tinggi|varsit(?:y|ies)|matriculation")),
     ("bantuan", "Bantuan", _re(
-        r"bantuan|biasiswa|ptptn|rmt|bap|kwapm|dermasiswa|tajaan|subsidi|baucar|scholarships?|"
+        r"bantuan|zakat|elaun|sumbangan|biasiswa|ptptn|rmt|bap|kwapm|dermasiswa|tajaan|subsidi|baucar|scholarships?|"
         r"financial aid|school aid|bursar(?:y|ies)|vouchers?")),
 ]
 
@@ -104,6 +130,13 @@ def nilai(tajuk, ringkasan="", paksa=False):
     t = BUANG.sub(" ", tajuk)
     semua = t + " \n " + BUANG.sub(" ", ringkasan)
     bukan_jpn = bool(BUKAN_JPN.search(semua))
+    if not paksa and (TEGAS.search(t) or LONGGAR.search(t) or SAMAR.search(t)):
+        if SIARAN.search(t):
+            return None, "siaran promosi atau buletin"
+        if SUKAN.search(t) and not SUKAN_SEKOLAH.search(t):
+            return None, "sukan"
+        if (NAHAS.search(t) and not KAITAN_NAHAS.search(t)) or (JENAYAH.search(t) and not KAITAN.search(t)):
+            return None, "tragedi atau jenayah tanpa kaitan pendidikan"
     if not paksa and not TEGAS.search(t):
         if LONGGAR.search(t) and (bukan_jpn or not SAMAR.search(t)):
             if PROMOSI.search(t):

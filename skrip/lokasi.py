@@ -63,3 +63,52 @@ def luar_negara(tajuk, ringkasan="", url=""):
         return False
     # "us" huruf kecil ialah kata ganti Inggeris, bukan negara.
     return bool(ASING_KHAS.search(t)) or any(a[0] != "us" and a[0] != "Us" for a in ASING.finditer(t))
+
+
+_TEMPAT = (
+    "kuala lumpur|putrajaya|cyberjaya|labuan|johor bahru|johor baru|iskandar puteri|pasir gudang|muar|"
+    "batu pahat|kluang|segamat|pontian|kota tinggi|mersing|tangkak|kulai|yong peng|alor setar|"
+    "sungai petani|kulim|langkawi|baling|jitra|pendang|yan|sik|kuala nerang|gurun|kota bharu|"
+    "pasir mas|tumpat|machang|tanah merah|kuala krai|gua musang|bachok|pasir puteh|jeli|ketereh|melaka|"
+    "alor gajah|jasin|ayer keroh|masjid tanah|seremban|nilai|port dickson|tampin|kuala pilah|jempol|"
+    "rembau|bahau|kuantan|temerloh|bentong|raub|pekan|rompin|maran|jerantut|kuala lipis|"
+    "cameron highlands|bera|ipoh|taiping|teluk intan|manjung|sitiawan|lumut|kuala kangsar|gerik|"
+    "parit buntar|kampar|tapah|batu gajah|bagan serai|tambun|seri iskandar|kangar|arau|padang besar|"
+    "george town|georgetown|butterworth|bukit mertajam|nibong tebal|bayan lepas|balik pulau|"
+    "seberang perai|kepala batas|shah alam|petaling jaya|klang|subang jaya|kajang|bangi|semenyih|ampang|"
+    "gombak|selayang|sepang|kuala selangor|hulu selangor|sabak bernam|banting|kuala langat|puchong|"
+    "rawang|serdang|kuala terengganu|kemaman|chukai|dungun|marang|besut|setiu|hulu terengganu|kerteh|"
+    "kota kinabalu|sandakan|tawau|lahad datu|semporna|keningau|ranau|kudat|beaufort|papar|penampang|"
+    "tuaran|kota belud|kunak|sipitang|kuching|sibu|miri|bintulu|sri aman|kota samarahan|samarahan|"
+    "sarikei|kapit|limbang|lawas|mukah|betong|serian|bau|johor|kedah|kelantan|pahang|perak|perlis|"
+    "pulau pinang|penang|sabah|sarawak|selangor|terengganu|negeri sembilan").split("|")
+# Peka huruf: "Nilai", "Yan" dan "Pekan" ialah tempat, tetapi "nilai" dan "pekan" ialah kata biasa.
+# Bagi nama begini, huruf besar di awal ayat belum memadai: perlu "di Nilai" atau "NILAI:".
+_KATA_BIASA = {"nilai", "yan", "sik", "bau", "pekan", "bera", "papar", "gurun", "maran", "marang", "baling"}
+TEMPAT_MALAYSIA = re.compile(
+    r"\b(?:" + "|".join([t.title() for t in _TEMPAT if t not in _KATA_BIASA] + [t.upper() for t in _TEMPAT]) + r")\b|"
+    r"\b(?:di|ke|dari|in|at|from) (?:" + "|".join(t.title() for t in sorted(_KATA_BIASA)) + r")\b")
+MALAYSIA_ISI = re.compile(
+    r"\b(?:Malaysia\w*|MALAYSIA|KPM|KPT|JPN|PPD|SPM|STPM|MARA|MRSM|SMK|SJKC|SJKT|PTPTN|PDRM|Fadhlina|Zambry|Anwar|"
+    r"Dewan (?:Negara|Rakyat)|Kementerian Pendidikan|MADANI|Madani|UiTM|UKM|UPM|USM|UUM|UPSI|UTeM|Bernama)\b")
+
+
+def lokasi_isi(tajuk, isi, seksyen=()):
+    """Tentukan lokasi daripada isi artikel: "luar", "my", atau None jika tiada petunjuk yang cukup."""
+    if any(k.strip().lower() in BAHAGIAN_NAMA for k in seksyen):
+        return "luar"
+    asing = len(ASING.findall(isi)) + len(ASING_KHAS.findall(isi))
+    malaysia = len(TEMPAT_MALAYSIA.findall(isi)) + len(MALAYSIA_ISI.findall(isi))
+    m = TARIKH_TEMPAT.match(isi)
+    if m and m[1].isupper():
+        tempat = m[1].strip()
+        if TEMPAT_MALAYSIA.search(tempat):
+            return "my"
+        if ASING.search(tempat) or tempat.lower() == "india":
+            # Berita rakyat Malaysia di luar negara kekal sebagai berita Malaysia.
+            return "my" if malaysia >= 3 and malaysia > asing else "luar"
+    if malaysia == 0 and asing >= 2:
+        return "luar"
+    if malaysia > asing:
+        return "my"
+    return "luar" if asing >= 3 and asing > 2 * malaysia else None
