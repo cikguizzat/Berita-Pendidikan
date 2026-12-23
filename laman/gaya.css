@@ -1,6 +1,6 @@
 @font-face{font-family:Atkinson;src:url(fon/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Atkinson;src:url(fon/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
-/* Tema pastel: hijau sage dan krim lembut; Rasmi KPM biru, Isu Utama jingga pic. Setiap kategori ada warna sendiri (--k-*). */
+/* Tema pastel: hijau sage dan krim lembut; Isu Utama jingga pic. Setiap kategori ada warna sendiri (--k-*). */
 :root{color-scheme:only light;--latar:#f6faf7;--sel:#fff;--dakwat:#24382f;--pudar:#55695f;--garis:#d5e3da;
   --kepala:#cfe3d6;--pautan:#2f6650;--kuning:#fbe7a8;--atas-kuning:#4a3a08;
   --k-semua:#cfe3d6;--k-kementerian:#cfe2f3;--k-jpn:#cdeaea;--k-ppd:#f6d9e4;--k-guru:#d3ebcf;--k-murid:#fbdcc8;
@@ -30,12 +30,9 @@ button{cursor:pointer}
 .k-akta{--k:var(--k-akta)}.k-sekolah{--k:var(--k-sekolah)}.k-keselamatan{--k:var(--k-keselamatan)}.k-semua{--k:var(--k-semua)}.k-kementerian{--k:var(--k-kementerian)}.k-jpn{--k:var(--k-jpn)}.k-ppd{--k:var(--k-ppd)}.k-guru{--k:var(--k-guru)}.k-murid{--k:var(--k-murid)}.k-peperiksaan{--k:var(--k-peperiksaan)}.k-ipt{--k:var(--k-ipt)}.k-bantuan{--k:var(--k-bantuan)}
 .label{background:var(--k);color:var(--dakwat);border-radius:4px;padding:0 .45rem}
 .kategori span{margin-left:.35rem;font-variant-numeric:tabular-nums}
-.utama{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.25rem}
-.utama[hidden],select[hidden]{display:none}
+.utama{margin-top:1.25rem}
 .utama section{background:var(--sel);border:1px solid var(--garis);border-radius:8px;padding:1rem}
-.utama .p-rasmi{background:#e8f1fa;border-color:#c3d9ec}
 .utama .p-isu{background:#fdf1e6;border-color:#f0d5bb}
-.utama .p-rasmi li+li{border-color:#c3d9ec}
 .utama .p-isu li+li{border-color:#f0d5bb}
 .utama h2{margin:0 0 .3rem;font-size:1.2rem}
 .utama ul{list-style:none;margin:0;padding:0}
@@ -45,7 +42,6 @@ button{cursor:pointer}
 .utama li a:hover{color:var(--pautan);text-decoration:underline}
 .utama p{margin:.15rem 0 0;font-size:.92rem;color:var(--pudar)}
 .utama li a.portal{display:inline-block;padding-block:.2rem;color:var(--pautan);font-weight:400;text-decoration:underline}
-.semua{display:inline-block;padding-block:.6rem;color:var(--pautan)}
 h2{font-size:1.35rem;margin:2rem 0 .6rem;line-height:1.2}
 .hari{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .7rem}
 .hari span{font-size:1rem;border-radius:6px;padding:.2rem .7rem}
@@ -74,7 +70,6 @@ footer li{margin:.35rem 0;overflow-wrap:anywhere}
 footer{color:var(--pudar);font-size:.92rem;padding-block:1.5rem 3rem}
 footer p{margin:.4rem 0;max-width:75ch}
 @media(max-width:40rem){
-  .utama{grid-template-columns:1fr}
   .tab a{padding-inline:.7rem;font-size:.95rem}
   .baris{grid-template-columns:1fr 1fr}
 }

@@ -91,7 +91,7 @@ function lukisTab() {
   for (const id of ["sumber", "bahasa", "lokasi"]) $(id).hidden = tapis.tab === "kpm";
 }
 
-// Di atas tab Berita: kenyataan rasmi terbaharu dan isu yang dilaporkan paling banyak portal.
+// Di atas tab Berita: isu yang dilaporkan paling banyak portal.
 function lukisUtama() {
   const kotak = $("utama"), nS = namaSumber();
   const ditapis = $("cari").value.trim() || $("sumber").value || $("bahasa").value || $("lokasi").value || tapis.kategori;
@@ -124,11 +124,8 @@ function lukisUtama() {
       return i ? [", ", l] : [l];
     })]);
   });
-  const rasmi = dalamTab("kpm").slice(0, 3).map((b) => baris(b, namaHari(fmtHari.format(new Date(b.masa)))));
-  const panelRasmi = panel("p-rasmi", "Rasmi KPM", rasmi), semua = el("a", "semua", "Lihat semua kenyataan KPM");
-  semua.href = "#kpm";
-  panelRasmi.append(semua);
-  kotak.replaceChildren(...(rasmi.length ? [panelRasmi] : []), ...(isu.length ? [panel("p-isu", "Isu Utama", isu)] : []));
+  kotak.hidden = !isu.length;
+  kotak.replaceChildren(panel("p-isu", "Isu Utama", isu));
 }
 
 const namaSumber = () => Object.fromEntries(data.sumber.map((s) => [s.id, s.nama]));
