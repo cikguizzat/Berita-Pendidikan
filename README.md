@@ -1,4 +1,4 @@
-# Berita Pendidikan Semasa
+# Berita Pendidikan
 
 Dashboard berita pendidikan daripada sumber rasmi dan media utama Malaysia, dikemas kini setiap jam oleh GitHub Actions.
 
