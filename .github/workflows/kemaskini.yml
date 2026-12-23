@@ -2,7 +2,8 @@ name: Kemas kini berita
 
 on:
   schedule:
-    - cron: "17 * * * *" # setiap jam; minit 17 mengelakkan kesesakan GitHub pada minit 0
+    # Tiga slot sejam kerana GitHub kadang-kadang melewatkan atau melangkau jadual.
+    - cron: "7,27,47 * * * *"
   workflow_dispatch:
   push:
     paths: ["skrip/**", "ujian/**", "laman/**", ".github/workflows/kemaskini.yml"]
