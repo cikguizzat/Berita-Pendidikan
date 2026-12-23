@@ -1,57 +1,9 @@
 {
- "dikemaskini": "2026-12-23T10:51:09Z",
+ "dikemaskini": "2026-12-23T10:56:01Z",
  "suapan": {
-  "berjaya": 11,
+  "berjaya": 59,
   "gagal": [
-   "Google News KPT 1",
-   "Google News KPT 2",
-   "Google News KPT 3",
-   "Google News Bernama 1",
-   "Google News Bernama 2",
-   "Google News Bernama 3",
-   "Google News Berita Harian 1",
-   "Google News Berita Harian 2",
-   "Google News Berita Harian 3",
-   "Google News Harian Metro 1",
-   "Google News Harian Metro 2",
-   "Google News Harian Metro 3",
-   "Google News Sinar Harian 1",
-   "Google News Sinar Harian 2",
-   "Google News Sinar Harian 3",
-   "Google News Utusan Malaysia 1",
-   "Google News Utusan Malaysia 2",
-   "Google News Utusan Malaysia 3",
-   "Google News Kosmo 1",
-   "Google News Kosmo 2",
-   "Google News Kosmo 3",
-   "Google News Astro Awani 1",
-   "Google News Astro Awani 2",
-   "Google News Astro Awani 3",
-   "Google News The Star 1",
-   "Google News The Star 2",
-   "Google News New Straits Times 1",
-   "Google News New Straits Times 2",
-   "Google News Malay Mail 1",
-   "Google News Malay Mail 2",
-   "Tanda luar thestar.com.my/aseanplus",
-   "Tanda luar thestar.com.my/news/world",
-   "Tanda luar malaymail.com/news/world",
-   "Tanda luar nst.com.my/world",
-   "Tanda luar astroawani.com/berita-dunia",
-   "Tanda luar utusan.com.my/luar-negara",
-   "Tanda luar bharian.com.my/dunia",
-   "Tanda luar hmetro.com.my/global",
-   "Tanda rencana thestar.com.my/opinion",
-   "Tanda rencana nst.com.my/opinion",
-   "Tanda rencana malaymail.com/news/what-you-think",
-   "Tanda rencana bharian.com.my/rencana",
-   "Tanda rencana hmetro.com.my/rencana",
-   "Tanda rencana hmetro.com.my/addin",
-   "Tanda rencana utusan.com.my/rencana",
-   "Tanda rencana sinarharian.com.my/suara-sinar",
-   "Tanda rencana astroawani.com/kolumnis",
-   "Google News khas 1",
-   "Google News khas 2"
+   "Google News Bernama 1"
   ]
  },
  "sumber": [
@@ -3068,9 +3020,9 @@
    "kumpulan": "ca9da4915f20"
   },
   {
-   "id": "47d8ee0529bd",
+   "id": "fb15ab643ac2",
    "tajuk": "Skandal manipulasi keputusan peperiksaan peguam: Mahkamah gantung tugas Ketua Hakim",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd3NhMnlkcWNJUjdqdnJkOEdQMUtYQTFuQ1FrbFdUZHUwb2VyMVRFWjNRVlI5aTNqUEE2dXlsazZjR0c0bmJQX2pVUkZFeEx6ZlFRNzkxWFM5TmdpRlF5cmgzTUZpVmtGcktZNzQyYTI4azJONktLR3JqTU11SlB1LUl0MXdGNm85RDB4dTk1b3pkWnRNT3FvYnJ0Z0xZdnhPYUE1U1RiM0xmU3Y3OW5aaXVpRjdlY2NmOXdIMTI4YU0wV095aDJIVTZxR1dCZ9IBwAFBVV95cUxOQW5iek9pMjRvakdqWGVyeUlvRzY1Ymkzb0JHckFtQkdCb1YxN2RkSGxfTHg3WVJYUjl1aUNGTTBaNWR2cG5CeWZFdllSQmhGbk5udHZJUldnRlJBTF82ZU5ObGlkUkZlQW5EMnRsVHZXeloyZnN3aVVuWmVTM0VTRVlqVFV1dDRKNE9lZ0o1emlnYkZVV0JRVV92SjVKMHhQdWV2UkNRV1VvUXczWmxScDJIMjUyOUJtTU5XS1N1VDI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU1pZSTlZRG9lUXpJWG9xdENMU3czUzVrenRENndoZVlCV2VGclM1NG1NdlJaM001OE5ya0hsVUNVR2RZUmQydURwRE1BalVyR3hEMWFscmdOdXlHV1lNUFVvVS1Qc3NwY0dFOFhLUXNITlJxUWtiMkhnekR6M2luWHdjaUV0Xy04NXhoYlRzTzQ3U3JQLXBjMy1lR1dWWHdpaW9aR29HQ19CUTlhbEpCUHV1Ym0xeGxlTncw0gHAAUFVX3lxTE5BbmJ6T2kyNG9qR2pYZXJ5SW9HNjViaTNvQkdyQW1CR0JvVjE3ZGRIbF9MeDdZUlhSOXVpQ0ZNMFo1ZHZwbkJ5ZkV2WVJCaEZuTm50dklSV2dGUkFMXzZlTk5saWRSRmVBbkQydGxUdld6WjJmc3dpVW5aZVMzRVNFWWpUVXV0NEo0T2VnSjV6aWdiRlVXQlFVX3ZKNUoweFB1ZXZSQ1FXVW9RdzNabFJwMkgyNTI5Qm1NTldLU3VUMg?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T02:52:58Z",
    "ringkasan": "",
@@ -3179,9 +3131,9 @@
    "kumpulan": "ca9da4915f20"
   },
   {
-   "id": "2a67c18ed9ef",
+   "id": "91653f39bd37",
    "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T00:55:19Z",
    "ringkasan": "",
@@ -3192,7 +3144,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "2a67c18ed9ef"
+   "kumpulan": "91653f39bd37"
   },
   {
    "id": "bedc80fa5817",
@@ -3294,7 +3246,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "2a67c18ed9ef"
+   "kumpulan": "91653f39bd37"
   },
   {
    "id": "7a877e80758c",
@@ -3322,7 +3274,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "2a67c18ed9ef"
+   "kumpulan": "91653f39bd37"
   },
   {
    "id": "9d483b97d40b",
