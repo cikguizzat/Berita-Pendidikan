@@ -83,7 +83,9 @@ footer p{margin:.4rem 0}
 /* Tarikh Penting */
 .tarikh{margin-top:1.25rem;padding:1rem;background:#f1edf9;border:1px solid #d6cdea;border-radius:8px}
 .tarikh h2{margin:0 0 .5rem;font-size:1.2rem}
-.tarikh ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.9rem 1.5rem}
+.tarikh ul{list-style:none;margin:0;padding:0}
+.tarikh li{padding:.7rem 0}
+.tarikh li+li{border-top:1px solid #d6cdea}
 .tarikh li b,.kira{display:block}
 .kira{color:#5b4a86;font-weight:700}
 .tarikh li p,.nota{margin:.1rem 0 0;font-size:.92rem;color:var(--pudar)}
@@ -110,7 +112,6 @@ h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
 #senarai>.nota{margin-block:1.25rem}
 #cadangan li{margin:.6rem 0}
 @media(max-width:40rem){
-  .tarikh ul{grid-template-columns:1fr}
   .tab{gap:.2rem;margin-inline:-.4rem}
   .tab a{padding-inline:.55rem;font-size:.92rem;white-space:nowrap}
   .tab span{display:none}
@@ -118,17 +119,18 @@ h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
 /* Laptop: kotak kiri dan kanan dalam semua tab, dibaca dari kiri ke kanan. Tarikh yang ada satu berita berkongsi baris. */
 @media(min-width:52rem){
   .nota-kaki{text-align:justify}
-  .hari-grid,.hari-senarai,.garis-masa,.rencana-isu,.utama ul{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .hari-grid,.hari-senarai,.garis-masa,.rencana-isu,.utama ul,.tarikh ul{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
   .hari-grid{row-gap:0}
   .hari-blok{grid-column:1/-1;min-width:0}
   .hari-blok.tunggal{grid-column:auto;display:flex;flex-direction:column}
   .tunggal .hari{min-height:2.1rem}
   .tunggal .hari-senarai{grid-template-columns:1fr;flex:1}
   .hari-senarai{border:0;border-radius:0;overflow:visible;background:none}
-  .hari-senarai li,.garis-masa>li,.rencana-isu li,.utama ul li{min-width:0;margin:0!important;border:1px solid var(--garis);border-radius:8px;padding:.85rem 1rem;background:var(--sel)}
+  .hari-senarai li,.garis-masa>li,.rencana-isu li,.utama ul li,.tarikh ul li{min-width:0;margin:0!important;border:1px solid var(--garis);border-radius:8px;padding:.85rem 1rem;background:var(--sel)}
   .garis-masa{border-left:0;padding-left:0}
   .garis-masa>li{border-color:#f0d5bb}
   .utama ul li{border-color:#f0d5bb}
+  .tarikh ul li{border-color:#d6cdea}
   /* Seluruh kotak berita boleh diklik; pautan dan butang lain dalam kotak kekal berasingan. */
   .hari-senarai li{position:relative}
   .hari-senarai .tajuk::after{content:"";position:absolute;inset:0;border-radius:8px}
