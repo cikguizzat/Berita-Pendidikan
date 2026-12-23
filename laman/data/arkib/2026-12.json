@@ -583,8 +583,9 @@
    "kategori": [
     "guru"
    ],
-   "jenis": "berita",
-   "disemak": true
+   "jenis": "rencana",
+   "disemak": true,
+   "seksyen_rencana": "bahagian rencana"
   },
   {
    "id": "cc704b6f6645",
@@ -1553,9 +1554,9 @@
    "jenis": "berita"
   },
   {
-   "id": "88c9f4138a7c",
+   "id": "ab10ddd47c63",
    "tajuk": "Tahfiz student's death: Family takes action against state Islamic foundation, school",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSElOSnE1aHp4TFQwUEV2THhCYmdIclhGSnV6WG1ETzcyYktDcU50VUp5bmNVSGxpc3o4UW5JVll6endrS0QwVEhYZVlNTVRxVWtnbDc5X21ubHVGaFo4S25UZnc2UFRCVE5RYUFjaEJ6czVibFp0UmtVMTNLNXBvRGRSX2M0anFWSExoYTBpTXRyVmd5UXFvT19fREpfdTBnSnB1ZW9NYmV6ZjdiQWlIeTNBakdxMmfSAbwBQVVfeXFMTWtiMFM2YS1BSE03SVFhbUJQVTd3UGwyNEN1dy1EcktWOE1mLUctNmxvT1duWWJpcUlKNzZNNjRPc1lfX09hTHg2Tm9xd0RNMjd3ek9ZSVJTM2lOZ0FkWkp4QnZ0S2FObUl3Ni13cWdkOVFDZ1BoWXRLaThVdG4xQ1kzMFNTU2prWVhYdEw2WHlETzhkeEk4dGN5am5FVkV0Z2xVOTlMbDhORWlTZW1jWjFERDY5Xzk4VldjQTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHNoZmhkQms4VzQwcXZpaEtTSUxORjYxRU5FLUVzNm1qTEp4U3lIa2gzd3J0ZFdwNW1KTFJZUTlkUUQxbzBjN1ZfTkhYYWZ0c3hON3RuWWt3SFQ1UjVRMDhjVHktR0swNDNXdS00MUJQTExDNkUtdUljUVVYeFB5OTd0cUZMWmoyUEZFS0VyQVBhYU1kWW5mN1p5YmRfSmk2eXhOVjlXZ2FSOHlVRFlkS0kxdHZmZ0poajM2ZlNpRkYwcm5jOG03azJ30gG8AUFVX3lxTE1rYjBTNmEtQUhNN0lRYW1CUFU3d1BsMjRDdXctRHJLVjhNZi1HLTZsb09XblliaXFJSjc2TTY0T3NZX19PYUx4Nk5vcXdETTI3d3pPWUlSUzNpTmdBZFpKeEJ2dEthTm1JdzYtd3FnZDlRQ2dQaFl0S2k4VXRuMUNZMzBTU1Nqa1lYWHRMNlh5RE84ZHhJOHRjeWpuRVZFdGdsVTk5TGw4TkVpU2VtY1oxREQ2OV85OFZXY0E0?oc=5",
    "sumber": "nst",
    "masa": "2026-12-20T09:47:13Z",
    "ringkasan": "",
@@ -2208,9 +2209,9 @@
    "kumpulan": "0a43fbe39d18"
   },
   {
-   "id": "32a8aa854423",
+   "id": "615bc10156f6",
    "tajuk": "Infrastruktur siap, KPM sedia terima kanak-kanak enam tahun masuk Tahun Satu tahun depan",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVmZCSmlpR2tCQmxaS0RQVUlDRTdkTjlpZmo5Q0hrcmNaOHlTbHlYX2RyU1VKSzlSQnNnby1kc0tSVDVrTWdkVXJueklBc2RUSGZvWlJVWXF2dU90QXlXclJjMjh0cG56TC1oUUc5RnNNSFc5cFJOTlQ3VWJPWElyY0VqdEg2Z1JUREw1ci1SY3pBbDl0NTRQUmR2eGxDSGJIWnd5UlVNZG9sME1FMVhqNE1ZTXRpWV9hUHdVSTBJMVQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVmZCSmlpR2tCQmxaS0RQVUlDRTdkTjlpZmo5Q0hrcmNaOHlTbHlYX2RyU1VKSzlSQnNnby1kc0tSVDVrTWdkVXJueklBc2RUSGZvWlJVWXF2dU90QXlXclJjMjh0cG56TC1oUUc5RnNNSFc5cFJOTlQ3VWJPWElyY0VqdEg2Z1JUREw1ci1SY3pBbDl0NTRQUmR2eGxDSGJIWnd5UlVNZG9sME1FMVhqNE1ZTXRpWV9hUHdVSTBJMVTSAcYBQVVfeXFMTVBLcHNfRVJub3pPSDhmSnNBbkl0RGw4c1V1SWhXelBJVmE2SmxQajRJY1JObHRrUk5KZHhEYzR3TF9tTWJzZ3l0SnN4b2IwOHN6d0lfUDRZUUR3UEVMRUh2QjF6V3B5QWIxbDdXYmpIa2wxWlZuVXNJZ0Rqd015bzQ2MUZSTHE1MDkwdWRGdS0xaWxmbGtyXzFVVVZmNmNRSF96dko0SHBRQk0tVzRIX2pKaDZnWXVZTW9XMDJmbjZuRzduWUl3?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-19T04:35:16Z",
    "ringkasan": "",
@@ -2927,9 +2928,9 @@
    "kumpulan": "ca9da4915f20"
   },
   {
-   "id": "91653f39bd37",
+   "id": "2a67c18ed9ef",
    "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T00:55:19Z",
    "ringkasan": "",
@@ -2940,7 +2941,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "bedc80fa5817",
@@ -3041,7 +3042,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "7a877e80758c",
@@ -3069,7 +3070,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "9d483b97d40b",
