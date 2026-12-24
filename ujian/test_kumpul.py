@@ -224,6 +224,15 @@ class Kumpul(unittest.TestCase):
         ada = berita("ada", jenis="berita", disemak=True, sumber="nst", kandungan=[])
         self.assertEqual(len(perlu_kandungan([*b, lama, ada], kini)), 10)
 
+    def test_sekolah_malaysia_menyebut_negara_lain(self):
+        for t in ("Guru Besar SK Lui Timor dilantik Visiting Scholar di universiti China!", "Murid SK Rumbia menang pertandingan di Jepun",
+                  "Guru besar terima anugerah di Singapura", "Sekolah Kebangsaan Giok terima pelawat dari Korea Selatan",
+                  "Sekolah kebangsaan di sempadan Thailand dinaik taraf"):
+            self.assertFalse(luar_negara(t), t)
+        for t in ("South Korea's top court upholds SK chairman Chey's divorce settlement", "SK Hynix funds university labs in China",
+                  "Guru besar Universitas Indonesia dilantik di Jakarta", "SK Group opens school in Vietnam"):
+            self.assertTrue(luar_negara(t), t)
+
     def test_fail_kalendar(self):
         t = {"tajuk": "Cuti; Penggal, 1", "nota": "Semua sekolah. " * 9, "sah": True, "sumber": [{"nama": "KPM", "url": "https://www.moe.gov.my/a"}],
              "tempoh": [{"untuk": "Kumpulan A", "mula": "2027-03-05", "tamat": "2027-03-31"}, {"mula": "2027-12-31"}]}

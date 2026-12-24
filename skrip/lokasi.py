@@ -36,6 +36,15 @@ MALAYSIA = re.compile(
     r"ptptn|fadhlina|zambry|anwar|asean|u[a-z]?i?tm|ukm|upm|usm|um|uum|uiam|iium|upsi|utem|uthm|unimap|unisza|"
     r"umt|ums|unimas|usim|uniti|uni[a-z]{2,4}|kerjasama|jaringan|jalin|sumbangan|dana|kutip|solidariti|misi|"
     r"collaborat\w+|partners?|partnership)\b|\bRM ?\d", re.I)
+# Sekolah Malaysia dalam tajuk. "SK" mesti diikuti nama sekolah, bukan syarikat Korea (SK Hynix, SK chairman).
+# Di Indonesia, "guru besar" bermaksud profesor universiti.
+SEKOLAH = re.compile(
+    r"\b[Ss][Ee][Kk][Oo][Ll][Aa][Hh] [Kk][Ee][Bb][Aa][Nn][Gg][Ss][Aa][Aa][Nn]\b|"
+    r"\b(?:[Gg]uru [Bb]esar|GURU BESAR)\b(?! (?:[Uu]niversitas|UI|UGM|ITB|IPB|Unpad|Unair|Undip)\b)")
+SK = re.compile(
+    r"\bSK (?!(?:Hynix|Telecom|Group|Innovation|Square|On|Energy|Networks?|Bio\w*|Chairman|Chief|Corp|Inc|Holdings?|Ecoplant|Siltron|Chemicals?)\b)"
+    r"(?:[A-Z][a-z]+|\(\w+\))")
+KOREA = re.compile(r"\b(?:korea\w*|seoul)\b", re.I)
 BAHASA_ASING = re.compile(r"\b(?:bahasa|sastera|jenis kebangsaan) \w+|\b\w+ language\b", re.I)
 
 # "JAKARTA:", "KOTA BHARU –", "KUALA LUMPUR, 22 Dis (Bernama) --" di awal berita.
@@ -59,7 +68,7 @@ def luar_negara(tajuk, ringkasan="", url=""):
         if MALAYSIA.search(m[1]) or m[1].isupper():
             return False
     t = BAHASA_ASING.sub(" ", tajuk)
-    if MALAYSIA.search(t):
+    if MALAYSIA.search(t) or SEKOLAH.search(tajuk) or (SK.search(tajuk) and not KOREA.search(tajuk)):
         return False
     # "us" huruf kecil ialah kata ganti Inggeris, bukan negara.
     return bool(ASING_KHAS.search(t)) or any(a[0] != "us" and a[0] != "Us" for a in ASING.finditer(t))
