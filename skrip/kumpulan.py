@@ -7,18 +7,20 @@ from collections import Counter
 JURANG = dt.timedelta(hours=48)
 HAD = 0.5          # bahasa sama
 HAD_SILANG = 0.44  # BM dengan Inggeris: glosari tidak menangkap semua kata
+HAD_ISI, HAD_ISI_SILANG = 0.5, 0.35  # persamaan ringkasan apabila tajuk hanya berkongsi dua kata
 ISU_JAM, ISU_MIN, ISU_MAKS = 72, 3, 5
 ABAI = set("""dan yang di ke untuk dengan pada dari daripada kepada dalam ini itu oleh bagi telah akan jadi adalah
 kes seorang setiap masing kata katanya the and of to in for with on at is are by from as says said a an over after
 each watch updated video berita terkini its their his her it be will has have been not but more than that this into
-seramai sebanyak lebih hingga sehingga ialah serta atau para tidak masih baharu new case datuk seri dr sri""".split())
+seramai sebanyak lebih hingga sehingga ialah serta atau para tidak masih baharu new case datuk seri dr sri
+ia tapi tetapi namun perlu mesti must need needs should was were had""".split())
 
 # Frasa dan kata BM/Inggeris yang membawa maksud sama, ditukar kepada satu konsep.
 FRASA = [(re.compile(rf"\b(?:{p})\b"), f" {k} ") for p, k in [
     (r"kementerian pendidikan tinggi|menteri pendidikan tinggi|higher education (?:ministry|minister)", "kpt"),
     (r"kementerian pendidikan|menteri pendidikan|education (?:ministry|minister)|ministry of education|moe", "kpm"),
     (r"bantuan awal persekolahan|early schooling aid|schooling aid|school assistance|bap", "bap"),
-    (r"kertas soalan spm|kertas spm|soalan spm|spm papers?", "spm"), (r"bilik kebal|exam vaults?|vaults?", "bilikkebal"),
+    (r"kertas soalan spm|kertas spm|soalan spm|spm papers?|sijil pelajaran malaysia(?: \(spm\))?", "spm"), (r"bilik kebal|exam vaults?|vaults?", "bilikkebal"),
     (r"ikat jamin|jaminan|jamin|bails?|bids", "jamin"), (r"amang seksual(?: fizikal)?|(?:physical )?sexual(?:ly)? assault(?:ing)?", "amang"),
     (r"enam tahun|six[- ]year[- ]olds?|6[- ]year[- ]olds?|at six", "6tahun"), (r"tahun satu|year one", "tahun1"),
     (r"mahkamah tinggi|high court", "mahkamah"), (r"dewan negara", "dewannegara"),
@@ -30,6 +32,9 @@ FRASA = [(re.compile(rf"\b(?:{p})\b"), f" {k} ") for p, k in [
     (r"perlindungan sosial|social protection", "perlindungansosial"), (r"berhenti sekolah|gives? up spm|lupakan spm", "berhentispm"),
     (r"sciences?|sains", "sains"), (r"projek infrastruktur|infrastruktur", "projek"), (r"\bbil(?:ion)?\b", "bilion"),
     (r"juta|million|mil", "juta"), (r"kaedah buli", "buli"),
+    (r"(?:men)?duduki semula", "ulangan"), (r"tiada pilihan|no choice", "tiadapilihan"), (r"kedua-dua|both", "keduadua"),
+    (r"tulang belakang|spinal", "tulangbelakang"), (r"buku teks|textbooks?", "buku teks"),
+    (r"(?:tingkatan|form) (?=satu|dua|tiga|empat|lima|enam|one|two|three|four|five|six|\d)", "tingkatan"),
 ]]
 SAMA = {}
 for baris in """1 satu one|2 dua two|3 tiga three|4 empat four|5 lima five|6 enam six|7 tujuh seven|8 lapan eight|9 sembilan nine
@@ -41,9 +46,9 @@ for baris in """1 satu one|2 dua two|3 tiga three|4 empat four|5 lima five|6 ena
 |palsu fake false|poster posters|pengambilan recruitment recruiting recruit|siasat siasatan probe probes investigates investigate investigating launches
 |sprm macc|kartel cartel|tender tenders|bekalan supply|buku books book karya|melayu malay berbahasa|teknologi technology
 |dakwaan alleged dakwa|aid bantuan bantu assistance help support baucar voucher vouchers|zakat|belanjawan budget bajet
-|pendidikan education educational|akta act acts|kohort cohort|peluang opportunities opportunity access|perluas boost expand opens buka
+|pendidikan education educational|akta act acts|kohort cohort|peluang opportunities opportunity access akses|perluas memperluas boost expand expanding opens buka
 |anak children child kanak|karakter character|kurikulum curriculum timetable|minit minutes|siap completed completes early
-|kebenaran|projek project projects|tertangguh delayed terbengkalai|calon candidates candidate|ulangan resit resits
+|kebenaran|projek project projects|tertangguh delayed terbengkalai|calon candidates candidate|ulangan ulang resit resits retake retakes
 |banjir flood floods|saman sue sues action suit|keluarga family|maut death dies died kematian dead killing|tahfiz religious
 |polis police cops|saksi witnesses witness|keterangan statements statement|rekod rekam record rakam|tawaran offers offer
 |kembali kembalikan pengembalian return bring|podcast siar audio program|kerjasama partnership collaboration teroka explore exploring kerja
@@ -52,7 +57,13 @@ for baris in """1 satu one|2 dua two|3 tiga three|4 empat four|5 lima five|6 ena
 |bangunan|dengar hear heard didengar hearing|isnin monday|permohonan application applications appeal appeals|tetapkan sets set
 |pengantin|anwar pm perdana|melawat tinjau visits visit lawat|aduan complaint keluhan|makan|belasah pukul assaulting assault
 |remaja teen teens teenager teenagers|henry|gurney|dihantar sent|rakan classmate sekelas|peruntukan allocation allocated peruntuk
-|manfaat receive benefit terima|mula start starts begin disalur diagihkan distributed disalurkan|percuma free|ringankan""".replace("\n", "").split("|"):
+|manfaat receive benefit terima|mula start starts begin disalur diagihkan distributed disalurkan|percuma free|ringankan
+|sumbang menyumbang menyumbangkan sumbangan donate donates donated donation|pembedahan surgery|skoliosis scoliosis|kos cost costs
+|tanggung menanggung ditanggung bear bears|penuh sepenuhnya full|hidap menghidap suffering suffers
+|buli pembuli dibuli membuli bully bullying bullies|mangsa victim victims|intervensi intervention interventions
+|pelaku perpetrator perpetrators|lindungi melindungi protect protects protecting|hukum menghukum punish punishing
+|sukar kesukaran difficult difficulty difficulties|keputusan decision|kebakaran terbakar fire|musnah destroys destroyed
+|nota notes|rumah home house|peribadi personal|komitmen commitment|bacaan reading readers|bahan material materials|bermutu quality""".replace("\n", "").split("|"):
     k = baris.split()
     for x in k:
         SAMA.setdefault(x, k[0])
@@ -79,9 +90,12 @@ class Banding:
         kerap = Counter(k for s in self.kata for k in s)
         self.berat = {k: math.log(1 + len(berita) / n) for k, n in kerap.items()}
         self.lazim = math.log(1 + len(berita))
+        # Berat ikut kekerapan dalam ringkasan: kata biasa seperti "Kuala Lumpur" tidak boleh menyamakan dua berita.
+        kerap_isi = Counter(k for s in self.isi for k in s)
+        self.berat_isi = {k: math.log(1 + len(berita) / n) for k, n in kerap_isi.items()}
 
-    def _dice(self, a, b):
-        j = lambda s: sum(self.berat.get(k, self.lazim) for k in s)
+    def _dice(self, a, b, berat=None):
+        j = lambda s: sum((berat or self.berat).get(k, self.lazim) for k in s)
         return 2 * j(a & b) / (j(a) + j(b)) if a and b else 0
 
     def skor(self, i, j, abai_lokasi=False):
@@ -90,12 +104,23 @@ class Banding:
         if abs(a["masa"] - b["masa"]) > JURANG or (
                 not abai_lokasi and bool(a.get("luar")) != bool(b.get("luar"))):
             return 0
-        if len(self.kata[i] & self.kata[j]) < 3:
+        sepadan, ada_isi = len(self.kata[i] & self.kata[j]), a.get("ringkasan") and b.get("ringkasan")
+        if sepadan == 2 and ada_isi:
+            s = self._dice(self.isi[i], self.isi[j], self.berat_isi)
+            return s / (HAD_ISI if a["bahasa"] == b["bahasa"] else HAD_ISI_SILANG)
+        if sepadan < 3:
             return 0
         s = self._dice(self.kata[i], self.kata[j])
-        if a.get("ringkasan") and b.get("ringkasan"):
+        if ada_isi:
             s = max(s, (s + self._dice(self.isi[i], self.isi[j])) / 2 * 1.1)
-        return s / (HAD if a["bahasa"] == b["bahasa"] else HAD_SILANG)
+        s /= HAD if a["bahasa"] == b["bahasa"] else HAD_SILANG
+        if 0.85 <= s < 1 and bool(a.get("ringkasan")) != bool(b.get("ringkasan")):
+            # Hampir mencapai had dan satu laporan tiada ringkasan: adakah kata tajuknya terdapat dalam laporan yang satu lagi?
+            x, y = (i, j) if b.get("ringkasan") else (j, i)
+            jumlah = lambda s: sum(self.berat_isi[k] for k in s)
+            if jumlah(self.kata[x] & self.isi[y]) >= 0.7 * jumlah(self.kata[x]):
+                return 1
+        return s
 
 
 def samakan_lokasi(berita):

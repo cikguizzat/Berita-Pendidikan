@@ -171,6 +171,34 @@ class Kumpul(unittest.TestCase):
             with self.assertRaises(ET.ParseError):
                 hurai(d, [], BH)
 
+    def test_kumpulan_silang_bahasa(self):
+        """Kes sebenar 23 dan 24 Disember 2026: berita yang sama bercantum, berita Fadhlina yang lain kekal berasingan."""
+        KL, FS = "KUALA LUMPUR: ", "Datuk Seri Fadhlina Sidek"
+        kes = [
+            ("buku", "ms", "Fadhlina sumbang buku karya sendiri", KL + f"Menteri Pendidikan, {FS} menyumbangkan buku-buku karya beliau kepada lebih 150 kanak-kanak sebagai komitmen peribadi untuk memperluas akses kanak-kanak kepada bahan bacaan bermutu, di…"),
+            ("buku", "en", "Education Minister Fadhlina donates books to over 150 young readers using royalties from her own children’s books", f"KUALA LUMPUR, Dec 24 — Education Minister {FS} has donated books she authored to more than 150 children as a personal commitment to expanding children’s access to quality reading materials and…"),
+            ("bedah", "ms", "Fadhlina tanggung kos pembedahan RM20,000 pelajar hidap skoliosis", f"NIBONG TEBAL – Menteri Pendidikan, {FS} akan menanggung sepenuhnya kos pembedahan tulang belakang berjumlah RM20,000 bagi membantu seorang pelajar Tingkatan Tiga Sekolah Menengah Kebangsaan (SMK)…"),
+            ("bedah", "en", "Fadhlina to bear full cost of student's RM20,000 scoliosis surgery", f"NIBONG TEBAL: Education Minister {FS} will bear the full RM20,000 cost of spinal surgery for a Form Three student suffering from scoliosis here."),
+            ("buli", "ms", "Intervensi kes buli mesti tangani kedua-dua pihak - Fadhlina", "Kuala Lumpur: Intervensi kes buli mesti menangani kedua-dua pihak, iaitu mangsa dan pelaku, dan bukan sekadar menumpukan usaha melindungi mangsa atau menghukum mereka yang bertanggungjawab, kata Menteri Pendidikan…"),
+            ("buli", "en", "Fadhlina: Don't just protect bullying victims, help bullies too", KL + f"Bullying interventions must address both victims and perpetrators, rather than focusing solely on protecting victims or punishing those responsible, says Education Minister {FS}."),
+            ("buli", "ms", "Intervensi kes buli perlu libatkan mangsa, pembuli - Fadhlina", ""),
+            ("ulang", "ms", "Keputusan duduki semula SPM: Ia sukar, tapi saya tiada pilihan - Fadhlina", KL + f"Menteri Pendidikan, {FS}, berkata keputusan mewajibkan calon Sijil Pelajaran Malaysia (SPM) menduduki semula peperiksaan susulan kertas soalan bocor adalah amat sukar dilakukan."),
+            ("ulang", "en", "'It was difficult, but I had no choice,' says Fadhlina on SPM resit", KL + f"Education Minister {FS} said the decision to require Sijil Pelajaran Malaysia (SPM) candidates to retake the affected papers following a question paper leak was extremely difficult…"),
+            ("ulang", "ms", "Arah calon ulang SPM keputusan sukar, namun perlu - Fadhlina", ""),
+            ("bakar", "ms", "Calon SPM buntu buku teks, nota musnah dalam kebakaran", "Port Dickson: Seorang calon sedang menduduki Sijil Pelajaran Malaysia (SPM) berdepan kesukaran apabila semua buku teks dan nota yang digunakan untuk menghadapi peperiksaan itu musnah apabila rumah didiami bersama…"),
+            ("bakar", "en", "Fire destroys SPM candidate's revision notes days before exams", "PORT DICKSON: An SPM candidate is facing difficulties preparing for his remaining papers after all his textbooks and revision notes were destroyed when his family's home in Taman PD Utama here caught fire on Monday."),
+        ]
+        # Berita lain memberi kekerapan kata yang munasabah, seperti dalam data sebenar.
+        lain = [berita(f"Topik{i} perkara{i} acara{i}", ringkasan=f"KUALA LUMPUR: Butiran{i} hal{i} {FS}") for i in range(60)]
+        h = kumpulkan([berita(t, id=str(i), bahasa=bh, ringkasan=r, sumber=f"s{i}") for i, (_, bh, t, r) in enumerate(kes)]
+                      + [{**b, "id": f"L{i}", "bahasa": "ms"} for i, b in enumerate(lain)])
+        dapat = {}
+        for (k, *_), b in zip(kes, h):
+            dapat.setdefault(k, set()).add(b.get("kumpulan"))
+        self.assertTrue(all(len(v) == 1 and None not in v for v in dapat.values()), dapat)
+        self.assertEqual(len(set.union(*dapat.values())), 5)
+        self.assertFalse(any(b.get("kumpulan") for b in h[len(kes):]))
+
     def test_fail_kalendar(self):
         t = {"tajuk": "Cuti; Penggal, 1", "nota": "Semua sekolah. " * 9, "sah": True, "sumber": [{"nama": "KPM", "url": "https://www.moe.gov.my/a"}],
              "tempoh": [{"untuk": "Kumpulan A", "mula": "2027-03-05", "tamat": "2027-03-31"}, {"mula": "2027-12-31"}]}
