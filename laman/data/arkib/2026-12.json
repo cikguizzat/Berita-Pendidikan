@@ -2,6 +2,49 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "8957f5888f7e",
+   "tajuk": "Nobel laureate Brian Kobilka inspires UM academics, students",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1605168/nobel-laureate-brian-kobilka-inspires-um-academics-students",
+   "sumber": "nst",
+   "masa": "2026-12-24T00:30:19Z",
+   "ringkasan": "KUALA LUMPUR: Universiti Malaya (UM) aspires to produce its own Nobel laureates one day, said its deputy vice-chancellor (academic and international), Professor Dr Hasniza Zaman Huri.",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "e0665304fcb3",
+   "tajuk": "No rookie teachers for Year One",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWnNINHZxZnBFTndnMU9uYXZjb1VpbUoyUUtTVTFnYUl4SnphR21wOEt0emdrNFJpVExFelNZVGItQVVpanIzMkZ2LVVEaHNPdDFnajlRUUlLX1JPTjNubVZfWWM3NlJ3MExPbXpuaW9zOGNrdi1VdlVUSXdtTW1GQk9rVlFlaFdX?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-24T00:15:57Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "e14230a9fd33",
+   "tajuk": "Students rebuild momentum after SPM setback",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnRjS3ZMVkJIbEZzd2dYOE5ybUNybFRQRUl3VkJTSzgtLWE0bDJxbV9PbG9IQ09XR0VUdW96VUpGT3N3ZUhHa09MVy1haWp6LTNaRFQwci14bEFfajFoNVBXRmw0R0pyVkkzRVlmX1BCM2dHcEFhLTBCMDVNaUdMVXJiVnJTdWlobWgxekpfdXhRdUtmZ0dYLQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-24T00:15:08Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "1250e53dbb86",
    "tajuk": "Intervensi kes buli mesti tangani kedua-dua pihak - Fadhlina",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452437/intervensi-kes-buli-mesti-tangani-kedua-dua-pihak-fadhlina",
@@ -3405,9 +3448,9 @@
    "kumpulan": "ca9da4915f20"
   },
   {
-   "id": "47d8ee0529bd",
+   "id": "fb15ab643ac2",
    "tajuk": "Skandal manipulasi keputusan peperiksaan peguam: Mahkamah gantung tugas Ketua Hakim",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd3NhMnlkcWNJUjdqdnJkOEdQMUtYQTFuQ1FrbFdUZHUwb2VyMVRFWjNRVlI5aTNqUEE2dXlsazZjR0c0bmJQX2pVUkZFeEx6ZlFRNzkxWFM5TmdpRlF5cmgzTUZpVmtGcktZNzQyYTI4azJONktLR3JqTU11SlB1LUl0MXdGNm85RDB4dTk1b3pkWnRNT3FvYnJ0Z0xZdnhPYUE1U1RiM0xmU3Y3OW5aaXVpRjdlY2NmOXdIMTI4YU0wV095aDJIVTZxR1dCZ9IBwAFBVV95cUxOQW5iek9pMjRvakdqWGVyeUlvRzY1Ymkzb0JHckFtQkdCb1YxN2RkSGxfTHg3WVJYUjl1aUNGTTBaNWR2cG5CeWZFdllSQmhGbk5udHZJUldnRlJBTF82ZU5ObGlkUkZlQW5EMnRsVHZXeloyZnN3aVVuWmVTM0VTRVlqVFV1dDRKNE9lZ0o1emlnYkZVV0JRVV92SjVKMHhQdWV2UkNRV1VvUXczWmxScDJIMjUyOUJtTU5XS1N1VDI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU1pZSTlZRG9lUXpJWG9xdENMU3czUzVrenRENndoZVlCV2VGclM1NG1NdlJaM001OE5ya0hsVUNVR2RZUmQydURwRE1BalVyR3hEMWFscmdOdXlHV1lNUFVvVS1Qc3NwY0dFOFhLUXNITlJxUWtiMkhnekR6M2luWHdjaUV0Xy04NXhoYlRzTzQ3U3JQLXBjMy1lR1dWWHdpaW9aR29HQ19CUTlhbEpCUHV1Ym0xeGxlTncw0gHAAUFVX3lxTE5BbmJ6T2kyNG9qR2pYZXJ5SW9HNjViaTNvQkdyQW1CR0JvVjE3ZGRIbF9MeDdZUlhSOXVpQ0ZNMFo1ZHZwbkJ5ZkV2WVJCaEZuTm50dklSV2dGUkFMXzZlTk5saWRSRmVBbkQydGxUdld6WjJmc3dpVW5aZVMzRVNFWWpUVXV0NEo0T2VnSjV6aWdiRlVXQlFVX3ZKNUoweFB1ZXZSQ1FXVW9RdzNabFJwMkgyNTI5Qm1NTldLU3VUMg?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T02:52:58Z",
    "ringkasan": "",
@@ -5531,19 +5574,6 @@
    "tanpa_jam": true
   },
   {
-   "id": "9a925d8a2e9a",
-   "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-03T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "peperiksaan"
-   ],
-   "jenis": "berita"
-  },
-  {
    "id": "2a3e8cd45b6e",
    "tajuk": "Kertas SPM bocor: Pesalah wajar berdepan pendakwaan jenayah - Anuar",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTdYUmZUTUswazJPQW9qSnR0akx3OWs0X3dnTDRmWFZ4amtTS09kOFZFeFFSYVlKVTRNcXVoa0RPb0tuTmg5REtQMVhWYjFjei1nYjRfRDF6eGtfbU1peUZrWlBPNzZPeHp1MUpRa1RIRUJmN0VsVjRGZ25hVkNlbDFWSTE4NWpVWHZHN3ZXMjIzVUZHa0V6ZzlUNUNHdEh6clBaMTR1SDJKUUE?oc=5",
@@ -5582,6 +5612,19 @@
    "kategori": [
     "kementerian",
     "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "9a925d8a2e9a",
+   "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-03T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
     "peperiksaan"
    ],
    "jenis": "berita"
