@@ -78,8 +78,16 @@ footer p{margin:.4rem 0}
 [hidden]{display:none!important}
 /* Kongsi */
 .kongsi{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.3rem .8rem}
-.kongsi button{min-height:0;padding:.1rem .6rem;color:var(--pautan);font-size:.92rem}
+.kongsi button,.simpan,.kalendar button{min-height:0;padding:.1rem .6rem;color:var(--pautan);font-size:.92rem}
 .kongsi a{color:var(--pautan)}
+.simpan[aria-pressed=true]{background:var(--kepala);font-weight:700}
+.k-simpan{--k:#fff;border-color:var(--pautan)!important}
+/* Ringkasan untuk dikongsi */
+.ringkas{margin-top:1.25rem}
+.ringkas>button{color:var(--pautan);font-weight:700}
+.aksi{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.2rem;margin:.8rem 0}
+.aksi a{color:var(--pautan);font-weight:700;padding-block:.6rem}
+.pratonton{margin:0;padding:1rem;background:var(--sel);border:1px solid var(--garis);border-radius:8px;white-space:pre-line;overflow-wrap:anywhere;font-size:.92rem}
 /* Tarikh Penting */
 .tarikh{margin-top:1.25rem;padding:1rem;background:#f1edf9;border:1px solid #d6cdea;border-radius:8px}
 .tarikh h2{margin:0 0 .5rem;font-size:1.2rem}
@@ -91,6 +99,9 @@ footer p{margin:.4rem 0}
 .tarikh li p,.nota{margin:.1rem 0 0;font-size:.92rem;color:var(--pudar)}
 .tarikh a{color:var(--pautan)}
 .tarikh .nota{margin-block:.8rem}
+.kalendar{margin-top:.5rem}
+.tarikh .kalendar p{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem 1.2rem;margin-top:.4rem}
+.kalendar a{padding-block:.3rem}
 /* Jejak isu */
 .susun{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin-top:1rem}
 .isu{margin-top:1.25rem;background:var(--sel);border:1px solid var(--garis);border-radius:8px}
@@ -121,6 +132,7 @@ h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
   .nota-kaki{text-align:justify}
   .hari-grid,.hari-senarai,.garis-masa,.rencana-isu,.utama ul,.tarikh ul{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
   .hari-grid{row-gap:0}
+  .hari-grid>.nota,.hari-grid>.kosong{grid-column:1/-1;margin-top:1.25rem}
   .hari-blok{grid-column:1/-1;min-width:0}
   .hari-blok.tunggal{grid-column:auto;display:flex;flex-direction:column}
   .tunggal .hari{min-height:2.1rem}
@@ -136,5 +148,5 @@ h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
   .hari-senarai .tajuk::after{content:"";position:absolute;inset:0;border-radius:8px}
   .hari-senarai li:hover{border-color:var(--pautan);box-shadow:0 1px 6px #24382f22}
   .hari-senarai li:hover .tajuk{color:var(--pautan);text-decoration:underline}
-  .hari-senarai .lain a,.hari-senarai .rasmi a,.kongsi{position:relative;z-index:1}
+  .hari-senarai .lain a,.hari-senarai .rasmi a,.kongsi,.simpan{position:relative;z-index:1}
 }

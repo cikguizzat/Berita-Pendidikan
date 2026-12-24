@@ -10,7 +10,7 @@ const dariHash = () => {
   const id = location.hash.slice(1).split("/")[0]; // "#isu/upsr-pt3" membuka satu isu
   return TAB.some((t) => t.id === id) ? id : "berita";
 };
-const tapis = { tab: dariHash(), kategori: "", had: SEHALAMAN };
+const tapis = { tab: dariHash(), kategori: "", had: SEHALAMAN, disimpan: false };
 let data = null, tarikh = [];
 let arkib = null; // {bulan, berita} apabila arkib sebulan dipilih
 
@@ -52,10 +52,53 @@ const jenis = (b) => b.jenis || (b.sumber === "kpm" ? "kpm" : "berita");
 const semuaBerita = () => (arkib || data).berita;
 const dalamTab = (tab) => semuaBerita().filter((b) => jenis(b) === tab);
 
+// ---- Simpan (dalam pelayar pembaca sahaja; salinan disimpan kerana berita lama keluar daripada senarai) ----
+const KUNCI = "berita-disimpan";
+let simpanan = bacaSimpanan();
+function bacaSimpanan() {
+  try {
+    const s = JSON.parse(localStorage.getItem(KUNCI));
+    return (Array.isArray(s) ? s : []).filter((b) => b && [b.id, b.tajuk, b.url, b.sumber].every((x) => typeof x === "string") &&
+      Array.isArray(b.kategori) && !Number.isNaN(Date.parse(b.masa)));
+  } catch { return []; }
+}
+const adaSimpan = (id) => simpanan.some((b) => b.id === id);
+function tukarSimpan(b) {
+  const asal = bacaSimpanan(); // baca semula: tab lain mungkin sudah mengubahnya
+  const { id, tajuk, url, sumber, masa, bahasa, kategori, penulis, luar, tanpa_jam } = b;
+  const baharu = asal.some((x) => x.id === id) ? asal.filter((x) => x.id !== id)
+    : [{ id, tajuk, url, sumber, masa, bahasa, kategori, penulis, luar, tanpa_jam, ringkasan: b.ringkasan || "" }, ...asal];
+  try { localStorage.setItem(KUNCI, JSON.stringify(baharu)); } catch { return false; }
+  simpanan = baharu;
+  return true;
+}
+function butangSimpan(b) {
+  const x = el("button", "simpan");
+  const papar = () => {
+    const ada = adaSimpan(b.id);
+    x.textContent = ada ? "Disimpan" : "Simpan";
+    x.setAttribute("aria-pressed", String(ada));
+    x.setAttribute("aria-label", `${x.textContent}: ${b.tajuk}`);
+  };
+  x.type = "button";
+  papar();
+  x.onclick = () => {
+    if (!tukarSimpan(b)) { x.textContent = "Tidak dapat disimpan"; return; }
+    if (tapis.disimpan) return lukis();
+    papar();
+    lukisKategori();
+  };
+  return x;
+}
+
 function sepadan(abaiKategori) {
   const kata = $("cari").value.toLowerCase().split(/\s+/).filter(Boolean);
   const kpm = tapis.tab === "kpm"; // satu sumber, satu bahasa: penapis itu disembunyikan
   const s = kpm ? "" : $("sumber").value, bh = kpm ? "" : $("bahasa").value, lok = kpm ? "" : $("lokasi").value;
+  if (tapis.disimpan && !abaiKategori) { // semua tab sekali; hanya carian digunakan
+    return simpanan.filter((b) => kata.every((k) => `${b.tajuk} ${b.ringkasan} ${b.penulis || ""}`.toLowerCase().includes(k)))
+      .sort((a, b) => Date.parse(b.masa) - Date.parse(a.masa));
+  }
   return dalamTab(tapis.tab).filter((b) =>
     (!s || b.sumber === s) && (!bh || b.bahasa === bh) && (!lok || (lok === "luar") === Boolean(b.luar)) &&
     (abaiKategori || !tapis.kategori || b.kategori.includes(tapis.kategori)) &&
@@ -94,9 +137,10 @@ function lukisTab() {
 // Di atas tab Berita: isu yang dilaporkan paling banyak portal.
 function lukisUtama() {
   const kotak = $("utama"), nS = namaSumber();
-  const ditapis = $("cari").value.trim() || $("sumber").value || $("bahasa").value || $("lokasi").value || tapis.kategori;
+  const ditapis = $("cari").value.trim() || $("sumber").value || $("bahasa").value || $("lokasi").value || tapis.kategori || tapis.disimpan;
   kotak.hidden = tapis.tab !== "berita" || Boolean(arkib) || Boolean(ditapis);
   lukisTarikh(kotak.hidden);
+  lukisRingkasan(kotak.hidden);
   if (kotak.hidden) return;
   const panel = (kelas, tajuk, item) => {
     const s = el("section", kelas), ul = el("ul");
@@ -139,11 +183,20 @@ function lukisKategori() {
     const b = el("button", `k-${k.id || "semua"}`, k.nama);
     b.type = "button";
     b.dataset.id = k.id;
-    b.setAttribute("aria-pressed", String(tapis.kategori === k.id));
+    b.setAttribute("aria-pressed", String(!tapis.disimpan && tapis.kategori === k.id));
     b.append(el("span", "", bil));
-    b.onclick = () => { tapis.kategori = k.id; mula(); };
+    b.onclick = () => { tapis.kategori = k.id; tapis.disimpan = false; mula(); };
     return b;
   }).filter(Boolean));
+  if (simpanan.length || tapis.disimpan) {
+    const b = el("button", "k-simpan", "Disimpan");
+    b.type = "button";
+    b.dataset.id = "disimpan";
+    b.setAttribute("aria-pressed", String(tapis.disimpan));
+    b.append(el("span", "", simpanan.length));
+    b.onclick = () => { tapis.disimpan = !tapis.disimpan; tapis.kategori = ""; mula(); };
+    kotak.firstChild.after(b);
+  }
   kotak.scrollLeft = skrol;
   if (fokus !== undefined) [...kotak.children].find((b) => b.dataset.id === fokus)?.focus({ preventScroll: true });
 }
@@ -169,7 +222,7 @@ function kad({ b, lain, terbaharu, rasmi }, p, namaSumber, namaKategori) {
   if (b.penulis && !b.tajuk.includes(b.penulis)) meta.append(el("span", "", b.penulis));
   if (!b.tanpa_jam) { const t = el("time", "", masaPenuh(p)); t.dateTime = b.masa; meta.append(t); }
   for (const k of b.kategori) meta.append(el("span", `label k-${k}`, namaKategori[k]));
-  meta.append(butangKongsi(b.tajuk, namaSumber[b.sumber] || b.sumber, b.url));
+  meta.append(butangKongsi(b.tajuk, namaSumber[b.sumber] || b.sumber, b.url), butangSimpan(b));
   li.append(meta);
   const kenyataan = rasmi && semuaBerita().find((x) => x.id === rasmi);
   if (kenyataan) {
@@ -218,6 +271,51 @@ function butangKongsi(tajuk, sumber, url, nama = "Kongsi") {
   return kotak;
 }
 
+// ---- Ringkasan untuk dikongsi: lima berita yang dilaporkan paling banyak portal.
+// BM sahaja: berita yang sama dalam bahasa Inggeris tidak selalu dapat dikumpulkan bersama. ----
+let ringkasanBuka = false;
+function binaRingkasan() {
+  const nS = namaSumber(), calon = satukan(dalamTab("berita").filter((b) => !b.luar));
+  const pilih = (cukup) => calon.map((g) => {
+    const g2 = [g.b, ...g.lain].filter((b) => cukup(new Date(b.masa)));
+    const bm = g2.filter((x) => x.bahasa === "ms");
+    // Utamakan pautan terus ke portal; pautan Google News terlalu panjang untuk mesej.
+    const b = bm.find((x) => !x.url.startsWith("https://news.google.com/")) || bm[0];
+    return { b, portal: new Set(g2.map((x) => x.sumber)).size };
+  }).filter((x) => x.b).sort((a, b) => b.portal - a.portal || Date.parse(b.b.masa) - Date.parse(a.b.masa));
+  let senarai = pilih((t) => fmtHari.format(t) === hariIni()), tempoh = "";
+  if (senarai.length < 5) { senarai = pilih((t) => Date.now() - t < 864e5); tempoh = " (24 jam terakhir)"; }
+  const dekat = akanDatang(tarikh.filter((t) => t.sah))[0];
+  return {
+    tajuk: `Berita Pendidikan, ${tarikhPendek(hariIni())}${tempoh}`,
+    berita: senarai.slice(0, 5).map(({ b, portal }, i) =>
+      `${i + 1}. ${b.tajuk} (${nS[b.sumber] || b.sumber}${portal > 1 ? `, ${portal} portal` : ""})\n${b.url}`),
+    tarikh: dekat ? `Tarikh penting: ${dekat.tajuk}, ${dekat.tempoh.filter((x) => (x.tamat || x.mula) >= hariIni())
+      .map((x) => (x.untuk ? `${x.untuk} ` : "") + julat(x)).join("; ")}` : "",
+  };
+}
+function lukisRingkasan(sembunyi) {
+  const kotak = $("ringkasan"), r = sembunyi ? null : binaRingkasan();
+  kotak.hidden = !r?.berita.length;
+  if (kotak.hidden) return;
+  const b = el("button", "", ringkasanBuka ? "Tutup ringkasan" : "Kongsi ringkasan hari ini");
+  b.type = "button";
+  b.setAttribute("aria-expanded", String(ringkasanBuka));
+  b.onclick = () => { ringkasanBuka = !ringkasanBuka; lukisRingkasan(false); kotak.querySelector("button").focus(); };
+  kotak.replaceChildren(b);
+  if (!ringkasanBuka) return;
+  const isi = [...r.berita, r.tarikh].filter(Boolean).join("\n\n"), e = encodeURIComponent;
+  const teks = `${r.tajuk}\n\n${isi}`, salin = el("button", "", "Salin"), aksi = el("p", "aksi");
+  salin.type = "button";
+  salin.onclick = async () => {
+    try { await navigator.clipboard.writeText(`${teks}\n\nBerita lain: ${LAMAN}`); salin.textContent = "Disalin"; }
+    catch { salin.textContent = "Tidak dapat disalin"; }
+  };
+  aksi.append(pautan({ url: `https://wa.me/?text=${e(`*${r.tajuk}*\n\n${isi}\n\nBerita lain: ${LAMAN}`)}` }, "", "WhatsApp"),
+    pautan({ url: `https://t.me/share/url?url=${e(LAMAN)}&text=${e(teks)}` }, "", "Telegram"), salin);
+  kotak.append(aksi, el("p", "pratonton", `${teks}\n\nBerita lain: ${LAMAN}`));
+}
+
 // ---- Tarikh penting (laman/tarikh.json; hanya yang ditanda "sah") ----
 const hariIni = () => fmtHari.format(new Date());
 const bezaHari = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
@@ -240,6 +338,34 @@ function kiraan(t) {
 const akanDatang = (senarai) => senarai
   .filter((t) => t.tempoh.some((x) => (x.tamat || x.mula) >= hariIni()))
   .sort((a, b) => a.tempoh[0].mula.localeCompare(b.tempoh[0].mula));
+// Nama fail mesti sepadan dengan nama_fail() dalam skrip/kalendar.py.
+const failKalendar = (t, x) => "kalendar/" + `${x.mula} ${t.tajuk} ${x.untuk || ""}`.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".ics";
+function pautanGoogle(t, x) {
+  const esok = new Date(Date.parse(x.tamat || x.mula) + 864e5).toISOString().slice(0, 10);
+  const q = new URLSearchParams({ action: "TEMPLATE", text: t.tajuk + (x.untuk ? ` (${x.untuk})` : ""),
+    dates: `${x.mula}/${esok}`.replaceAll("-", ""),
+    details: [t.nota, ...t.sumber.map((s) => `Sumber: ${s.nama} ${s.url}`)].filter(Boolean).join("\n") });
+  return `https://calendar.google.com/calendar/render?${q}`;
+}
+function butangKalendar(t) {
+  const kotak = el("div", "kalendar"), b = el("button", "", "Tambah ke kalendar");
+  b.type = "button";
+  b.setAttribute("aria-label", `Tambah ke kalendar: ${t.tajuk}`);
+  b.setAttribute("aria-expanded", "false");
+  b.onclick = () => {
+    const buka = kotak.children.length === 1;
+    b.setAttribute("aria-expanded", String(buka));
+    if (!buka) return kotak.replaceChildren(b);
+    for (const x of t.tempoh.filter((y) => (y.tamat || y.mula) >= hariIni())) {
+      const p = el("p", "", x.untuk ? `${x.untuk}: ` : ""), lain = el("a", "", "iPhone atau kalendar lain");
+      lain.href = failKalendar(t, x);
+      p.append(pautan({ url: pautanGoogle(t, x) }, "", "Google Calendar"), lain);
+      kotak.append(p);
+    }
+  };
+  kotak.append(b);
+  return kotak;
+}
 function barisTarikh(t) {
   const li = el("li");
   li.append(el("b", "", t.tajuk), el("span", "kira", kiraan(t)));
@@ -248,6 +374,7 @@ function barisTarikh(t) {
   const p = el("p", "", "Sumber: ");
   t.sumber.forEach((s, i) => p.append(i ? ", " : "", pautan(s, "", s.nama)));
   li.append(p);
+  if (t.sah) li.append(butangKalendar(t));
   return li;
 }
 let tarikhPenuh = false;
@@ -260,7 +387,7 @@ function lukisTarikh(sembunyi) {
   ul.append(...(tarikhPenuh ? senarai : senarai.slice(0, ringkas)).map(barisTarikh));
   b.type = "button";
   b.setAttribute("aria-expanded", String(tarikhPenuh));
-  b.onclick = () => { tarikhPenuh = !tarikhPenuh; lukisTarikh(false); $("tarikh").querySelector("button").focus(); };
+  b.onclick = () => { tarikhPenuh = !tarikhPenuh; lukisTarikh(false); $("tarikh").querySelector(":scope > button").focus(); };
   const nota = el("p", "nota", "Kumpulan A: Kedah, Kelantan dan Terengganu. Kumpulan B: negeri lain dan Wilayah Persekutuan.");
   kotak.replaceChildren(el("h2", "", "Tarikh Penting"), ul, nota, ...(senarai.length > ringkas ? [b] : []));
 }
@@ -353,11 +480,12 @@ function lukis() {
     ul.append(kad(g, pecah(new Date(g.b.masa)), nS, nK));
   }
   if (!hasil.length) {
-    keping.append(el("p", "kosong", semuaBerita().length
+    keping.append(el("p", "kosong", tapis.disimpan ? "Tiada berita disimpan yang sepadan. Tekan Simpan pada mana-mana berita untuk menyimpannya dalam pelayar ini." : semuaBerita().length
       ? "Tiada kandungan sepadan dalam bahagian ini. Cuba kata carian lain atau pilih Semua."
       : "Belum ada berita. Berita akan masuk selepas kemas kini setiap jam yang pertama."));
   }
   senarai.replaceChildren(keping);
+  if (tapis.disimpan && hasil.length) keping.prepend(el("p", "nota", "Senarai ini disimpan dalam pelayar ini sahaja. Ia hilang jika data pelayar dipadam."));
   $("lagi").hidden = hasil.length <= tapis.had;
 }
 
@@ -458,12 +586,13 @@ async function muat() {
   }
 }
 
+window.addEventListener("storage", (e) => { if (e.key === KUNCI || e.key === null) { simpanan = bacaSimpanan(); if (data) lukis(); } });
 let tunda;
 $("cari").oninput = () => { clearTimeout(tunda); tunda = setTimeout(() => data && mula(), 150); };
 $("sumber").onchange = $("bahasa").onchange = $("lokasi").onchange = () => data && mula();
 $("tempoh").onchange = () => data && tukarTempoh();
 $("lagi").onclick = () => { tapis.had += SEHALAMAN; lukis(); };
-window.addEventListener("hashchange", () => { tapis.tab = dariHash(); tapis.kategori = ""; if (data) { mula(); tunjukSemakan(); tunjukIsu(); } });
+window.addEventListener("hashchange", () => { tapis.tab = dariHash(); tapis.kategori = ""; tapis.disimpan = false; if (data) { mula(); tunjukSemakan(); tunjukIsu(); } });
 function tunjukIsu() {
   const id = location.hash.split("/")[1];
   const d = tapis.tab === "isu" && id && $(`isu-${id}`);

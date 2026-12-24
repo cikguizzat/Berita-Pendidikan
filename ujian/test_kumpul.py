@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "skrip"))
 from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, penulis_pilihan, simpan_arkib, tambah_pilihan, url_selamat  # noqa: E402
 from artikel import cari, hurai_artikel, nama_penulis, peta_pautan  # noqa: E402
+from kalendar import ics, jana, nama_fail  # noqa: E402
 from isu import cadangan_tarikh, jejak  # noqa: E402
 from jenis import rencana  # noqa: E402
 from kumpulan import kaitkan_kpm, kumpulkan, samakan_lokasi, tarikh  # noqa: E402
@@ -169,6 +170,19 @@ class Kumpul(unittest.TestCase):
         for d in (b"<html><p>Ralat & sekatan</html>", b"", b"<rss><channel>"):
             with self.assertRaises(ET.ParseError):
                 hurai(d, [], BH)
+
+    def test_fail_kalendar(self):
+        t = {"tajuk": "Cuti; Penggal, 1", "nota": "Semua sekolah. " * 9, "sah": True, "sumber": [{"nama": "KPM", "url": "https://www.moe.gov.my/a"}],
+             "tempoh": [{"untuk": "Kumpulan A", "mula": "2027-03-05", "tamat": "2027-03-31"}, {"mula": "2027-12-31"}]}
+        a, b = (ics(t, x) for x in t["tempoh"])
+        self.assertEqual(nama_fail(t, t["tempoh"][0]), "2027-03-05-cuti-penggal-1-kumpulan-a.ics")
+        self.assertIn("DTSTART;VALUE=DATE:20270305\r\nDTEND;VALUE=DATE:20270401\r\nSUMMARY:Cuti\\; Penggal\\, 1 (Kumpulan A)", a)
+        self.assertIn("DTEND;VALUE=DATE:20280101", b)
+        self.assertEqual((a.count("BEGIN:VALARM"), b.count("BEGIN:VALARM")), (2, 1))
+        self.assertLessEqual(max(len(x.encode()) for x in a.split("\r\n")), 75)
+        with tempfile.TemporaryDirectory() as d:
+            jana([t, {**t, "tajuk": "Belum sah", "sah": False}], pathlib.Path(d))
+            self.assertEqual(len(list(pathlib.Path(d).iterdir())), 2)
 
     def test_pautan_tidak_selamat(self):
         self.assertIsNone(url_selamat("javascript:alert(1)"))
