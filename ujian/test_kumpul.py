@@ -233,6 +233,16 @@ class Kumpul(unittest.TestCase):
                   "Guru besar Universitas Indonesia dilantik di Jakarta", "SK Group opens school in Vietnam"):
             self.assertTrue(luar_negara(t), t)
 
+    def test_glosari_carian(self):
+        s = (pathlib.Path(__file__).resolve().parent.parent / "laman" / "glosari.js").read_text("utf-8")
+        baris = [b.split(", ") for b in s.split("`")[1].strip().split("\n")]
+        for b in baris:
+            self.assertGreater(len(b), 1, b)
+            for i in b:
+                self.assertRegex(i, r"^[a-z0-9]+(?:[ -][a-z0-9]+)*$")  # istilah terus masuk ke ungkapan nalar
+        semua = [i for b in baris for i in b]
+        self.assertEqual(len(semua), len(set(semua)))
+
     def test_fail_kalendar(self):
         t = {"tajuk": "Cuti; Penggal, 1", "nota": "Semua sekolah. " * 9, "sah": True, "sumber": [{"nama": "KPM", "url": "https://www.moe.gov.my/a"}],
              "tempoh": [{"untuk": "Kumpulan A", "mula": "2027-03-05", "tamat": "2027-03-31"}, {"mula": "2027-12-31"}]}

@@ -20,6 +20,7 @@ Workflow berjadual hanya berjalan daripada branch utama (default branch).
 - Bahagian (tab): KPM ialah kandungan laman rasmi moe.gov.my; Rencana (termasuk kolum dan surat pembaca) dikenal pasti oleh `skrip/jenis.py`; selebihnya Berita
 - Pembacaan artikel untuk mengesahkan lokasi: `skrip/artikel.py`. `"baca": false` dalam `skrip/sumber.json` bermaksud artikel laman itu tidak dibaca (The Star melarangnya dalam terma lamannya)
 - Percanggahan fakta: kenyataan KPM dipaut sebagai rujukan rasmi; tajuk utama mengikut majoriti sumber dan tarikh yang berbeza ditandakan
+- Perkataan BM dan Inggeris yang dianggap sama dalam ruang carian: `laman/glosari.js`
 - Tulisan pilihan yang kekal dalam tab Rencana: `skrip/rencana_pilihan.json`. Tulisan baharu oleh nama dalam `penulis_pilihan` (`skrip/sumber.json`) dikesan daripada halaman artikel
 - Kiraan pelawat dan perkataan carian: `PENGIRA` dalam `laman/app.js` menghantar ke skrip Apps Script pengurus. Tiada pengecam pembaca dihantar, dan salinan tempatan tidak dikira
 - Tarikh Penting: `laman/tarikh.json`. Hanya tarikh dengan `"sah": true` dipaparkan; yang lain, dan tarikh yang dikesan dalam berita, disenaraikan di `#semakan`. Fail kalendar (`laman/kalendar/*.ics`) dijana daripadanya oleh `skrip/kalendar.py` semasa terbit

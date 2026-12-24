@@ -65,6 +65,8 @@ h2{font-size:1.35rem;margin:2rem 0 .6rem;line-height:1.2}
 footer summary{cursor:pointer;padding-block:.6rem}
 footer li{margin:.35rem 0;overflow-wrap:anywhere}
 .kosong{padding:2.5rem 0}
+.hasil-lain{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .6rem;margin:1rem 0 0}
+.hasil-lain a{display:inline-flex;align-items:center;min-height:44px;padding:.3rem .8rem;border:1px solid var(--garis);border-radius:6px;background:#fff;color:var(--pautan);font-weight:700}
 #lagi{display:block;margin:1.5rem auto;padding-inline:1.5rem}
 #lagi[hidden]{display:none}
 footer{color:var(--pudar);font-size:.92rem;padding-block:1.5rem 3rem}

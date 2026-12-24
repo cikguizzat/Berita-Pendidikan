@@ -91,18 +91,60 @@ function butangSimpan(b) {
   return x;
 }
 
-function sepadan(abaiKategori) {
-  const kata = $("cari").value.toLowerCase().split(/\s+/).filter(Boolean);
-  const kpm = tapis.tab === "kpm"; // satu sumber, satu bahasa: penapis itu disembunyikan
+// ---- Carian dwibahasa (laman/glosari.js) ----
+const ikutIstilah = new Map();
+for (const baris of GLOSARI) for (const i of baris) ikutIstilah.set(i, [...(ikutIstilah.get(i) || []), ...baris]);
+const PANJANG_ISTILAH = Math.max(...[...ikutIstilah.keys()].map((i) => i.split(" ").length));
+// Kementerian Pendidikan dan Kementerian Pendidikan Tinggi ialah dua kementerian berlainan.
+const KPT = /kementerian pendidikan tinggi|ministry of higher education|higher education ministry/g;
+const MENTERI_KPT = /menteri pendidikan tinggi|higher education minister/g;
+// Pecahkan carian kepada unit. Setiap unit mesti ada: seperti yang ditaip, atau istilah yang sama maksud.
+function unitCarian() {
+  const kata = $("cari").value.toLowerCase().replace(/[’‘]/g, "'").split(/\s+/).filter(Boolean), unit = [];
+  for (let i = 0; i < kata.length;) {
+    let n = Math.min(PANJANG_ISTILAH, kata.length - i);
+    while (n > 1 && !ikutIstilah.has(kata.slice(i, i + n).join(" "))) n--;
+    const taip = kata.slice(i, i + n), lain = (ikutIstilah.get(taip.join(" ")) || []).filter((x) => x !== taip.join(" "));
+    // Perkataan penuh sahaja, supaya "ai" tidak menemui "nilai".
+    unit.push({ taip, lain, corak: lain.length ? new RegExp(`(?:^|[^\\p{L}\\d])(?:${lain.join("|")})(?![\\p{L}\\d])`, "u") : null });
+    i += n;
+  }
+  return unit;
+}
+function padan(b, unit) {
+  if (!unit.length) return true;
+  const teks = `${b.tajuk} ${b.ringkasan || ""} ${b.penulis || ""}`.toLowerCase().replace(/[’‘]/g, "'");
+  const bersih = teks.replace(KPT, " kpt ").replace(MENTERI_KPT, " ");
+  return unit.every((u) => u.taip.every((k) => teks.includes(k)) || u.corak?.test(bersih));
+}
+
+function sepadan(abaiKategori, tab = tapis.tab, disimpan = tapis.disimpan) {
+  const kata = unitCarian();
+  const kpm = tab === "kpm"; // satu sumber, satu bahasa: penapis itu disembunyikan
   const s = kpm ? "" : $("sumber").value, bh = kpm ? "" : $("bahasa").value, lok = kpm ? "" : $("lokasi").value;
-  if (tapis.disimpan && !abaiKategori) { // semua tab sekali; hanya carian digunakan
-    return simpanan.filter((b) => kata.every((k) => `${b.tajuk} ${b.ringkasan} ${b.penulis || ""}`.toLowerCase().includes(k)))
+  if (disimpan && !abaiKategori) { // semua tab sekali; hanya carian digunakan
+    return simpanan.filter((b) => padan(b, kata))
       .sort((a, b) => Date.parse(b.masa) - Date.parse(a.masa));
   }
-  return dalamTab(tapis.tab).filter((b) =>
+  return dalamTab(tab).filter((b) =>
     (!s || b.sumber === s) && (!bh || b.bahasa === bh) && (!lok || (lok === "luar") === Boolean(b.luar)) &&
     (abaiKategori || !tapis.kategori || b.kategori.includes(tapis.kategori)) &&
-    kata.every((k) => `${b.tajuk} ${b.ringkasan} ${b.penulis || ""}`.toLowerCase().includes(k)));
+    padan(b, kata));
+}
+
+// Hasil carian yang sama dalam tab lain, dengan pautan. Carian dikekalkan apabila tab ditukar.
+const hasilTab = (tab) => satukan(sepadan(true, tab, false)).length;
+function hasilLain() {
+  const unit = unitCarian();
+  if (!unit.length || tapis.disimpan) return null;
+  const pautanTab = (id, teks) => { const a = el("a", "", teks); a.href = "#" + id; return a; };
+  const p = TAB.filter((t) => t.id !== "isu" && t.id !== tapis.tab).map((t) => [t, hasilTab(t.id)]).filter(([, n]) => n)
+    .map(([t, n]) => pautanTab(t.id, `${n} hasil dalam ${t.nama}`));
+  if (!arkib) for (const i of data.jejak || []) if (padan({ tajuk: i.tajuk, ringkasan: i.terang }, unit)) p.push(pautanTab(`isu/${i.id}`, `Jejak Isu: ${i.tajuk}`));
+  if (!p.length) return null;
+  const kotak = el("p", "hasil-lain", "Dalam tab lain: ");
+  kotak.append(...p);
+  return kotak;
 }
 
 // Satu kad bagi setiap berita: laporan portal lain disenaraikan di bawahnya.
@@ -484,7 +526,7 @@ function lukis() {
       ? "Tiada kandungan sepadan dalam bahagian ini. Cuba kata carian lain atau pilih Semua."
       : "Belum ada berita. Berita akan masuk selepas kemas kini setiap jam yang pertama."));
   }
-  senarai.replaceChildren(keping);
+  senarai.replaceChildren(...[hasilLain(), keping].filter(Boolean));
   if (tapis.disimpan && hasil.length) keping.prepend(el("p", "nota", "Senarai ini disimpan dalam pelayar ini sahaja. Ia hilang jika data pelayar dipadam."));
   $("lagi").hidden = hasil.length <= tapis.had;
 }
@@ -623,7 +665,7 @@ function rekodCarian() {
     const q = $("cari").value.trim().replace(/\s+/g, " ").toLowerCase();
     if (!LAMAN_SEBENAR || !data || q.length < 3 || q.length > 60 || q.includes("@") || q.replace(/\D/g, "").length >= 7 || sudahDirekod.has(q)) return;
     sudahDirekod.add(q);
-    hubungiPengira({ a: "cari", q, n: satukan(sepadan(false)).length }).catch(() => {});
+    hubungiPengira({ a: "cari", q, n: TAB.reduce((n, t) => n + (t.id === "isu" ? 0 : hasilTab(t.id)), 0) }).catch(() => {});
   }, 2500); // selepas pembaca berhenti menaip
 }
 
