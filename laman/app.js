@@ -2,8 +2,8 @@
 const SEHALAMAN = 60, JAM_BAHARU = 3, ZON = "Asia/Kuala_Lumpur";
 const $ = (id) => document.getElementById(id);
 const TAB = [
-  { id: "berita", nama: "Berita" }, { id: "kpm", nama: "KPM" }, { id: "rencana", nama: "Rencana" },
-  { id: "isu", nama: "Jejak Isu" },
+  { id: "berita", nama: "Berita" }, { id: "kpm", nama: "KPM" }, { id: "isu", nama: "Jejak Isu" },
+  { id: "rencana", nama: "Rencana" },
 ];
 const LAMAN = "https://cikguizzat.github.io/Berita-Pendidikan/";
 const dariHash = () => {
