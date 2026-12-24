@@ -1,8 +1,11 @@
 {
- "dikemaskini": "2026-12-24T01:41:17Z",
+ "dikemaskini": "2026-12-24T01:56:49Z",
  "suapan": {
-  "berjaya": 71,
-  "gagal": []
+  "berjaya": 69,
+  "gagal": [
+   "Suapan Berita RTM",
+   "Suapan Berita RTM"
+  ]
  },
  "sumber": [
   {
@@ -107,7 +110,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 282
+   "bil": 284
   },
   {
    "bulan": "2026-11",
@@ -408,16 +411,16 @@
      "tarikh": "2026-12-03",
      "peristiwa": [
       {
-       "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
-       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
-       "sumber": "utusan",
+       "tajuk": "Kertas SPM bocor: Pesalah wajar berdepan pendakwaan jenayah - Anuar",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTdYUmZUTUswazJPQW9qSnR0akx3OWs0X3dnTDRmWFZ4amtTS09kOFZFeFFSYVlKVTRNcXVoa0RPb0tuTmg5REtQMVhWYjFjei1nYjRfRDF6eGtfbU1peUZrWlBPNzZPeHp1MUpRa1RIRUJmN0VsVjRGZ25hVkNlbDFWSTE4NWpVWHZHN3ZXMjIzVUZHa0V6ZzlUNUNHdEh6clBaMTR1SDJKUUE?oc=5",
+       "sumber": "awani",
        "bahasa": "ms",
        "lain": []
       },
       {
-       "tajuk": "Kertas SPM bocor: Pesalah wajar berdepan pendakwaan jenayah - Anuar",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTdYUmZUTUswazJPQW9qSnR0akx3OWs0X3dnTDRmWFZ4amtTS09kOFZFeFFSYVlKVTRNcXVoa0RPb0tuTmg5REtQMVhWYjFjei1nYjRfRDF6eGtfbU1peUZrWlBPNzZPeHp1MUpRa1RIRUJmN0VsVjRGZ25hVkNlbDFWSTE4NWpVWHZHN3ZXMjIzVUZHa0V6ZzlUNUNHdEh6clBaMTR1SDJKUUE?oc=5",
-       "sumber": "awani",
+       "tajuk": "Kertas SPM bocor: Pengkhianatan amanah, kegagalan integriti individu",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzU1N09oVDNWbUpRbU1xQjVQYkZrcmVwV0pzNUd2V2YzNXYtSkxzUGhoLUFvemhQMnRYXy10M0Mwa1hyMG0zdTVGbHpqVFFZOHRUeERjemNMd1VkQkU2ZnFyQmY3dWItSFZTZjd4dmltYlpWdkcxdnB0cXFubU5HSUtaMktwQVF6V0F4cUROamhGVGk3YjdocTBWY3dIczF0Ql9rSmJLY2x4NjluM3VGRjJPTFVLS2l1eU4taDctZ0hHQTB40gFcQVVfeXFMUFhkQm5maElLNE5yQkYtYUhUTjk0ZWZGcFU4SGQtNnVzZldmS1lSeTJTM29QMlRQN3A5eEV4b1lFejEzT1NETnhaV0ttQ1pDbi1XbVd1MERXc080UTI?oc=5",
+       "sumber": "sinar",
        "bahasa": "ms",
        "lain": []
       }
@@ -779,6 +782,23 @@
  ],
  "berita": [
   {
+   "id": "48a752cfb5b6",
+   "tajuk": "South Korea's top court upholds SK chairman Chey's divorce settlement",
+   "url": "https://www.nst.com.my/world/world/2026/12/1605217/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement",
+   "sumber": "nst",
+   "masa": "2026-12-24T01:55:02Z",
+   "ringkasan": "SEOUL: South Korea's Supreme Court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to pay 944 billion won (US$706 million) to his former wife, Roh Soh-yeong, bringing a years-long…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "luar"
+  },
+  {
    "id": "3094c169be20",
    "tajuk": "Two UMT students found safe after going missing while hiking at Bukit Maras",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/24/two-umt-students-found-safe-after-going-missing-while-hiking-at-bukit-maras/248283",
@@ -828,18 +848,37 @@
    "kumpulan": "3094c169be20"
   },
   {
-   "id": "0bb9f37945d5",
+   "id": "5592dd52579a",
    "tajuk": "Hak cipta universiti perlu dikomersialkan",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUHIzQmFhR3ZRN1ROVWhqN2VMOGQzdy1mSjZwMzZncTVTbl9kNVRYOHJzM0Zhc0FRUnZfVzlrLVRsRlA5MVcxMFE5NURNQVRlelVWSzNYR3Q2Ti16V0ZMaEtRMlI4YTQzYlZ1cVozd3NRalJPUkxJSldyeWdpRlFBVjUyb2tpYXQzVkQ4cXZlTzlhWXE3?oc=5",
+   "url": "https://www.utusan.com.my/rencana/forum/2026/12/hak-cipta-universiti-perlu-dikomersialkan/",
    "sumber": "utusan",
-   "masa": "2026-12-24T01:00:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-24T01:00:41Z",
+   "ringkasan": "Perbincangan mengenai harta intelek (IP) masih banyak tertumpu kepada paten, sedangkan universiti turut menghasilkan pelbagai aset hak cipta yang boleh dimanfaatkan industri.",
    "bahasa": "ms",
    "kategori": [
     "ipt"
    ],
    "jenis": "rencana",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
    "seksyen_rencana": "bahagian rencana"
+  },
+  {
+   "id": "5d95f02e3e90",
+   "tajuk": "Sekolah digital bukan sekadar teknologi",
+   "url": "https://www.utusan.com.my/rencana/forum/2026/12/sekolah-digital-bukan-sekadar-teknologi/",
+   "sumber": "utusan",
+   "masa": "2026-12-24T01:00:39Z",
+   "ringkasan": "Kecanggihan teknologi tidak sepatutnya mengurangkan masa guru merancang pengajaran dan mendampingi murid.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "isi_sokong": true,
+   "seksyen_rencana": "Forum"
   },
   {
    "id": "d6dcdd41a115",
@@ -6447,19 +6486,6 @@
    "tanpa_jam": true
   },
   {
-   "id": "9a925d8a2e9a",
-   "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-03T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "peperiksaan"
-   ],
-   "jenis": "berita"
-  },
-  {
    "id": "2a3e8cd45b6e",
    "tajuk": "Kertas SPM bocor: Pesalah wajar berdepan pendakwaan jenayah - Anuar",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTdYUmZUTUswazJPQW9qSnR0akx3OWs0X3dnTDRmWFZ4amtTS09kOFZFeFFSYVlKVTRNcXVoa0RPb0tuTmg5REtQMVhWYjFjei1nYjRfRDF6eGtfbU1peUZrWlBPNzZPeHp1MUpRa1RIRUJmN0VsVjRGZ25hVkNlbDFWSTE4NWpVWHZHN3ZXMjIzVUZHa0V6ZzlUNUNHdEh6clBaMTR1SDJKUUE?oc=5",
@@ -6498,6 +6524,19 @@
    "kategori": [
     "kementerian",
     "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "9a925d8a2e9a",
+   "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-03T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
     "peperiksaan"
    ],
    "jenis": "berita"
@@ -7374,14 +7413,6 @@
    "masa": "2026-12-24T01:05:00Z",
    "ringkasan": "KUALA LUMPUR, Dec 24 — Two 18-year-old students were killed and three others seriously injured after a car collided with...",
    "sebab": "tragedi atau jenayah tanpa kaitan pendidikan"
-  },
-  {
-   "tajuk": "Sekolah digital bukan sekadar teknologi",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOREU0bGdMUXFFRmRsZWxZa2lRY2Rubm93SUpCcXBzVmx4YkxEQ0xpd3I1VDFUNy14TFlOb1JhMUl6Y21KTjZxck8xRGZVWkRqakVPRWNTbVdyR0E5Vk1HUWhpSk9qbGJyZEFndTg4c1h6MEo1QktpaU9HRmk2UGE1M3RRdjcxVTJIM3pOc05tT3k5UQ?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-24T01:00:00Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan"
   },
   {
    "tajuk": "Duit simpanan habis, belanja sekolah belum ada",
