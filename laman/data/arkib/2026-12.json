@@ -2,6 +2,23 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "f5d2ea293917",
+   "tajuk": "Usahawan tawar inisiatif tusyen percuma untuk calon subjek penjadualan semula SPM",
+   "url": "https://www.bharian.com.my/bisnes/usahawan/2026/12/1774841/usahawan-tawar-inisiatif-tusyen-percuma-untuk-calon-subjek",
+   "sumber": "bharian",
+   "masa": "2026-12-24T13:45:55Z",
+   "ringkasan": "KUALA LUMPUR: Peluang kedua dalam peperiksaan mungkin menjadi penentu masa depan bagi sesetengah calon Sijil Pelajaran Malaysia (SPM), namun persediaan menghadapinya bukan sesuatu yang mudah, terutama apabila dibelenggu…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "54eaea04a371",
    "tajuk": "Fadhlina sumbang buku karya sendiri",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1774738/fadhlina-sumbang-buku-karya-sendiri",
@@ -15,7 +32,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "54eaea04a371"
   },
   {
    "id": "c2c4d6122f3d",
@@ -47,7 +66,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "54eaea04a371"
   },
   {
    "id": "46c27b31aecc",
@@ -113,8 +133,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "134a981c6dc0"
+   "kumpulan": "79cb84c1d759"
   },
   {
    "id": "aa15f0a2ac66",
@@ -149,7 +168,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "134a981c6dc0"
+   "kumpulan": "79cb84c1d759"
   },
   {
    "id": "6e89a38a40fc",
@@ -241,7 +260,8 @@
     "kementerian",
     "keselamatan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "1250e53dbb86"
   },
   {
    "id": "17ef604b61e8",
@@ -313,7 +333,8 @@
     "murid",
     "peperiksaan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "352d9c49ce01"
   },
   {
    "id": "7bd9da10a69b",
@@ -396,7 +417,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "3094c169be20"
   },
   {
    "id": "48a752cfb5b6",
@@ -448,7 +470,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "79cb84c1d759"
   },
   {
    "id": "5f2b9873e8ed",
@@ -573,7 +597,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "1250e53dbb86"
   },
   {
    "id": "352d9c49ce01",
@@ -627,7 +653,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "1250e53dbb86"
   },
   {
    "id": "929599627406",
@@ -644,7 +671,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "352d9c49ce01"
   },
   {
    "id": "54d8c61cce90",
@@ -661,7 +689,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "f48432d06b10"
   },
   {
    "id": "64133d577fe9",
@@ -692,8 +721,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "b22c597fd172"
+   "kumpulan": "f48432d06b10"
   },
   {
    "id": "f48432d06b10",
@@ -711,7 +739,8 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "b22c597fd172"
+   "utama": true,
+   "kumpulan": "f48432d06b10"
   },
   {
    "id": "d4a31a6fa8d0",
@@ -827,8 +856,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "05bc7a8b854a"
+   "kumpulan": "28287ba2dfda"
   },
   {
    "id": "0aa41477d586",
@@ -845,7 +873,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "05bc7a8b854a"
+   "kumpulan": "28287ba2dfda"
   },
   {
    "id": "b04e0defc766",
@@ -863,8 +891,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "b04e0defc766"
+   "kumpulan": "28287ba2dfda"
   },
   {
    "id": "28287ba2dfda",
@@ -881,7 +908,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "b04e0defc766"
+   "utama": true,
+   "kumpulan": "28287ba2dfda"
   },
   {
    "id": "90f982c4fae6",
@@ -1490,7 +1518,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "6be5f5b13b8a"
   },
   {
    "id": "bb6140e4182c",
@@ -6171,9 +6200,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
