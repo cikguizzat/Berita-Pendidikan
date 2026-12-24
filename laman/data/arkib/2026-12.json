@@ -2,6 +2,87 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "3094c169be20",
+   "tajuk": "Two UMT students found safe after going missing while hiking at Bukit Maras",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/24/two-umt-students-found-safe-after-going-missing-while-hiking-at-bukit-maras/248283",
+   "sumber": "malaymail",
+   "masa": "2026-12-24T01:19:00Z",
+   "ringkasan": "KUALA NERUS, Dec 24 — Two University Malaysia Terengganu (UMT) students, who went missing while hiking at Bukit Maras here yesterday, were found safe by a team of firefighters, with the assistance of members of the…",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "3094c169be20"
+  },
+  {
+   "id": "79cb84c1d759",
+   "tajuk": "Fadhlina tanggung kos pembedahan RM20,000 pelajar hidap skoliosis",
+   "url": "https://www.sinarharian.com.my/article/809857/berita/nasional/fadhlina-tanggung-kos-pembedahan-rm20000-pelajar-hidap-skoliosis",
+   "sumber": "sinar",
+   "masa": "2026-12-24T01:19:00Z",
+   "ringkasan": "NIBONG TEBAL – Menteri Pendidikan, Datuk Seri Fadhlina Sidek akan menanggung sepenuhnya kos pembedahan tulang belakang berjumlah RM20,000 bagi membantu seorang pelajar Tingkatan Tiga Sekolah Menengah Kebangsaan (SMK)…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "5f2b9873e8ed",
+   "tajuk": "Two UMT students found safe after going missing on Bukit Maras",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZHdoTDJjeDBfOTVNQW9LLXkwY0FOcDlTSm5vdkNpUFhYS2tubU9mSTFnaVRWYkhUQjNrZVZReVo5MVdyVlRzX2p5R1Vmam9lQVg1Y19aRVQzQktYN2wtX3B4VVVRb2xZM1pNejdvYXBYTnlGeVF0WHBtV2tKN2ZNUGJBUWZwQU05eHdoMmNvQ1hmUjdWWDVtTG5Ob2JkdlhkU2tpU2JJUGN4U3FHMFV5WkhR?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-24T01:19:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "kumpulan": "3094c169be20"
+  },
+  {
+   "id": "0bb9f37945d5",
+   "tajuk": "Hak cipta universiti perlu dikomersialkan",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUHIzQmFhR3ZRN1ROVWhqN2VMOGQzdy1mSjZwMzZncTVTbl9kNVRYOHJzM0Zhc0FRUnZfVzlrLVRsRlA5MVcxMFE5NURNQVRlelVWSzNYR3Q2Ti16V0ZMaEtRMlI4YTQzYlZ1cVozd3NRalJPUkxJSldyeWdpRlFBVjUyb2tpYXQzVkQ4cXZlTzlhWXE3?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-24T01:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "rencana",
+   "seksyen_rencana": "bahagian rencana"
+  },
+  {
+   "id": "d6dcdd41a115",
+   "tajuk": "Retired teacher in Batu Pahat loses RM987,782 to bogus share investment scheme",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/24/retired-teacher-in-batu-pahat-loses-rm987782-to-bogus-share-investment-scheme/248279",
+   "sumber": "malaymail",
+   "masa": "2026-12-24T00:55:00Z",
+   "ringkasan": "BATU PAHAT, Dec 24 — A retired teacher lost RM987,782 after falling victim to a bogus share investment scheme advertised on Facebook, which promised lucrative returns.",
+   "bahasa": "en",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "d6dcdd41a115"
+  },
+  {
    "id": "8957f5888f7e",
    "tajuk": "Nobel laureate Brian Kobilka inspires UM academics, students",
    "url": "https://www.nst.com.my/news/nation/2026/12/1605168/nobel-laureate-brian-kobilka-inspires-um-academics-students",
@@ -599,7 +680,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "d6dcdd41a115"
   },
   {
    "id": "e116acf710bd",
@@ -1809,9 +1891,9 @@
    "jenis": "berita"
   },
   {
-   "id": "d58c8afece9a",
+   "id": "26ede20d5e24",
    "tajuk": "Lupakan SPM demi adik-adik",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRFNKSl95TE5NU0d4ZFFiRjd1TGJLTTZ0ZkJfZmpfY281cWUwUlMyMTA4TkxSZmNzU1poUy0xd0FpSXEyWW9RbVc1VExla2MtR2l6V0JIaktBU01tZ2dNZi1UelZ6X3RZTVZtYlkwa2ZHbENGOWtZNy1udlhscTllZm85T1dtblp0alBaa2QzWHdYd9IBkgFBVV95cUxPRFNKSl95TE5NU0d4ZFFiRjd1TGJLTTZ0ZkJfZmpfY281cWUwUlMyMTA4TkxSZmNzU1poUy0xd0FpSXEyWW9RbVc1VExla2MtR2l6V0JIaktBU01tZ2dNZi1UelZ6X3RZTVZtYlkwa2ZHbENGOWtZNy1udlhscTllZm85T1dtblp0alBaa2QzWHdYdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2xCQVJ2M2tKcFlEeWV0SlE1cnB3UnB0VlRDRGpRck9PQzRYVERLSXVSOU9laGhuYzFUN0xfNnJDamdKYXByQ1FWa0FBaTBYVGNVODM3ajA4aDRtWV91dnBQU29FVkItNW96NldxOVAwUlQxZDJNeFdsZHFCTldKNmFYdk9ZRjBmdUVMWNIBkgFBVV95cUxPRFNKSl95TE5NU0d4ZFFiRjd1TGJLTTZ0ZkJfZmpfY281cWUwUlMyMTA4TkxSZmNzU1poUy0xd0FpSXEyWW9RbVc1VExla2MtR2l6V0JIaktBU01tZ2dNZi1UelZ6X3RZTVZtYlkwa2ZHbENGOWtZNy1udlhscTllZm85T1dtblp0alBaa2QzWHdYdw?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-21T01:57:59Z",
    "ringkasan": "",
@@ -2499,6 +2581,20 @@
    "kumpulan": "160d2c0e5f34"
   },
   {
+   "id": "64d15addc272",
+   "tajuk": "Waqaf An-Nur dan Larkin Sentral salur bantuan persekolahan, barangan dapur kepada 300 penerima",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOVAzSms4NnJCdlkzMmpRd2Y3NWdzTmhwT2tXdzlGVHpVdmNMLVZadm81Mlg3ZVB4aFFlbHFuSk9iM3RUdVhRQ21LRFpVeDR2MnBBWmpIcUJQU3VYcTVOcGJHM0l0NlF4QzY2bk9HbkVicTNSZTV6MkVqUGt4UGNyaDJneGcyT1RSbnJvZGp2Rm9qNzItSXVFNU1WY2hrUUpieGF6WG5pWlZIOEN5RDJ2U0ZnQ1E4YVF5dWptSG9R0gHDAUFVX3lxTE01ZjVKTVd3M082dlRqQnIydTBaOG5DejZQS2gtOTBPQWNtd2xkUHdCcmV1bUp4OU9IcWdoZ3ZfeVBDVW5HREhhNjFWRWRqemNyU2I5MlU1SzBKa0ZpNC01NXBWV2xXQU1lR2RGNTMwblNNNVYtLWQ1c3dQcVZhMnV1RENmYldEcTFKYjZVbXJBMGdURmd1YzkwVjFwWlp1aVdieGtzaVM2WWJrQkJtbkZiVWNRYWJIS0NoNUNJb3J3ZzdPZw?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-19T09:41:10Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "6c7e08b1d520",
    "tajuk": "ADTEC JTM Buka Kursus TVET Kepada Pelajar Lepasan Tingkatan Tiga Tahun Depan",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VQ3ZQVjRnQ2RVa3h6SXloanhrYUg1NnZ2UU9RNzZjbXdtQlpJZW13X0pxRE1kWmJjMEZxTVlIM0FtT3BLbWdUeFlIZ2UwTVZ3dmlidE5Tdk85a1VYUWc?oc=5",
@@ -2977,9 +3073,9 @@
    "jenis": "berita"
   },
   {
-   "id": "bf371989b6ac",
+   "id": "622894d2dc7a",
    "tajuk": "Fadhlina calls for more Malay-language science, technology books for young readers",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS196T2VKcDZpNmp3QzBxY3k4UmJMRl9OU0VXZS1hLW5OZGtmSmxHOGlIMk0yWjBPV2NWdnZYOVdnUXJObkstbjJXSC1wRnpmbVV4VktHbHgydzFpQVpVNGRkRVZKNlBQa2VKN3hoOWdoLU9rcE0xakcxbkg1cVJqdG4ya2NHbk5EbEhQQ0RTYTFUdDdwZlFsdUt2R0ZnVFBkUF9XMndkVm5MdEFabXNPNGNQNlVWZEpjbDBGV0pqbDg4dFB1cGhQWGFPdHrSAb8BQVVfeXFMUGxzdUN5TnJ1OU11dlIyWUFiMmpyR0d5MEhWeXhRRFlHYU9UVFVZNC1wQnFiSFZIZGFUVDZLMHlTVVVQdHctSTNwSzdFSTU2czFRU09XTU5TNUdYRDNYTWZNLWFDcTBGV2xXaG5GSjJ2MHlDeEVmejM5MjVhVlREMU5VbzEwNWhmR2RaSTJFRzRBZjRxLXloSXJmMEU1Y0RPYTg5OTVUanJ3V0k0eEpqNU1JaFNhOHljSm5nOVNoN2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdzd3OTNNOFdkR21EaktGR011aV9RR01UUzNqZXB6WHQ0RUFhcFl2QVhCVG8xU1ZPcThPMHRTUGdSSS1ocW04SDU2UWlKWU1KLWh5cmNieThFYV9IM1pkbGZCSjRWLURhejZ1aWwyOGdDYmlpY0ZySWpIRjlENU1uVHNpQ2Z4aTVaSEpkZ3I3RWVDSUhyVUJCV0pvNHZnR3kwbzFzaXJZUUlYUWZLbWJtZDNCUVg0d2VnWEHSAb8BQVVfeXFMUGxzdUN5TnJ1OU11dlIyWUFiMmpyR0d5MEhWeXhRRFlHYU9UVFVZNC1wQnFiSFZIZGFUVDZLMHlTVVVQdHctSTNwSzdFSTU2czFRU09XTU5TNUdYRDNYTWZNLWFDcTBGV2xXaG5GSjJ2MHlDeEVmejM5MjVhVlREMU5VbzEwNWhmR2RaSTJFRzRBZjRxLXloSXJmMEU1Y0RPYTg5OTVUanJ3V0k0eEpqNU1JaFNhOHljSm5nOVNoN2c?oc=5",
    "sumber": "nst",
    "masa": "2026-12-18T15:38:05Z",
    "ringkasan": "",
@@ -5574,6 +5670,19 @@
    "tanpa_jam": true
   },
   {
+   "id": "9a925d8a2e9a",
+   "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-03T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "2a3e8cd45b6e",
    "tajuk": "Kertas SPM bocor: Pesalah wajar berdepan pendakwaan jenayah - Anuar",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTdYUmZUTUswazJPQW9qSnR0akx3OWs0X3dnTDRmWFZ4amtTS09kOFZFeFFSYVlKVTRNcXVoa0RPb0tuTmg5REtQMVhWYjFjei1nYjRfRDF6eGtfbU1peUZrWlBPNzZPeHp1MUpRa1RIRUJmN0VsVjRGZ25hVkNlbDFWSTE4NWpVWHZHN3ZXMjIzVUZHa0V6ZzlUNUNHdEh6clBaMTR1SDJKUUE?oc=5",
@@ -5612,19 +5721,6 @@
    "kategori": [
     "kementerian",
     "keselamatan",
-    "peperiksaan"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "9a925d8a2e9a",
-   "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-03T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
     "peperiksaan"
    ],
    "jenis": "berita"
