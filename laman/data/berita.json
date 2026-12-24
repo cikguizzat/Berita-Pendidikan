@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-24T22:41:17Z",
+ "dikemaskini": "2026-12-24T23:41:19Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 295
+   "bil": 296
   },
   {
    "bulan": "2026-11",
@@ -115,7 +115,7 @@
   }
  ],
  "isu": [
-  "352d9c49ce01",
+  "9c2d0aba886c",
   "28287ba2dfda",
   "0a506be57e8a",
   "013456ee624b",
@@ -793,6 +793,24 @@
  ],
  "berita": [
   {
+   "id": "e2f2ae016815",
+   "tajuk": "Radzi terima maklum balas KPM benarkan calon SPM pakai baju biasa",
+   "url": "https://www.sinarharian.com.my/article/809960/berita/nasional/radzi-terima-maklum-balas-kpm-benarkan-calon-spm-pakai-baju-biasa",
+   "sumber": "sinar",
+   "masa": "2026-12-24T23:32:00Z",
+   "ringkasan": "SHAH ALAM – Calon Sijil Pelajaran Malaysia (SPM) 2026 yang menduduki peperiksaan bertulis pada Januari depan dibenarkan memakai pakaian biasa yang kemas dan sopan.",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "f5d2ea293917",
    "tajuk": "Usahawan tawar inisiatif tusyen percuma untuk calon subjek penjadualan semula SPM",
    "url": "https://www.bharian.com.my/bisnes/usahawan/2026/12/1774841/usahawan-tawar-inisiatif-tusyen-percuma-untuk-calon-subjek",
@@ -1129,7 +1147,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "352d9c49ce01"
+   "kumpulan": "9c2d0aba886c"
   },
   {
    "id": "7bd9da10a69b",
@@ -1412,8 +1430,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "352d9c49ce01"
+   "kumpulan": "9c2d0aba886c"
   },
   {
    "id": "9c2d0aba886c",
@@ -1431,7 +1448,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "352d9c49ce01"
+   "utama": true,
+   "kumpulan": "9c2d0aba886c"
   },
   {
    "id": "e9ba8cd78640",
@@ -1467,7 +1485,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "352d9c49ce01"
+   "kumpulan": "9c2d0aba886c"
   },
   {
    "id": "54d8c61cce90",
@@ -2584,9 +2602,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9c1026ed2598",
+   "id": "18163cd39e63",
    "tajuk": "Remaja berhenti sekolah demi jaga adik-adik selepas bapa sakit dibantu sambung belajar",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVE1ZlAwNEx1M3pITG9ENDF2NWxzSVNtbk1RN0QyLU9rVTNmWEVIc2RPYWMtRUgxUEwtSzdTMlRXQXk5SHB3a1piX2piSzZuMWwzc1NMZi1oRFBnWGdjMVdGOTZRdkVTMmJNMGJJbzVJZi03QmRfaldEMGM5SEtvVDJpLWNmYnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbV9oeGo5blNXdzNEc2pMMUdmYTJWcWIzNUFQNVZNMElhLVdEM0FfcGEyb0k1QTZPWDR4UHNLaDZhdmRodXBYcjVjdEZsLUU5OW1FS0Y4a2w2MENaQ05FRDBEYTRVdmxJZE96V240OW5nbmh4T2FKeDZpOE94WTNyX0JWc1RRbWpjdElVc2gtbEFkMVlvN2lEajVZWllKYWpzclBmejlSUGVKR2dfc0ZFMWtfc1plazZsUlItVWV30gHDAUFVX3lxTE0xTFBBTDlLc2FkUDAtVlhoMk5CRi0xb3UxQWQwVlZzcmttRFRFaTZVNnBKLXd1WGVEZklSSUF1RDh1N1RZU3NaRkNPYUNrM0JqRkZNMmJ2dkxuanFXNVFfMm9kaFZkNzVrWUFOUEZIbG45dGQ4YWdzcTF6VVg4WWZWazRoRTVhYTcxSUg0c3FGUnRWdmVqMTR1VEtaaFhHQk1OMGZpZk1IeHhUcl8xaVVJTkxxZlZ3X25MVGtkdXg1czF3RQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-22T02:20:04Z",
    "ringkasan": "",
@@ -4113,9 +4131,9 @@
    "jenis": "berita"
   },
   {
-   "id": "f45acfe5a411",
+   "id": "97225342afca",
    "tajuk": "Fadhlina tekad pastikan projek sekolah terbengkalai tidak terus tertangguh",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV0c5UHdOSWpWZ1habjdsTjJvWG12amZELUQ5OWtjZVQ3elM5bVVyT1BQcXEzM1JfaC1SOE82VFBaelQ5ZUdPanJwaGhXS3p5Vm1aNXkwalBNNDRMSm9Xa0d3SVlieWNDd0xEam9yYzRfcWpkU1VNeHVWM3dmZU9IdDlUYTlScUwzeE9FSDZXZG1ad1RmdTdSOFNxVDJ4eFFWNkdpWGNDd2Vac0dPVl9GMVhudFVDYXFNMnExX3UzU3pqeS16TmwwdWJiSE14QWd0MkFoczdR0gHIAUFVX3lxTE8zamY5UGc5STJSUk5weXRnUFR6WVhXd214cTZTTVpKYkxYYkxTRWxpMUtVd2FZQXhESzVUY0YyLVJIQmIwck1KeHF1bExKRFlsLV9xQUVkYzFsN3JsUXZyQ2xIbHJvS05vd3dRYVFpWHBxQ1VPZHVxajRVRlhBc1Q5ejRHdXhwd05Cbnh4dWxfd3pVMnptNmRTZnFzZzh2a0xYQmZWV19LMGFNdE5Femk2a09oTmI4VndMdFZsQ2RfMmtKRkZuQVNu?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2dub2RNZlh4NHJmeG90bEt4dWJfOFc5aXE5Nm8yajZuTHp1RXVKYU8zSDBHMTkyd293UlNfbzd4WlZKcmVyckhfdXBtalAyd3JSNnpTd2Q1eHZFQ2ZzZzNuMWJZM0hGODlDaTd6VHBfU0hldmZLVUhrcXZhdUtlSkhqNTA5a19NWGRPdUh2Mm0yUmc2V3FOSURWNXRlVG1wVG5MY1ZEYndFNEhYV2x6bkxfaEI4Y05UTjdBSk9kWWJpLU3SAcgBQVVfeXFMTzNqZjlQZzlJMlJSTnB5dGdQVHpZWFd3bXhxNlNNWkpiTFhiTFNFbGkxS1V3YVlBeERLNVRjRjItUkhCYjByTUp4cXVsTEpEWWwtX3FBRWRjMWw3cmxRdnJDbEhscm9LTm93d1FhUWlYcHFDVU9kdXFqNFVGWEFzVDl6NEd1eHB3TkJueHh1bF93elUyem02ZFNmcXNnOHZrTFhCZlZXX0swYU10TkV6aTZrT2hOYjhWd0x0VmxDZF8ya0pGRm5BU24?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-19T05:32:16Z",
    "ringkasan": "",
