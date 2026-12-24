@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-24T10:41:20Z",
+ "dikemaskini": "2026-12-24T11:41:20Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 302
+   "bil": 303
   },
   {
    "bulan": "2026-11",
@@ -115,9 +115,9 @@
   }
  ],
  "isu": [
-  "20881889aa9d",
   "0a506be57e8a",
   "013456ee624b",
+  "20881889aa9d",
   "7bd9da10a69b"
  ],
  "jejak": [
@@ -291,7 +291,7 @@
         },
         {
          "tajuk": "SPM paper leak: Three teachers' bail applications to be heard on Monday",
-         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTNmSVpoWHlBMWh4UE5PVm8tOXhSbHJGbzRubDJLN3hUZ21NWGhVbUhFd1NZQV91M2ZjNGNBa29yaV9sNkhjNnpvWkJ5ZFYxSmNibWE5S2RQS0dqTWJHZzVHaVNodXluMW56c1A1UVVEU1A5dVRWekllOTE3a3dGUEE0V3RpRGNTZU1fek9GbnBuYnlnREVnc25XNThibUdzM0cxMWJCajlBM1dhM1duVk10UFVmY0I3MTZJbjlRX2hBblBBM3Iw0gG6AUFVX3lxTE9mZUphTDU3ODgtdWhxYTVGX1Z2V2xtVWVOQU1wbFNJd0FKQlo4dDBkVXhVYjhyWTV6WE1wcHVsalBBQmZ1TjV6NTlkc25UZktkNUZ3TmlSNGVDclNleVNfdWl1cElIaW5hQ2NLU19wYlVqLWQ4RUZnaFp3Mk1mY2gwTk5HTTdiOWVNN3drcjFQRnlMamh1c2swSUlDN2FUeXFiRnRTQXFZVGwySEVOb2RjNzBOcWZLX0ZiZw?oc=5",
+         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHZoRVIyOXJPc2FpZXBhYkN4RzlkMk0xa0MtYXlSZkhBSTcxSElydVJVUFk0ZmxhNU1SMGJEcWJTalJ2WFprdlMzMDYxNTFIblVBQXMtc2U1SnhpUUt2RHZFWGE3eGlHR18yenRqUEtuWUdDRVVmMEswb2pSekdKeVNzWjlVQ2dPM3VrRFVTa0xncFlFVGkwX0VDeEpfX09DeEN3ZUpNd1BCdGVXSVJrTkhXdTbSAboBQVVfeXFMT2ZlSmFMNTc4OC11aHFhNUZfVnZXbG1VZU5BTXBsU0l3QUpCWjh0MGRVeFViOHJZNXpYTXBwdWxqUEFCZnVONXo1OWRzblRmS2Q1RndOaVI0ZUNyU2V5U191aXVwSUhpbmFDY0tTX3BiVWotZDhFRmdoWncyTWZjaDBOTkdNN2I5ZU03d2tyMVBGeUxqaHVzazBJSUM3YVR5cWJGdFNBcVlUbDJIRU5vZGM3ME5xZktfRmJn?oc=5",
          "sumber": "nst",
          "bahasa": "en"
         },
@@ -331,7 +331,7 @@
       },
       {
        "tajuk": "More support for Perak SPM candidates ahead of resit",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcGMyeE1IVXZTYWc0Z1BIWjRCWnlrSFotZ3RTUVFPbjVfZDVZdWVhR0RQb0hvNUNIV1dFVTVjWmZJMDhRblU0RGlINlBiU0lHalkwV0pWU2JJYzhETXp2MXhRQVNveGpPUUEyMUpGN2FNamxqU3hjNnJpVEl6ZklvdzhNaW5UNWxVNEkwX3dkU0xwd3JPaUtSN09vWmnSAaIBQVVfeXFMTm5Cc0x5MVJ4YXhkNHhoSUxTUEFyeUkzbXZsbVpEajBPdWJnQzNkdGg5MUVpektydFpFYUpsaXdoUEgzUVVfazQwV1BncW1Jbm1DLVhXem9FbDB0RloyYkRCYmQ4blRlOTNzb1dCUllvaEhHU3NNZ0lSLWl2WHptV1dMSktzZDBDLUJCMkZ5TmxXcjdmdFE3SHV2Sms5ZEE3enBn?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUnlJdjMxRFhiQWNVVGxqdVdPeTI0R0E5WHA1Sks1Y2VibjR3V2dIMGlmNHBVQUJ2eE92LTM0aGlxYy11dVdKVTluMjNqMGxYTllwc0FTTmMwblZZUlhyTHBmeUg2SjB3ZUNJN2R0R19Tc3htTzMtQUIzdi14ZV9qR2V6ajBHOXlCQ0JBV3RZeXZ3YVZDXzc3TVZGR1RYNEdhbjc1T3lUQUZNMGhHTUlr0gGiAUFVX3lxTE5uQnNMeTFSeGF4ZDR4aElMU1BBcnlJM212bG1aRGowT3ViZ0MzZHRoOTFFaXpLcnRaRWFKbGl3aFBIM1FVX2s0MFdQZ3FtSW5tQy1YV3pvRWwwdEZaMmJEQmJkOG5UZTkzc29XQlJZb2hIR1NzTWdJUi1pdlh6bVdXTEpLc2QwQy1CQjJGeU5sV3I3ZnRRN0h1dkprOWRBN3pwZw?oc=5",
        "sumber": "nst",
        "bahasa": "en",
        "lain": []
@@ -472,7 +472,7 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 17,
+   "laporan": 18,
    "portal": 10,
    "hari": [
     {
@@ -529,6 +529,19 @@
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkZ4dzNqTVNIRVRQRjc0bFdpSGxwaU9HanRMQ2RvQTcxNTNiX2txQndNU0FDRF8xQ0NRc2oxQy05dWF4M3o0dDU0M01FVDMwWTdWR2NDa1p1SWNQRTVsWFJLMVFvMXdoTEhiMUpSdWZtN0JHaEhWeTJFejdKX2FTcEM5NFBRRmhYY0FpT0R6OTRPSG5hT05KdWdTbUlLemNkZmc?oc=5",
        "sumber": "awani",
        "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
+    {
+     "tarikh": "2026-12-20",
+     "peristiwa": [
+      {
+       "tajuk": "Year One at six: The big questions about starting school younger",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHg5bXVNRlZfR1QwWjc4clNac1gxNkwtV0lYekN2OGRpSlROT19OeXFlSlNIQnNOUHBBek5yNDNBcldxd0tFem54TF9zeUpOc3pRY1lWSXBPV1Q2QmtIT0pzT0dLN2U3Mjd6dzBaR2RTMkxTaGI0Y09fXzN3blMwX2luN0NZd2RONmd1QmRsMU5oUEJVaEdOWXBCMzJCTTROVnVfQzFNVTc5VXdmamxaQ3FR?oc=5",
+       "sumber": "thestar",
+       "bahasa": "en",
        "lain": []
       }
      ],
@@ -729,7 +742,7 @@
      "peristiwa": [
       {
        "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
        "sumber": "hmetro",
        "bahasa": "ms",
        "lain": [
@@ -1958,15 +1971,16 @@
    "kumpulan": "013456ee624b"
   },
   {
-   "id": "4cc1d1553a60",
-   "tajuk": "Hebahan Permohonan Bantuan Kewangan Orang Kurang Upaya (BKOKU) Bagi Pelajar Baharu Sesi Akademik 2026/2027",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTk5JWWFDeEluQVBJVHhtVmJLZGVvaUNvVXo1UWdtU0h1N0pyUk9QV0l2OWJnTnNhaUVkYjVKZGFuYjkzeTUzVlE3OHlia2JzcmpGcExfOHlqVkxkWXZSU0I0MW9aYWNQVXYzWlRWVmQ3UWVhNHFSaWtjOTFoZ0dJQmRmY005djF4NWlDdUNuVnhObm1SWU54SVROT1lvRTUyQ20tVlRnY2VGMFBRbVcwQkZ4NV9wdDF5R1BWdDRFT0RTMUlOSmxabDFqaW5UZzZGTi1keUw2WEdsNkk?oc=5",
+   "id": "f3e95fcf3aea",
+   "tajuk": "MoHE - Hebahan Permohonan Bantuan Kewangan Orang Kurang Upaya (BKOKU) Bagi Pelajar Baharu Sesi Akademik 2026/2027",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeWFrRXUwc3p0V1BMXzd0RVh2cVBUT21iLUFfMW1DZlFjR0pwTWpEZDhtb29KTERyMGdCNnNVa2IwQ2VuTjNxRHZSb1pRYUc2anpQNUxENnVXUHQ3cDhuQkkxMnBoRE9LLWZLM3ZCU0oxelRYLWUtWldDeTkxMU9XU2JWQVNndFMtOFZDSUpROHZzaXZWUHdsaEctVnFOM3BHaFRISFFlN2pDVEg5QTNQNlB5Q09fOXV1S3pfdE9VaFZqUXE2Vk1qcG96ZG5WQnZrWFptbFRfc1A0ZU9iYzV3R213?oc=5",
    "sumber": "kpt",
    "masa": "2026-12-23T01:30:55Z",
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
     "murid",
+    "ipt",
     "bantuan"
    ],
    "jenis": "berita"
@@ -3638,6 +3652,19 @@
    "kumpulan": "adc8b303fa9e"
   },
   {
+   "id": "f60cc5d10563",
+   "tajuk": "Year One at six: The big questions about starting school younger",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHg5bXVNRlZfR1QwWjc4clNac1gxNkwtV0lYekN2OGRpSlROT19OeXFlSlNIQnNOUHBBek5yNDNBcldxd0tFem54TF9zeUpOc3pRY1lWSXBPV1Q2QmtIT0pzT0dLN2U3Mjd6dzBaR2RTMkxTaGI0Y09fXzN3blMwX2luN0NZd2RONmd1QmRsMU5oUEJVaEdOWXBCMzJCTTROVnVfQzFNVTc5VXdmamxaQ3FR?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-19T23:49:17Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "1af94fe832e1",
    "tajuk": "KPM selaras aduan prasarana sekolah, tindakan segera diambil",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTjJ6NlVYbTY4ZlE3X3NaZXdUNkhzN1ZuTUVHQ2FJT21XczZ4Vy1uNFBpZXdSZUJtNXdDcW5ER0tzNThYMV9qendPOU9hNWQwVzlLVnctTjlSUGtLUUhwcTdlR21RaUthZjFndGVHaGFPakdyVm9mZW1ZeXlIeEo2aWk1YUVWTWJKakFOOVFjdDE1eXplTDZn?oc=5",
@@ -4460,9 +4487,9 @@
    "jenis": "berita"
   },
   {
-   "id": "8b4356e0b470",
+   "id": "6e64b1af2172",
    "tajuk": "SPM paper leak: Three teachers' bail applications to be heard on Monday",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTNmSVpoWHlBMWh4UE5PVm8tOXhSbHJGbzRubDJLN3hUZ21NWGhVbUhFd1NZQV91M2ZjNGNBa29yaV9sNkhjNnpvWkJ5ZFYxSmNibWE5S2RQS0dqTWJHZzVHaVNodXluMW56c1A1UVVEU1A5dVRWekllOTE3a3dGUEE0V3RpRGNTZU1fek9GbnBuYnlnREVnc25XNThibUdzM0cxMWJCajlBM1dhM1duVk10UFVmY0I3MTZJbjlRX2hBblBBM3Iw0gG6AUFVX3lxTE9mZUphTDU3ODgtdWhxYTVGX1Z2V2xtVWVOQU1wbFNJd0FKQlo4dDBkVXhVYjhyWTV6WE1wcHVsalBBQmZ1TjV6NTlkc25UZktkNUZ3TmlSNGVDclNleVNfdWl1cElIaW5hQ2NLU19wYlVqLWQ4RUZnaFp3Mk1mY2gwTk5HTTdiOWVNN3drcjFQRnlMamh1c2swSUlDN2FUeXFiRnRTQXFZVGwySEVOb2RjNzBOcWZLX0ZiZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHZoRVIyOXJPc2FpZXBhYkN4RzlkMk0xa0MtYXlSZkhBSTcxSElydVJVUFk0ZmxhNU1SMGJEcWJTalJ2WFprdlMzMDYxNTFIblVBQXMtc2U1SnhpUUt2RHZFWGE3eGlHR18yenRqUEtuWUdDRVVmMEswb2pSekdKeVNzWjlVQ2dPM3VrRFVTa0xncFlFVGkwX0VDeEpfX09DeEN3ZUpNd1BCdGVXSVJrTkhXdTbSAboBQVVfeXFMT2ZlSmFMNTc4OC11aHFhNUZfVnZXbG1VZU5BTXBsU0l3QUpCWjh0MGRVeFViOHJZNXpYTXBwdWxqUEFCZnVONXo1OWRzblRmS2Q1RndOaVI0ZUNyU2V5U191aXVwSUhpbmFDY0tTX3BiVWotZDhFRmdoWncyTWZjaDBOTkdNN2I5ZU03d2tyMVBGeUxqaHVzazBJSUM3YVR5cWJGdFNBcVlUbDJIRU5vZGM3ME5xZktfRmJn?oc=5",
    "sumber": "nst",
    "masa": "2026-12-18T08:35:40Z",
    "ringkasan": "",
@@ -4819,9 +4846,9 @@
    "kumpulan": "ca9da4915f20"
   },
   {
-   "id": "91653f39bd37",
+   "id": "2a67c18ed9ef",
    "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T00:55:19Z",
    "ringkasan": "",
@@ -4832,7 +4859,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "bedc80fa5817",
@@ -4892,9 +4919,9 @@
    "lokasi": "my"
   },
   {
-   "id": "a1ada99d74a3",
+   "id": "c7080f498ac0",
    "tajuk": "More support for Perak SPM candidates ahead of resit",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcGMyeE1IVXZTYWc0Z1BIWjRCWnlrSFotZ3RTUVFPbjVfZDVZdWVhR0RQb0hvNUNIV1dFVTVjWmZJMDhRblU0RGlINlBiU0lHalkwV0pWU2JJYzhETXp2MXhRQVNveGpPUUEyMUpGN2FNamxqU3hjNnJpVEl6ZklvdzhNaW5UNWxVNEkwX3dkU0xwd3JPaUtSN09vWmnSAaIBQVVfeXFMTm5Cc0x5MVJ4YXhkNHhoSUxTUEFyeUkzbXZsbVpEajBPdWJnQzNkdGg5MUVpektydFpFYUpsaXdoUEgzUVVfazQwV1BncW1Jbm1DLVhXem9FbDB0RloyYkRCYmQ4blRlOTNzb1dCUllvaEhHU3NNZ0lSLWl2WHptV1dMSktzZDBDLUJCMkZ5TmxXcjdmdFE3SHV2Sms5ZEE3enBn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUnlJdjMxRFhiQWNVVGxqdVdPeTI0R0E5WHA1Sks1Y2VibjR3V2dIMGlmNHBVQUJ2eE92LTM0aGlxYy11dVdKVTluMjNqMGxYTllwc0FTTmMwblZZUlhyTHBmeUg2SjB3ZUNJN2R0R19Tc3htTzMtQUIzdi14ZV9qR2V6ajBHOXlCQ0JBV3RZeXZ3YVZDXzc3TVZGR1RYNEdhbjc1T3lUQUZNMGhHTUlr0gGiAUFVX3lxTE5uQnNMeTFSeGF4ZDR4aElMU1BBcnlJM212bG1aRGowT3ViZ0MzZHRoOTFFaXpLcnRaRWFKbGl3aFBIM1FVX2s0MFdQZ3FtSW5tQy1YV3pvRWwwdEZaMmJEQmJkOG5UZTkzc29XQlJZb2hIR1NzTWdJUi1pdlh6bVdXTEpLc2QwQy1CQjJGeU5sV3I3ZnRRN0h1dkprOWRBN3pwZw?oc=5",
    "sumber": "nst",
    "masa": "2026-12-17T22:00:41Z",
    "ringkasan": "",
@@ -4905,7 +4932,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "a1ada99d74a3"
+   "kumpulan": "c7080f498ac0"
   },
   {
    "id": "b3ce120ea085",
@@ -4947,7 +4974,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "7a877e80758c",
@@ -4975,7 +5002,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "9d483b97d40b",
@@ -5556,7 +5583,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "a1ada99d74a3"
+   "kumpulan": "c7080f498ac0"
   },
   {
    "id": "87751fb68406",
@@ -6995,9 +7022,9 @@
    "tanpa_jam": true
   },
   {
-   "id": "f03c6b964798",
+   "id": "9a721dd09a0e",
    "tajuk": "500 murid di Kelantan bakal terima kasut sekolah menerusi Selangkah Berkat",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0ZBMk5VdnVLNjVJTnZOU1A4VGUxREFhakQ4YWdJZ1JUa2M4R0hGUWVOa2VMeEhMTFpDRTl2RmJqaE45U0daMWY5RFN1LUFyZlJQQlpWb1NiTk0tYjJsb05FOTQ1cTlsWEhHZ0dRMGUyS19nMHZZaGs4UHZUMnA1QThIMWRLT1BRWjFLSUp3aFI1eW1GZWZ5ZkhIcWpfSDZiSGU5SlR0NVZGQ0NyRHVaVndDTzU0cjlqNDc0dTN3cGdGcVZmTU9nNzBRakJ1Z3V6cG93WTR30gHIAUFVX3lxTE5HZGkzbjFZU2JKWGZzVXoxMW9wVGpGQ1dXbV9GOG5Nc1B4Z3FQd3k1NFFCM2M3TkI1QS1SWldlZS1SSVAzd1loUG9QS0sxY04tNml6NXJKcUNWeEphMUJGX0c5cm5XTk9uLVliVkdNRG5JaW9vWDdtQUJPd3hXUGNQN0k5LWREd0g3U1plX2xLMkdNZDYyaWdrRUREWW5TVlU4ZnB2cTNSV2dqbE5RdUxteEhxUHNiR3p6N09kYTJibVRkLTc1UWpP?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWlVyT2Y0aGtzTlUyZF9lMnVRZURRTWdjWkRPY3c4TXhiM2xSTVJET01jc1Q0YTk0MjJKWUc2MFVNa1dGV0tRLXAtX01PRW5pODBjeWdPcmxQMm9jaU5uX0I3dy1PSFVIVFlIMmdJWDJaRmc4YWJET3JuR2ZsUFRjcWpCZWpwYUdBSlJhdzh0WEptSFpPS0Uya1dvV3gtV0ZpbmxvWWxJOFFfVE9MbFJIaDcwOENkNWlqaUxNUHFiR21pTEnSAcgBQVVfeXFMTkdkaTNuMVlTYkpYZnNVejExb3BUakZDV1dtX0Y4bk1zUHhncVB3eTU0UUIzYzdOQjVBLVJaV2VlLVJJUDN3WWhQb1BLSzFjTi02aXo1ckpxQ1Z4SmExQkZfRzlybldOT24tWWJWR01Ebklpb29YN21BQk93eFdQY1A3STktZER3SDdTWmVfbEsyR01kNjJpZ2tFRERZblNWVThmcHZxM1JXZ2psTlF1TG14SHFQc2JHeno3T2RhMmJtVGQtNzVRak8?oc=5",
    "sumber": "hmetro",
    "masa": "2026-11-29T08:00:00Z",
    "ringkasan": "",
@@ -7736,6 +7763,14 @@
  ],
  "ditolak": [
   {
+   "tajuk": "MAHSEL Cares - Kongsi rezeki sempena pembukaan sekolah",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONVQzeXc5clZtaGdnZUdpVzZHcDduS3l3Ym5ocmpWMzM4UUh2NVkzdkZJcEx1TXJsRlB6c2dMOGtiV2RzemdqSkV6TTNwcEctckZFQWh1WVhTZ0k3Y2pSdDl5by0tdnZBXzZFT3FZQlJaREpIdHYtSjI2VXN6V1RHSFhoQ3V4TkVwMWdiYnFCbWlFOWZmYnlKdW1qMHNTbmNxTDNtbVRNeTZ5V1JnV1U3MnFDOUlHVG94VGxveXZn0gFoQVVfeXFMTXlCalZSOU1WRkNVRm1ONl9IazhOTzVMY3dxN1czanIxcnNQUUlkckcxeTBGOVJtdVM1QTVTY2JNNDlsN3ZmblNZY2pjUFF2X2JUb3JaRTE2T2VmRWsxQzFrSTZUNnJBbDE?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-24T09:21:45Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
    "tajuk": "Godam sistem, ubah markah pelajar, ponteng kerja",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUE9EQTFkc2pobVRxMDYxdFBfaHU2MURUbUZvd0VjRnZpVkZZZmZnRi1DT0hVSl8xbVhwcHlzaXNVSnAzeU1BTXRTTzhxN1h5bWY5NjNWQWJMbGJGcHhDY1A1OVMyY182ZEZzeERXcFFoNDI2VHNRWXdYYnZnVU1JeG5XRTdZdw?oc=5",
    "sumber": "awani",
@@ -7949,6 +7984,14 @@
    "sebab": "tiada kata sokongan",
    "disemak": true,
    "isi_sokong": false
+  },
+  {
+   "tajuk": "Delhi Transport Corporation bus tragedy: A brother’s sacrifice, a student’s dreams and families torn apart",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSTNWU29RVmN2cFAwR1hoZUllMjZLenNSbVVtWllmVkVKN1gyN0JZa0NGRGU2ZDVqUExBZWNDU3A3N3NyaWROSmRGcjRDWTVuVDFPWHB4Y1JQc2x4X09lOVQxeHVKN0xScHo3M0xfN0owMlI0T0lrWXNYa0FXS0h3SmxMTWh0Rm1tbVJxaEZwcUF1YzJQY21wOS1uR3NUbmJnN1p5V3ZwQ1MtdWs5WW9GelZYMXBvcTYtTC1oaXFneTROakRyTWFEQ2JBMnk0enBDRURkNG5WZE9SYUFVZmtTOUdxSTFRYUp6SDNxSGp0RVI1LWt3azEwSw?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-22T10:17:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
   },
   {
    "tajuk": "Pelajar UiTM lemas ketika mandi sungai bersama tiga rakan",
