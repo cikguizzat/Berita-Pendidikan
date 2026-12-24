@@ -2,6 +2,36 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "bba818bb2943",
+   "tajuk": "PTPTN tawar penangguhan bayaran balik, ansuran minimum RM50 sebulan",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452704/ptptn-tawar-penangguhan-bayaran-balik-ansuran-minimum-rm50-sebulan",
+   "sumber": "hmetro",
+   "masa": "2026-12-24T10:25:14Z",
+   "ringkasan": "Kuala Lumpur: Peminjam Perbadanan Tabung Pendidikan Tinggi Nasional (PTPTN) yang layak boleh memohon penangguhan bayaran balik pinjaman atau bayaran balik minimum RM50 sebulan mulai semalam hingga 31 Mac depan, termasuk…",
+   "bahasa": "ms",
+   "kategori": [
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "98e02b679a45",
+   "tajuk": "Melaka Salur Bantuan Persekolahan RM84,400 Di Hang Tuah Jaya",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZRU9zM1lvQ2tOc2FyT0JMSzhQczlNbTlZNGdZMkxqek8zTmJMWURBV3N4VEF5cFdrSXFnNmZwRmZqT3I4ZGhXNDZSM09QNWM3TkNfU3V1ZWNmaWFnS1E?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-24T08:45:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "134a981c6dc0",
    "tajuk": "Fadhlina to bear full cost of student's RM20,000 scoliosis surgery",
    "url": "https://www.nst.com.my/news/nation/2026/12/1605525/fadhlina-bear-full-cost-students-rm20000-scoliosis-surgery",
@@ -66,6 +96,20 @@
    "kategori": [
     "murid",
     "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "37a1c597083a",
+   "tajuk": "40 murid SK Rumbia berakhlak terpuji diraikan, ganjaran basikal menanti!",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRXNpMmd1MmhCdmhTTk1nQUhiUEpCeEtYU3E3bXBONXZGWFYxTTFUTE5ZN1JiLWx3M2doUW9takFSTGxFNEpQSC1ya3FHT0o2cVEtb2JjckdhYlV4OFBROUJhYjNDa1pDVlJqWTZSR1dMWmkxRE5JYm9UU2RqRDFBUXZkczNjREs3TmN6dGh6WVdBaFpHN0hrWDh0TXVjVGhrTF9Zc2Q2QTU5MGw1dU1CQWdqaVRNWnktOVR6TWVkdE83S3duN0NaS21yR1YtX0NkOElub2RvZjhhR0di0gFoQVVfeXFMTkNzSk55SkY3RVVsSkRYM2N5N1pERjBRT09WZlhDSXBmZW5CTEpncUNIb0dNTVFieVBXOXQ4Si14d2FMTFlGeWlxVlpFYnlFT2d5YjdCYk9nNW0tajhZbk5UMVlBMDNGLWw?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-24T06:33:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
    ],
    "jenis": "berita"
   },
@@ -1064,6 +1108,19 @@
    "bahasa": "ms",
    "kategori": [
     "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "6adb62f8b776",
+   "tajuk": "Tarikh pendaftaran & kemasukan sekolah menengah",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNenRVaTBMeWhwMzR2LTFGSEJjUk43dEdjRVpvTVlJRzhFTDc2VXdBRWZSUFRlMDUwcDVwRGthZzVrTG4wbmVhY0RtX3M3U1JjbVNDV051ZHNPS2tpbmlYWDVRM0xZUy1hQnJqXzJoSm5lYURFV3dUa2ZxTndPMV9zNy1wd2czdTZwdEI4ZF82X0R0SjNlXzJPaENlNjk2YjF3aTRkNXhxdHp2OUJ3YzdkTWd2YkzSAWhBVV95cUxPWXVJZWw4TEhON1Q1RTF4TS1HVHQ0RHRFdHo0QWVsV3JJNW1VdWVNQ2tZaFVDM2J5QUhsYmNscHhsNHloRjI4dkF3a19DZmRKNUpqWU9pQlVnMDdCc3ZGMjdQX1RJN2RYTQ?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-23T03:02:24Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
     "sekolah"
    ],
    "jenis": "berita"
@@ -3619,9 +3676,9 @@
    "jenis": "berita"
   },
   {
-   "id": "6e64b1af2172",
+   "id": "8b4356e0b470",
    "tajuk": "SPM paper leak: Three teachers' bail applications to be heard on Monday",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHZoRVIyOXJPc2FpZXBhYkN4RzlkMk0xa0MtYXlSZkhBSTcxSElydVJVUFk0ZmxhNU1SMGJEcWJTalJ2WFprdlMzMDYxNTFIblVBQXMtc2U1SnhpUUt2RHZFWGE3eGlHR18yenRqUEtuWUdDRVVmMEswb2pSekdKeVNzWjlVQ2dPM3VrRFVTa0xncFlFVGkwX0VDeEpfX09DeEN3ZUpNd1BCdGVXSVJrTkhXdTbSAboBQVVfeXFMT2ZlSmFMNTc4OC11aHFhNUZfVnZXbG1VZU5BTXBsU0l3QUpCWjh0MGRVeFViOHJZNXpYTXBwdWxqUEFCZnVONXo1OWRzblRmS2Q1RndOaVI0ZUNyU2V5U191aXVwSUhpbmFDY0tTX3BiVWotZDhFRmdoWncyTWZjaDBOTkdNN2I5ZU03d2tyMVBGeUxqaHVzazBJSUM3YVR5cWJGdFNBcVlUbDJIRU5vZGM3ME5xZktfRmJn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTNmSVpoWHlBMWh4UE5PVm8tOXhSbHJGbzRubDJLN3hUZ21NWGhVbUhFd1NZQV91M2ZjNGNBa29yaV9sNkhjNnpvWkJ5ZFYxSmNibWE5S2RQS0dqTWJHZzVHaVNodXluMW56c1A1UVVEU1A5dVRWekllOTE3a3dGUEE0V3RpRGNTZU1fek9GbnBuYnlnREVnc25XNThibUdzM0cxMWJCajlBM1dhM1duVk10UFVmY0I3MTZJbjlRX2hBblBBM3Iw0gG6AUFVX3lxTE9mZUphTDU3ODgtdWhxYTVGX1Z2V2xtVWVOQU1wbFNJd0FKQlo4dDBkVXhVYjhyWTV6WE1wcHVsalBBQmZ1TjV6NTlkc25UZktkNUZ3TmlSNGVDclNleVNfdWl1cElIaW5hQ2NLU19wYlVqLWQ4RUZnaFp3Mk1mY2gwTk5HTTdiOWVNN3drcjFQRnlMamh1c2swSUlDN2FUeXFiRnRTQXFZVGwySEVOb2RjNzBOcWZLX0ZiZw?oc=5",
    "sumber": "nst",
    "masa": "2026-12-18T08:35:40Z",
    "ringkasan": "",
@@ -3978,9 +4035,9 @@
    "kumpulan": "ca9da4915f20"
   },
   {
-   "id": "2a67c18ed9ef",
+   "id": "91653f39bd37",
    "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T00:55:19Z",
    "ringkasan": "",
@@ -3991,7 +4048,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "2a67c18ed9ef"
+   "kumpulan": "91653f39bd37"
   },
   {
    "id": "bedc80fa5817",
@@ -4106,7 +4163,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "2a67c18ed9ef"
+   "kumpulan": "91653f39bd37"
   },
   {
    "id": "7a877e80758c",
@@ -4134,7 +4191,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "2a67c18ed9ef"
+   "kumpulan": "91653f39bd37"
   },
   {
    "id": "9d483b97d40b",
