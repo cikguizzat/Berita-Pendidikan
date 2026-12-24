@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-24T02:41:20Z",
+ "dikemaskini": "2026-12-24T03:41:20Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 285
+   "bil": 287
   },
   {
    "bulan": "2026-11",
@@ -729,7 +729,7 @@
      "peristiwa": [
       {
        "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
        "sumber": "hmetro",
        "bahasa": "ms",
        "lain": [
@@ -779,18 +779,51 @@
  ],
  "berita": [
   {
-   "id": "b7d33b8e99ab",
-   "tajuk": "Dua pelajar UMT sesat ketika mendaki Bukit Maras ditemui selamat",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFVFNXI4dDhudjNzQWlnUHVJLW5oX2pXY2o3eHBwWnJrbDJSdFYxZ1c4a1YxSmk0OThVYWNpUXdGMWQ0ZXB6WDRaWjdVdF9LVTlabk10YTVXR0xhMWF5TkVBTmJydnNGWXB1VmRaNUVEdjRwbzZvdlR3SEt2UUJIRGFlNE9OX01xVW9reU1iR295OVdKeHkxb2Y4dVVfZGRoY1YzenJINFlGSWM?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-24T02:12:00Z",
+   "id": "bf941ed14827",
+   "tajuk": "Retired teacher loses almost RM1 million in bogus share investment scam",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1605266/retired-teacher-loses-almost-rm1-million-bogus-share-investment-scam",
+   "sumber": "nst",
+   "masa": "2026-12-24T03:22:40Z",
+   "ringkasan": "BATU PAHAT: A 75-year-old retired teacher lost RM987,782 after being duped into a bogus share investment scheme advertised on Facebook, which promised lucrative returns.",
+   "bahasa": "en",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "d6dcdd41a115"
+  },
+  {
+   "id": "38ed1939949d",
+   "tajuk": "Ubah markah peperiksaan, ugut Naib Canselor antara punca 6 pegawai UTeM dibuang kerja",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0dvcThONW45TjNqcXJGeHpwelZ6cmlNb1ZzYnJ2NVJWTUp3NWp1MldUUnJwcEJ5VWgzekJrZW0zSVlEOVk0SE5IVEhJSXI1RG0yTEVXMjhIMlM3VXctOWNhbE9wTTR4SjAyODJKU1hFTHB4UllrMW5FZDh3WTM1ek1PWXh6OXZJVU0zUjF4ejh0WU5iRkJKSU5pN0VZVHZ4VnVLa1MzY01XU0Y0MFJkYmNUNmV2RUxXNERoVW93?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-24T03:19:00Z",
    "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "648b3a5db0eb",
+   "tajuk": "Dua pelajar UMT sesat ketika mendaki Bukit Maras ditemui selamat",
+   "url": "https://www.utusan.com.my/nasional/2026/12/dua-pelajar-umt-sesat-ketika-mendaki-bukit-maras-ditemui-selama/",
+   "sumber": "utusan",
+   "masa": "2026-12-24T02:12:15Z",
+   "ringkasan": "Hasrat dua pelajar Universiti Malaysia Terengganu (UMT) melakukan aktiviti mendaki di Bukit Maras di sini bertukar detik cemas apabila mereka tersesat dan gagal mencari jalan keluar dari kawasan bukit berkenaan, lewat…",
    "bahasa": "ms",
    "kategori": [
     "murid",
     "keselamatan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
   },
   {
    "id": "48a752cfb5b6",
@@ -2118,9 +2151,9 @@
    "jenis": "berita"
   },
   {
-   "id": "d632660f0aeb",
+   "id": "9c1026ed2598",
    "tajuk": "Remaja berhenti sekolah demi jaga adik-adik selepas bapa sakit dibantu sambung belajar",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZGVGX1VGUDB6ekp0QnNBaE95Q2RLMnF2QmtkYW1scU03R3RDaWVCVHNIZmpMaVFyWXpkajdrMUcxUmxQUGlkaFkwelJVcjd4dDVpV2J0a1VwS3N4Tl90di1qQ19HR3k4M1NSX2xmNnZ6UUZMN2NBTGRodVhEdEJ3el9SQ1hKekxYUHRld0p2YTFVUFNCUnNEM1Z0aHNDdjRlMEFXTks5Q3VWQjFWN2drYUNObFFpZkJFU2tLTGQ5M0FJQXctYVdVUE1RTGRmaVZ20gHDAUFVX3lxTE0xTFBBTDlLc2FkUDAtVlhoMk5CRi0xb3UxQWQwVlZzcmttRFRFaTZVNnBKLXd1WGVEZklSSUF1RDh1N1RZU3NaRkNPYUNrM0JqRkZNMmJ2dkxuanFXNVFfMm9kaFZkNzVrWUFOUEZIbG45dGQ4YWdzcTF6VVg4WWZWazRoRTVhYTcxSUg0c3FGUnRWdmVqMTR1VEtaaFhHQk1OMGZpZk1IeHhUcl8xaVVJTkxxZlZ3X25MVGtkdXg1czF3RQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVE1ZlAwNEx1M3pITG9ENDF2NWxzSVNtbk1RN0QyLU9rVTNmWEVIc2RPYWMtRUgxUEwtSzdTMlRXQXk5SHB3a1piX2piSzZuMWwzc1NMZi1oRFBnWGdjMVdGOTZRdkVTMmJNMGJJbzVJZi03QmRfaldEMGM5SEtvVDJpLWNmYnc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-22T02:20:04Z",
    "ringkasan": "",
@@ -4482,9 +4515,9 @@
    "kumpulan": "ca9da4915f20"
   },
   {
-   "id": "91653f39bd37",
+   "id": "2a67c18ed9ef",
    "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T00:55:19Z",
    "ringkasan": "",
@@ -4495,7 +4528,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "bedc80fa5817",
@@ -4610,7 +4643,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "7a877e80758c",
@@ -4638,7 +4671,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "9d483b97d40b",
@@ -6614,6 +6647,19 @@
    "jenis": "berita"
   },
   {
+   "id": "1f29af9dbf0d",
+   "tajuk": "KKDW Peruntuk RM649,000 Bantu 2,276 Pelajar B40 Di Pahang",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KbGdlX3I3VWlIN1BjZWFTMG9EU2dydDBGQ1JfeTlHYzZ4MlRzT1hfTVdMSHJUSThYNTU5Rm5TbDBzZzNPeVZCMjcwQ1VLeEF2UEN1bTd0OFFRM0FWNXc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-01T11:06:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "feb46bfaa34b",
    "tajuk": "PTPTN Perkasa Pendidikan Digital, Cungkil Potensi STEM Murid SK Desa Murni",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mRm00ME9QcUE2VWxMaVFVbDhjeERaZnV5RC1nalFmMlUwTk5tWjZhZHBLVXlEa0FOZ0RSWnNPNnNaYmc0ZWZwd3hvUldBa25YTFc3ZXRSTlptTGRYTFE?oc=5",
@@ -7385,6 +7431,22 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "IWK santuni 220 pelajar, ringankan beban persediaan sekolah",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR3RWUUN5S0lOVW1BakhSNWNLdVlyWExWWDF3MXpiMFRmOWIxMko4eU41QlFNTXk4aklDclFWbDJfclNtNUlERThYeHBVT2tvYVNqUFlVbEx2eTZEcVpnRm1wOUhwdWp2TmVnZFE5N1B0UEszUE0zM2lrbjNfZkZHazNZbEpWTE8zTTdFT1NnQmlYemlUanN5T29CUDJ2U1F3OWRN?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-24T03:00:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Dua pelajar perempuan maut kereta terjunam masuk gaung",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0paSFlGXzFVYkt1cmJaQW9ZMmp5dXYzTjJzYjFadTJXbGNkQzgwNEJBeWxfbVhaeU1MeUlRTWxnN1l1M25pcDdOZTN2c0hwUXlUbjdsLXBnVUtoQzVKOXJfWHBidmJXOS1abDRFV0t2N0xpTXFEOGpRcDZuLXRPS0xiVUlOV3RnYWh6dmtFMFBtU2tDMUE?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-24T02:55:00Z",
+   "ringkasan": "",
+   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan"
+  },
   {
    "tajuk": "Dua pelajar perempuan maut, kemalangan lori dan kereta di Rompin",
    "url": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/dua-pelajar-perempuan-maut-kemalangan-lori-dan-kereta-di-rompin/",
