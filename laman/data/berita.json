@@ -1,10 +1,8 @@
 {
- "dikemaskini": "2026-12-24T05:41:19Z",
+ "dikemaskini": "2026-12-24T06:41:32Z",
  "suapan": {
-  "berjaya": 70,
-  "gagal": [
-   "Google News Bernama 2"
-  ]
+  "berjaya": 71,
+  "gagal": []
  },
  "sumber": [
   {
@@ -109,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 291
+   "bil": 293
   },
   {
    "bulan": "2026-11",
@@ -781,6 +779,38 @@
   }
  ],
  "berita": [
+  {
+   "id": "e3cac1ffca0e",
+   "tajuk": "Bantuan persekolahan ringankan beban ibu, bapa tunggal",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452606/bantuan-persekolahan-ringankan-beban-ibu-bapa-tunggal",
+   "sumber": "hmetro",
+   "masa": "2026-12-24T06:20:53Z",
+   "ringkasan": "Kuala Terengganu: Bantuan persekolahan yang diterima tepat pada masanya melegakan ibu tunggal, Rohani Yunos, 31, dari Kampung Banggol Tuan Muda, yang masih belum membeli kelengkapan persekolahan anaknya.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "997099528ac9",
+   "tajuk": "50 Murid Ceria Terima Bantuan Persekolahan",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HODdKX2JpbkNlY3Z0dS0zTUJDcV8wLWhFNm1rT1R2X3FLUF9lamtBWVM2VWV0TU5oSVNNQkpfU09QeTlsS3h4YXphazBsUW1pc0c2QUVzYjdlVGhYSVE?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-24T06:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "3c27c4f9e87d",
    "tajuk": "Intervensi kes buli perlu libatkan mangsa, pembuli - Fadhlina",
@@ -7832,7 +7862,7 @@
   },
   {
    "tajuk": "Dua beradik maut motosikal dirempuh kereta dipandu guru",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjJ1a1VNenU1akNpdnlacWF6WkRScGdIa2xhcHhmc0ktVU8zcmVSY2xKa3dlRkJNRm43MmRid1hFWEJ1eHRZUHhUMzlkbUxnWG5wSFAyQWlubmM3dHlUclFkQ3Z4RjM4bUxlSXhaOWp4dWFydkU3OWVjc1ExbUV3QTZ5aU9JbWI2bWs3SjBEb3JGLUN1TVdBa1hHU0tIdTdoWmFuYy1xQWVyd9IBrwFBVV95cUxORWlvM2hxYU40QXg1ZTlCZWQ5LUlVZE4waXNwdWZIQWZqLUx6clRoREJCRm1xcVo3YjktZEpWY2F1R2ZoLUpWN2ROd3FQOGc2QW0weVR6ZUtPM0FhUTJzXzd3S1J1UWdFT2ZfSDUzNDBHZFVCVUhmQTd3LXp0ZTBCdGhyVUJEcml0RkxFZ3VEQXVmMkhRQWxTTnByeGIzRmltbmhfbjZXcHRmd0Q4REpJ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmotN19NU25vWUxXQUFPYnBlSHhFcUZaMlRzWC1Nb2NiTlJHQkN2dG1KLU1iOFhXVFNlb3JCMVZqVS00RU9PazRnT05tUUo5RUF3RV9aaFUxNk95NUcyMnlvTU9mLThGdW1MQnlXbXAyOEVOa0NNaExHYk9KNGRDeDFQOHE1RFgxWnZHREh6elNGUVBrTkRQY284RDNSdGVWVUJNVi1JS2JrQWg1bXp5WWFtLTIwdmEwLTJNWdIBrwFBVV95cUxORWlvM2hxYU40QXg1ZTlCZWQ5LUlVZE4waXNwdWZIQWZqLUx6clRoREJCRm1xcVo3YjktZEpWY2F1R2ZoLUpWN2ROd3FQOGc2QW0weVR6ZUtPM0FhUTJzXzd3S1J1UWdFT2ZfSDUzNDBHZFVCVUhmQTd3LXp0ZTBCdGhyVUJEcml0RkxFZ3VEQXVmMkhRQWxTTnByeGIzRmltbmhfbjZXcHRmd0Q4REpJ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-21T03:45:54Z",
    "ringkasan": "",
