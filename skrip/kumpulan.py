@@ -1,5 +1,6 @@
 """Kumpulkan laporan pelbagai portal tentang berita yang sama, termasuk merentas BM dan Inggeris."""
 import datetime as dt
+import hashlib
 import math
 import re
 from collections import Counter
@@ -8,6 +9,9 @@ JURANG = dt.timedelta(hours=48)
 HAD = 0.5          # bahasa sama
 HAD_SILANG = 0.44  # BM dengan Inggeris: glosari tidak menangkap semua kata
 HAD_ISI, HAD_ISI_SILANG = 0.5, 0.35  # persamaan ringkasan apabila tajuk hanya berkongsi dua kata
+# Persamaan kandungan artikel, dan bilangan butiran khusus (nama, tempat, angka) yang mesti sama.
+HAD_KANDUNGAN, HAD_KANDUNGAN_SILANG, MIN_BUTIRAN, MIN_KATA = 0.6, 0.4, 6, 12
+MIN_ARTIKEL = 40  # kekerapan kata belum bermakna jika terlalu sedikit artikel sudah dibaca
 ISU_JAM, ISU_MIN, ISU_MAKS = 72, 3, 5
 ABAI = set("""dan yang di ke untuk dengan pada dari daripada kepada dalam ini itu oleh bagi telah akan jadi adalah
 kes seorang setiap masing kata katanya the and of to in for with on at is are by from as says said a an over after
@@ -82,6 +86,23 @@ def kata(teks):
     return hasil
 
 
+KONSEP = {k.strip() for _, k in FRASA} | set(SAMA.values())
+cap = lambda k: hashlib.sha1(k.encode()).hexdigest()[:6]
+
+
+def kata_kunci(isi):
+    """Kata kunci artikel: nama orang dan tempat, angka, dan istilah dalam glosari.
+
+    Disimpan sebagai cap pendek, bukan perkataan, supaya nama dan ayat artikel tidak disalin ke repo awam.
+    """
+    nama = set()
+    # Kata berhuruf besar yang bukan di awal ayat.
+    for m in re.finditer(r"(?<![.!?:”\"“‘]\s)(?<!^)\b([A-Z][\w’'-]+)", isi):
+        nama |= {SAMA.get(k, k) for k in re.findall(r"\w+", re.sub(r"['’]s\b", "", m[1].lower())) if len(k) > 2 and k not in ABAI}
+    k = kata(isi)
+    return sorted({cap(x) for x in nama | (k & KONSEP) | {x for x in k if re.fullmatch(r"(rm)?\d{2,}", x)}})
+
+
 class Banding:
     def __init__(self, berita):
         self.berita = berita
@@ -93,6 +114,24 @@ class Banding:
         # Berat ikut kekerapan dalam ringkasan: kata biasa seperti "Kuala Lumpur" tidak boleh menyamakan dua berita.
         kerap_isi = Counter(k for s in self.isi for k in s)
         self.berat_isi = {k: math.log(1 + len(berita) / n) for k, n in kerap_isi.items()}
+        self.kandungan = [set(b.get("kandungan") or ()) for b in berita]
+        self.kerap = Counter(k for s in self.kandungan for k in s)
+        self.bil = sum(map(bool, self.kandungan))
+        self.berat_kandungan = {k: math.log(1 + self.bil / n) for k, n in self.kerap.items()}
+        self.wang = [{cap(k) for k in s if re.fullmatch(r"rm\d+", k)} for s in self.kata]
+
+    def skor_kandungan(self, i, j):
+        """Seperti skor(), tetapi berdasarkan isi artikel sahaja. Tajuk boleh berbeza sama sekali."""
+        x, y = self.berita[i], self.berita[j]
+        if (not self.dibaca(i, j) or abs(x["masa"] - y["masa"]) > JURANG or bool(x.get("luar")) != bool(y.get("luar"))
+                or self._wang_berbeza(i, j)):
+            return 0
+        a, b = self.kandungan[i], self.kandungan[j]
+        khusus = sum(self.kerap[k] <= max(MIN_BUTIRAN, 0.06 * self.bil) for k in a & b)
+        if khusus < MIN_BUTIRAN:
+            return 0
+        sama = self.berita[i]["bahasa"] == self.berita[j]["bahasa"]
+        return self._dice(a, b, self.berat_kandungan) / (HAD_KANDUNGAN if sama else HAD_KANDUNGAN_SILANG)
 
     def _dice(self, a, b, berat=None):
         j = lambda s: sum((berat or self.berat).get(k, self.lazim) for k in s)
@@ -104,6 +143,19 @@ class Banding:
         if abs(a["masa"] - b["masa"]) > JURANG or (
                 not abai_lokasi and bool(a.get("luar")) != bool(b.get("luar"))):
             return 0
+        return 0 if self._wang_berbeza(i, j) else self._skor_tajuk(i, j)
+
+    def dibaca(self, i, j):
+        """Kandungan kedua-dua laporan boleh dibandingkan."""
+        return self.bil >= MIN_ARTIKEL and min(len(self.kandungan[i]), len(self.kandungan[j])) >= MIN_KATA
+
+    def _wang_berbeza(self, i, j):
+        """Jumlah wang dalam tajuk berbeza dan tidak disebut oleh laporan yang satu lagi: dua kes berlainan."""
+        x, y = self.wang[i], self.wang[j]
+        return bool(self.dibaca(i, j) and x and y and not (x | self.kandungan[i]) & y and not (y | self.kandungan[j]) & x)
+
+    def _skor_tajuk(self, i, j):
+        a, b = self.berita[i], self.berita[j]
         sepadan, ada_isi = len(self.kata[i] & self.kata[j]), a.get("ringkasan") and b.get("ringkasan")
         if sepadan == 2 and ada_isi:
             s = self._dice(self.isi[i], self.isi[j], self.berat_isi)
@@ -174,7 +226,7 @@ def kumpulkan(berita):
     """Tambah "kumpulan" (id laporan utama) dan "utama" bagi berita yang dilaporkan lebih daripada sekali.
 
     Purata persamaan antara dua kumpulan mesti mencapai had, dan tiada pasangan yang jauh berbeza, supaya dua
-    perkembangan berlainan tidak bercantum secara berantai. Laporan utama ialah yang paling menyerupai majoriti
+    perkembangan berlainan tidak bercantum secara berantai. Tajuk dibandingkan dahulu, kemudian isi artikel. Laporan utama ialah yang paling menyerupai majoriti
     laporan lain; BM, laporan yang ada ringkasan dan laporan yang isinya sudah dibaca diutamakan.
     """
     for b in berita:
@@ -195,6 +247,22 @@ def kumpulkan(berita):
         if s < 1 or a is b:
             continue
         silang = [nilai(x, y) for x in a for y in b]
+        if min(silang) >= 0.55 and sum(silang) / len(silang) >= 0.85:
+            a += b
+            for x in b:
+                milik[x] = a
+    # Kemudian ikut isi artikel. Hanya laporan yang sudah dibaca dibandingkan; yang lain mengikut kumpulannya.
+    isi = {}
+    for x, i in enumerate(calon):
+        for j in calon[x + 1:]:
+            if s := ukur.skor_kandungan(i, j):
+                isi[i, j] = s
+                skor[i, j] = max(s, skor.get((i, j), 0))
+    for (i, j), s in sorted(isi.items(), key=lambda x: -x[1]):
+        a, b = milik[i], milik[j]
+        if s < 1 or a is b:
+            continue
+        silang = [nilai(x, y) for x in a for y in b if ukur.dibaca(x, y)]
         if min(silang) >= 0.55 and sum(silang) / len(silang) >= 0.85:
             a += b
             for x in b:

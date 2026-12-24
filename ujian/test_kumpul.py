@@ -7,12 +7,12 @@ import unittest
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "skrip"))
-from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, penulis_pilihan, simpan_arkib, tambah_pilihan, url_selamat  # noqa: E402
+from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, penulis_pilihan, perlu_kandungan, simpan_arkib, tambah_pilihan, url_selamat  # noqa: E402
 from artikel import cari, hurai_artikel, nama_penulis, peta_pautan  # noqa: E402
 from kalendar import ics, jana, nama_fail  # noqa: E402
 from isu import cadangan_tarikh, jejak  # noqa: E402
 from jenis import rencana  # noqa: E402
-from kumpulan import kaitkan_kpm, kumpulkan, samakan_lokasi, tarikh  # noqa: E402
+from kumpulan import kaitkan_kpm, kata_kunci, kumpulkan, samakan_lokasi, tarikh  # noqa: E402
 from lokasi import lokasi_isi, luar_negara  # noqa: E402
 from tapisan import bahasa, isi_sokong, kategorikan, nilai  # noqa: E402
 
@@ -198,6 +198,31 @@ class Kumpul(unittest.TestCase):
         self.assertTrue(all(len(v) == 1 and None not in v for v in dapat.values()), dapat)
         self.assertEqual(len(set.union(*dapat.values())), 5)
         self.assertFalse(any(b.get("kumpulan") for b in h[len(kes):]))
+
+    def test_kumpulan_ikut_kandungan(self):
+        FS = "Menteri Pendidikan Datuk Seri Fadhlina Sidek"
+        kes = [
+            ("bilik", "1,000 murid di Johor nikmati kemudahan baharu", "Seramai 1,000 murid di SK Taman Rinting, Masai dan SK Kota Tinggi menerima 38 bilik darjah bernilai RM20.75 juta. Menteri Besar Datuk Onn Hafiz Ghazi hadir bersama Azizul Bachok."),
+            ("bilik", "Projek bernilai RM20.75 juta siap sepenuhnya", "Projek 38 bilik darjah berharga RM20.75 juta itu di Taman Rinting, Masai dan Kota Tinggi, kata Onn Hafiz Ghazi. Turut hadir Azizul Bachok. Ia menampung 1,000 murid."),
+            ("buli", "Fadhlina mahu tindakan segera", f"Semasa di Kuala Lumpur, {FS} berkata kes buli di Sekolah Sri Aman, Petaling melibatkan 12 murid. Hadir sama Azman Adnan dan Rosni Harun."),
+            ("buku", "Fadhlina beri sumbangan", f"Semasa di Kuala Lumpur, {FS} menyerahkan 150 naskhah di Sunway Mall anjuran BookXcess. Hadir sama Emila Yusof dan Lim Guan."),
+            ("tipu1", "Guru pesara rugi RM987,782 dalam skim pelaburan saham palsu", "Mangsa di Batu Pahat memindahkan wang ke akaun Maju Bina di Yong Peng, kata Shahrulanuar Mushaddat. Polis Johor menyiasat 14 transaksi selepas aduan di Rengit dan Senggarang."),
+            ("tipu2", "Guru pesara rugi RM619,040 dalam skim pelaburan saham palsu", "Mangsa di Kuching memindahkan wang ke akaun Jaya Niaga di Bintulu, kata Mancha Ata. Polis Sarawak menyiasat 23 transaksi selepas aduan di Padungan dan Satok."),
+        ]
+        h = [berita(t, id=str(i), bahasa="ms", sumber=f"s{i}", kandungan=kata_kunci(isi)) for i, (_, t, isi) in enumerate(kes)]
+        h += [berita(f"Topik{i} perkara{i}", id=f"L{i}", bahasa="ms", kandungan=kata_kunci(
+            f"Semasa di Kuala Lumpur, {FS} hadir. " + " ".join(f"di Tempat{i}x{k}" for k in range(12)))) for i in range(40)]
+        g = {k: b.get("kumpulan") for (k, *_), b in zip(kes[1:], kumpulkan(h)[1:])}
+        self.assertEqual((h[0]["kumpulan"], g["bilik"]), (h[1]["kumpulan"],) * 2)
+        self.assertEqual([g[k] for k in ("buli", "buku", "tipu1", "tipu2")], [None] * 4)
+        self.assertFalse(any("fadhlina" in k for b in h for k in b["kandungan"]))  # cap sahaja, bukan nama
+
+    def test_kandungan_diisi_sedikit_demi_sedikit(self):
+        kini = dt.datetime(2026, 12, 23, tzinfo=UTC)
+        b = [berita(str(i), jenis="berita", disemak=True) for i in range(15)]
+        lama = berita("lama", jenis="berita", disemak=True, sumber="nst", masa=kini - dt.timedelta(days=9))
+        ada = berita("ada", jenis="berita", disemak=True, sumber="nst", kandungan=[])
+        self.assertEqual(len(perlu_kandungan([*b, lama, ada], kini)), 10)
 
     def test_fail_kalendar(self):
         t = {"tajuk": "Cuti; Penggal, 1", "nota": "Semua sekolah. " * 9, "sah": True, "sumber": [{"nama": "KPM", "url": "https://www.moe.gov.my/a"}],

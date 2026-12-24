@@ -29,9 +29,11 @@ FAIL_SUMBER = AKAR / "skrip" / "sumber.json"
 FAIL_PILIHAN = AKAR / "skrip" / "rencana_pilihan.json"
 FAIL_ISU = AKAR / "skrip" / "isu.json"
 FAIL_DATA = AKAR / "laman" / "data" / "berita.json"
+FAIL_KANDUNGAN = AKAR / "data" / "kandungan.json"  # cap kata kunci artikel; tidak diterbitkan di laman
 DIR_ARKIB = AKAR / "laman" / "data" / "arkib"
 SIMPAN_HARI = 30  # paparan utama; berita lebih lama kekal dalam arkib bulanan
 MASA_BACA = 240  # saat setiap larian untuk membaca artikel; bakinya disambung pada larian berikutnya
+ISI_HARI, ISI_BIL = 4, 10  # artikel lama tanpa kata kunci: dibaca semula sedikit demi sedikit (hari, bilangan setiap sumber)
 SIMPAN_DITOLAK = 14  # hari; untuk semakan sahaja
 MAKS_BAIT = 5_000_000
 UTC = dt.timezone.utc
@@ -292,6 +294,21 @@ def simpan_arkib(berita, sekarang, direktori):
     return indeks
 
 
+def id_berita(url):
+    return hashlib.sha1(url.encode()).hexdigest()[:12]
+
+
+def perlu_kandungan(berita, sekarang):
+    """Artikel terbaharu yang sudah dibaca sebelum kata kunci disimpan, beberapa setiap sumber supaya portal tidak terbeban."""
+    bil, hasil = {}, []
+    for b in berita:
+        if b.get("disemak") and "kandungan" not in b and b["jenis"] == "berita" and sekarang - b["masa"] <= dt.timedelta(days=ISI_HARI):
+            bil[b["sumber"]] = bil.get(b["sumber"], 0) + 1
+            if bil[b["sumber"]] <= ISI_BIL:
+                hasil.append(b)
+    return hasil
+
+
 GELARAN = re.compile(r"^(?:(?:associate professor|professor|assoc|prof|dr|ts|madya|datuk|datin|dato|seri)\b[.' ]*)+")
 
 
@@ -380,11 +397,13 @@ def main():
 
     if FAIL_DATA.exists():
         lama = json.loads(FAIL_DATA.read_text("utf-8"))
+        kandungan = json.loads(FAIL_KANDUNGAN.read_text("utf-8")) if FAIL_KANDUNGAN.exists() else {}
         # Berita yang ditolak dinilai semula setiap kali, supaya pembetulan peraturan terus berkesan.
         for b in lama["berita"] + lama.get("ditolak", []):
             if b["sumber"] in sah:
                 calon.append({**b, "masa": masa(b["masa"]),
                               "terus": "news.google.com" not in b["url"],
+                              **({"kandungan": kandungan[i].split()} if (i := id_berita(b["url"])) in kandungan else {}),
                               "bahagian_luar": b.get("luar") == "bahagian"})
 
     ditolak, manual = [], (konfig["luar_manual"], konfig.get("terima_manual", ()))
@@ -393,6 +412,7 @@ def main():
     belum = [b for b in diterima if not (b.get("disemak") and "isi_sokong" in b) and sah[b["sumber"]].get("baca", True)]
     belum += [b for b in ditolak if b["sebab"] == TIADA_SOKONGAN and "isi_sokong" not in b
               and sah[b["sumber"]].get("baca", True)]
+    belum += perlu_kandungan([b for b in diterima if sah[b["sumber"]].get("baca", True) and b not in belum], sekarang)
     Pembaca(ambil).baca(belum, sah, MASA_BACA)
     for b in belum:
         b["ringkasan"] = bersih(b["ringkasan"], 220)
@@ -403,7 +423,7 @@ def main():
     semua, ditolak = diterima + ditolak, []
     diterima = gabung(semua, sekarang, *manual, ditolak)
     berita = [{
-        "id": hashlib.sha1(b["url"].encode()).hexdigest()[:12],
+        "id": id_berita(b["url"]),
         "tajuk": b["tajuk"], "url": b["url"], "sumber": b["sumber"],
         "masa": b["masa"],
         "ringkasan": b["ringkasan"],
@@ -418,10 +438,14 @@ def main():
         **({"lokasi": b["lokasi"]} if b.get("lokasi") else {}),
         **({"seksyen_rencana": b["seksyen_rencana"]} if b.get("seksyen_rencana") else {}),
         **({"tanpa_jam": True} if b.get("tanpa_jam") else {}),
+        **({"kandungan": b["kandungan"]} if "kandungan" in b else {}),
     } for b in diterima]
     samakan_lokasi(berita)
     kaitkan_kpm(berita)
     kumpulkan(berita)
+    FAIL_KANDUNGAN.parent.mkdir(exist_ok=True)
+    FAIL_KANDUNGAN.write_text(json.dumps({b["id"]: " ".join(b.pop("kandungan")) for b in sorted(berita, key=lambda b: b["id"])
+                                          if "kandungan" in b}, indent=0) + "\n", "utf-8")
     isu = isu_utama(berita, sekarang)
     for b in berita:
         b["masa"] = iso(b["masa"])

@@ -51,7 +51,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add laman/data
+          git add laman/data data
           git diff --cached --quiet && exit 0
           git commit -m "Kemas kini berita"
           git pull --rebase

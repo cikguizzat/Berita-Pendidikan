@@ -1,6 +1,6 @@
 """Cari pautan asal bagi berita Google News dan baca artikel untuk mengesahkan lokasi serta jenisnya.
 
-Hanya petikan pendek disimpan. Peraturan robots.txt setiap laman dipatuhi, dan setiap laman dibaca satu demi satu.
+Hanya petikan pendek dan cap kata kunci (untuk menggabungkan laporan yang sama) disimpan. Peraturan robots.txt setiap laman dipatuhi, dan setiap laman dibaca satu demi satu.
 The Star tidak dibaca ("baca": false): terma lamannya melarang pengambilan kandungan secara automatik.
 """
 import concurrent.futures as cf
@@ -11,6 +11,7 @@ import time
 import urllib.parse
 import urllib.robotparser
 
+from kumpulan import kata_kunci
 from lokasi import lokasi_isi
 from tapisan import isi_sokong
 
@@ -114,7 +115,7 @@ def hurai_artikel(data, tajuk):
     if not petikan and not isi:
         return None
     return {"petikan": petikan, "seksyen": seksyen, "penulis": penulis, "lokasi": lokasi_isi(tajuk, " ".join(isi) or petikan, seksyen),
-            "isi_sokong": isi_sokong(" ".join(isi))}
+            "isi_sokong": isi_sokong(" ".join(isi)), "kandungan": kata_kunci("\n".join(isi))}
 
 
 class Pembaca:
@@ -166,7 +167,7 @@ class Pembaca:
                     continue
                 if h:
                     b.update(url=u, terus=True, disemak=True, lokasi=h["lokasi"], seksyen=h["seksyen"],
-                             isi_sokong=h["isi_sokong"], penulis_halaman=h["penulis"],
+                             isi_sokong=h["isi_sokong"], penulis_halaman=h["penulis"], kandungan=h["kandungan"],
                              ringkasan=h["petikan"] or b["ringkasan"])
                     n += 1
                     break
