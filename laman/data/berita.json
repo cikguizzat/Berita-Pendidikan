@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-24T08:42:12Z",
+ "dikemaskini": "2026-12-24T09:41:18Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 297
+   "bil": 298
   },
   {
    "bulan": "2026-11",
@@ -729,7 +729,7 @@
      "peristiwa": [
       {
        "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
        "sumber": "hmetro",
        "bahasa": "ms",
        "lain": [
@@ -876,7 +876,9 @@
     "sekolah",
     "bantuan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "997099528ac9"
   },
   {
    "id": "8c318329eb74",
@@ -909,6 +911,22 @@
    "jenis": "berita"
   },
   {
+   "id": "17ef604b61e8",
+   "tajuk": "50 pelajar terima sumbangan kelengkapan sekolah",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2tEQ2tZMHIzRnNPVXBQTmJPTFRlak1WUEpqQkYyZXBMTl8wMmRpRnN5bDRMcVJOWlZMSm5aRGJFd3Fjc1pIRjA2STgzdk92Yl83N2prRWVGa2RBdXFrR0RkWEhpWmF4OW9LeVB6UndiQ3J3SEREMVE3NVM0UkpyenNHREZYbGNaMVd0dDE4Ty0xa0s1eU5yZTNPVWNUZlhjVWJ5SWJKYlMzc0l0c2JN0gFoQVVfeXFMUDhVeDdxX21iSWhIcXJSeXpfamNXbmZDbzBaS2RsMmstTFctczNibUFKZXVzV0RTZXhXUG12X3p6RHJqUHZrUDFuQ1RRemF5MVJzVmxXWUI1cmJWRWxvZ3BiMk5md1MzMGM?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-24T05:12:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "997099528ac9"
+  },
+  {
    "id": "41b28f1bbc8b",
    "tajuk": "Kakitangan UTeM dipecat: Ponteng kerja khianati amanah universiti dan zalimi pelajar – Ayob Khan",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLXdQUGo4RlVwUG5qeXFGb1l5azd3U0JkUTFjcEFQemxMMmR4YVlLV2hCZ3FObmFPTWluRVRnMXFRRzFrMVd2YzUxU3FmTXNWMzByUlEtQllNTDkxbGw2Q0ZGUGlrRVlaaHBTamlyVkFGWHBMWTVrZm5fT21LdFdnMlFaYmpxSE9yYklRcHQwZE1zR2NWTWw1VVVKZlZQODZvNDhkamNfWUY4akdaY3dRYURPMHl6ejRRcGpxeU5oZ1Y0NU9BOXBwZVlVV0V0SnNFN2N3bDF1c3Z5ZkZZaUlGMGVHR0I0Sk9QVU9VNEFUZXnSAVxBVV95cUxObmVJSGNNTElHMmxhcldsQ0pENGRTYjI4amwyQmFIZUJmbUtxMDRsZnVOQ3NTN3FjRVc2ODZuekExdzl5UkFLN1BtMkdlS1pPRXBZOWFQS1hDMVlCcg?oc=5",
@@ -919,6 +937,19 @@
    "kategori": [
     "murid",
     "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "a07447cf564d",
+   "tajuk": "Peperiksaan belum berakhir, semangat jangan luntur",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdmdFaENZNEJjaWh6Z0RkYmxEeDRuZTdCdFNvbXVweUJXcjJNRFFaWWJvXzUtVnh1UzctTGo1QWRudmU4TUxPclNaaEJqVE94U2MycFhxelpFT0tYV3pRb0NoNFlVTW1wTGk5bTBwTGZud2FnbzBZQzRpcm96ckJzM0VITGNsN01lQ2pmVnpMdHVQai1SLTMzUi1Kc095NV9pTW95TzVqSkp3Yl9RS0ROWmRR0gFoQVVfeXFMTWYwU1Fndm8zVVVtbERTNWZMMVBYd05jTjYwR1BqRTJFRHRNUThHeXppVWVYVDFiYzJfZU5TbVRfS0dhdlhHLUNpRnpEaVgtMm1TNUdwblRfWHdLcHdBd0xaU3ZSWExyZm8?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-24T04:56:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
    ],
    "jenis": "berita"
   },
@@ -4724,9 +4755,9 @@
    "kumpulan": "ca9da4915f20"
   },
   {
-   "id": "91653f39bd37",
+   "id": "2a67c18ed9ef",
    "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T00:55:19Z",
    "ringkasan": "",
@@ -4737,7 +4768,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "bedc80fa5817",
@@ -4852,7 +4883,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "7a877e80758c",
@@ -4880,7 +4911,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "9d483b97d40b",
@@ -5052,9 +5083,9 @@
    "jenis": "berita"
   },
   {
-   "id": "4a1ef722d688",
+   "id": "ec09546bd328",
    "tajuk": "MACC probes alleged cartel in RM1.32bil school food supply tenders",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZDZ0NU1pdEY2bVZhWG80cVV4UTBYQkhMaXRLQzhFaGdrZnN6dFBZS2dWUHJ5N0VURnJKbFVGbEJvQ1E2czNHY3llVDg5SE1ab25haTd5allkWmVhcjJlSDlZRGc1ckZZS3ByTnlJanJCb2F4ZkNrZ2hLZlhMUzBZRjBsSTJDMHNoTlloc0s3ZW9fMTFROHh0ZWZLa0RMam9kbW4tVWlEbGtFUHBVRjhSSVFXb9IBuAFBVV95cUxOSDIyNzFfbEowb2E0cDRBVWc5Q0pGdUZ2a2VLWGJvd3d6LXZwNmFDXzRENDVXbnBBWlBRLUxmcDhZRVlrQkk2V0d3bEctaExXMlF4cHEzSEUxbWpHVDV0dGJnT01lSjduM3RkMVdJa200NENtUU1uUTg1UjZkM2NBRzJncUlXY2hzOWw5X3IyWlVuTVV6NE0wYXJ6Tk9oTnVvVDNiVG9fU1dTRDdCXzhmeDIwUkxMZGQ5?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanlBZXluU1NRdEpZcFBpQ1h5Vk8wSFJodWRfVFlPbklfVjhybkRYWVptWXJIWkFFeS1qX20zQTJIR2hFQ3lib2xMYVBQM3MyMkFHdDRUeWFYYUE1OURPWXJXWTY3NTBCSEFxcWFJTmhkNTByWXJOTDMtNGo0SGhfQ3JNNXJ1WmxlR3BxeWRtTURPZ2VrSnhsRWllaXZGYXpjUkpvU2xCR0FNOXZHV08xMzhtVHpDUWdfaVdXSDh3RFBhUUpoUFHSAbgBQVVfeXFMTkgyMjcxX2xKMG9hNHA0QVVnOUNKRnVGdmtlS1hib3d3ei12cDZhQ180RDQ1V25wQVpQUS1MZnA4WUVZa0JJNldHd2xHLWhMVzJReHBxM0hFMW1qR1Q1dHRiZ09NZUo3bjN0ZDFXSWttNDRDbVFNblE4NVI2ZDNjQUcyZ3FJV2NoczlsOV9yMlpVbk1VejRNMGFyek5PaE51b1QzYlRvX1NXU0Q3Ql84ZngyMFJMTGRkOQ?oc=5",
    "sumber": "nst",
    "masa": "2026-12-17T12:15:12Z",
    "ringkasan": "",
@@ -7741,7 +7772,7 @@
   },
   {
    "tajuk": "Dua pelajar maut, tiga parah selepas kereta, lori sawit terjunam ke dalam gaung",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByYnNwdnRQUzQ1ekd3LWNnM2dHRWhUT3pXSG8xc2MyeGFiSjRIOXNhZTFaall1aDBLekJNWEtzVXVoZHI1djAyNk9RZU5tNzZxWks3TnY0VmRUS2110gFcQVVfeXFMUHJic3B2dFBTNDV6R3ctY2czZ0dFaFRPeldIbzFzYzJ4YWJKNEg5c2FlMVpqWXVoMEt6Qk1YS3NVdWhkcjV2MDI2T1FlTm03NnFaSzdOdjRWZFRLbXU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYkZTQUlkYTRvSXMzOGN5RWVMajBNNFQwUVNfTjhBeG9pSmhlSGZhclp6bDBpX2lCRXVURWxyYUNSSURYUmJ3VnVUMGFxRExKeUhLSlp3N09mWmNpckVBbG5tcVZoQi1MRzl4aVFQUkZDa21FMzRtYzVKSE12dm5BdzFsNWZkaFNNM1BKR1ZuSDEtaXFubmhQZW92cnJIMjVud0RTa1Ruc2tOZ1poRjR2TWREVDIwVXFtcFBRb0hlNWtJYkdRcVJlRWFHMnR0TVgzY1o00gFcQVVfeXFMUHJic3B2dFBTNDV6R3ctY2czZ0dFaFRPeldIbzFzYzJ4YWJKNEg5c2FlMVpqWXVoMEt6Qk1YS3NVdWhkcjV2MDI2T1FlTm03NnFaSzdOdjRWZFRLbXU?oc=5",
    "sumber": "sinar",
    "masa": "2026-12-24T00:24:00Z",
    "ringkasan": "",
