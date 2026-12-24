@@ -2,6 +2,35 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "6d2f0291d892",
+   "tajuk": "Godam sistem, ubah markah pelajar, ponteng kerja antara kesalahan enam pegawai UTeM",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVE5WMGpacjFCLUlLay1DMkhNTHMyTU5Wb3N1SzAzaEZITEp6dWN4cWs0U2NhNXFEUEdUZzVVRmZuekxpbWk0WnVjaTBwa1ZFanNWZ3o4NEs1QUxhN2xjV1J1VzVzUTVOY1c0V2h0Z0prYTlhek9iSUozYXYzQkNydkZLWVlFX05ScEJLeWpjUV94R1Z1djRRNGZRdDloNk1Hdzk3azAzZzFlXzVMcjU2UWp4blpKb05yTDlyeU9OZUNTUQ?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-24T03:50:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "kumpulan": "a7f926995123"
+  },
+  {
+   "id": "a7f926995123",
+   "tajuk": "Ponteng kerja, ugut pegawai, ubah markah pelajar antara punca enam staf UTeM dibuang kerja",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX3htT2tEdnBKdzJrU2JEcXc1bDlzRnlhcXlHR3Y5LTR1eWhnaEFmcjFKU1daSmRURkFTaXRBSmpGS1dlUGNpLTVvUEVkclBZc3FLVnBnMVBCNW5zaTUyWnk2MnBhZ3hMcDFvZjRkM0cwQVdlN1RLdVlueDkycjJ0MnFsamdXWThKbXpJcWRJNTNiZ1BweG5ES0Q4ajdacUFGdXc3T1lnUFNHXzYtSGJza3diN25kQTF4OWJCOTk4ZU94bHRKUVJ0Vm1QNU8?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-24T03:25:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "a7f926995123"
+  },
+  {
    "id": "bf941ed14827",
    "tajuk": "Retired teacher loses almost RM1 million in bogus share investment scam",
    "url": "https://www.nst.com.my/news/regional/2026/12/1605266/retired-teacher-loses-almost-rm1-million-bogus-share-investment-scam",
@@ -29,7 +58,8 @@
    "kategori": [
     "peperiksaan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "a7f926995123"
   },
   {
    "id": "648b3a5db0eb",
@@ -1792,9 +1822,9 @@
    "kumpulan": "84317a5fc7f8"
   },
   {
-   "id": "62f0ee70015b",
+   "id": "ca636d33dffc",
    "tajuk": "Kuantan Tamil school pupils to return to makeshift classrooms on Jan 4",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR0xmM2ZtTE1zTk9FSHRFQ0FPQlB4NDJ3ajFxRFpWeGZJUGhKMjZaV0xRMlFYbWhLUm9TbGpFcjQ2MVpXSHMwMWFuNnpJMGMtZE9GUDBEc3hzaXkzdXdtc3F6UHZBbXo5T2JJQ3ZpZ3IxeEtGX0hPMnlfbkNOZ0l1T2wxeVdXNktiMXlOald4UllTemVNampxTWM5LXN1VDl6VXMwcFRhMkpxQXVQcVZzdUw1NnJIbFU4TURQcFVmUFRjNkwya3FF0gG6AUFVX3lxTE5hamsxdUs5SEVtdkxvcTI4MkVRNURnU3NkSGRCRlY4SU5UWnJ2UFFZYWJBa09MQ2JtR2puckZPTllOcmN3Q1ExYkdNdzQ5cURZdTFsV01BYXpmWGtJQWJoUTFWZmdhS3lUeEVZX3U0TE54aFJkQ0hhVHdlWjl6VWNaZjQzV1g2TExRc0ZkZzBfaDJRT1hCLUdkMl9BaHNMRW1NdzdwTW91NlhxWlVYUmZPZFhhYVI2d0U0QQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVZDVmRLbnFRQUF2YndlM1IyZ2wyeWtsdFlyMXJnVzNhMFQzcEVWMjMtR3NYeldiVkhKaW1pejZBcjQtLVJONHAyRFBPdnJia21jQ043a0tPNTY4SUptSVBUbUNYd0xObGkyUlFRRXpCUTcwa0lIVmpwWG1GWlVaUlNKQ0JGSUU1Yy11QjZGdTlpdlVBMmhic0JsYnZEY3Y5SE92eWQ4X0l0S0JWVG00Z3k0NDXSAboBQVVfeXFMTmFqazF1SzlIRW12TG9xMjgyRVE1RGdTc2RIZEJGVjhJTlRacnZQUVlhYkFrT0xDYm1Ham5yRk9OWU5yY3dDUTFiR013NDlxRFl1MWxXTUFhemZYa0lBYmhRMVZmZ2FLeVR4RVlfdTRMTnhoUmRDSGFUd2VaOXpVY1pmNDNXWDZMTFFzRmRnMF9oMlFPWEItR2QyX0Foc0xFbU13N3BNb3U2WHFaVVhSZk9kWGFhUjZ3RTRB?oc=5",
    "sumber": "nst",
    "masa": "2026-12-21T07:41:20Z",
    "ringkasan": "",
@@ -1840,9 +1870,9 @@
    "kumpulan": "78bf3686d18f"
   },
   {
-   "id": "a7a86d378adf",
+   "id": "cfb5f7417a9b",
    "tajuk": "Usah panik, jadikan SPM ulangan peluang kedua",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclRNUWlaOFBNQUxwQVctQnNiNEp0cnlGMGdibTVZblJLejNNTmRsLUEwd3RuT1RlcE5ldkdnMmxNQmRFeDcxRC1ZSGgxRDBMN2R6RGc3S1VYMUt6eTN6c2kzdnd5ZjF2N0FUanlwUmZGQ3dZQk5sV09ZWVVqdENkX0lLMGNFV04xdTdCYWcybTl0WXVSMlNZZURMcFBSa1B0d1lLSVZR0gGrAUFVX3lxTE0wWUE2bndOU3JfRjBFN0l2WjRzbmVYNjVleHRUeHhpSFpSRkQ1UzNhR1R2dUExc2RzZGtWOU40R3ZrUElhN1VOTUtFejRYYXlyYThzWEN4SnYwTmZMQlh0aV9BNGZIT0hDZlFJUjdXc0RsYVNIdDBzZFNJSm9Ca2trbGJ2dXBWLVlDTmFRbHR2SVNyOTlDcUpOTEJQa1ljbHVXT0I4NkRKNmFubw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNiTjJwM0RSdmZYeU12Q25EZ2ZtLVIzLW9tZjN6NUcyWHBITVVYUmhPanZYSVIxbFkxZ2ItMGZzZDNldDVBWjA5N0syMmo0RWw5enE0UEw3NjAxNFJWMExjUjVtYWFUTzRaTzlVSmF3ckhKTmpnU296TVI2UGhXTkUwb0Q4LThtNUNiRHpaR3Y1bkpIbzJsQnRUX1ZQVzVCQl9FQlhNbU11WUtLZ3hnZFpCN0xXTUJs0gGrAUFVX3lxTE0wWUE2bndOU3JfRjBFN0l2WjRzbmVYNjVleHRUeHhpSFpSRkQ1UzNhR1R2dUExc2RzZGtWOU40R3ZrUElhN1VOTUtFejRYYXlyYThzWEN4SnYwTmZMQlh0aV9BNGZIT0hDZlFJUjdXc0RsYVNIdDBzZFNJSm9Ca2trbGJ2dXBWLVlDTmFRbHR2SVNyOTlDcUpOTEJQa1ljbHVXT0I4NkRKNmFubw?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-21T05:42:00Z",
    "ringkasan": "",
@@ -3738,9 +3768,9 @@
    "kumpulan": "ca9da4915f20"
   },
   {
-   "id": "2a67c18ed9ef",
+   "id": "91653f39bd37",
    "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T00:55:19Z",
    "ringkasan": "",
@@ -3751,7 +3781,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "2a67c18ed9ef"
+   "kumpulan": "91653f39bd37"
   },
   {
    "id": "bedc80fa5817",
@@ -3866,7 +3896,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "2a67c18ed9ef"
+   "kumpulan": "91653f39bd37"
   },
   {
    "id": "7a877e80758c",
@@ -3894,7 +3924,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "2a67c18ed9ef"
+   "kumpulan": "91653f39bd37"
   },
   {
    "id": "9d483b97d40b",
