@@ -2,6 +2,81 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "3c27c4f9e87d",
+   "tajuk": "Intervensi kes buli perlu libatkan mangsa, pembuli - Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS29rRURweGlMMHc0aUV5cXlxRDdWekhXT2RqQjZ1MGFEZzU4U1IxUXFWNFplZHNpUTVjYmZaOXNnWjdsOWJYLVpnMFg5azRqY2c3MEY3LWZtQ0RvNnBzMFR6TmNCV2p2cE1XUXhlcm9mVDVhbGRTQVB3RFJ0M0E5SUh0ZlBpV0txTnh0eWk1TkM1VV9wTmc?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-24T05:13:52Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "keselamatan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "41b28f1bbc8b",
+   "tajuk": "Kakitangan UTeM dipecat: Ponteng kerja khianati amanah universiti dan zalimi pelajar – Ayob Khan",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLXdQUGo4RlVwUG5qeXFGb1l5azd3U0JkUTFjcEFQemxMMmR4YVlLV2hCZ3FObmFPTWluRVRnMXFRRzFrMVd2YzUxU3FmTXNWMzByUlEtQllNTDkxbGw2Q0ZGUGlrRVlaaHBTamlyVkFGWHBMWTVrZm5fT21LdFdnMlFaYmpxSE9yYklRcHQwZE1zR2NWTWw1VVVKZlZQODZvNDhkamNfWUY4akdaY3dRYURPMHl6ejRRcGpxeU5oZ1Y0NU9BOXBwZVlVV0V0SnNFN2N3bDF1c3Z5ZkZZaUlGMGVHR0I0Sk9QVU9VNEFUZXnSAVxBVV95cUxObmVJSGNNTElHMmxhcldsQ0pENGRTYjI4amwyQmFIZUJmbUtxMDRsZnVOQ3NTN3FjRVc2ODZuekExdzl5UkFLN1BtMkdlS1pPRXBZOWFQS1hDMVlCcg?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-24T04:58:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "8fbe2af92b31",
+   "tajuk": "IWK santuni 220 pelajar menjelang sesi persekolahan",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNU9WVElVX3c4aUQzNzNtM2R3MG0wNFYyNmFQNG55TW9DTzRrQTBwM1BfVEhHVGJqdmVFU3lMbm5haG5XZzZVa2EzM1NVeHM3N2hXMWNMN3hhR1hEcDZ4dE1kOHJSYU5SYzdoY2F4RzdDZHZGQVg5N0NMZzRUbU1wa3A4VjN3SkkxQjBERA?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-24T04:48:38Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "ed2bc2752ffd",
+   "tajuk": "Arah calon ulang SPM keputusan sukar, namun perlu - Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTG0zcDFITUgtT3E0YmlIaTc1Wkt1QWxfSmh5NzBzcWV5Qy1LWXU1TzFJeTEtejNiZ01yNkU0aVpOeGZWRDY1Z25US3hMWFozNUJzN290T045ZlZWSmxuQ3lKS2YtclhBVmRCNFhiNlpDeUNzWlYyRkNQc2FaaXZBOVNrQzdfVnpZSHpKamxvUDlLQ01r?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-24T04:43:56Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "7bd9da10a69b",
+   "tajuk": "Ponteng kerja, ugut pegawai, ubah markah pelajar antara punca enam staf UTeM dibuang kerja",
+   "url": "https://www.utusan.com.my/nasional/2026/12/ponteng-kerja-ugut-pegawai-ubah-markah-pelajar-antara-punca-enam-staf-utem-dibuang-kerja/",
+   "sumber": "utusan",
+   "masa": "2026-12-24T04:14:17Z",
+   "ringkasan": "MELAKA: Ponteng kerja, memanipulasi rekod kehadiran serta mengugut dan mengancam pegawai atasan antara tiga kesalahan utama yang membawa kepada tindakan tatatertib terhadap enam kakitangan Universiti Teknikal Malaysia…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "7bd9da10a69b"
+  },
+  {
    "id": "6d2f0291d892",
    "tajuk": "Godam sistem, ubah markah pelajar, ponteng kerja antara kesalahan enam pegawai UTeM",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVE5WMGpacjFCLUlLay1DMkhNTHMyTU5Wb3N1SzAzaEZITEp6dWN4cWs0U2NhNXFEUEdUZzVVRmZuekxpbWk0WnVjaTBwa1ZFanNWZ3o4NEs1QUxhN2xjV1J1VzVzUTVOY1c0V2h0Z0prYTlhek9iSUozYXYzQkNydkZLWVlFX05ScEJLeWpjUV94R1Z1djRRNGZRdDloNk1Hdzk3azAzZzFlXzVMcjU2UWp4blpKb05yTDlyeU9OZUNTUQ?oc=5",
@@ -13,22 +88,7 @@
     "murid"
    ],
    "jenis": "berita",
-   "kumpulan": "a7f926995123"
-  },
-  {
-   "id": "a7f926995123",
-   "tajuk": "Ponteng kerja, ugut pegawai, ubah markah pelajar antara punca enam staf UTeM dibuang kerja",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX3htT2tEdnBKdzJrU2JEcXc1bDlzRnlhcXlHR3Y5LTR1eWhnaEFmcjFKU1daSmRURkFTaXRBSmpGS1dlUGNpLTVvUEVkclBZc3FLVnBnMVBCNW5zaTUyWnk2MnBhZ3hMcDFvZjRkM0cwQVdlN1RLdVlueDkycjJ0MnFsamdXWThKbXpJcWRJNTNiZ1BweG5ES0Q4ajdacUFGdXc3T1lnUFNHXzYtSGJza3diN25kQTF4OWJCOTk4ZU94bHRKUVJ0Vm1QNU8?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-24T03:25:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ],
-   "jenis": "berita",
-   "utama": true,
-   "kumpulan": "a7f926995123"
+   "kumpulan": "7bd9da10a69b"
   },
   {
    "id": "bf941ed14827",
@@ -48,18 +108,21 @@
    "kumpulan": "d6dcdd41a115"
   },
   {
-   "id": "38ed1939949d",
+   "id": "453d3938fc85",
    "tajuk": "Ubah markah peperiksaan, ugut Naib Canselor antara punca 6 pegawai UTeM dibuang kerja",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0dvcThONW45TjNqcXJGeHpwelZ6cmlNb1ZzYnJ2NVJWTUp3NWp1MldUUnJwcEJ5VWgzekJrZW0zSVlEOVk0SE5IVEhJSXI1RG0yTEVXMjhIMlM3VXctOWNhbE9wTTR4SjAyODJKU1hFTHB4UllrMW5FZDh3WTM1ek1PWXh6OXZJVU0zUjF4ejh0WU5iRkJKSU5pN0VZVHZ4VnVLa1MzY01XU0Y0MFJkYmNUNmV2RUxXNERoVW93?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/24/ubah-markah-peperiksaan-ugut-naib-canselor-antara-punca-6-pegawai-utem-dibuang-kerja/",
    "sumber": "kosmo",
    "masa": "2026-12-24T03:19:00Z",
-   "ringkasan": "",
+   "ringkasan": "KUALA LUMPUR – Mengubah markah peperiksaan pelajar dengan menceroboh sistem siber universiti, mengugut pengurusan tertinggi dan ponteng kerja, antara kesalahan tatatertib dikesan membabitkan enam pegawai Universiti…",
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "a7f926995123"
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "7bd9da10a69b"
   },
   {
    "id": "648b3a5db0eb",
@@ -1870,9 +1933,9 @@
    "kumpulan": "78bf3686d18f"
   },
   {
-   "id": "a7a86d378adf",
+   "id": "cfb5f7417a9b",
    "tajuk": "Usah panik, jadikan SPM ulangan peluang kedua",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNclRNUWlaOFBNQUxwQVctQnNiNEp0cnlGMGdibTVZblJLejNNTmRsLUEwd3RuT1RlcE5ldkdnMmxNQmRFeDcxRC1ZSGgxRDBMN2R6RGc3S1VYMUt6eTN6c2kzdnd5ZjF2N0FUanlwUmZGQ3dZQk5sV09ZWVVqdENkX0lLMGNFV04xdTdCYWcybTl0WXVSMlNZZURMcFBSa1B0d1lLSVZR0gGrAUFVX3lxTE0wWUE2bndOU3JfRjBFN0l2WjRzbmVYNjVleHRUeHhpSFpSRkQ1UzNhR1R2dUExc2RzZGtWOU40R3ZrUElhN1VOTUtFejRYYXlyYThzWEN4SnYwTmZMQlh0aV9BNGZIT0hDZlFJUjdXc0RsYVNIdDBzZFNJSm9Ca2trbGJ2dXBWLVlDTmFRbHR2SVNyOTlDcUpOTEJQa1ljbHVXT0I4NkRKNmFubw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUkNiTjJwM0RSdmZYeU12Q25EZ2ZtLVIzLW9tZjN6NUcyWHBITVVYUmhPanZYSVIxbFkxZ2ItMGZzZDNldDVBWjA5N0syMmo0RWw5enE0UEw3NjAxNFJWMExjUjVtYWFUTzRaTzlVSmF3ckhKTmpnU296TVI2UGhXTkUwb0Q4LThtNUNiRHpaR3Y1bkpIbzJsQnRUX1ZQVzVCQl9FQlhNbU11WUtLZ3hnZFpCN0xXTUJs0gGrAUFVX3lxTE0wWUE2bndOU3JfRjBFN0l2WjRzbmVYNjVleHRUeHhpSFpSRkQ1UzNhR1R2dUExc2RzZGtWOU40R3ZrUElhN1VOTUtFejRYYXlyYThzWEN4SnYwTmZMQlh0aV9BNGZIT0hDZlFJUjdXc0RsYVNIdDBzZFNJSm9Ca2trbGJ2dXBWLVlDTmFRbHR2SVNyOTlDcUpOTEJQa1ljbHVXT0I4NkRKNmFubw?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-21T05:42:00Z",
    "ringkasan": "",
