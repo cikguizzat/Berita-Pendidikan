@@ -1,12 +1,8 @@
 {
- "dikemaskini": "2026-12-24T14:41:18Z",
+ "dikemaskini": "2026-12-24T14:46:50Z",
  "suapan": {
-  "berjaya": 68,
-  "gagal": [
-   "Google News Berita Harian 2",
-   "Tanda luar malaymail.com/news/world",
-   "Tanda rencana bharian.com.my/rencana"
-  ]
+  "berjaya": 71,
+  "gagal": []
  },
  "sumber": [
   {
@@ -1045,8 +1041,7 @@
     "sekolah",
     "ipt"
    ],
-   "jenis": "berita",
-   "luar": "tajuk"
+   "jenis": "berita"
   },
   {
    "id": "3c27c4f9e87d",
@@ -7186,9 +7181,9 @@
    "kumpulan": "44397e686a67"
   },
   {
-   "id": "b3e537d7fa62",
+   "id": "29caf0664912",
    "tajuk": "Murid bukan setakat perlu cemerlang peperiksaan, bahkan robotik, teknologi antarabangsa",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUURRQV9Zb2RiMXRpN0UxOXRIdWlMd3k3b1BOMW1sNnZEbVRUeUJBc1FaMnR1aFBnTENodDNpaDRMREhZcVlyTFJ2OXhiNlhKQTZhcGEyTkl1WE84T2RxXzJyeGJ5TXk4ZXE3dU5Sd2ptZlRoZUpDblhCWng5Q2hud1EwNlhJNzUxWWJhdWhMRnZYbFhRUThkeVctSXJlUG5LR1VidFZ5UXRDY2htdnZxMmlhbkhyS1FIalJza1dfSTRYcEtOVHY3OUlzMXF6OG9veEc40gHGAUFVX3lxTE1tU2t6bjZFSmQ2a0d2UzMxX3B4S0I5dktDeVU5MmN6VmRGai02Z0lxSmduS2oxVkx1cVdFbVFIUk53dW9RcUpTeHY0SDY0WF9wMUcxd1daWjcxa3Uxa3JoY0JjVmh3cGZaQTJTZG9kSC10NF9WdEFCY1NqMGtwZTFjNTNzT21iZnR2d2JtdWxQWFBrZUM1ZHlCMVVTdEt3QXd5SmJOSW5tQlpMaWRMQ24tem41a0d0MnBZekZiTzNUQUpNaGlpQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWVzZDJCWDZMdnZhTVZfN0I3UVVoNE44alJLOU95UjI2b1FQVXF5QjVXaWVsbDVjeGtQZ05BS1RtRDdZV3AzQUdtZmVuUlBOcVEwUzJSX1REQm9OS3JHNWVMdWc0TUoxT0psdHBHTjJHRHZSYnowZURod2NVbGYwY2JROVU2SU1FQmdQbW02TC1YTGFVajZ0WUlydGtfTVR2dzhIc0htRUFEaWEzTUhJaENNTk5hS3ZyOWFiSDRyb2HSAcYBQVVfeXFMTW1Ta3puNkVKZDZrR3ZTMzFfcHhLQjl2S0N5VTkyY3pWZEZqLTZnSXFKZ25LajFWTHVxV0VtUUhSTnd1b1FxSlN4djRINjRYX3AxRzF3V1paNzFrdTFrcmhjQmNWaHdwZlpBMlNkb2RILXQ0X1Z0QUJjU2owa3BlMWM1M3NPbWJmdHZ3Ym11bFBYUGtlQzVkeUIxVVN0S3dBd3lKYk5Jbm1CWkxpZExDbi16bjVrR3QycFl6RmJPM1RBSk1oaWlB?oc=5",
    "sumber": "bharian",
    "masa": "2026-11-26T08:00:00Z",
    "ringkasan": "",
