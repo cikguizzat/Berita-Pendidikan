@@ -2,6 +2,20 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "b7d33b8e99ab",
+   "tajuk": "Dua pelajar UMT sesat ketika mendaki Bukit Maras ditemui selamat",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFVFNXI4dDhudjNzQWlnUHVJLW5oX2pXY2o3eHBwWnJrbDJSdFYxZ1c4a1YxSmk0OThVYWNpUXdGMWQ0ZXB6WDRaWjdVdF9LVTlabk10YTVXR0xhMWF5TkVBTmJydnNGWXB1VmRaNUVEdjRwbzZvdlR3SEt2UUJIRGFlNE9OX01xVW9reU1iR295OVdKeHkxb2Y4dVVfZGRoY1YzenJINFlGSWM?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-24T02:12:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "48a752cfb5b6",
    "tajuk": "South Korea's top court upholds SK chairman Chey's divorce settlement",
    "url": "https://www.nst.com.my/world/world/2026/12/1605217/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement",
@@ -5706,6 +5720,19 @@
    "tanpa_jam": true
   },
   {
+   "id": "9a925d8a2e9a",
+   "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-03T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "2a3e8cd45b6e",
    "tajuk": "Kertas SPM bocor: Pesalah wajar berdepan pendakwaan jenayah - Anuar",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTdYUmZUTUswazJPQW9qSnR0akx3OWs0X3dnTDRmWFZ4amtTS09kOFZFeFFSYVlKVTRNcXVoa0RPb0tuTmg5REtQMVhWYjFjei1nYjRfRDF6eGtfbU1peUZrWlBPNzZPeHp1MUpRa1RIRUJmN0VsVjRGZ25hVkNlbDFWSTE4NWpVWHZHN3ZXMjIzVUZHa0V6ZzlUNUNHdEh6clBaMTR1SDJKUUE?oc=5",
@@ -5744,19 +5771,6 @@
    "kategori": [
     "kementerian",
     "keselamatan",
-    "peperiksaan"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "9a925d8a2e9a",
-   "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-03T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
     "peperiksaan"
    ],
    "jenis": "berita"

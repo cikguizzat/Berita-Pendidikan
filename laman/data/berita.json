@@ -1,11 +1,8 @@
 {
- "dikemaskini": "2026-12-24T01:56:49Z",
+ "dikemaskini": "2026-12-24T02:41:20Z",
  "suapan": {
-  "berjaya": 69,
-  "gagal": [
-   "Suapan Berita RTM",
-   "Suapan Berita RTM"
-  ]
+  "berjaya": 71,
+  "gagal": []
  },
  "sumber": [
   {
@@ -110,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 284
+   "bil": 285
   },
   {
    "bulan": "2026-11",
@@ -411,16 +408,16 @@
      "tarikh": "2026-12-03",
      "peristiwa": [
       {
-       "tajuk": "Kertas SPM bocor: Pesalah wajar berdepan pendakwaan jenayah - Anuar",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTdYUmZUTUswazJPQW9qSnR0akx3OWs0X3dnTDRmWFZ4amtTS09kOFZFeFFSYVlKVTRNcXVoa0RPb0tuTmg5REtQMVhWYjFjei1nYjRfRDF6eGtfbU1peUZrWlBPNzZPeHp1MUpRa1RIRUJmN0VsVjRGZ25hVkNlbDFWSTE4NWpVWHZHN3ZXMjIzVUZHa0V6ZzlUNUNHdEh6clBaMTR1SDJKUUE?oc=5",
-       "sumber": "awani",
+       "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
+       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
+       "sumber": "utusan",
        "bahasa": "ms",
        "lain": []
       },
       {
-       "tajuk": "Kertas SPM bocor: Pengkhianatan amanah, kegagalan integriti individu",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzU1N09oVDNWbUpRbU1xQjVQYkZrcmVwV0pzNUd2V2YzNXYtSkxzUGhoLUFvemhQMnRYXy10M0Mwa1hyMG0zdTVGbHpqVFFZOHRUeERjemNMd1VkQkU2ZnFyQmY3dWItSFZTZjd4dmltYlpWdkcxdnB0cXFubU5HSUtaMktwQVF6V0F4cUROamhGVGk3YjdocTBWY3dIczF0Ql9rSmJLY2x4NjluM3VGRjJPTFVLS2l1eU4taDctZ0hHQTB40gFcQVVfeXFMUFhkQm5maElLNE5yQkYtYUhUTjk0ZWZGcFU4SGQtNnVzZldmS1lSeTJTM29QMlRQN3A5eEV4b1lFejEzT1NETnhaV0ttQ1pDbi1XbVd1MERXc080UTI?oc=5",
-       "sumber": "sinar",
+       "tajuk": "Kertas SPM bocor: Pesalah wajar berdepan pendakwaan jenayah - Anuar",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTdYUmZUTUswazJPQW9qSnR0akx3OWs0X3dnTDRmWFZ4amtTS09kOFZFeFFSYVlKVTRNcXVoa0RPb0tuTmg5REtQMVhWYjFjei1nYjRfRDF6eGtfbU1peUZrWlBPNzZPeHp1MUpRa1RIRUJmN0VsVjRGZ25hVkNlbDFWSTE4NWpVWHZHN3ZXMjIzVUZHa0V6ZzlUNUNHdEh6clBaMTR1SDJKUUE?oc=5",
+       "sumber": "awani",
        "bahasa": "ms",
        "lain": []
       }
@@ -781,6 +778,20 @@
   }
  ],
  "berita": [
+  {
+   "id": "b7d33b8e99ab",
+   "tajuk": "Dua pelajar UMT sesat ketika mendaki Bukit Maras ditemui selamat",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFVFNXI4dDhudjNzQWlnUHVJLW5oX2pXY2o3eHBwWnJrbDJSdFYxZ1c4a1YxSmk0OThVYWNpUXdGMWQ0ZXB6WDRaWjdVdF9LVTlabk10YTVXR0xhMWF5TkVBTmJydnNGWXB1VmRaNUVEdjRwbzZvdlR3SEt2UUJIRGFlNE9OX01xVW9reU1iR295OVdKeHkxb2Y4dVVfZGRoY1YzenJINFlGSWM?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-24T02:12:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "48a752cfb5b6",
    "tajuk": "South Korea's top court upholds SK chairman Chey's divorce settlement",
@@ -6486,6 +6497,19 @@
    "tanpa_jam": true
   },
   {
+   "id": "9a925d8a2e9a",
+   "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-03T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "2a3e8cd45b6e",
    "tajuk": "Kertas SPM bocor: Pesalah wajar berdepan pendakwaan jenayah - Anuar",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTdYUmZUTUswazJPQW9qSnR0akx3OWs0X3dnTDRmWFZ4amtTS09kOFZFeFFSYVlKVTRNcXVoa0RPb0tuTmg5REtQMVhWYjFjei1nYjRfRDF6eGtfbU1peUZrWlBPNzZPeHp1MUpRa1RIRUJmN0VsVjRGZ25hVkNlbDFWSTE4NWpVWHZHN3ZXMjIzVUZHa0V6ZzlUNUNHdEh6clBaMTR1SDJKUUE?oc=5",
@@ -6524,19 +6548,6 @@
    "kategori": [
     "kementerian",
     "keselamatan",
-    "peperiksaan"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "9a925d8a2e9a",
-   "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-03T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
     "peperiksaan"
    ],
    "jenis": "berita"
@@ -7375,6 +7386,14 @@
  ],
  "ditolak": [
   {
+   "tajuk": "Dua pelajar perempuan maut, kemalangan lori dan kereta di Rompin",
+   "url": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/dua-pelajar-perempuan-maut-kemalangan-lori-dan-kereta-di-rompin/",
+   "sumber": "rtm",
+   "masa": "2026-12-24T02:36:22Z",
+   "ringkasan": "ROMPIN, 24 DISEMBER – Dua pelajar perempuan berusia 18 tahun maut manakala dua lagi cedera parah dalam satu insiden membabitkan sebuah lori dan kereta di Kilometer 132, Jalan Kuantan-Seremban, dekat Rompin, petang…",
+   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan"
+  },
+  {
    "tajuk": "Dua pelajar maut kereta terjunam gaung",
    "url": "https://www.bharian.com.my/berita/kes/2026/12/1773878/dua-pelajar-maut-kereta-terjunam-gaung",
    "sumber": "bharian",
@@ -7399,14 +7418,6 @@
    "sebab": "tragedi atau jenayah tanpa kaitan pendidikan"
   },
   {
-   "tajuk": "Kemalangan di Rompin: Dua pelajar maut, dua cedera parah",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc2d1cXl2YmdCVkRHRkllT2RuVkgyXzNSaWxCaksxLUhTbU0xcFdPZEFmRUlHVFVCQ1VsVHA3YjNOUEoxZjdDdV9qdllYUHdDNWZKT2g4MlEyQnplM0lGejJVY25NRExERE1KNDRWSndoYjJYenRYQ3UzSF93aEJtUTR3UDdvVmNXX1BsWV9yWi0xZENBVGZIQ3ctUm9yZw?oc=5",
-   "sumber": "awani",
-   "masa": "2026-12-24T01:20:00Z",
-   "ringkasan": "",
-   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan"
-  },
-  {
    "tajuk": "Two students killed, three seriously injured as Perodua Axia and lorry plunge into ravine in Rompin",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/24/two-students-killed-three-seriously-injured-as-perodua-axia-and-lorry-plunge-into-ravine-in-rompin/248280",
    "sumber": "malaymail",
@@ -7424,6 +7435,14 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my"
+  },
+  {
+   "tajuk": "Kemalangan Di Rompin: Dua Pelajar Maut, Dua Cedera Parah",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qSFExTmFYTmk2cTlCNm1ueThiLVZRSTFWVGpKWGRWZTRiRDE2eW5ZZjVaZkpuNHF1Z1pvMXk3alBvZWtTU2pQeU90R2lVZTFsamkyTlJ3R201dw?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-24T00:32:00Z",
+   "ringkasan": "",
+   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan"
   },
   {
    "tajuk": "Dua pelajar maut, tiga parah selepas kereta, lori sawit terjunam ke dalam gaung",
