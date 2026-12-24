@@ -4,6 +4,7 @@ import pathlib
 import sys
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "skrip"))
 from kumpul import UTC, artikel, gabung, hurai, hurai_kpm, penulis_pilihan, simpan_arkib, tambah_pilihan, url_selamat  # noqa: E402
@@ -152,6 +153,22 @@ class Kumpul(unittest.TestCase):
     def test_domain_luar_ditolak(self):
         for jahat in ("https://contoh.com", "https://bharian.com.my.jahat.com", "https://xbharian.com.my"):
             self.assertEqual(hurai(rss("Guru", jahat), [BH]), [])
+
+    def test_suapan_rosak_dibaiki(self):
+        def item(tajuk, n):
+            return (f"<item><title>{tajuk}</title><link>https://www.bharian.com.my/{n}</link>"
+                    "<pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate></item>").encode()
+        kepala = b'<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>'
+        d = (kepala + item("Guru \x0bbaharu", 1) + item("Ibu & bapa bantu sekolah", 2) + item("Murid &#8; gembira", 3)
+             + item("Cikgu", 4).replace(b"Cikgu", b"Cikgu \xff Ali") + item("Skor < 5 dalam kelas", 5)
+             + item("<![CDATA[Guru & murid]]>", 6) + b"</channel></rss>")
+        self.assertEqual([b["tajuk"] for b in hurai(d, [], BH)],
+                         ["Guru baharu", "Ibu & bapa bantu sekolah", "Murid gembira", "Cikgu \ufffd Ali", "Guru & murid"])
+
+    def test_bukan_suapan_tetap_gagal(self):
+        for d in (b"<html><p>Ralat & sekatan</html>", b"", b"<rss><channel>"):
+            with self.assertRaises(ET.ParseError):
+                hurai(d, [], BH)
 
     def test_pautan_tidak_selamat(self):
         self.assertIsNone(url_selamat("javascript:alert(1)"))

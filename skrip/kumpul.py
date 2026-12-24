@@ -102,13 +102,40 @@ def _tag(el):
     return el.tag.rsplit("}", 1)[-1].lower()
 
 
+# Aksara kawalan yang tidak dibenarkan dalam XML, termasuk yang ditulis sebagai rujukan nombor.
+BUKAN_XML = re.compile("[^\t\n\r\x20-\ud7ff\ue000-\ufffd\U00010000-\U0010ffff]")
+RUJUKAN_ROSAK = re.compile(r"&#(?:0*(?:[0-8]|1[1-24-9]|2\d|3[01])|x0*(?:[0-8bcef]|1[0-9a-f]));", re.I)
+AMPERSAN = re.compile(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-f]+);)", re.I)
+
+
+def baca_xml(data):
+    """Pulangkan semua elemen suapan. Suapan yang rosak dibaiki dan dibaca satu berita demi satu berita."""
+    try:
+        return list(ET.fromstring(data).iter())
+    except ET.ParseError:
+        teks = BUKAN_XML.sub("", data.decode("utf-8", "replace"))
+        # Kandungan CDATA dibiarkan kerana "&" sah di dalamnya.
+        teks = "".join(b if b.startswith("<![CDATA[") else AMPERSAN.sub("&amp;", RUJUKAN_ROSAK.sub("", b))
+                       for b in re.split(r"(<!\[CDATA\[.*?\]\]>)", teks, flags=re.S))
+        akar = re.search(r"<(rss|rdf:RDF)\b[^>]*>", teks)
+        hasil = []
+        for m in re.finditer(r"<item\b.*?</item>", teks, re.S) if akar else ():
+            try:
+                hasil += ET.fromstring(f"{akar[0]}{m[0]}</{akar[1]}>").iter()
+            except ET.ParseError:  # hanya berita ini yang ditinggalkan
+                continue
+        if not hasil:
+            raise
+        return hasil
+
+
 def hurai(data, sumber, tetap=None, tanda=""):
     """Hurai RSS. `tetap` = sumber suapan terus; None = Google News (sumber dibaca daripada <source>).
 
     `tanda` = "luar" atau "rencana": suapan ini hanya melabel berita bahagian itu, tidak menambah berita.
     """
     hasil = []
-    for item in ET.fromstring(data).iter():
+    for item in baca_xml(data):
         if _tag(item) != "item":
             continue
         m = {}
