@@ -587,8 +587,48 @@ async function muat() {
 }
 
 window.addEventListener("storage", (e) => { if (e.key === KUNCI || e.key === null) { simpanan = bacaSimpanan(); if (data) lukis(); } });
+// ---- Kiraan pelawat dan perkataan carian (Google Sheet pengurus melalui Apps Script) ----
+// Tiada nama, e-mel atau pengecam pembaca dihantar. Laman berfungsi seperti biasa jika perkhidmatan ini gagal.
+const PENGIRA = "https://script.google.com/macros/s/AKfycbz97Q0pFluqVi39bOuOy9lyw3mYxBeA7-7gzdlo9rfUQnS-1Mc5aAE_x76zTiU66a7YIQ/exec";
+const LAMAN_SEBENAR = location.origin + location.pathname === LAMAN; // salinan tempatan dan ujian tidak dikira
+async function hubungiPengira(isi) {
+  const r = await fetch(PENGIRA, { ...(isi && { method: "POST", body: JSON.stringify(isi) }), credentials: "omit", signal: AbortSignal.timeout(20e3) });
+  const j = await r.json();
+  if (!j.ok) throw new Error("tidak direkod");
+  return j;
+}
+let hariDikira = "";
+async function kiraPelawat() {
+  const ini = hariIni();
+  if (!LAMAN_SEBENAR || hariDikira === ini) return;
+  hariDikira = ini;
+  try {
+    let j;
+    // Satu pelayar dikira sekali sehari. Tanpa storan pelayar, kiraan dibaca sahaja.
+    let sudah = true;
+    try { sudah = localStorage.getItem("hari-lawatan") === ini; localStorage.setItem("hari-lawatan", ini); } catch { sudah = true; }
+    try { j = await hubungiPengira(sudah ? null : { a: "lawat" }); }
+    catch (ralat) { if (!sudah) localStorage.removeItem("hari-lawatan"); throw ralat; }
+    if (![j.hari, j.jumlah].every((n) => Number.isSafeInteger(n) && n >= 0)) return;
+    const n = (x) => x.toLocaleString("en-MY");
+    $("pelawat").textContent = `Pelawat hari ini: ${n(j.hari)}. Jumlah keseluruhan: ${n(j.jumlah)}.`;
+    $("pelawat").hidden = false;
+  } catch { /* kiraan kekal tersembunyi */ }
+}
+const sudahDirekod = new Set();
+let tundaRekod;
+function rekodCarian() {
+  clearTimeout(tundaRekod);
+  tundaRekod = setTimeout(() => {
+    const q = $("cari").value.trim().replace(/\s+/g, " ").toLowerCase();
+    if (!LAMAN_SEBENAR || !data || q.length < 3 || q.length > 60 || q.includes("@") || q.replace(/\D/g, "").length >= 7 || sudahDirekod.has(q)) return;
+    sudahDirekod.add(q);
+    hubungiPengira({ a: "cari", q, n: satukan(sepadan(false)).length }).catch(() => {});
+  }, 2500); // selepas pembaca berhenti menaip
+}
+
 let tunda;
-$("cari").oninput = () => { clearTimeout(tunda); tunda = setTimeout(() => data && mula(), 150); };
+$("cari").oninput = () => { clearTimeout(tunda); tunda = setTimeout(() => data && mula(), 150); rekodCarian(); };
 $("sumber").onchange = $("bahasa").onchange = $("lokasi").onchange = () => data && mula();
 $("tempoh").onchange = () => data && tukarTempoh();
 $("lagi").onclick = () => { tapis.had += SEHALAMAN; lukis(); };
@@ -603,5 +643,6 @@ function tunjukSemakan() {
   if (location.hash === "#semakan") $("cadangan").scrollIntoView();
 }
 muat();
+kiraPelawat();
 setInterval(muat, 10 * 60e3);
-document.addEventListener("visibilitychange", () => { if (!document.hidden) muat(); });
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { muat(); kiraPelawat(); } });
