@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-24T14:05:53Z",
+ "dikemaskini": "2026-12-24T14:14:59Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 298
+   "bil": 292
   },
   {
    "bulan": "2026-11",
@@ -143,19 +143,6 @@
        "tajuk": "'It was difficult, but I had no choice,' says Fadhlina on SPM resit",
        "url": "https://www.nst.com.my/news/nation/2026/12/1605044/it-was-difficult-i-had-no-choice-says-fadhlina-spm-resit",
        "sumber": "nst",
-       "bahasa": "en",
-       "lain": []
-      }
-     ],
-     "lagi": 0
-    },
-    {
-     "tarikh": "2026-12-22",
-     "peristiwa": [
-      {
-       "tajuk": "Three teachers in SPM paper leak case get RM30,000 bail each, barred from schools until end of resits",
-       "url": "https://www.malaymail.com/news/malaysia/2026/12/22/three-teachers-in-spm-paper-leak-case-get-rm30000-bail-each-barred-from-schools-until-end-of-resits/248046",
-       "sumber": "malaymail",
        "bahasa": "en",
        "lain": []
       }
@@ -224,6 +211,12 @@
          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01UjRGN05BemtMWU9kT1c3OWdpdWJOV1BWS1pHTE0zeFFxc240MjBoUVpINVR3RDJKcFVZQjhMbUxqSlJjcm8ySmJENF94UTRVN21VR3lnU3RkQmJyUlFVU2Eyazhkb0hhYm5fXzluRkU?oc=5",
          "sumber": "bernama",
          "bahasa": "ms"
+        },
+        {
+         "tajuk": "Three teachers in SPM paper leak case get RM30,000 bail each, barred from schools until end of resits",
+         "url": "https://www.malaymail.com/news/malaysia/2026/12/22/three-teachers-in-spm-paper-leak-case-get-rm30000-bail-each-barred-from-schools-until-end-of-resits/248046",
+         "sumber": "malaymail",
+         "bahasa": "en"
         }
        ]
       },
@@ -235,7 +228,7 @@
        "lain": []
       }
      ],
-     "lagi": 1
+     "lagi": 0
     },
     {
      "tarikh": "2026-12-20",
@@ -814,7 +807,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "f5d2ea293917"
   },
   {
    "id": "54eaea04a371",
@@ -848,7 +843,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "bba818bb2943"
   },
   {
    "id": "449f66c62633",
@@ -899,7 +895,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "bba818bb2943"
   },
   {
    "id": "98e02b679a45",
@@ -1181,7 +1179,8 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "d6dcdd41a115"
+   "utama": true,
+   "kumpulan": "bf941ed14827"
   },
   {
    "id": "453d3938fc85",
@@ -1334,8 +1333,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "d6dcdd41a115"
+   "kumpulan": "bf941ed14827"
   },
   {
    "id": "8957f5888f7e",
@@ -1488,7 +1486,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "f48432d06b10"
+   "kumpulan": "b22c597fd172"
   },
   {
    "id": "64133d577fe9",
@@ -1519,7 +1517,8 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "f48432d06b10"
+   "utama": true,
+   "kumpulan": "b22c597fd172"
   },
   {
    "id": "f48432d06b10",
@@ -1537,8 +1536,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "f48432d06b10"
+   "kumpulan": "b22c597fd172"
   },
   {
    "id": "d4a31a6fa8d0",
@@ -1600,7 +1598,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "51b6e5213fc1"
   },
   {
    "id": "6be5f5b13b8a",
@@ -1754,7 +1754,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "51b6e5213fc1"
   },
   {
    "id": "6979d8fb6924",
@@ -1923,7 +1924,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "381227d82324"
   },
   {
    "id": "6b5450e5d563",
@@ -1939,8 +1941,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my",
-   "kumpulan": "d6dcdd41a115"
+   "lokasi": "my"
   },
   {
    "id": "e116acf710bd",
@@ -2032,7 +2033,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "f5d2ea293917"
   },
   {
    "id": "7906859a820b",
@@ -2455,7 +2457,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "c2b85ad786af"
   },
   {
    "id": "b013cd218bb6",
@@ -2522,7 +2526,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "c2b85ad786af"
   },
   {
    "id": "d31bc767ec0e",
@@ -2610,7 +2615,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "20881889aa9d"
   },
   {
    "id": "ed8b6773ef95",
@@ -2769,7 +2775,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "20881889aa9d"
   },
   {
    "id": "0503012cb33b",
@@ -7975,7 +7982,7 @@
   },
   {
    "tajuk": "Dua pelajar maut, tiga parah selepas kereta, lori sawit terjunam ke dalam gaung",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYkZTQUlkYTRvSXMzOGN5RWVMajBNNFQwUVNfTjhBeG9pSmhlSGZhclp6bDBpX2lCRXVURWxyYUNSSURYUmJ3VnVUMGFxRExKeUhLSlp3N09mWmNpckVBbG5tcVZoQi1MRzl4aVFQUkZDa21FMzRtYzVKSE12dm5BdzFsNWZkaFNNM1BKR1ZuSDEtaXFubmhQZW92cnJIMjVud0RTa1Ruc2tOZ1poRjR2TWREVDIwVXFtcFBRb0hlNWtJYkdRcVJlRWFHMnR0TVgzY1o00gFcQVVfeXFMUHJic3B2dFBTNDV6R3ctY2czZ0dFaFRPeldIbzFzYzJ4YWJKNEg5c2FlMVpqWXVoMEt6Qk1YS3NVdWhkcjV2MDI2T1FlTm03NnFaSzdOdjRWZFRLbXU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByYnNwdnRQUzQ1ekd3LWNnM2dHRWhUT3pXSG8xc2MyeGFiSjRIOXNhZTFaall1aDBLekJNWEtzVXVoZHI1djAyNk9RZU5tNzZxWks3TnY0VmRUS2110gFcQVVfeXFMUHJic3B2dFBTNDV6R3ctY2czZ0dFaFRPeldIbzFzYzJ4YWJKNEg5c2FlMVpqWXVoMEt6Qk1YS3NVdWhkcjV2MDI2T1FlTm03NnFaSzdOdjRWZFRLbXU?oc=5",
    "sumber": "sinar",
    "masa": "2026-12-24T00:24:00Z",
    "ringkasan": "",
