@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-24T06:41:32Z",
+ "dikemaskini": "2026-12-24T07:41:20Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 293
+   "bil": 295
   },
   {
    "bulan": "2026-11",
@@ -118,8 +118,7 @@
   "20881889aa9d",
   "0a506be57e8a",
   "013456ee624b",
-  "7bd9da10a69b",
-  "78bf3686d18f"
+  "7bd9da10a69b"
  ],
  "jejak": [
   {
@@ -730,7 +729,7 @@
      "peristiwa": [
       {
        "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
        "sumber": "hmetro",
        "bahasa": "ms",
        "lain": [
@@ -779,6 +778,37 @@
   }
  ],
  "berita": [
+  {
+   "id": "03d4cfae07ee",
+   "tajuk": "Education minister steps in to fund Nibong Tebal student’s RM20,000 scoliosis surgery",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/24/education-minister-steps-in-to-fund-nibong-tebal-students-rm20000-scoliosis-surgery/248347",
+   "sumber": "malaymail",
+   "masa": "2026-12-24T07:23:00Z",
+   "ringkasan": "NIBONG TEBAL, Dec 24 — Education Minister Datuk Seri Fadhlina Sidek will bear the full cost of a RM20,000 spinal surgery for a Form Three student suffering from scoliosis here.",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "6e89a38a40fc",
+   "tajuk": "MOBDK sasar pelajar kurang berkemampuan capai lima kredit SPM",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbk00a2MtSU9fMDZKOWRKS3F6d1R4aFRXeDhBcVZUSWlfT2dJYm1LMV9QdEdRaUEyY3d0eV9mUlhHdDJsS3MzTTJWWDJkMzhISWFJX2FtVV91VkM5X2R6MlRBSkY1aXJrNlplRWdaRFpKbVhoczdjcVdrRWZfcmM4VzZ5Mzg0X29taFIwQzFyVXcwWXpPSndZNlpCYmxWRWZnSngyMXotaw?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-24T06:40:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "e3cac1ffca0e",
    "tajuk": "Bantuan persekolahan ringankan beban ibu, bapa tunggal",
@@ -4641,9 +4671,9 @@
    "kumpulan": "ca9da4915f20"
   },
   {
-   "id": "91653f39bd37",
+   "id": "2a67c18ed9ef",
    "tajuk": "Anak-anak bukan tikus makmal, PM enggan terburu-buru kembalikan UPSR, PT3",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOWdZNXM1Z2RpaDNXTVNLdW91MmhVRDlVeTBuVU5OTGYtX0pDUlBNMU5LU3UtSGVQYlJqUG5vNy1iZ2hJRm9kX3ZZeU9Dd1Q4Q3lVWUVjbFU0dmtCSHFmWWtnMG5aa0pEcGZ4UW9MMFdTMlozR1JSMWg0cUUtTndqSFNvdy1lYTFSd1lsWF9XOHB1R3ZlNjlLd2Ytb2RQZHo1YWhwSk5tS1BINFB2aVlEdjFlQV9XMU15Sl9XRnVNNNIBxAFBVV95cUxQNVJyRXUxWFBBRFJGZVlMTEdNQXlCbmhnLTN3ZFlocnZybG1vcTh4bFV6ek5tSzdiNXpPSkI1OXZDV2pJSHZWdnJUandIY25tc255dXhpLWdqRExYLTE4VS1IRjVEUndORENnWEk0Q01xdTdpMzU5TXhTQTZNc0pNY1BQOEh4ZmdFV2RlTXhhSUVrODVoeVlEZU50U3doOC1wak5wYWtTakczNzBLTU5jZlh2aDFmME5BYWxPV1ZKMnNOOFdF?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGJ0WDdsVm90YTgxRUY4MnJ2VHRnNkNDSlYxNDVqODFmNng1V1M5akc1OXRuMEVYWVJOQ09xTkQyV1VtMDliWEtGY083dGFjTFcwVzdzZHBGN3ZiMW1FV0xheGMwSGRCU285Y2FlbThYc2FRRlYzeFRvNHFSMHN2Qmd3RnZMQkJpUU1QYmdSbW1jemhJLVdzdlFNYUo0UjRuNHVLSVpLcDZfaGNaRFhucUQ5d0VuZFZBTTRhWmJaVy1Ua2lJSGtpLVJIQ252VEhjd0HSAcQBQVVfeXFMUDVSckV1MVhQQURSRmVZTExHTUF5Qm5oZy0zd2RZaHJ2cmxtb3E4eGxVenpObUs3YjV6T0pCNTl2Q1dqSUh2VnZyVGp3SGNubXNueXV4aS1nakRMWC0xOFUtSEY1RFJ3TkRDZ1hJNENNcXU3aTM1OU14U0E2TXNKTWNQUDhIeGZnRVdkZU14YUlFazg1aHlZRGVOdFN3aDgtcGpOcGFrU2pHMzcwS01OY2ZYdmgxZjBOQWFsT1dWSjJzTjhXRQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T00:55:19Z",
    "ringkasan": "",
@@ -4654,7 +4684,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "bedc80fa5817",
@@ -4769,7 +4799,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "7a877e80758c",
@@ -4797,7 +4827,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "91653f39bd37"
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "9d483b97d40b",
@@ -6697,9 +6727,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -7557,6 +7587,30 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Godam sistem, ubah markah pelajar, ponteng kerja",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUE9EQTFkc2pobVRxMDYxdFBfaHU2MURUbUZvd0VjRnZpVkZZZmZnRi1DT0hVSl8xbVhwcHlzaXNVSnAzeU1BTXRTTzhxN1h5bWY5NjNWQWJMbGJGcHhDY1A1OVMyY182ZEZzeERXcFFoNDI2VHNRWXdYYnZnVU1JeG5XRTdZdw?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-24T07:17:28Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
+  {
+   "tajuk": "Kawalan pintu sempadan Padang Besar ditingkatkan sempena cuti sekolah",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1774350/kawalan-pintu-sempadan-padang-besar-ditingkatkan-sempena-cuti",
+   "sumber": "bharian",
+   "masa": "2026-12-24T07:02:09Z",
+   "ringkasan": "PADANG BESAR: Polis meningkatkan kawalan dan pemeriksaan di pintu masuk sempadan Kompleks Imigresen, Kastam, Kuarantin dan Keselamatan (ICQS) Padang Besar, sempena musim cuti sekolah.",
+   "sebab": "hanya menyebut cuti sekolah"
+  },
+  {
+   "tajuk": "AWANI Ringkas: Godam sistem, ubah markah pelajar antara kesalahan",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMkVKWlNBZ3Z5OHA5dzNWdWR1UkFiMmxERmxiMDZvWGJHUUdKam5JNERfT2tsdkxaMkVEWkxLcEJ1LXZvbmxlVnF0Wk9aTERoVUNyd3Vva0FXV3BuOHZGdTBZVW1nN2U3czR3WVpzSjNCbGg2eFVmOEwxLXk2ekkxU1BRZDRzZWlrQUVhM2dWdl94dHAyTVpsX1JHM21Qc2Y0VUNGVHQyMXNfTUlqVVJZRlNkQVBEclZmSVF0NQ?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-24T06:51:37Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan"
+  },
   {
    "tajuk": "IWK santuni 220 pelajar, ringankan beban persediaan sekolah",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR3RWUUN5S0lOVW1BakhSNWNLdVlyWExWWDF3MXpiMFRmOWIxMko4eU41QlFNTXk4aklDclFWbDJfclNtNUlERThYeHBVT2tvYVNqUFlVbEx2eTZEcVpnRm1wOUhwdWp2TmVnZFE5N1B0UEszUE0zM2lrbjNfZkZHazNZbEpWTE8zTTdFT1NnQmlYemlUanN5T29CUDJ2U1F3OWRN?oc=5",
