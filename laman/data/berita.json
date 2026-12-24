@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-24T07:41:20Z",
+ "dikemaskini": "2026-12-24T08:41:20Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 295
+   "bil": 297
   },
   {
    "bulan": "2026-11",
@@ -779,6 +779,42 @@
  ],
  "berita": [
   {
+   "id": "134a981c6dc0",
+   "tajuk": "Fadhlina to bear full cost of student's RM20,000 scoliosis surgery",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1605525/fadhlina-bear-full-cost-students-rm20000-scoliosis-surgery",
+   "sumber": "nst",
+   "masa": "2026-12-24T08:31:47Z",
+   "ringkasan": "NIBONG TEBAL: Education Minister Datuk Seri Fadhlina Sidek will bear the full RM20,000 cost of spinal surgery for a Form Three student suffering from scoliosis here.",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "134a981c6dc0"
+  },
+  {
+   "id": "aa15f0a2ac66",
+   "tajuk": "Potong bulu mata sebelum jawab peperiksaan",
+   "url": "https://www.hmetro.com.my/global/asia/2026/12/1452645/potong-bulu-mata-sebelum-jawab-peperiksaan",
+   "sumber": "hmetro",
+   "masa": "2026-12-24T08:00:28Z",
+   "ringkasan": "Beijing: Pihak berkuasa peperiksaan kemasukan ke institusi pengajian tinggi dalam bidang seni di timur China mencetuskan kemarahan orang ramai selepas calon mendakwa diarahkan memotong bulu mata masing-masing kerana…",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
+  {
    "id": "03d4cfae07ee",
    "tajuk": "Education minister steps in to fund Nibong Tebal student’s RM20,000 scoliosis surgery",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/24/education-minister-steps-in-to-fund-nibong-tebal-students-rm20000-scoliosis-surgery/248347",
@@ -793,7 +829,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "134a981c6dc0"
   },
   {
    "id": "6e89a38a40fc",
@@ -840,6 +877,22 @@
     "bantuan"
    ],
    "jenis": "berita"
+  },
+  {
+   "id": "8c318329eb74",
+   "tajuk": "Guru Besar SK Lui Timor dilantik Visiting Scholar di universiti China!",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOVNBZ1lwMVFCam0wUDkzMjZPRHRYNTFYdnhDZjU2Yy1kU2tYb1U5NHdGNEQ3QjZzVVJoX0FJajlsYzF1LVlvNjRRWF95VXhoTlh2QXItRHJya2gtN1dkWFZveG5peDNYSXBDRkNjVTFQOXNHTHBISUxfQnJ2VkIxbGYwd2FqcFFvVm4yenpJYTZ5bktTUG9LODQxRFpWX0w4U3NzekNESE1UOEdYU1JCZ190SmtFc2FfNDh3bmZ5ZFI0MGVvWVl6Qk1QTV80TlRjeXljU9IBaEFVX3lxTE1UNHdDeEdrTWt0SWRna1A0TTg4RE5jaXFqOVpMcGJnNGh0RUQycldPWU9rWWh4QktFd1hhSzZYQzlCTXJoMlBYX214dEhWYjJad1NqT3ZTWDVES3Fjc1dFMW5EMWVoMEhQ?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-24T05:34:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "guru",
+    "sekolah",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "luar": "tajuk"
   },
   {
    "id": "3c27c4f9e87d",
@@ -3928,9 +3981,9 @@
    "jenis": "berita"
   },
   {
-   "id": "ac87603383b6",
+   "id": "f647489afd57",
    "tajuk": "Negeri Sembilan sasar jadi hab pendidikan tinggi - EXCO",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEJUQzYxZ2xRWms3OFNMV19KclZ5aVFURmpMVHdCNWpKc1VMZVkxczRBNXdiVEdFLURYMml5X3NQOGtWWl9IVjBKdF91WWU5NnVhOEoyQmlCLUdhME5USm5SdjVCYUowQ1VldktFOHNTVWZ1ejE2SnFxODFwcXYwZDllWGFXR0tNYlJ0eVRBeTk4UGxWbHdtVXc3b0lTRS11dVZ1S0ZMVmUzODU3aGNOT1QxWFZIVldON1HSAawBQVVfeXFMTWs0SHJxaGlBMmQxZDYyNG1hSkQtVnZJbXU5ZE1xMmFNUmU0em5mdkJRZlhfTUdBWl9DcmtYQklnWVdaSkU5U2ZqdG9XcjNNZkZNWUM2TVBZd1FON2xndDUyU1NjdDFSSmFQTlp3M05SaVpGdWlCMGtYWml1Q1dUallsNm5DLTgyWUYwbmNxaThDS2NtNVBzMFV3Nl90N2JVSjV2YWltRnVXa3lnNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNejVxNzJnbndKTkJSUlhoRGY3RmYwRUhtVFUyZUZmZlhIeGVSVnROZ3RzTjFFbWl5V0t4Vmo1czNjTTJ5UkR3VW5yVlRXZ0UxMEszSGdERS1zcEt6OUJVZTNsdGxrekI2MmkxSEtweWN4dU1sMGVhbmRsTnRqUkJ6aGpzRHhzZThnbGVpX1EyOWUtQ09BNHUtNjNNcjhwT1MzbThwQjgtWdIBrAFBVV95cUxNazRIcnFoaUEyZDFkNjI0bWFKRC1WdkltdTlkTXEyYU1SZTR6bmZ2QlFmWF9NR0FaX0Nya1hCSWdZV1pKRTlTZmp0b1dyM01mRk1ZQzZNUFl3UU43bGd0NTJTU2N0MVJKYVBOWnczTlJpWkZ1aUIwa1haaXVDV1RqWWw2bkMtODJZRjBuY3FpOENLY201UHMwVXc2X3Q3YlVKNXZhaW1GdVdreWc0?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-19T04:10:25Z",
    "ringkasan": "",
@@ -6847,9 +6900,9 @@
    "tanpa_jam": true
   },
   {
-   "id": "f03c6b964798",
+   "id": "9a721dd09a0e",
    "tajuk": "500 murid di Kelantan bakal terima kasut sekolah menerusi Selangkah Berkat",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0ZBMk5VdnVLNjVJTnZOU1A4VGUxREFhakQ4YWdJZ1JUa2M4R0hGUWVOa2VMeEhMTFpDRTl2RmJqaE45U0daMWY5RFN1LUFyZlJQQlpWb1NiTk0tYjJsb05FOTQ1cTlsWEhHZ0dRMGUyS19nMHZZaGs4UHZUMnA1QThIMWRLT1BRWjFLSUp3aFI1eW1GZWZ5ZkhIcWpfSDZiSGU5SlR0NVZGQ0NyRHVaVndDTzU0cjlqNDc0dTN3cGdGcVZmTU9nNzBRakJ1Z3V6cG93WTR30gHIAUFVX3lxTE5HZGkzbjFZU2JKWGZzVXoxMW9wVGpGQ1dXbV9GOG5Nc1B4Z3FQd3k1NFFCM2M3TkI1QS1SWldlZS1SSVAzd1loUG9QS0sxY04tNml6NXJKcUNWeEphMUJGX0c5cm5XTk9uLVliVkdNRG5JaW9vWDdtQUJPd3hXUGNQN0k5LWREd0g3U1plX2xLMkdNZDYyaWdrRUREWW5TVlU4ZnB2cTNSV2dqbE5RdUxteEhxUHNiR3p6N09kYTJibVRkLTc1UWpP?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWlVyT2Y0aGtzTlUyZF9lMnVRZURRTWdjWkRPY3c4TXhiM2xSTVJET01jc1Q0YTk0MjJKWUc2MFVNa1dGV0tRLXAtX01PRW5pODBjeWdPcmxQMm9jaU5uX0I3dy1PSFVIVFlIMmdJWDJaRmc4YWJET3JuR2ZsUFRjcWpCZWpwYUdBSlJhdzh0WEptSFpPS0Uya1dvV3gtV0ZpbmxvWWxJOFFfVE9MbFJIaDcwOENkNWlqaUxNUHFiR21pTEnSAcgBQVVfeXFMTkdkaTNuMVlTYkpYZnNVejExb3BUakZDV1dtX0Y4bk1zUHhncVB3eTU0UUIzYzdOQjVBLVJaV2VlLVJJUDN3WWhQb1BLSzFjTi02aXo1ckpxQ1Z4SmExQkZfRzlybldOT24tWWJWR01Ebklpb29YN21BQk93eFdQY1A3STktZER3SDdTWmVfbEsyR01kNjJpZ2tFRERZblNWVThmcHZxM1JXZ2psTlF1TG14SHFQc2JHeno3T2RhMmJtVGQtNzVRak8?oc=5",
    "sumber": "hmetro",
    "masa": "2026-11-29T08:00:00Z",
    "ringkasan": "",
@@ -7688,7 +7741,7 @@
   },
   {
    "tajuk": "Dua pelajar maut, tiga parah selepas kereta, lori sawit terjunam ke dalam gaung",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYkZTQUlkYTRvSXMzOGN5RWVMajBNNFQwUVNfTjhBeG9pSmhlSGZhclp6bDBpX2lCRXVURWxyYUNSSURYUmJ3VnVUMGFxRExKeUhLSlp3N09mWmNpckVBbG5tcVZoQi1MRzl4aVFQUkZDa21FMzRtYzVKSE12dm5BdzFsNWZkaFNNM1BKR1ZuSDEtaXFubmhQZW92cnJIMjVud0RTa1Ruc2tOZ1poRjR2TWREVDIwVXFtcFBRb0hlNWtJYkdRcVJlRWFHMnR0TVgzY1o00gFcQVVfeXFMUHJic3B2dFBTNDV6R3ctY2czZ0dFaFRPeldIbzFzYzJ4YWJKNEg5c2FlMVpqWXVoMEt6Qk1YS3NVdWhkcjV2MDI2T1FlTm03NnFaSzdOdjRWZFRLbXU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByYnNwdnRQUzQ1ekd3LWNnM2dHRWhUT3pXSG8xc2MyeGFiSjRIOXNhZTFaall1aDBLekJNWEtzVXVoZHI1djAyNk9RZU5tNzZxWks3TnY0VmRUS2110gFcQVVfeXFMUHJic3B2dFBTNDV6R3ctY2czZ0dFaFRPeldIbzFzYzJ4YWJKNEg5c2FlMVpqWXVoMEt6Qk1YS3NVdWhkcjV2MDI2T1FlTm03NnFaSzdOdjRWZFRLbXU?oc=5",
    "sumber": "sinar",
    "masa": "2026-12-24T00:24:00Z",
    "ringkasan": "",

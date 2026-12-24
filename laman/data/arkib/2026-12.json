@@ -2,6 +2,42 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "134a981c6dc0",
+   "tajuk": "Fadhlina to bear full cost of student's RM20,000 scoliosis surgery",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1605525/fadhlina-bear-full-cost-students-rm20000-scoliosis-surgery",
+   "sumber": "nst",
+   "masa": "2026-12-24T08:31:47Z",
+   "ringkasan": "NIBONG TEBAL: Education Minister Datuk Seri Fadhlina Sidek will bear the full RM20,000 cost of spinal surgery for a Form Three student suffering from scoliosis here.",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "134a981c6dc0"
+  },
+  {
+   "id": "aa15f0a2ac66",
+   "tajuk": "Potong bulu mata sebelum jawab peperiksaan",
+   "url": "https://www.hmetro.com.my/global/asia/2026/12/1452645/potong-bulu-mata-sebelum-jawab-peperiksaan",
+   "sumber": "hmetro",
+   "masa": "2026-12-24T08:00:28Z",
+   "ringkasan": "Beijing: Pihak berkuasa peperiksaan kemasukan ke institusi pengajian tinggi dalam bidang seni di timur China mencetuskan kemarahan orang ramai selepas calon mendakwa diarahkan memotong bulu mata masing-masing kerana…",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
+  {
    "id": "03d4cfae07ee",
    "tajuk": "Education minister steps in to fund Nibong Tebal student’s RM20,000 scoliosis surgery",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/24/education-minister-steps-in-to-fund-nibong-tebal-students-rm20000-scoliosis-surgery/248347",
@@ -16,7 +52,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "134a981c6dc0"
   },
   {
    "id": "6e89a38a40fc",
@@ -63,6 +100,22 @@
     "bantuan"
    ],
    "jenis": "berita"
+  },
+  {
+   "id": "8c318329eb74",
+   "tajuk": "Guru Besar SK Lui Timor dilantik Visiting Scholar di universiti China!",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQOVNBZ1lwMVFCam0wUDkzMjZPRHRYNTFYdnhDZjU2Yy1kU2tYb1U5NHdGNEQ3QjZzVVJoX0FJajlsYzF1LVlvNjRRWF95VXhoTlh2QXItRHJya2gtN1dkWFZveG5peDNYSXBDRkNjVTFQOXNHTHBISUxfQnJ2VkIxbGYwd2FqcFFvVm4yenpJYTZ5bktTUG9LODQxRFpWX0w4U3NzekNESE1UOEdYU1JCZ190SmtFc2FfNDh3bmZ5ZFI0MGVvWVl6Qk1QTV80TlRjeXljU9IBaEFVX3lxTE1UNHdDeEdrTWt0SWRna1A0TTg4RE5jaXFqOVpMcGJnNGh0RUQycldPWU9rWWh4QktFd1hhSzZYQzlCTXJoMlBYX214dEhWYjJad1NqT3ZTWDVES3Fjc1dFMW5EMWVoMEhQ?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-24T05:34:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "guru",
+    "sekolah",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "luar": "tajuk"
   },
   {
    "id": "3c27c4f9e87d",
@@ -3151,9 +3204,9 @@
    "jenis": "berita"
   },
   {
-   "id": "ac87603383b6",
+   "id": "f647489afd57",
    "tajuk": "Negeri Sembilan sasar jadi hab pendidikan tinggi - EXCO",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEJUQzYxZ2xRWms3OFNMV19KclZ5aVFURmpMVHdCNWpKc1VMZVkxczRBNXdiVEdFLURYMml5X3NQOGtWWl9IVjBKdF91WWU5NnVhOEoyQmlCLUdhME5USm5SdjVCYUowQ1VldktFOHNTVWZ1ejE2SnFxODFwcXYwZDllWGFXR0tNYlJ0eVRBeTk4UGxWbHdtVXc3b0lTRS11dVZ1S0ZMVmUzODU3aGNOT1QxWFZIVldON1HSAawBQVVfeXFMTWs0SHJxaGlBMmQxZDYyNG1hSkQtVnZJbXU5ZE1xMmFNUmU0em5mdkJRZlhfTUdBWl9DcmtYQklnWVdaSkU5U2ZqdG9XcjNNZkZNWUM2TVBZd1FON2xndDUyU1NjdDFSSmFQTlp3M05SaVpGdWlCMGtYWml1Q1dUallsNm5DLTgyWUYwbmNxaThDS2NtNVBzMFV3Nl90N2JVSjV2YWltRnVXa3lnNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNejVxNzJnbndKTkJSUlhoRGY3RmYwRUhtVFUyZUZmZlhIeGVSVnROZ3RzTjFFbWl5V0t4Vmo1czNjTTJ5UkR3VW5yVlRXZ0UxMEszSGdERS1zcEt6OUJVZTNsdGxrekI2MmkxSEtweWN4dU1sMGVhbmRsTnRqUkJ6aGpzRHhzZThnbGVpX1EyOWUtQ09BNHUtNjNNcjhwT1MzbThwQjgtWdIBrAFBVV95cUxNazRIcnFoaUEyZDFkNjI0bWFKRC1WdkltdTlkTXEyYU1SZTR6bmZ2QlFmWF9NR0FaX0Nya1hCSWdZV1pKRTlTZmp0b1dyM01mRk1ZQzZNUFl3UU43bGd0NTJTU2N0MVJKYVBOWnczTlJpWkZ1aUIwa1haaXVDV1RqWWw2bkMtODJZRjBuY3FpOENLY201UHMwVXc2X3Q3YlVKNXZhaW1GdVdreWc0?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-19T04:10:25Z",
    "ringkasan": "",
