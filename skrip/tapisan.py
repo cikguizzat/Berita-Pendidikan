@@ -38,6 +38,9 @@ SOKONGAN = _re(
     # pembelajaran dan kehidupan sekolah
     r"kelas|sekelas|bilik darjah|class(?:room|mate)s?|mengajar|diajar|didik|exams?|meniru|kampus|campus|asrama|"
     r"kokurikulum|sukan pilihan|pilihan sukan|perpustakaan|stres|cope|academic|akademik|cemerlang|anugerah|"
+    # projek dan pencapaian sekolah
+    r"projek|projects?|infrastruktur|infrastructure|bangunan|buildings?|naik taraf|dinaik taraf|upgrad(?:e|es|ed|ing)|"
+    r"awards?|johan|menang|memenangi|juara|wins?|won|"
     # kebajikan dan bantuan
     r"bantuan|bantu|aid|assistance|vouchers?|baucar|biasiswa|scholarships?|sumbangan|zakat|elaun|yuran|asnaf|"
     r"b40|miskin|tercicir|berhenti sekolah|sambung belajar|kos persediaan|kelengkapan|(?:baju|kasut|barang) sekolah|"

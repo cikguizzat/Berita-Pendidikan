@@ -342,6 +342,13 @@ class Kumpul(unittest.TestCase):
                   "KPM beri taklimat elak penipuan kepada guru", "SMK Bukit Jelutong hilang status sekolah kluster", "Murid hilang di Bukit Mertajam ditemui selamat"):
             self.assertIsNotNone(kategorikan(t), t)
 
+    def test_projek_dan_pencapaian_sekolah(self):
+        for t in ("32 projek infrastruktur sekolah di Pulau Pinang siap awal", "Rural school bags several technology awards",
+                  "Bangunan sekolah usang dinaik taraf", "Pelajar luar bandar johan pertandingan inovasi"):
+            self.assertIsNotNone(kategorikan(t), t)
+        for t in ("Sekolah pilihan ramai", "Pelajar menang pingat emas kejohanan badminton"):
+            self.assertIsNone(kategorikan(t), t)
+
     def test_isi_artikel_menyokong(self):
         kini, t = dt.datetime(2026, 12, 23, tzinfo=UTC), "Sekolah pilihan ramai"
         self.assertTrue(isi_sokong("Ibu bapa menghantar anak ke sekolah itu"))
