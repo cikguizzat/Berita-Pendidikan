@@ -184,34 +184,41 @@ function lukisUtama() {
   lukisTarikh(kotak.hidden);
   lukisRingkasan(kotak.hidden);
   if (kotak.hidden) return;
-  const panel = (kelas, tajuk, item) => {
-    const s = el("section", kelas), ul = el("ul");
-    ul.append(...item);
-    s.append(el("h2", "", tajuk), ul);
-    return s;
-  };
-  const baris = (b, nota) => {
-    const li = el("li"), a = pautan(b, "", b.tajuk);
-    a.lang = b.bahasa;
-    const p = el("p");
-    p.append(...[nota].flat());
-    li.append(a, p);
-    return li;
-  };
   const kumpulan = new Map(satukan(dalamTab("berita")).map((g) => [g.b.kumpulan, g]));
-  const isu = (data.isu || []).map((id) => kumpulan.get(id)).filter(Boolean).map((g) => {
+  const isu = (data.isu || []).map((id) => kumpulan.get(id)).filter(Boolean).map((g, no) => {
     // Satu pautan setiap portal: laporan utama dahulu, kemudian laporan terbaharu portal itu.
     const portal = new Map([[g.b.sumber, g.b]]);
     for (const x of g.lain) if (!portal.has(x.sumber)) portal.set(x.sumber, x);
-    return baris(g.b, [`${portal.size} portal: `, ...[...portal.values()].flatMap((x, i) => {
+    const pautanPortal = [...portal.values()].flatMap((x, i) => {
       const l = pautan(x, "portal", nS[x.sumber]);
       l.title = x.tajuk;
       l.setAttribute("aria-label", `${l.textContent}: ${x.tajuk}`);
       return i ? [", ", l] : [l];
-    })]);
+    });
+    const li = el("li", no ? "" : "teratas"), a = pautan(g.b, "", g.b.tajuk), p = el("p");
+    a.lang = g.b.bahasa;
+    li.append(a);
+    p.append(...pautanPortal);
+    if (no) { // isu lain ringkas: senarai portal dibuka apabila ditekan
+      const d = el("details");
+      d.append(el("summary", "", `${portal.size} portal`), p);
+      li.append(d);
+    } else {
+      const isi = g.b.ringkasan || g.lain.find((x) => x.ringkasan && x.bahasa === g.b.bahasa)?.ringkasan;
+      if (isi) { const r = el("p", "ringkasan", isi); r.lang = g.b.bahasa; li.append(r); }
+      p.prepend(`${portal.size} portal: `);
+      li.append(p);
+    }
+    return li;
   });
   kotak.hidden = !isu.length;
-  kotak.replaceChildren(panel("p-isu", "Isu Utama", isu));
+  const s = el("section", "p-isu"), ul = el("ul"), kepala = el("div", "kepala-kotak");
+  ul.append(...isu);
+  kepala.append(el("h2", "", "Isu Utama"));
+  s.append(kepala, ul);
+  kotak.replaceChildren(s);
+  const kongsi = $("ringkasan").querySelector(":scope > button"); // duduk di sebelah tajuk untuk menjimatkan ruang
+  if (kongsi) { kepala.append(kongsi); $("ringkasan").hidden = !ringkasanBuka; }
 }
 
 const namaSumber = () => Object.fromEntries(data.sumber.map((s) => [s.id, s.nama]));
@@ -240,8 +247,34 @@ function lukisKategori() {
     kotak.firstChild.after(b);
   }
   kotak.scrollLeft = skrol;
+  anakPanah();
+  lukisTapis();
   if (fokus !== undefined) [...kotak.children].find((b) => b.dataset.id === fokus)?.focus({ preventScroll: true });
 }
+
+// ---- Penapis ringkas ----
+function anakPanah() { // butang kiri dan kanan apabila kategori tidak muat sebaris
+  const k = $("kategori"), hujung = k.scrollWidth - k.clientWidth;
+  $("kat-kiri").hidden = k.scrollLeft < 4;
+  $("kat-kanan").hidden = k.scrollLeft > hujung - 4;
+}
+function lukisTapis() {
+  const n = ["tempoh", "sumber", "bahasa", "lokasi"].filter((id) => $(id).value && !$(id).hidden).length;
+  $("tapis").textContent = n ? `Tapis (${n})` : "Tapis";
+  $("tapis").classList.toggle("aktif", n > 0);
+}
+$("tapis").onclick = () => {
+  const buka = $("menu-tapis").hidden;
+  $("menu-tapis").hidden = !buka;
+  $("tapis").setAttribute("aria-expanded", String(buka));
+};
+const licin = () => (matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth");
+$("kat-kiri").onclick = () => $("kategori").scrollBy({ left: -$("kategori").clientWidth * 0.7, behavior: licin() });
+$("kat-kanan").onclick = () => $("kategori").scrollBy({ left: $("kategori").clientWidth * 0.7, behavior: licin() });
+$("kategori").addEventListener("scroll", anakPanah, { passive: true });
+window.addEventListener("resize", anakPanah);
+$("ke-atas").onclick = () => { scrollTo({ top: 0, behavior: licin() }); document.querySelector("h1 a").focus({ preventScroll: true }); };
+window.addEventListener("scroll", () => { $("ke-atas").hidden = scrollY < 1200; }, { passive: true });
 
 function pautan(b, kelas, teks) {
   const a = el("a", kelas, teks);
@@ -252,20 +285,17 @@ function pautan(b, kelas, teks) {
 }
 
 function kad({ b, lain, terbaharu, rasmi }, p, namaSumber, namaKategori) {
-  const li = el("li");
-  if (Date.now() - new Date(terbaharu.masa) < (b.tanpa_jam ? 24 : JAM_BAHARU) * 36e5) li.append(el("span", "baharu", "Baharu"));
-  if (b.luar) li.append(el("span", "luar", "Luar Negara"));
+  const li = el("li"), atas = el("p", "meta");
+  atas.append(el("b", "", namaSumber[b.sumber] || b.sumber));
+  if (b.penulis && !b.tajuk.includes(b.penulis)) atas.append(el("span", "", b.penulis));
+  if (!b.tanpa_jam) { const t = el("time", "", masaPenuh(p)); t.dateTime = b.masa; atas.append(t); }
+  if (Date.now() - new Date(terbaharu.masa) < (b.tanpa_jam ? 24 : JAM_BAHARU) * 36e5) atas.append(el("span", "baharu", "Baharu"));
+  if (b.luar) atas.append(el("span", "luar", "Luar Negara"));
+  li.append(atas);
   const a = pautan(b, "tajuk", b.tajuk);
   a.lang = b.bahasa;
   li.append(a);
   if (b.ringkasan) { const r = el("p", "ringkasan", b.ringkasan); r.lang = b.bahasa; li.append(r); }
-  const meta = el("p", "meta");
-  meta.append(el("b", "", namaSumber[b.sumber] || b.sumber));
-  if (b.penulis && !b.tajuk.includes(b.penulis)) meta.append(el("span", "", b.penulis));
-  if (!b.tanpa_jam) { const t = el("time", "", masaPenuh(p)); t.dateTime = b.masa; meta.append(t); }
-  for (const k of b.kategori) meta.append(el("span", `label k-${k}`, namaKategori[k]));
-  meta.append(butangKongsi(b.tajuk, namaSumber[b.sumber] || b.sumber, b.url), butangSimpan(b));
-  li.append(meta);
   const kenyataan = rasmi && semuaBerita().find((x) => x.id === rasmi);
   if (kenyataan) {
     const r = el("p", "rasmi", "Rujukan rasmi: ");
@@ -283,6 +313,11 @@ function kad({ b, lain, terbaharu, rasmi }, p, namaSumber, namaKategori) {
     });
     li.append(j);
   }
+  const kaki = el("div", "kaki"), label = el("p", "label-senarai"), aksi = el("div", "aksi-kad");
+  for (const k of b.kategori) label.append(el("span", `label k-${k}`, namaKategori[k]));
+  aksi.append(butangKongsi(b.tajuk, namaSumber[b.sumber] || b.sumber, b.url), butangSimpan(b));
+  kaki.append(label, aksi);
+  li.append(kaki);
   return li;
 }
 
@@ -340,10 +375,10 @@ function lukisRingkasan(sembunyi) {
   const kotak = $("ringkasan"), r = sembunyi ? null : binaRingkasan();
   kotak.hidden = !r?.berita.length;
   if (kotak.hidden) return;
-  const b = el("button", "", ringkasanBuka ? "Tutup ringkasan" : "Kongsi ringkasan hari ini");
+  const b = el("button", "", ringkasanBuka ? "Tutup ringkasan" : "Kongsi ringkasan");
   b.type = "button";
   b.setAttribute("aria-expanded", String(ringkasanBuka));
-  b.onclick = () => { ringkasanBuka = !ringkasanBuka; lukisRingkasan(false); kotak.querySelector("button").focus(); };
+  b.onclick = () => { ringkasanBuka = !ringkasanBuka; lukisUtama(); document.querySelector(".kepala-kotak button, #ringkasan > button")?.focus(); };
   kotak.replaceChildren(b);
   if (!ringkasanBuka) return;
   const isi = [...r.berita, r.tarikh].filter(Boolean).join("\n\n"), e = encodeURIComponent;
@@ -419,19 +454,33 @@ function barisTarikh(t) {
   if (t.sah) li.append(butangKalendar(t));
   return li;
 }
+// Jalur ringkas: tajuk dan kiraan sahaja; butiran, sumber dan kalendar dibuka apabila ditekan.
+function jalurTarikh(t) {
+  const li = el("li"), d = el("details"), s = el("summary"), butiran = barisTarikh(t);
+  s.append(el("b", "", t.tajuk), el("span", "kira", kiraan(t).replace("Sedang berlangsung, tinggal", "Tinggal")));
+  const isi = el("div");
+  isi.append(...[...butiran.childNodes].slice(2)); // tajuk dan kiraan sudah ada dalam ringkasan
+  if (t.tempoh.some((x) => /^Kumpulan/.test(x.untuk || ""))) {
+    isi.querySelector(".kalendar").before(el("p", "", "Kumpulan A: Kedah, Kelantan dan Terengganu. Kumpulan B: negeri lain dan Wilayah Persekutuan."));
+  }
+  d.append(s, isi);
+  li.append(d);
+  return li;
+}
 let tarikhPenuh = false;
 function lukisTarikh(sembunyi) {
   const kotak = $("tarikh"), senarai = akanDatang(tarikh.filter((t) => t.sah));
   kotak.hidden = sembunyi || !senarai.length;
   if (kotak.hidden) return;
   const ringkas = matchMedia("(max-width:40rem)").matches ? 2 : 4;
-  const ul = el("ul"), b = el("button", "", tarikhPenuh ? "Tunjukkan yang terdekat sahaja" : `Lihat semua ${senarai.length} tarikh`);
-  ul.append(...(tarikhPenuh ? senarai : senarai.slice(0, ringkas)).map(barisTarikh));
+  const ul = el("ul"), b = el("button", "", tarikhPenuh ? "Terdekat sahaja" : `Semua ${senarai.length} tarikh`);
+  ul.append(...(tarikhPenuh ? senarai : senarai.slice(0, ringkas)).map(jalurTarikh));
   b.type = "button";
   b.setAttribute("aria-expanded", String(tarikhPenuh));
-  b.onclick = () => { tarikhPenuh = !tarikhPenuh; lukisTarikh(false); $("tarikh").querySelector(":scope > button").focus(); };
-  const nota = el("p", "nota", "Kumpulan A: Kedah, Kelantan dan Terengganu. Kumpulan B: negeri lain dan Wilayah Persekutuan.");
-  kotak.replaceChildren(el("h2", "", "Tarikh Penting"), ul, nota, ...(senarai.length > ringkas ? [b] : []));
+  b.onclick = () => { tarikhPenuh = !tarikhPenuh; lukisTarikh(false); $("tarikh").querySelector(".kepala-kotak button").focus(); };
+  const kepala = el("div", "kepala-kotak");
+  kepala.append(el("h2", "", "Tarikh Penting"), ...(senarai.length > ringkas ? [b] : []));
+  kotak.replaceChildren(kepala, ul);
 }
 
 // ---- Jejak isu ----
