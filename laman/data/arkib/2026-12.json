@@ -2,6 +2,25 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "3f3c06f28583",
+   "tajuk": "Five sentenced over falsified inspections linked to Thai school bus fire that killed 23",
+   "url": "https://www.malaymail.com/news/world/2026/12/25/five-sentenced-over-falsified-inspections-linked-to-thai-school-bus-fire-that-killed-23/248444",
+   "sumber": "malaymail",
+   "masa": "2026-12-25T05:54:28Z",
+   "ringkasan": "BANGKOK, Dec 25 — Five people were sentenced to prison over falsified vehicle safety inspections linked to a Thai school bus fire that killed 23 people, mostly children — the first custodial terms for one of the…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "luar",
+   "utama": true,
+   "kumpulan": "3f3c06f28583"
+  },
+  {
    "id": "005de2994af6",
    "tajuk": "3,000 bantuan Back To School diterima pelajar Parlimen Titiwangsa",
    "url": "https://www.utusan.com.my/nasional/2026/12/3000-bantuan-back-to-school-diterima-pelajar-parlimen-titiwangsa/",
@@ -36,21 +55,25 @@
    "luar": "bahagian",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "luar"
+   "lokasi": "luar",
+   "kumpulan": "3f3c06f28583"
   },
   {
-   "id": "60b57bb160af",
+   "id": "a755ff492270",
    "tajuk": "Lebih 3,000 terima bantuan Back To School Parlimen Titiwangsa",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZEFiVXlHdEdtdTVIWVVzV2JpTWtsTXJXZE11di1uUzBTRHR3enUwOG51UjFVV2dyeUNCaThsbXJZZ3dkRHFmdFdEdnBGWUlwTFh4bE5zTDBMUHhiOGYtTVBRXzJBdld1NmliRDRmS09zRHcyanZHeWZCSXA3T3VyTy1KSGFKcTY0M29FVTlnS2dVWnIyTHJEWExteXNhUQ?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/25/lebih-3000-terima-bantuan-back-to-school-parlimen-titiwangsa/",
    "sumber": "kosmo",
    "masa": "2026-12-25T04:48:00Z",
-   "ringkasan": "",
+   "ringkasan": "KUALA LUMPUR – Lebih 3,000 murid sekolah sekitar Parlimen Titiwangsa menerima bantuan wang tunai serta pek Milo menerusi program Back To School Parlimen Titiwangsa.",
    "bahasa": "en",
    "kategori": [
     "sekolah",
     "bantuan"
    ],
    "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
    "kumpulan": "005de2994af6"
   },
   {
@@ -3245,9 +3268,9 @@
    "kumpulan": "ecaeaac54663"
   },
   {
-   "id": "f45acfe5a411",
+   "id": "97225342afca",
    "tajuk": "Fadhlina tekad pastikan projek sekolah terbengkalai tidak terus tertangguh",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV0c5UHdOSWpWZ1habjdsTjJvWG12amZELUQ5OWtjZVQ3elM5bVVyT1BQcXEzM1JfaC1SOE82VFBaelQ5ZUdPanJwaGhXS3p5Vm1aNXkwalBNNDRMSm9Xa0d3SVlieWNDd0xEam9yYzRfcWpkU1VNeHVWM3dmZU9IdDlUYTlScUwzeE9FSDZXZG1ad1RmdTdSOFNxVDJ4eFFWNkdpWGNDd2Vac0dPVl9GMVhudFVDYXFNMnExX3UzU3pqeS16TmwwdWJiSE14QWd0MkFoczdR0gHIAUFVX3lxTE8zamY5UGc5STJSUk5weXRnUFR6WVhXd214cTZTTVpKYkxYYkxTRWxpMUtVd2FZQXhESzVUY0YyLVJIQmIwck1KeHF1bExKRFlsLV9xQUVkYzFsN3JsUXZyQ2xIbHJvS05vd3dRYVFpWHBxQ1VPZHVxajRVRlhBc1Q5ejRHdXhwd05Cbnh4dWxfd3pVMnptNmRTZnFzZzh2a0xYQmZWV19LMGFNdE5Femk2a09oTmI4VndMdFZsQ2RfMmtKRkZuQVNu?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2dub2RNZlh4NHJmeG90bEt4dWJfOFc5aXE5Nm8yajZuTHp1RXVKYU8zSDBHMTkyd293UlNfbzd4WlZKcmVyckhfdXBtalAyd3JSNnpTd2Q1eHZFQ2ZzZzNuMWJZM0hGODlDaTd6VHBfU0hldmZLVUhrcXZhdUtlSkhqNTA5a19NWGRPdUh2Mm0yUmc2V3FOSURWNXRlVG1wVG5MY1ZEYndFNEhYV2x6bkxfaEI4Y05UTjdBSk9kWWJpLU3SAcgBQVVfeXFMTzNqZjlQZzlJMlJSTnB5dGdQVHpZWFd3bXhxNlNNWkpiTFhiTFNFbGkxS1V3YVlBeERLNVRjRjItUkhCYjByTUp4cXVsTEpEWWwtX3FBRWRjMWw3cmxRdnJDbEhscm9LTm93d1FhUWlYcHFDVU9kdXFqNFVGWEFzVDl6NEd1eHB3TkJueHh1bF93elUyem02ZFNmcXNnOHZrTFhCZlZXX0swYU10TkV6aTZrT2hOYjhWd0x0VmxDZF8ya0pGRm5BU24?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-19T05:32:16Z",
    "ringkasan": "",
@@ -3303,9 +3326,9 @@
    "kumpulan": "b06b46d10880"
   },
   {
-   "id": "324a4beccbc2",
+   "id": "6fa3c8a7add0",
    "tajuk": "MARA pastikan pelajar miskin tidak tercicir daftar MRSM",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkNmYUl4YWtUY082VTUteTBKVU1sOHNUTWl5aE95T0JpVWt2YmtaRXJ5ZEMyVWxKY29DaGI5bHVIbTBlQjhvVDJvWEs5MUV0Vm1EcENYSlNSd3A4d2p6M3ljYzB4alZqRWZiOS03UWt2UU5XSnlEd3g0Yzl6RTIwLVFMRXhjWXNzdFBRSUdJS1EtbndKMVVqYnA2V0VpRlRPbUFYaUtVUTdETjRmX3NLTjg1V21HRTYwcTRUZdIBrwFBVV95cUxPLVc3OUNSTHB0bF9DNFR2WE5BRzI4MFpXZnVoUUV4SzZLbjhvRUJnNnpCeWNzYVFqNV9JNEM2Ui1SSWp4clBUbGtvazRmUHA3V0hXc2ZKVzNyUkFMNl9MbEdvOTl4NnBNYWlVVnd2U29LbmQtVmtKT2xjZmd6NldEQWtWWFRMcnJkNWx0ai0xdEszcVpINTdkMkJwTVQzVGtWSVJKSmhRSU1ibWF2cmtJ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1duaXlkZ0dDaEdrUy04blRSVVg3T3hzQllKSk8xUTlyTUs2TjFZcko2TWtOUTU5QjljZUpHejRLRERWbWJ6TEhmNEIzbWppeFo1VG5YN1FnVHYwTE85TVhiYzdHUnhleG9QR2ZETllFM2FDWnl2Tk5raG1aZHhDMXJlQVhKSFVoWmh1Rkl1TE4tTUhuMDFuWGZfclZMeVd5YWVuQ0w1Tm95Z9IBrwFBVV95cUxPLVc3OUNSTHB0bF9DNFR2WE5BRzI4MFpXZnVoUUV4SzZLbjhvRUJnNnpCeWNzYVFqNV9JNEM2Ui1SSWp4clBUbGtvazRmUHA3V0hXc2ZKVzNyUkFMNl9MbEdvOTl4NnBNYWlVVnd2U29LbmQtVmtKT2xjZmd6NldEQWtWWFRMcnJkNWx0ai0xdEszcVpINTdkMkJwTVQzVGtWSVJKSmhRSU1ibWF2cmtJ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-19T05:01:27Z",
    "ringkasan": "",
@@ -3335,9 +3358,9 @@
    "kumpulan": "0a43fbe39d18"
   },
   {
-   "id": "615bc10156f6",
+   "id": "eb879c23b541",
    "tajuk": "Infrastruktur siap, KPM sedia terima kanak-kanak enam tahun masuk Tahun Satu tahun depan",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVmZCSmlpR2tCQmxaS0RQVUlDRTdkTjlpZmo5Q0hrcmNaOHlTbHlYX2RyU1VKSzlSQnNnby1kc0tSVDVrTWdkVXJueklBc2RUSGZvWlJVWXF2dU90QXlXclJjMjh0cG56TC1oUUc5RnNNSFc5cFJOTlQ3VWJPWElyY0VqdEg2Z1JUREw1ci1SY3pBbDl0NTRQUmR2eGxDSGJIWnd5UlVNZG9sME1FMVhqNE1ZTXRpWV9hUHdVSTBJMVTSAcYBQVVfeXFMTVBLcHNfRVJub3pPSDhmSnNBbkl0RGw4c1V1SWhXelBJVmE2SmxQajRJY1JObHRrUk5KZHhEYzR3TF9tTWJzZ3l0SnN4b2IwOHN6d0lfUDRZUUR3UEVMRUh2QjF6V3B5QWIxbDdXYmpIa2wxWlZuVXNJZ0Rqd015bzQ2MUZSTHE1MDkwdWRGdS0xaWxmbGtyXzFVVVZmNmNRSF96dko0SHBRQk0tVzRIX2pKaDZnWXVZTW9XMDJmbjZuRzduWUl3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY09vOTZCbE1MUThYdlROd2QzX21XdkRVWGkxZ0tEcDYwanJSUXI1YTR1MXRNOGVGY3JGOEJsY1Y0Sl92bjN3VUo5VkVKTzF1MDVmcnFDZTB4Y1AtbU53OEVrLWtaSHhIV1RBT25aSmFyRnI3MFhNT2VGZmlzQVNWdnBiRkhhZTFPTE5OSkxFV3V4Vll0anRhWk1Bb1Z3REFGUGdpdU83SkJPTVJNdE54cXJWSHhfOUtVbDdlSGN6b3pFbVpIdWVwemdRZWszNENZSVpR0gHGAUFVX3lxTE1QS3BzX0VSbm96T0g4ZkpzQW5JdERsOHNVdUloV3pQSVZhNkpsUGo0SWNSTmx0a1JOSmR4RGM0d0xfbU1ic2d5dEpzeG9iMDhzendJX1A0WVFEd1BFTEVIdkIxeldweUFiMWw3V2JqSGtsMVpWblVzSWdEandNeW80NjFGUkxxNTA5MHVkRnUtMWlsZmxrcl8xVVVWZjZjUUhfenZKNEhwUUJNLVc0SF9qSmg2Z1l1WU1vVzAyZm42bkc3bllJdw?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-19T04:35:16Z",
    "ringkasan": "",
