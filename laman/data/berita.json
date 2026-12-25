@@ -1,8 +1,10 @@
 {
- "dikemaskini": "2026-12-25T01:34:28Z",
+ "dikemaskini": "2026-12-25T01:35:59Z",
  "suapan": {
-  "berjaya": 71,
-  "gagal": []
+  "berjaya": 70,
+  "gagal": [
+   "Google News KPT 1"
+  ]
  },
  "sumber": [
   {
@@ -107,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 301
+   "bil": 300
   },
   {
    "bulan": "2026-11",
@@ -822,23 +824,6 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my"
-  },
-  {
-   "id": "fd24f0ac8be5",
-   "tajuk": "Digelar ‘kalendar manusia’, murid 12 tahun mampu teka hari sepantas 2 saat",
-   "url": "https://www.sinarharian.com.my/article/809964/global/digelar-kalendar-manusia-murid-12-tahun-mampu-teka-hari-sepantas-2-saat",
-   "sumber": "sinar",
-   "masa": "2026-12-25T01:04:00Z",
-   "ringkasan": "BAREILLY – Seorang murid berusia 12 tahun di India memiliki keupayaan luar biasa apabila mampu menentukan hari bagi sesuatu tarikh antara tahun 1950 hingga 2050 hanya dalam tempoh dua hingga lima saat.",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "luar"
   },
   {
    "id": "ba5285deb4ff",
@@ -4255,9 +4240,9 @@
    "jenis": "berita"
   },
   {
-   "id": "28684a5c2f20",
+   "id": "2bea6032a931",
    "tajuk": "Rescue contractors to tackle delayed school projects, says Fadhlina",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTDIxZjc4bGFNMW90ZC00SzBUYU9tLS1GTEViMWdmOUNkeWpqMnhBZm5Yc01aTmgweDA4VUlCeHB3bmdlaHdBbVE0ZzhBd1licTNaT1hlQklZbVJEeGRtaXlkMUg1YVlFLTRzVmFEZU51THN2WkhKc2xnMHhOOVRHNWFELXNWcXBrXzN4OG5FMno2VUh5STd0R2UxM1RlcDlFM2k3R2lWd3dadktVUlhTZHNQbm0yOXlCVUd1bUlTdUpUdWpLM2tn0gG6AUFVX3lxTE5GTVpraWdqLVRDT3hLbXdDM2ZCX0JFb2NEcl8tMHB0STNvR0I5YjRHc05vLTd0YWhDS2V5Sk96VGdsajFRVlhtcTVwNlNrRnpZSnZ1c1M3N3A2MlY5MjZkUzhNU3lZMmpzTk1mUkFXdEprUk94X2w2OTBaUWRSemF5aGhDaU1Vb3BYbVpJOGwtTmlHbmdwWDFfMzRITFNuX29YbkU1SXdZMGZ0dDlIZ3pNQ0c1V3JCNXRFZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYkJPeGNrY1I4ZWNGaGZ3Q2VrYldJSnRSX25kZDJQN0E5aDlJTTRBaXN0ZkFKTzNiNko4Ymxmd01pT1FoeWNMNUY4V2k2S083N1l2bHRyVE9YWGUweXlSdDlRcjdTRG9TSWkyRzNWMFhuNHdvY2FYSEVJZEZrZE1wTFJjdC1kMUJUenBveTMtQnJmdDBQYWRJQU5uaUpYdWhZdkhzRVJiSmN1dmdZa0kzV0pLUEPSAboBQVVfeXFMTkZNWmtpZ2otVENPeEttd0MzZkJfQkVvY0RyXy0wcHRJM29HQjliNEdzTm8tN3RhaENLZXlKT3pUZ2xqMVFWWG1xNXA2U2tGellKdnVzUzc3cDYyVjkyNmRTOE1TeVkyanNOTWZSQVd0SmtST3hfbDY5MFpRZFJ6YXloaENpTVVvcFhtWkk4bC1OaUduZ3BYMV8zNEhMU25fb1huRTVJd1kwZnR0OUhnek1DRzVXckI1dEVn?oc=5",
    "sumber": "nst",
    "masa": "2026-12-19T05:13:51Z",
    "ringkasan": "",
@@ -4844,9 +4829,9 @@
    "kumpulan": "adc8b303fa9e"
   },
   {
-   "id": "14823f78aa1b",
+   "id": "0d1ead769584",
    "tajuk": "Pilu terima berita bapa meninggal dunia selepas selesai jawab peperiksaan SPM",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRU9sWFhmNDlmRjZET3VISnR6UUNoX2VVQk12MTZZMEVfanM1dlowN19kLUlTZGFkMWZ4NkItbkJqRExvSzd1S1gwQTZNZHNvYnYzS1RYVzZaX1d0TDNZS3dfUWZxZmxvanp3ZU5PUGJ4eUhZQnpmVVdsV0ktZDNZZFZXTGt4OUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaUw0RVVja00tTjBTRFdpTWFVNmJpX092V1VjQjF3SjQweVF1ZFZGU0JIdldWa3I4WWpWVlQ3bkVYVFdkYVRDR1BJcVV1NTBoa0pBUWc1MzMtQk1rZXpmQ0kzN1h5SFFmZnpZZmJuY2l0aHJXQ20wSTBvMndNbkhqM0NwNHpmS2t1U1hPRHJ4ZDRjVS1CTC1RLXUwTzJWSFd3SEtvMXdaeVl3WVBoZjhSb3BZemZTbXZGZ2xmUnJJU0pmZ9IBxwFBVV95cUxOazhKbkE1MnI4WFFSR0NBTERPRzVybGxKV3pfMjJQSHdIWS1HT0h5STRpNi1Ca080clZMV003MHBlclIyTzlHMXo2YlRxeW1rbFA1T0E1eHpfVXNtblh6dWI2M1dWX3VLQzNjNzM1NV96TjNma3h4Qko3WTV5ZWhaR1YxVGdQa2JYYUd3UndrMm1LZUtoOXFFWUtWdnpyQTMxbjdxOFdMdU9mOHRSRmVpb3FjVDdNLVpZbWthYW1Zejh6TjZIbGFN?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T06:57:38Z",
    "ringkasan": "",
@@ -7337,9 +7322,9 @@
    "kumpulan": "44397e686a67"
   },
   {
-   "id": "29caf0664912",
+   "id": "b3e537d7fa62",
    "tajuk": "Murid bukan setakat perlu cemerlang peperiksaan, bahkan robotik, teknologi antarabangsa",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWVzZDJCWDZMdnZhTVZfN0I3UVVoNE44alJLOU95UjI2b1FQVXF5QjVXaWVsbDVjeGtQZ05BS1RtRDdZV3AzQUdtZmVuUlBOcVEwUzJSX1REQm9OS3JHNWVMdWc0TUoxT0psdHBHTjJHRHZSYnowZURod2NVbGYwY2JROVU2SU1FQmdQbW02TC1YTGFVajZ0WUlydGtfTVR2dzhIc0htRUFEaWEzTUhJaENNTk5hS3ZyOWFiSDRyb2HSAcYBQVVfeXFMTW1Ta3puNkVKZDZrR3ZTMzFfcHhLQjl2S0N5VTkyY3pWZEZqLTZnSXFKZ25LajFWTHVxV0VtUUhSTnd1b1FxSlN4djRINjRYX3AxRzF3V1paNzFrdTFrcmhjQmNWaHdwZlpBMlNkb2RILXQ0X1Z0QUJjU2owa3BlMWM1M3NPbWJmdHZ3Ym11bFBYUGtlQzVkeUIxVVN0S3dBd3lKYk5Jbm1CWkxpZExDbi16bjVrR3QycFl6RmJPM1RBSk1oaWlB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUURRQV9Zb2RiMXRpN0UxOXRIdWlMd3k3b1BOMW1sNnZEbVRUeUJBc1FaMnR1aFBnTENodDNpaDRMREhZcVlyTFJ2OXhiNlhKQTZhcGEyTkl1WE84T2RxXzJyeGJ5TXk4ZXE3dU5Sd2ptZlRoZUpDblhCWng5Q2hud1EwNlhJNzUxWWJhdWhMRnZYbFhRUThkeVctSXJlUG5LR1VidFZ5UXRDY2htdnZxMmlhbkhyS1FIalJza1dfSTRYcEtOVHY3OUlzMXF6OG9veEc40gHGAUFVX3lxTE1tU2t6bjZFSmQ2a0d2UzMxX3B4S0I5dktDeVU5MmN6VmRGai02Z0lxSmduS2oxVkx1cVdFbVFIUk53dW9RcUpTeHY0SDY0WF9wMUcxd1daWjcxa3Uxa3JoY0JjVmh3cGZaQTJTZG9kSC10NF9WdEFCY1NqMGtwZTFjNTNzT21iZnR2d2JtdWxQWFBrZUM1ZHlCMVVTdEt3QXd5SmJOSW5tQlpMaWRMQ24tem41a0d0MnBZekZiTzNUQUpNaGlpQQ?oc=5",
    "sumber": "bharian",
    "masa": "2026-11-26T08:00:00Z",
    "ringkasan": "",
@@ -8020,6 +8005,18 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Digelar ‘kalendar manusia’, murid 12 tahun mampu teka hari sepantas 2 saat",
+   "url": "https://www.sinarharian.com.my/article/809964/global/digelar-kalendar-manusia-murid-12-tahun-mampu-teka-hari-sepantas-2-saat",
+   "sumber": "sinar",
+   "masa": "2026-12-25T01:04:00Z",
+   "ringkasan": "BAREILLY – Seorang murid berusia 12 tahun di India memiliki keupayaan luar biasa apabila mampu menentukan hari bagi sesuatu tarikh antara tahun 1950 hingga 2050 hanya dalam tempoh dua hingga lima saat.",
+   "sebab": "dibuang oleh pengurus",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
   {
    "tajuk": "Ibarat macam kanak-kanak tadika belajar baca Al-Quran – Angeline Tan",
    "url": "https://www.utusan.com.my/gaya/hiburan/2026/12/ibarat-macam-kanak-kanak-tadika-belajar-baca-al-quran-angeline-tan/",
