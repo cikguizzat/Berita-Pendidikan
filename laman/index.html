@@ -15,7 +15,7 @@
 <title>Berita Pendidikan</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23cfe3d6'/%3E%3Cpath d='M7 10h18M7 16h18M7 22h11' stroke='%232f6650' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preload" href="fon/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="gaya.css?v=34">
+<link rel="stylesheet" href="gaya.css?v=35">
 </head>
 <body>
 <header class="kepala">
@@ -57,23 +57,31 @@
   <section id="tarikh" class="tarikh" hidden></section>
   <div id="senarai"></div>
   <button id="lagi" type="button" hidden>Tunjukkan lagi berita</button>
+  <button id="ke-atas" type="button" hidden>Ke atas</button>
 </main>
-<footer class="lebar">
+<footer>
+<div class="lebar">
   <p class="cadang"><span>Ada berita tertinggal atau maklumat yang perlu dibetulkan? Beritahu kami.</span>
     <a href="https://docs.google.com/forms/d/e/1FAIpQLSemQTJKFoKaRdmEQKzSAp_ipa_hmi2Ro6NPXNqR2gnyRFnVtA/viewform" target="_blank" rel="noopener noreferrer">Hantar cadangan</a></p>
+  <div class="kaki-lajur">
+    <nav aria-labelledby="kaki-bahagian"><h2 id="kaki-bahagian">Bahagian</h2><ul id="kaki-tab"></ul></nav>
+    <section aria-labelledby="kaki-sumber"><h2 id="kaki-sumber">Sumber berita</h2><ul id="sumber-info"></ul></section>
+  </div>
+  <dl id="pelawat" hidden>
+    <div><dt>Pelawat hari ini</dt><dd id="pelawat-hari"></dd></div>
+    <div><dt>Jumlah keseluruhan</dt><dd id="pelawat-jumlah"></dd></div>
+  </dl>
   <p class="nota-kaki">Tajuk dan ringkasan milik penerbit masing-masing. Tekan tajuk untuk membaca berita penuh di laman asal.
-    <span id="sumber-info"></span>
     <span id="lokasi-info"></span></p>
-  <p id="pelawat" hidden></p>
   <div id="cadangan" hidden></div>
   <details id="ditolak" hidden>
     <summary id="ditolak-tajuk"></summary>
     <ul id="ditolak-senarai"></ul>
   </details>
+</div>
 </footer>
-<button id="ke-atas" type="button" hidden>Ke atas</button>
 <noscript><p class="lebar">Dashboard ini memerlukan JavaScript.</p></noscript>
-<script src="glosari.js?v=34" defer></script>
-<script src="app.js?v=34" defer></script>
+<script src="glosari.js?v=35" defer></script>
+<script src="app.js?v=35" defer></script>
 </body>
 </html>

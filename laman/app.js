@@ -174,7 +174,21 @@ function lukisTab() {
   }));
   if (fokus) [...$("tab").children].find((a) => a.hash === fokus)?.focus({ preventScroll: true });
   for (const id of ["sumber", "bahasa", "lokasi"]) $(id).hidden = tapis.tab === "kpm";
+  for (const a of $("kaki-tab").querySelectorAll("a")) {
+    if (a.hash === "#" + tapis.tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  }
 }
+// Pautan tab dalam footer: buka bahagian itu dari atas.
+$("kaki-tab").append(...TAB.map((t) => {
+  const li = el("li"), a = el("a", "", t.nama);
+  a.href = "#" + t.id;
+  a.addEventListener("click", () => setTimeout(() => {
+    scrollTo(0, 0);
+    document.querySelector("#tab [aria-current]")?.focus({ preventScroll: true });
+  }));
+  li.append(a);
+  return li;
+}));
 
 // Di atas tab Berita: isu yang dilaporkan paling banyak portal.
 function lukisUtama() {
@@ -622,7 +636,7 @@ function lukisDitolak() {
 }
 
 function lukisStatus() {
-  $("sumber-info").textContent = `Sumber: ${data.sumber.map((s) => s.nama).join(", ")}.`;
+  $("sumber-info").replaceChildren(...data.sumber.map((s) => el("li", "", s.nama)));
   const portal = data.berita.filter((b) => jenis(b) !== "kpm");
   $("lokasi-info").textContent = `Lokasi ${portal.filter((b) => b.disemak).length} daripada ${portal.length} laporan portal disahkan dengan membaca isi artikel. Lokasi yang lain ditentukan daripada tajuk dan bahagian laman.`;
   const t = new Date(data.dikemaskini), p = pecah(t);
@@ -715,7 +729,8 @@ async function kiraPelawat() {
     catch (ralat) { if (!sudah) localStorage.removeItem("hari-lawatan"); throw ralat; }
     if (![j.hari, j.jumlah].every((n) => Number.isSafeInteger(n) && n >= 0)) return;
     const n = (x) => x.toLocaleString("en-MY");
-    $("pelawat").textContent = `Pelawat hari ini: ${n(j.hari)}. Jumlah keseluruhan: ${n(j.jumlah)}.`;
+    $("pelawat-hari").textContent = n(j.hari);
+    $("pelawat-jumlah").textContent = n(j.jumlah);
     $("pelawat").hidden = false;
   } catch { /* kiraan kekal tersembunyi */ }
 }
