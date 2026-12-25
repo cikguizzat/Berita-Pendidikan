@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-25T22:41:20Z",
+ "dikemaskini": "2026-12-25T23:41:17Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 301
+   "bil": 302
   },
   {
    "bulan": "2026-11",
@@ -126,9 +126,22 @@
    "id": "kebocoran-spm",
    "tajuk": "Kebocoran kertas SPM 2026",
    "terang": "Dakwaan kebocoran soalan, kes mahkamah dan peperiksaan yang dijadualkan semula.",
-   "laporan": 53,
+   "laporan": 54,
    "portal": 12,
    "hari": [
+    {
+     "tarikh": "2026-12-26",
+     "peristiwa": [
+      {
+       "tajuk": "Year One at six, bullying fears and SPM leaks shape Malaysia’s education story in 2026",
+       "url": "https://www.malaymail.com/news/malaysia/2026/12/26/year-one-at-six-bullying-fears-and-spm-leaks-shape-malaysias-education-story-in-2026/248460",
+       "sumber": "malaymail",
+       "bahasa": "en",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
     {
      "tarikh": "2026-12-23",
      "peristiwa": [
@@ -190,7 +203,7 @@
         },
         {
          "tajuk": "Kes soalan SPM bocor: Tiga guru dibenar ikat jamin RM30,000",
-         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHlnQTNNWHlwYXlkV2hPMlh5eDFfZ2dsUjJBVk9WN1ZEMWpJdGJKOUszOEhDZ2NGWGdwcEN3UjNDQjd0b3Fxa3FPMzV5SkVZMTJZSU1CY3NoeTVsSUMwdkVqNnFJd2NoRFozUjBlNHZfR1BFb2hENVpkVXBERjI1cEJENEJ2MUZ0cGhqM0t6YjBlcHF3U2hQQVVjN0RHeXk1LWRrWjdtSzNOSExOdjZwWkF3SXVBY0JNMWROWTJFRdIBsgFBVV95cUxPRFlEX201cDktdWZmRW5TdHFuZHpXT0RPS2FvY3pyX2tiTDEycEJQczNYQzB6TUdSLXVvZVNBcmNaUFJBWVZsUjN4ampHSlF3VE9xN3NqMXQ3UFYtcXBBLW12Y1BjWG9VOHdSal9fSmd5WmFxajlKSkpRTy1TWUJXdmV5MUtmZjdRTWVVVWQ0aDF3TURHOVN4VXd0NTVYcmhZMm9NUjNzX0stYW1fY29pcWdn?oc=5",
+         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSy04RVU4SU16eEpDQnhMUW9aQ2d2LW8yTF83V3c5a0hNWHl5clRrZU5OcHRENmVPQkt1SEowZWFjUjBnMy1HM2M1Q1M0Mi12MlQtZ2ctQXhlZTJLaEJhOF9sTlRjU3Z3SGM3ZlhkTHItRTZjMzliX1ItRWxhVlA0WVdvU2ROaTVXc1cwQnJDS1BlMGJfNldPc3p4bzcyOEgxUFB1UUJFX1hPSkU20gGyAUFVX3lxTE9EWURfbTVwOS11ZmZFblN0cW5keldPRE9LYW9jenJfa2JMMTJwQlBzM1hDMHpNR1ItdW9lU0FyY1pQUkFZVmxSM3hqakdKUXdUT3E3c2oxdDdQVi1xcEEtbXZjUGNYb1U4d1JqX19KZ3laYXFqOUpKSlFPLVNZQld2ZXkxS2ZmN1FNZVVVZDRoMXdNREc5U3hVd3Q1NVhyaFkyb01SM3NfSy1hbV9jb2lxZ2c?oc=5",
          "sumber": "hmetro",
          "bahasa": "ms"
         },
@@ -466,9 +479,22 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 18,
+   "laporan": 19,
    "portal": 10,
    "hari": [
+    {
+     "tarikh": "2026-12-26",
+     "peristiwa": [
+      {
+       "tajuk": "Year One at six, bullying fears and SPM leaks shape Malaysia’s education story in 2026",
+       "url": "https://www.malaymail.com/news/malaysia/2026/12/26/year-one-at-six-bullying-fears-and-spm-leaks-shape-malaysias-education-story-in-2026/248460",
+       "sumber": "malaymail",
+       "bahasa": "en",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
     {
      "tarikh": "2026-12-24",
      "peristiwa": [
@@ -811,6 +837,23 @@
   }
  ],
  "berita": [
+  {
+   "id": "bfa90c24bd30",
+   "tajuk": "Year One at six, bullying fears and SPM leaks shape Malaysia’s education story in 2026",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/26/year-one-at-six-bullying-fears-and-spm-leaks-shape-malaysias-education-story-in-2026/248460",
+   "sumber": "malaymail",
+   "masa": "2026-12-25T23:00:00Z",
+   "ringkasan": "KUALA LUMPUR, Dec 26 — It was a year of big ambitions and difficult questions for the country’s education system.",
+   "bahasa": "en",
+   "kategori": [
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
   {
    "id": "0f08e0f21ec7",
    "tajuk": "Mitra urged to retain existing kindergarten subsidy distribution system",
@@ -2953,9 +2996,9 @@
    "kumpulan": "20881889aa9d"
   },
   {
-   "id": "0503012cb33b",
+   "id": "eb685623d19b",
    "tajuk": "Kes soalan SPM bocor: Tiga guru dibenar ikat jamin RM30,000",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHlnQTNNWHlwYXlkV2hPMlh5eDFfZ2dsUjJBVk9WN1ZEMWpJdGJKOUszOEhDZ2NGWGdwcEN3UjNDQjd0b3Fxa3FPMzV5SkVZMTJZSU1CY3NoeTVsSUMwdkVqNnFJd2NoRFozUjBlNHZfR1BFb2hENVpkVXBERjI1cEJENEJ2MUZ0cGhqM0t6YjBlcHF3U2hQQVVjN0RHeXk1LWRrWjdtSzNOSExOdjZwWkF3SXVBY0JNMWROWTJFRdIBsgFBVV95cUxPRFlEX201cDktdWZmRW5TdHFuZHpXT0RPS2FvY3pyX2tiTDEycEJQczNYQzB6TUdSLXVvZVNBcmNaUFJBWVZsUjN4ampHSlF3VE9xN3NqMXQ3UFYtcXBBLW12Y1BjWG9VOHdSal9fSmd5WmFxajlKSkpRTy1TWUJXdmV5MUtmZjdRTWVVVWQ0aDF3TURHOVN4VXd0NTVYcmhZMm9NUjNzX0stYW1fY29pcWdn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSy04RVU4SU16eEpDQnhMUW9aQ2d2LW8yTF83V3c5a0hNWHl5clRrZU5OcHRENmVPQkt1SEowZWFjUjBnMy1HM2M1Q1M0Mi12MlQtZ2ctQXhlZTJLaEJhOF9sTlRjU3Z3SGM3ZlhkTHItRTZjMzliX1ItRWxhVlA0WVdvU2ROaTVXc1cwQnJDS1BlMGJfNldPc3p4bzcyOEgxUFB1UUJFX1hPSkU20gGyAUFVX3lxTE9EWURfbTVwOS11ZmZFblN0cW5keldPRE9LYW9jenJfa2JMMTJwQlBzM1hDMHpNR1ItdW9lU0FyY1pQUkFZVmxSM3hqakdKUXdUT3E3c2oxdDdQVi1xcEEtbXZjUGNYb1U4d1JqX19KZ3laYXFqOUpKSlFPLVNZQld2ZXkxS2ZmN1FNZVVVZDRoMXdNREc5U3hVd3Q1NVhyaFkyb01SM3NfSy1hbV9jb2lxZ2c?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-21T11:31:20Z",
    "ringkasan": "",
@@ -3649,9 +3692,9 @@
    "lokasi": "my"
   },
   {
-   "id": "55fef07ea2f9",
+   "id": "27ac61f5818d",
    "tajuk": "SPM candidates facing travel difficulties can seek GPMS Kelantan aid",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaEJPMUpzQ1F5YUxpTE5GVjJhMmFkNXJmWU13MzBNbnhBOXMzR2RPTEJmemRWeHF5Zlh3Z3A3d1h4ckRlQUxPVzE3QTJjbDBqTnFHUkpVOFVycTdqaER0ZkwyaFRlWmJqaXR5c1RCMXVlMWNiMmZib0p0SFZERnF2eXJMUTM2QUdfQ1BCNWJKVjRRc0Q3LVpSUWZSaldBNTRDWEhTb0FsUERUcUkwVVMxNWZkbUF5Wk9jU1pxZndB0gHDAUFVX3lxTE92dGkxd2xScUl2TEJuR0RIV0kyMmN5Zk5HV0xfQjIza2FlNjJUTVpST1d4M1RCcHBFdGI5YWZtSFJmczJmZ050d2luNUNiTWpnRnVUQXR5eERjWFdHV2xwRnA4RkZQb2lNZWE3dldYN0Q4dDFaeV8taGxjUXR5aWU3a1dFWGc1ZHMxRFZ6d2NscjFxWHVpTHpsZG5fN2J5Tml4ZC1qcVhGc2xKMnNoMjNrWlhQdDNCSjlqREZiaTBuTTFKVQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdjlZRkxtUkk5b0ROelQwUUc0aTltUW5CY0tXX3VIT0FPRGE5N2hSMk9aY2Ywekk3cjZSN3Rqa25QNk4zUHNwaTB2QnlSMkU4QkZ6QTF0a2g5ZHRhV0tQTXlOa1JqOWxLanZWREpMNVRrMDRwSE9aZnVhdm5aeUdVUkZTU0lYMENMTVFtcUtheVlwRnJwanN0UUdZeW1Tc2tmaUNvaHZLQzk3SG55ZkhUWHhQck5QdU9EX09CVmR2OTd1R3Bkb0FoemdkLUxyMmEw0gHDAUFVX3lxTE92dGkxd2xScUl2TEJuR0RIV0kyMmN5Zk5HV0xfQjIza2FlNjJUTVpST1d4M1RCcHBFdGI5YWZtSFJmczJmZ050d2luNUNiTWpnRnVUQXR5eERjWFdHV2xwRnA4RkZQb2lNZWE3dldYN0Q4dDFaeV8taGxjUXR5aWU3a1dFWGc1ZHMxRFZ6d2NscjFxWHVpTHpsZG5fN2J5Tml4ZC1qcVhGc2xKMnNoMjNrWlhQdDNCSjlqREZiaTBuTTFKVQ?oc=5",
    "sumber": "nst",
    "masa": "2026-12-20T08:00:10Z",
    "ringkasan": "",
@@ -4231,9 +4274,9 @@
    "jenis": "berita"
   },
   {
-   "id": "a539ed3fac60",
+   "id": "63b0c549250d",
    "tajuk": "KPM perketat pemantauan elak projek sekolah terbengkalai, tertangguh",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNzFveUZEa0dhcVBwTFVlUHhiV3pwUWx2VDRvMjBEQWprVm1CMXFhVHRvbDdyajdpTWc1VGRFVjNkRW1hSUpUYjlrQ09CUF9BWHM0RjJYaUdxZV9EN213bWdDUDk3R1NtcTd4V1ZBU0dNSjhrem9oWW10Qk8xRVZ0ZHRUTUhVOW13TEJCNzJSU1VvaUQxMUdfVk44TS04ODFCRWEyVHE4eGJKd0l4bWpzZE9RWFBGcDF0SmZsUUh6RWVLQlhDdmVETFZzQlMtMGxPaDNnQnJWVdIBygFBVV95cUxQNGhhbzNhODJVb3I5cWpnOGhheVpaSm5jS0RBcEsxZ1RJdHp5UkZXMTNUSmhiZUhEbHNQT2g1WGNZZzd0X0NQaXZhajUtNVRneWdzejFmcVJLTm5IWThCWlVrUjB4Vmdha1JXakNBNFBCOHAteUluOFNDa2ZsaGFia1B2WUwxT0VjV0R6Yko1SEt1eDdNNnVnVTFiSEFwZWc0bHBPbzVxZEg1eUMtY0piVkllZDA2MXpzN241dmotUlJXZ1pFdDBkMVlR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTUVpUDFnM25pbzI4bnNEcXFTOVBEa2RxUm5MZ2x0cHJETGV0MG9zUngwT0NQckY5bEsyVUY0aUk4V2M1b1EzLXpSZ3M3TkNGTDNJczEzR21zY015MnFaWjJpczlVRnJTNmRuNVJQaW1GbF9NM09VM3RIYzN1Rlg5eFBCeE9xSUVfbGQzNnNDQ2VZZlpzeVRkMGVHazBlV1llck0zdjd1YldGSXRzdGpCM2V4NjJUb0tMZExGcUM1ZndlZlRB0gHKAUFVX3lxTFA0aGFvM2E4MlVvcjlxamc4aGF5WlpKbmNLREFwSzFnVEl0enlSRlcxM1RKaGJlSERsc1BPaDVYY1lnN3RfQ1BpdmFqNS01VGd5Z3N6MWZxUktObkhZOEJaVWtSMHhWZ2FrUldqQ0E0UEI4cC15SW44U0NrZmxoYWJrUHZZTDFPRWNXRHpiSjVIS3V4N002dWdVMWJIQXBlZzRscE9vNXFkSDV5Qy1jSmJWSWVkMDYxenM3bjV2ai1SUldnWkV0MGQxWVE?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-19T05:38:25Z",
    "ringkasan": "",
@@ -8051,6 +8094,15 @@
  ],
  "ditolak": [
   {
+   "tajuk": "Manfaat cuti sekolah untuk didik anak - PM Anwar",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcnpSeGk2Mk02RE9SVzZIaHpzLUtYZmRFOVZpVHhzVFFDZ3JvSHRydjRMc0RTdS1NZDk4TGsya1Q3YmFNVzB5UFdyMEZoTzhvakthMDFDQ2tISm9mOFJobmxmM2dyQUxfYmRXV2VKN1o0VVVRSVNxbjlBT2ZlQldrSm5pTERCdw?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-25T23:13:17Z",
+   "ringkasan": "",
+   "sebab": "hanya menyebut cuti sekolah",
+   "hiburan": false
+  },
+  {
    "tajuk": "PM Anwar ingatkan ibu bapa manfaatkan cuti sekolah didik anak",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb2RUQ2I3MmhUeW8wTG4tQk9KMjNFU1RHME1PVU9Tck5Cb1F5LW5SVEZNcDJxMXl4bXV3ZHloQ3RITkUtWE16UE5uT0J0R2h3c3VLRDFoX0s5WEJfeTNZWXBnVzdfaC1fY3dGOGNPZ2IwbkpVdTZHbEFPdE5xSVZXMTlhREVDRWwxSkZDcF81cjhqUlhUYkFiSHRMdjBtTzJpQlg5cUdRRQ?oc=5",
    "sumber": "awani",
@@ -8836,7 +8888,7 @@
   },
   {
    "tajuk": "KPT janji bantu misi pertahan kejuaraan di Kemboja",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXNQTmdxMEItVmV2a2lwRUhmRlVjcXFVWER5NC1DTlFaN2hGMXZOSFFFa3ZpYnhWS1NBS2tUSkpDNy1sTEJfemI1UUIxVUZCUjlmNHh2cmpuX1doVVlvR2hlNmVFS0VrV1dWaTVFWlhxbDlhczA0UnZ1V1RPZlVQQWFPOGpCVHJhYU83X3A5Z1RweVY2MUlfRTFYVGl5QXFXajFUeEJB0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU5Ta1U1RWFXcHg0U3JseHFiVC00WDBiM0Rab3JHX1NKdm1wN1FubTd5dEdjRDRsakEtTUdVa04xVGdmN2FZRGNhSUtRdWlGeFdqZDFEWlM1NmtTTmNaYkt1U0tweTVBc3dzUi1TeGpoR1hJaFRzRm0tZXNRR0dlRGl3aGNraU85UTI4ZDRTV2lQTDhZTkx6a3FBY2pWVEwyaW1kTmFsSF8xTjRoUzBNYTJOMVh1cWZW0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-20T05:24:52Z",
    "ringkasan": "",
