@@ -221,12 +221,12 @@ def asal_luar(b, manual=False):
     return "tajuk" if luar_negara(b["tajuk"], b["ringkasan"], b["url"]) else None
 
 
-def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None):
+def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None, buang_manual=()):
     """Tapis, buang berita berulang dan lama, susun terkini dahulu.
 
     Berita longgar yang gagal tapisan ditambah ke senarai `ditolak` (jika diberi) bersama sebabnya.
     """
-    terima = {kunci(t) for t in terima_manual}
+    terima, buang = {kunci(t) for t in terima_manual}, {kunci(t) for t in buang_manual}
     had = sekarang - dt.timedelta(days=SIMPAN_HARI)
     diterima, ikut_tajuk, ikut_url, set_sumber = [], set(), set(), {}
     # Satu salinan dalam bahagian luar negara sudah memadai untuk semua salinan bertajuk sama.
@@ -244,7 +244,9 @@ def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None):
         kat, sebab = nilai(b["tajuk"], b["ringkasan"], k in terima)
         if sebab == TIADA_SOKONGAN and b.get("isi_sokong"):  # isi artikel membuktikan kaitan dengan pendidikan
             kat, sebab = nilai(b["tajuk"], b["ringkasan"], True)
-        if b["sumber"] == "kpm":  # laman rasmi: sentiasa diterima
+        if k in buang:
+            kat, sebab = None, "dibuang oleh pengurus"
+        elif b["sumber"] == "kpm":  # laman rasmi: sentiasa diterima
             kat = ["kementerian"] + [k for k in kat or [] if k != "kementerian"]
         if kat is None:
             if sebab and ditolak is not None and b["masa"] >= sekarang - dt.timedelta(days=SIMPAN_DITOLAK):
@@ -407,7 +409,8 @@ def main():
                               "bahagian_luar": b.get("luar") == "bahagian"})
 
     ditolak, manual = [], (konfig["luar_manual"], konfig.get("terima_manual", ()))
-    diterima = gabung(calon, sekarang, *manual, ditolak)
+    buang = konfig.get("buang_manual", ())
+    diterima = gabung(calon, sekarang, *manual, ditolak, buang)
     # Baca artikel yang belum disemak, kemudian nilai semula dengan maklumat daripada isinya.
     belum = [b for b in diterima if not (b.get("disemak") and "isi_sokong" in b) and sah[b["sumber"]].get("baca", True)]
     belum += [b for b in ditolak if b["sebab"] == TIADA_SOKONGAN and "isi_sokong" not in b
@@ -421,7 +424,7 @@ def main():
         b["seksyen_rencana"] = b.get("seksyen_rencana") or seksyen_rencana(b.get("seksyen"))
         b["bahagian_luar"] = b["bahagian_luar"] or dari_bahagian(b["url"], b.get("seksyen", ()))
     semua, ditolak = diterima + ditolak, []
-    diterima = gabung(semua, sekarang, *manual, ditolak)
+    diterima = gabung(semua, sekarang, *manual, ditolak, buang)
     berita = [{
         "id": id_berita(b["url"]),
         "tajuk": b["tajuk"], "url": b["url"], "sumber": b["sumber"],

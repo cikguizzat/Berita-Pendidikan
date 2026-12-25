@@ -309,6 +309,13 @@ class Kumpul(unittest.TestCase):
         self.assertEqual([b["sebab"] for b in tolak], ["tiada kata sokongan"])
         self.assertEqual(len(gabung([berita(t)], kini, terima_manual=[t])), 1)
 
+    def test_dibuang_oleh_pengurus(self):
+        kini, tolak = dt.datetime(2026, 12, 23, tzinfo=UTC), []
+        g = gabung([berita("Artis – belajar macam murid tadika"), berita("Artis - belajar macam murid tadika", url="https://news.google.com/x"),
+                    berita("Murid tadika terima bantuan")], kini, ditolak=tolak, buang_manual=["Artis – belajar macam murid tadika"])
+        self.assertEqual([b["tajuk"] for b in g], ["Murid tadika terima bantuan"])
+        self.assertEqual([b["sebab"] for b in tolak], ["dibuang oleh pengurus"])
+
     def test_isi_artikel_menyokong(self):
         kini, t = dt.datetime(2026, 12, 23, tzinfo=UTC), "Sekolah pilihan ramai"
         self.assertTrue(isi_sokong("Ibu bapa menghantar anak ke sekolah itu"))
