@@ -66,6 +66,39 @@ SUKAN = _re(r"sukan universiti|university games|sukma|sukan sea|sea games|kejuar
 SUKAN_SEKOLAH = _re(r"kokurikulum|pilihan sukan|sukan pilihan|sekolah sukan|sports school|kolej kediaman|kurikulum")
 SIARAN = re.compile(r"^awani \d|\belitery\b|(?:universit\w+ (?:islam |of )*|islamic university of )madinah|ngee ann polytechnic", re.I)
 
+# Berita luar negara diterima hanya jika tajuknya menyebut dasar, sistem atau isu pendidikan, bukan kisah individu.
+ISU_LUAR = _re(
+    # dasar dan sistem
+    r"dasar|polisi|polic(?:y|ies)|reform\w*|(?:sistem|akta|undang-undang) (?:pendidikan|sekolah)|education (?:system|act|law|bill)|"
+    r"kurikulum|curriculum|silibus|syllabus|new laws?|bans?|banned|larang|dilarang|haram\w*|diharamkan|mandatory|wajib\w*|mansuh\w*|"
+    r"scrap(?:s|ped)?|kuota|quotas?|kemasukan|admissions?|enrol\w*|belanjawan|budget|funding|dana|incentives?|insentif|"
+    r"yuran|(?:tuition|school) fees|biasiswa|scholarships?|pinjaman pelajar|student loans?|buta huruf|literacy|"
+    r"dalam talian|online (?:class\w*|learning|lessons?)|tutup sekolah|sekolah ditutup|school closures?|schools? (?:shut|closed?)|"
+    r"shut(?:s|ting)? schools?|clos(?:es?|ing) schools?|"
+    # guru
+    r"kekurangan guru|(?:teacher|staff) shortages?|shortage of teachers|gaji guru|teachers?['’]? (?:pay|salar\w+|strike)|mogok|strikes?|"
+    # teknologi
+    r"ai|kecerdasan buatan|artificial intelligence|telefon(?: pintar| bimbit)?|(?:smart)?phones?|media sosial|social media|"
+    # keselamatan dan disiplin
+    r"buli|dibuli|pembuli|bully\w*|bullie[ds]|keselamatan|safety|keganasan|violence|ancaman|ugutan|threats?|tembak\w*|shootings?|"
+    r"serang\w*|attack\w*|bunuh|murder\w*|maut|death|killed|dera|didera|abuse[ds]?|seksual|sexual\w*|rotan|caning|denda|didenda|"
+    r"punish\w*|disiplin|disciplin\w*|"
+    # peperiksaan
+    r"meniru|cheat\w*|(?:skandal|scandal|manipulasi|bocor|kebocoran|leak\w*|batal\w*|cancel\w*|tunda|postpone\w*).*(?:peperiksaan|exams?)|"
+    r"(?:peperiksaan|exams?).*(?:skandal|scandal|manipulasi|bocor|kebocoran|leak\w*|batal\w*|cancel\w*|tunda|postpone\w*)|"
+    r"using .* in exams?|"
+    # kaitan dengan Malaysia
+    r"malaysia\w*")
+BUKAN_ISU_LUAR = "berita luar negara tanpa isu pendidikan"
+HIBURAN_URL = re.compile(r"/(?:hiburan|berita-hiburan|selebriti|showbiz|entertainment|celebrit\w+|rap)/", re.I)
+HIBURAN_NAMA = {"hiburan", "selebriti", "showbiz", "entertainment", "celebrity", "celebrities", "rap"}
+
+
+def hiburan(url, seksyen=()):
+    """Portal sendiri meletakkan berita ini dalam bahagian hiburan."""
+    return bool(HIBURAN_URL.search(url)) or any(s.strip().lower() in HIBURAN_NAMA for s in seksyen or ())
+
+
 # Kata kunci samar: perlu konteks (kata pendidikan atau KONTEKS) untuk diterima.
 SAMAR = _re(r"guru|guru-guru|cikgu|pengetua|" + JPN + r"|ppd")
 KONTEKS = _re(

@@ -22,7 +22,7 @@ from isu import cadangan_tarikh, jejak
 from jenis import rencana, seksyen_rencana
 from kumpulan import isu_utama, kaitkan_kpm, kumpulkan, samakan_lokasi
 from lokasi import dari_bahagian, luar_negara
-from tapisan import KATEGORI, TIADA_SOKONGAN, bahasa, nilai
+from tapisan import BUKAN_ISU_LUAR, ISU_LUAR, KATEGORI, TIADA_SOKONGAN, bahasa, hiburan, nilai
 
 AKAR = pathlib.Path(__file__).resolve().parent.parent
 FAIL_SUMBER = AKAR / "skrip" / "sumber.json"
@@ -164,6 +164,7 @@ def hurai(data, sumber, tetap=None, tanda=""):
                 continue
             hasil.append({"tajuk": tajuk, "url": pautan, "sumber": s["id"], "ringkasan": ringkasan,
                           "masa": t, "terus": bool(tetap), "tanda_sahaja": bool(tanda),
+                          "hiburan": hiburan(pautan, kategori),
                           "bahagian_luar": tanda == "luar" or dari_bahagian(pautan, kategori),
                           "seksyen_rencana": "bahagian rencana" if tanda == "rencana" else seksyen_rencana(kategori)})
     return hasil
@@ -221,7 +222,7 @@ def asal_luar(b, manual=False):
     return "tajuk" if luar_negara(b["tajuk"], b["ringkasan"], b["url"]) else None
 
 
-def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None, buang_manual=()):
+def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None, buang_manual=(), tapis_luar=True):
     """Tapis, buang berita berulang dan lama, susun terkini dahulu.
 
     Berita longgar yang gagal tapisan ditambah ke senarai `ditolak` (jika diberi) bersama sebabnya.
@@ -233,6 +234,12 @@ def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None, buan
     luar = {kunci(b["tajuk"]) for b in calon if b.get("bahagian_luar")} | {kunci(t) for t in luar_manual}
     manual = {kunci(t) for t in luar_manual}
     pendapat = {kunci(b["tajuk"]): b["seksyen_rencana"] for b in calon if b.get("seksyen_rencana")}
+
+    def tolak(b, k, sebab):
+        if ditolak is not None and b["masa"] >= sekarang - dt.timedelta(days=SIMPAN_DITOLAK):
+            ikut_tajuk.add(k)
+            ditolak.append({**b, "sebab": sebab})
+
     # Artikel yang sudah dibaca, kemudian pautan terus, diutamakan berbanding pautan Google News.
     for b in sorted(calon, key=lambda b: (not b.get("disemak"), not b["terus"], b["masa"])):
         b["masa"] = min(b["masa"], sekarang)
@@ -246,12 +253,19 @@ def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None, buan
             kat, sebab = nilai(b["tajuk"], b["ringkasan"], True)
         if k in buang:
             kat, sebab = None, "dibuang oleh pengurus"
+        elif k not in terima and (b.get("hiburan") or hiburan(b["url"])):
+            kat, sebab = None, "bahagian hiburan" if kat or sebab else None
         elif b["sumber"] == "kpm":  # laman rasmi: sentiasa diterima
             kat = ["kementerian"] + [k for k in kat or [] if k != "kementerian"]
         if kat is None:
-            if sebab and ditolak is not None and b["masa"] >= sekarang - dt.timedelta(days=SIMPAN_DITOLAK):
-                ikut_tajuk.add(k)
-                ditolak.append({**b, "sebab": sebab})
+            if sebab:
+                tolak(b, k, sebab)
+            continue
+        b = {**b, "bahagian_luar": k in luar, "seksyen_rencana": pendapat.get(k)}
+        b["luar"] = asal_luar(b, k in manual)
+        b["jenis"] = "kpm" if b["sumber"] == "kpm" else "rencana" if rencana(b) else "berita"
+        if tapis_luar and b["luar"] and b["jenis"] == "berita" and k not in terima and not ISU_LUAR.search(b["tajuk"]):
+            tolak(b, k, BUKAN_ISU_LUAR)
             continue
         kata = set(k.split())
         lama = set_sumber.setdefault(b["sumber"], [])
@@ -260,10 +274,7 @@ def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None, buan
         lama.append(kata)
         ikut_tajuk.add(k)
         ikut_url.add(b["url"])
-        b = {**b, "kategori": kat, "bahagian_luar": k in luar, "seksyen_rencana": pendapat.get(k)}
-        b["luar"] = asal_luar(b, k in manual)
-        b["jenis"] = "kpm" if b["sumber"] == "kpm" else "rencana" if rencana(b) else "berita"
-        diterima.append(b)
+        diterima.append({**b, "kategori": kat})
     return sorted(diterima, key=lambda b: b["masa"], reverse=True)
 
 
@@ -409,12 +420,14 @@ def main():
                               "bahagian_luar": b.get("luar") == "bahagian"})
 
     ditolak, manual = [], (konfig["luar_manual"], konfig.get("terima_manual", ()))
-    buang = konfig.get("buang_manual", ())
-    diterima = gabung(calon, sekarang, *manual, ditolak, buang)
+    buang = konfig.get("buang_manual", ()), konfig.get("tapis_luar", True)
+    diterima = gabung(calon, sekarang, *manual, ditolak, *buang)
     # Baca artikel yang belum disemak, kemudian nilai semula dengan maklumat daripada isinya.
     belum = [b for b in diterima if not (b.get("disemak") and "isi_sokong" in b) and sah[b["sumber"]].get("baca", True)]
     belum += [b for b in ditolak if b["sebab"] == TIADA_SOKONGAN and "isi_sokong" not in b
               and sah[b["sumber"]].get("baca", True)]
+    # Lokasi yang diteka daripada tajuk sahaja mungkin salah: baca artikelnya sebelum memutuskan.
+    belum += [b for b in ditolak if b["sebab"] == BUKAN_ISU_LUAR and not b.get("disemak") and sah[b["sumber"]].get("baca", True)]
     belum += perlu_kandungan([b for b in diterima if sah[b["sumber"]].get("baca", True) and b not in belum], sekarang)
     Pembaca(ambil).baca(belum, sah, MASA_BACA)
     for b in belum:
@@ -422,9 +435,10 @@ def main():
         if p := penulis_pilihan(b.get("penulis_halaman"), konfig.get("penulis_pilihan", ())):
             b["penulis"] = p
         b["seksyen_rencana"] = b.get("seksyen_rencana") or seksyen_rencana(b.get("seksyen"))
+        b["hiburan"] = b.get("hiburan") or hiburan(b["url"], b.get("seksyen"))
         b["bahagian_luar"] = b["bahagian_luar"] or dari_bahagian(b["url"], b.get("seksyen", ()))
     semua, ditolak = diterima + ditolak, []
-    diterima = gabung(semua, sekarang, *manual, ditolak, buang)
+    diterima = gabung(semua, sekarang, *manual, ditolak, *buang)
     berita = [{
         "id": id_berita(b["url"]),
         "tajuk": b["tajuk"], "url": b["url"], "sumber": b["sumber"],
@@ -455,7 +469,7 @@ def main():
     ditolak = [{"tajuk": b["tajuk"], "url": b["url"], "sumber": b["sumber"], "masa": iso(b["masa"]),
                 "ringkasan": b["ringkasan"], "sebab": b["sebab"],
                 **({"luar": "bahagian"} if b.get("bahagian_luar") else {}),
-                **{k: b[k] for k in ("disemak", "isi_sokong", "lokasi", "seksyen_rencana", "penulis") if b.get(k) is not None}}
+                **{k: b[k] for k in ("disemak", "hiburan", "isi_sokong", "lokasi", "seksyen_rencana", "penulis") if b.get(k) is not None}}
                for b in sorted(ditolak, key=lambda b: b["masa"], reverse=True)]
 
     FAIL_DATA.parent.mkdir(parents=True, exist_ok=True)

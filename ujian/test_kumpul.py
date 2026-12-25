@@ -14,7 +14,7 @@ from isu import cadangan_tarikh, jejak  # noqa: E402
 from jenis import rencana  # noqa: E402
 from kumpulan import kaitkan_kpm, kata_kunci, kumpulkan, samakan_lokasi, tarikh  # noqa: E402
 from lokasi import lokasi_isi, luar_negara  # noqa: E402
-from tapisan import bahasa, isi_sokong, kategorikan, nilai  # noqa: E402
+from tapisan import ISU_LUAR, bahasa, isi_sokong, kategorikan, nilai  # noqa: E402
 
 BH = {"id": "bharian", "nama": "Berita Harian", "bahasa": "ms", "domain": ["bharian.com.my"]}
 
@@ -123,7 +123,7 @@ class Artikel(unittest.TestCase):
         self.assertEqual(lokasi_isi("", "TUMPAT: Seorang guru dari Kelantan melawat Jakarta"), "my")
         self.assertIsNone(lokasi_isi("", "Nilai murni perlu diterapkan dalam kalangan pelajar"))
         self.assertEqual(gabung([berita("Murid terima anugerah", lokasi="luar", disemak=True)],
-                                dt.datetime(2026, 12, 23, tzinfo=UTC))[0]["luar"], "isi")
+                                dt.datetime(2026, 12, 23, tzinfo=UTC), tapis_luar=False)[0]["luar"], "isi")
 
 
 class Lokasi(unittest.TestCase):
@@ -291,7 +291,7 @@ class Kumpul(unittest.TestCase):
             b"<pubDate>", b"<category>LUAR NEGARA</category><pubDate>")
         h = hurai(d, [], BH)
         self.assertEqual(h[0]["url"], "https://www.bharian.com.my/a")
-        g = gabung(h + [berita("Kelas baharu di sekolah kami")], dt.datetime(2026, 12, 23, tzinfo=UTC))
+        g = gabung(h + [berita("Kelas baharu di sekolah kami")], dt.datetime(2026, 12, 23, tzinfo=UTC), tapis_luar=False)
         self.assertEqual({b["tajuk"]: bool(b["luar"]) for b in g},
                          {"Empat remaja didakwa pukul murid sekolah": True, "Kelas baharu di sekolah kami": False})
 
@@ -299,7 +299,7 @@ class Kumpul(unittest.TestCase):
         g = gabung([berita("Murid redah banjir ke sekolah"),
                     berita("Murid redah banjir ke sekolah", url="https://b.my/2", bahagian_luar=True, tanda_sahaja=True),
                     berita("Sekolah lain di sana", bahagian_luar=True, tanda_sahaja=True)],
-                   dt.datetime(2026, 12, 23, tzinfo=UTC))
+                   dt.datetime(2026, 12, 23, tzinfo=UTC), tapis_luar=False)
         self.assertEqual([(b["tajuk"], b["luar"]) for b in g], [("Murid redah banjir ke sekolah", "bahagian")])
 
     def test_ditolak_disimpan_dan_boleh_diterima_manual(self):
@@ -315,6 +315,22 @@ class Kumpul(unittest.TestCase):
                     berita("Murid tadika terima bantuan")], kini, ditolak=tolak, buang_manual=["Artis – belajar macam murid tadika"])
         self.assertEqual([b["tajuk"] for b in g], ["Murid tadika terima bantuan"])
         self.assertEqual([b["sebab"] for b in tolak], ["dibuang oleh pengurus"])
+
+    def test_hiburan_dan_luar_negara_tanpa_isu(self):
+        kini, tolak = dt.datetime(2026, 12, 23, tzinfo=UTC), []
+        g = gabung([berita("Artis kongsi kisah murid tadika", url="https://www.utusan.com.my/gaya/hiburan/2026/12/a/"),
+                    berita("Pelakon sumbang bantuan sekolah", hiburan=True),
+                    berita("Murid 12 tahun teka hari sepantas kilat", bahagian_luar=True),
+                    berita("Murid Malaysia menang di pesta buku", bahagian_luar=True),
+                    berita("Kemboja tangani kekurangan guru sekolah", lokasi="luar"),
+                    berita("Rencana murid di sana", bahagian_luar=True, penulis="Ali"),
+                    berita("Murid 12 tahun menang pertandingan sekolah")], kini, ditolak=tolak)
+        self.assertEqual({b["tajuk"] for b in g}, {"Murid Malaysia menang di pesta buku", "Kemboja tangani kekurangan guru sekolah",
+                                                   "Rencana murid di sana", "Murid 12 tahun menang pertandingan sekolah"})
+        self.assertEqual(sorted(b["sebab"] for b in tolak), ["bahagian hiburan"] * 2 + ["berita luar negara tanpa isu pendidikan"])
+        for t in ("Yogyakarta police probe alleged school bullying", "Students using smart glasses in exams", "Universiti Jepun perkenal kuota"):
+            self.assertTrue(ISU_LUAR.search(t), t)
+        self.assertFalse(ISU_LUAR.search("Potong bulu mata sebelum jawab peperiksaan"))
 
     def test_isi_artikel_menyokong(self):
         kini, t = dt.datetime(2026, 12, 23, tzinfo=UTC), "Sekolah pilihan ramai"
