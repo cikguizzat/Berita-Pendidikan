@@ -1,8 +1,12 @@
 {
- "dikemaskini": "2026-12-25T13:12:35Z",
+ "dikemaskini": "2026-12-25T13:16:13Z",
  "suapan": {
-  "berjaya": 71,
-  "gagal": []
+  "berjaya": 68,
+  "gagal": [
+   "Google News Berita RTM 3",
+   "Google News Berita Harian 1",
+   "Google News Berita Harian 2"
+  ]
  },
  "sumber": [
   {
@@ -2718,9 +2722,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9c1026ed2598",
+   "id": "18163cd39e63",
    "tajuk": "Remaja berhenti sekolah demi jaga adik-adik selepas bapa sakit dibantu sambung belajar",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVE1ZlAwNEx1M3pITG9ENDF2NWxzSVNtbk1RN0QyLU9rVTNmWEVIc2RPYWMtRUgxUEwtSzdTMlRXQXk5SHB3a1piX2piSzZuMWwzc1NMZi1oRFBnWGdjMVdGOTZRdkVTMmJNMGJJbzVJZi03QmRfaldEMGM5SEtvVDJpLWNmYnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbV9oeGo5blNXdzNEc2pMMUdmYTJWcWIzNUFQNVZNMElhLVdEM0FfcGEyb0k1QTZPWDR4UHNLaDZhdmRodXBYcjVjdEZsLUU5OW1FS0Y4a2w2MENaQ05FRDBEYTRVdmxJZE96V240OW5nbmh4T2FKeDZpOE94WTNyX0JWc1RRbWpjdElVc2gtbEFkMVlvN2lEajVZWllKYWpzclBmejlSUGVKR2dfc0ZFMWtfc1plazZsUlItVWV30gHDAUFVX3lxTE0xTFBBTDlLc2FkUDAtVlhoMk5CRi0xb3UxQWQwVlZzcmttRFRFaTZVNnBKLXd1WGVEZklSSUF1RDh1N1RZU3NaRkNPYUNrM0JqRkZNMmJ2dkxuanFXNVFfMm9kaFZkNzVrWUFOUEZIbG45dGQ4YWdzcTF6VVg4WWZWazRoRTVhYTcxSUg0c3FGUnRWdmVqMTR1VEtaaFhHQk1OMGZpZk1IeHhUcl8xaVVJTkxxZlZ3X25MVGtkdXg1czF3RQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-22T02:20:04Z",
    "ringkasan": "",
