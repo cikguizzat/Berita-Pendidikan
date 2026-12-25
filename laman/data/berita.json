@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-25T16:41:19Z",
+ "dikemaskini": "2026-12-25T17:41:18Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 298
+   "bil": 300
   },
   {
    "bulan": "2026-11",
@@ -2465,6 +2465,19 @@
    "seksyen_rencana": "bahagian rencana"
   },
   {
+   "id": "dd4764dcf93a",
+   "tajuk": "Negeri Sembilan sasar jadi hab pendidikan tinggi",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnhpLWRhXzNpSTdSaTRURGppY0FPcF9wWGFNWER6UnA3RmNvNFpHVlZacGtTNmR6RkR0SWJiTHBtZnREV0hNdE1MdDRadEl0c0VMczZBeVZMMEVLVGp2NDA3UFZ1czdDcF9KY3p6Q3FHbXhIaTJUQlRqeEpadG9qTUNrRVJTYU9PbGs1dG5fSGpBTzJzYnJvSFd3VjA3TkhaS2JaVjB1Y1lWUdIBrwFBVV95cUxNUUhhbU00V2pjZ1Roc3NMbGVIQkVoRW1CaEdkLVQ4Ykd5UzdlUDU5OUVRaDYxSXFwZzNVMHRmZzAtSm1iQzI0MXpuZXh2RVJWVVBfQkN2a21nSzNRVnFleFZyUGswZXRobTNMeUpwTjRXckpheHpYYTBoLXJaTElIX0NPQzU1REJxVHBrZmpKeXVVNnZpdjB5NFM4RmJ0TlBWV1FUT29DZEtFbU9rdy0w?oc=5",
+   "sumber": "bharian",
+   "masa": "2026-12-22T16:05:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "cc704b6f6645",
    "tajuk": "150 mahasiswa B40 terima elaun RM1,500 setahun",
    "url": "https://www.utusan.com.my/berita/2026/12/150-mahasiswa-b40-terima-elaun-rm1500-setahun/",
@@ -3752,6 +3765,20 @@
    "kategori": [
     "ipt",
     "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "181c9ebfacc1",
+   "tajuk": "Banjir Nibong Tebal serius, beberapa kawasan kali pertama dinaiki air - Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQkRuVTFMR28xdTVFbHc2T3pJVFFHUFI5X1pNUUdSeHJDZ1lYZFhyMTFjbnRaVjdPZ05sazJ4S2pZUFVQcDUxU2JmV2pucU1YZGxRZ0doT21maHZTTVdMWDl0YllxcEpHQ29mYWpiNzAwblI2WXdha1hjNlVWVjQ4S1NWWFlyZ3N6SEdjc3Nqdk5zS3FwTldxY2tkU0ZmSlZrT09qVzduUG4xVTFVY0hjYjR1OGUwNU82bjhCQlJRTl90OUJ2cmfSAcsBQVVfeXFMUG9STjB4V3NUalhjR1BEMkhQZ0VOR0RfczNmQkxlX1BNRnRnallvVWhxd0dHeGNtM0xFVGV6cWhtRG9PdkZzdG9VSEhESUdHTDN6TnlIeHo2V2U2NmJTZE5VTTJmLWxVRTZ4ckd6QXlDdFk1WURmcmp1Yy15ajZubjFzUFJnV1VpemFRVUVjaGNJdmdsWFpUNXVMZGdUSm5nUUIxRVY0RDZoM3F0UGFkV2h3a051MnRLNXpoTnF2Q1dOWG9pYjlOODFqSzA?oc=5",
+   "sumber": "bharian",
+   "masa": "2026-12-20T04:37:20Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "keselamatan"
    ],
    "jenis": "berita"
   },
@@ -8011,7 +8038,7 @@
    "tajuk": "PM Anwar ingatkan ibu bapa manfaatkan cuti sekolah didik anak",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb2RUQ2I3MmhUeW8wTG4tQk9KMjNFU1RHME1PVU9Tck5Cb1F5LW5SVEZNcDJxMXl4bXV3ZHloQ3RITkUtWE16UE5uT0J0R2h3c3VLRDFoX0s5WEJfeTNZWXBnVzdfaC1fY3dGOGNPZ2IwbkpVdTZHbEFPdE5xSVZXMTlhREVDRWwxSkZDcF81cjhqUlhUYkFiSHRMdjBtTzJpQlg5cUdRRQ?oc=5",
    "sumber": "awani",
-   "masa": "2026-12-25T14:32:18Z",
+   "masa": "2026-12-25T14:27:09Z",
    "ringkasan": "",
    "sebab": "hanya menyebut cuti sekolah",
    "hiburan": false
@@ -8848,7 +8875,7 @@
   },
   {
    "tajuk": "Malaysia crowned overall champions at Asean University Games",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbHFZeGtVVG41TzlPWkxQY0NzMlIzQ0FUc1drMGU3dFdfOERoblpiRDk1ems5ZnEycEFaSjBONkNQZ2xLOVZlRmVRcHp6Y0pRQVFaVnRETmQwaVpteXF0bXltN2lnLVVMZVdldkU0M2h0UzdjVkFtejZQekpPVXJQVzJVQ1pyLTk2RkJ6WDN1OVJheGRta183U1h3XzQxYUJQV3ZiejhVYjhsX01TLWFfZ1JqVmdkckEwXzVkOW13RE1zd9IBtAFBVV95cUxNbHVJdEx6NUpMa0IydE9faWVPaWRRRXN4QXVmdUhKQmY0QVBoWmg1cUVJUndidHFGN1JVNGVDdFVIbm5EcThaeVhIc0gwUVJmZktQelNVNWF1NW1xWGdjZ2N3TGdsdGVLMjE1X1pPSXFJMmNPV3ZhQ0o0QTVnQW1FYlM3X21BZC1tVWFsRGl5NmVZajRVVFZyQUlZVjl0SXBNX2NjSk42N1VLaXk0dWJ1cHJxWG0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR2dDZk9qbjlDVjNERmdqSnBIY1JCUjE3anFfRDFZdDdWVkRYdGxZbVpzMDdRS1lDYlhLc0RBcndMNkhoTW5HSmlFNk42ZFRmZWVlc0M3b0toOVJFTVNvYjFOVE1zNHA1MmJuMTMtVVB3ckNnMXVPakx0a0tGWFJKSDhoRFZwdGdkZkJjV3NxUzNiLWljcDUyNkhvdmdzcXo0T1NqS0VYRkhudmd5UVk00gG0AUFVX3lxTE1sdUl0THo1SkxrQjJ0T19pZU9pZFFFc3hBdWZ1SEpCZjRBUGhaaDVxRUlSd2J0cUY3UlU0ZUN0VUhubkRxOFp5WEhzSDBRUmZmS1B6U1U1YXU1bXFYZ2NnY3dMZ2x0ZUsyMTVfWk9JcUkyY09XdmFDSjRBNWdBbUViUzdfbUFkLW1VYWxEaXk2ZVlqNFVUVnJBSVlWOXRJcE1fY2NKTjY3VUtpeTR1YnVwcnFYbQ?oc=5",
    "sumber": "nst",
    "masa": "2026-12-19T08:53:55Z",
    "ringkasan": "",
