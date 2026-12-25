@@ -15,6 +15,8 @@ body{margin:0;background:var(--latar);color:var(--dakwat);font:1rem/1.5 Atkinson
 .tab a[aria-current]{background:var(--latar);font-weight:700}
 .tab span{font-variant-numeric:tabular-nums;color:var(--pudar);font-weight:400}
 h1{margin:0;font-size:clamp(1.6rem,5vw,2.5rem);line-height:1.1;letter-spacing:-.02em}
+h1 a{color:inherit;text-decoration:none}
+h1 a:hover{text-decoration:underline}
 #status{margin:.5rem 0 0}
 .penapis{position:sticky;top:0;z-index:2;background:var(--latar);border-bottom:1px solid var(--garis);padding-block:.75rem}
 .baris{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem}
