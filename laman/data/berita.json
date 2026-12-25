@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-25T06:41:19Z",
+ "dikemaskini": "2026-12-25T07:41:19Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -115,11 +115,11 @@
   }
  ],
  "isu": [
+  "8025ef977a46",
   "352d9c49ce01",
   "28287ba2dfda",
   "0a506be57e8a",
-  "013456ee624b",
-  "79cb84c1d759"
+  "013456ee624b"
  ],
  "jejak": [
   {
@@ -806,6 +806,44 @@
  ],
  "berita": [
   {
+   "id": "8025ef977a46",
+   "tajuk": "Lebih 3,000 pelajar di Parlimen Titiwangsa Zon Keramat terima bantuan",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1775495/lebih-3000-pelajar-di-parlimen-titiwangsa-zon-keramat-terima-bantuan",
+   "sumber": "bharian",
+   "masa": "2026-12-25T07:13:38Z",
+   "ringkasan": "KUALA LUMPUR: Lebih 3,000 pelajar bagi kawasan zon Keramat menerima bantuan persekolahan menerusi program Kembali ke Sekolah Parlimen Titiwangsa 2027, bagi meringankan beban ibu bapa dalam membuat persiapan persekolahan…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "8025ef977a46"
+  },
+  {
+   "id": "e046928d5aab",
+   "tajuk": "Program Kembali Ke Sekolah: Lebih 3,000 pelajar di Parlimen Titiwangsa Zon Keramat terima bantuan",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452919/program-kembali-ke-sekolah-lebih-3000-pelajar-di-parlimen-titiwangsa-zon",
+   "sumber": "hmetro",
+   "masa": "2026-12-25T07:02:16Z",
+   "ringkasan": "Kuala Lumpur: Lebih 3,000 pelajar bagi kawasan zon Keramat menerima bantuan persekolahan menerusi program Kembali ke Sekolah Parlimen Titiwangsa 2027, bagi meringankan beban ibu bapa dalam membuat persiapan persekolahan…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "8025ef977a46"
+  },
+  {
    "id": "3f3c06f28583",
    "tajuk": "Five sentenced over falsified inspections linked to Thai school bus fire that killed 23",
    "url": "https://www.malaymail.com/news/world/2026/12/25/five-sentenced-over-falsified-inspections-linked-to-thai-school-bus-fire-that-killed-23/248444",
@@ -841,8 +879,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "005de2994af6"
+   "kumpulan": "8025ef977a46"
   },
   {
    "id": "a9ff49fb8061",
@@ -878,7 +915,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "005de2994af6"
+   "kumpulan": "8025ef977a46"
   },
   {
    "id": "0914a0011b87",
@@ -3067,9 +3104,9 @@
    "jenis": "berita"
   },
   {
-   "id": "f6a26aded1f9",
-   "tajuk": "Hebat anak KUSESS! Tujuh anugerah diraih, dua pelajar bakal harumkan nama Malaysia",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPODdvYUpGeFFXZjR4YTBabkQ2ZVpoanRLLWhQRkljWkxmWmJ4bUY3b2xuUmNITm9aM2E1LUFOck1BQVJOWm9NWWFXakE5QWkwQkl3UHpfamJoVS1lb2ZJVHJsTGpXeEtBbkRuUnAyeDJvTE5Xa09vX1JYbmUwRU9Gcmo1VUtzc2FYWTRwVlFHbDhmZ3lNQW1EdDhMWmkyRzd1TU5FTENuMjlLMnZIXzQ0OXNBY0FrZE9nSTNLcTZGX0ZNeE5tTVhpVVVxNkJvNXViR2xERGVnQmhhLVNGUzJXWVhGNTMxMG_SAWhBVV95cUxQdjg5eVZLeHZSUGNycjMyWEx2T003UE9hOWNQTUlyREFQSUZGaTlKSUVoaGktZnRVSUNtWlFkSG9YLWlOVTZWUXhjcnJLV3VrV0lXa1hieWtseERVZlJTM25HQXJiSmlxaw?oc=5",
+   "id": "d10397124dc9",
+   "tajuk": "Kreativiti luar biasa pelajar KUSESS! Tujuh anugerah kebangsaan, dua wakil Malaysia ke pentas dunia",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc2h2LWhhcHozNlE1eVZxSmlObFM1RGRtc0JqQjhveXM3bE1UU2lWQnplNzZZdFROZ1JOSTJnVm9SY1U0TUJPdkRYdzl6ajBJb0pnQkxNVjhyT04wY1lvM2syb1BncURfaVBndkZIVkFUQ05qblRoSEs1WUdXQ0l1SmVrbEQ1dy1lZ3dIamYzbmI3MEJSdGFyOFJORFczQTh3SXpRcHhiQ0xxWF9jbnQ0bDNWUDRUT1dTQjJSNVFoQUZaN01qOE1aNHRMMm5sNUhBYy1yeG5PWmVsbTBUUHlBY0NoTWNJTmlqMFY5dkF3UzJwZGJHNkdBaE02dGFfZ9IBaEFVX3lxTFB2ODl5Vkt4dlJQY3JyMzJYTHZPTTdQT2E5Y1BNSXJEQVBJRkZpOUpJRWhoaS1mdFVJQ21aUWRIb1gtaU5VNlZReGNycktXdWtXSVdrWGJ5a2x4RFVmUlMzbkdBcmJKaXFr?oc=5",
    "sumber": "sinar",
    "masa": "2026-12-21T05:28:00Z",
    "ringkasan": "",
@@ -3080,9 +3117,9 @@
    "jenis": "berita"
   },
   {
-   "id": "d10397124dc9",
-   "tajuk": "Kreativiti luar biasa pelajar KUSESS! Tujuh anugerah kebangsaan, dua wakil Malaysia ke pentas dunia",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNc2h2LWhhcHozNlE1eVZxSmlObFM1RGRtc0JqQjhveXM3bE1UU2lWQnplNzZZdFROZ1JOSTJnVm9SY1U0TUJPdkRYdzl6ajBJb0pnQkxNVjhyT04wY1lvM2syb1BncURfaVBndkZIVkFUQ05qblRoSEs1WUdXQ0l1SmVrbEQ1dy1lZ3dIamYzbmI3MEJSdGFyOFJORFczQTh3SXpRcHhiQ0xxWF9jbnQ0bDNWUDRUT1dTQjJSNVFoQUZaN01qOE1aNHRMMm5sNUhBYy1yeG5PWmVsbTBUUHlBY0NoTWNJTmlqMFY5dkF3UzJwZGJHNkdBaE02dGFfZ9IBaEFVX3lxTFB2ODl5Vkt4dlJQY3JyMzJYTHZPTTdQT2E5Y1BNSXJEQVBJRkZpOUpJRWhoaS1mdFVJQ21aUWRIb1gtaU5VNlZReGNycktXdWtXSVdrWGJ5a2x4RFVmUlMzbkdBcmJKaXFr?oc=5",
+   "id": "f6a26aded1f9",
+   "tajuk": "Hebat anak KUSESS! Tujuh anugerah diraih, dua pelajar bakal harumkan nama Malaysia",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPODdvYUpGeFFXZjR4YTBabkQ2ZVpoanRLLWhQRkljWkxmWmJ4bUY3b2xuUmNITm9aM2E1LUFOck1BQVJOWm9NWWFXakE5QWkwQkl3UHpfamJoVS1lb2ZJVHJsTGpXeEtBbkRuUnAyeDJvTE5Xa09vX1JYbmUwRU9Gcmo1VUtzc2FYWTRwVlFHbDhmZ3lNQW1EdDhMWmkyRzd1TU5FTENuMjlLMnZIXzQ0OXNBY0FrZE9nSTNLcTZGX0ZNeE5tTVhpVVVxNkJvNXViR2xERGVnQmhhLVNGUzJXWVhGNTMxMG_SAWhBVV95cUxQdjg5eVZLeHZSUGNycjMyWEx2T003UE9hOWNQTUlyREFQSUZGaTlKSUVoaGktZnRVSUNtWlFkSG9YLWlOVTZWUXhjcnJLV3VrV0lXa1hieWtseERVZlJTM25HQXJiSmlxaw?oc=5",
    "sumber": "sinar",
    "masa": "2026-12-21T05:28:00Z",
    "ringkasan": "",
@@ -3418,9 +3455,9 @@
    "jenis": "berita"
   },
   {
-   "id": "ab10ddd47c63",
+   "id": "88c9f4138a7c",
    "tajuk": "Tahfiz student's death: Family takes action against state Islamic foundation, school",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHNoZmhkQms4VzQwcXZpaEtTSUxORjYxRU5FLUVzNm1qTEp4U3lIa2gzd3J0ZFdwNW1KTFJZUTlkUUQxbzBjN1ZfTkhYYWZ0c3hON3RuWWt3SFQ1UjVRMDhjVHktR0swNDNXdS00MUJQTExDNkUtdUljUVVYeFB5OTd0cUZMWmoyUEZFS0VyQVBhYU1kWW5mN1p5YmRfSmk2eXhOVjlXZ2FSOHlVRFlkS0kxdHZmZ0poajM2ZlNpRkYwcm5jOG03azJ30gG8AUFVX3lxTE1rYjBTNmEtQUhNN0lRYW1CUFU3d1BsMjRDdXctRHJLVjhNZi1HLTZsb09XblliaXFJSjc2TTY0T3NZX19PYUx4Nk5vcXdETTI3d3pPWUlSUzNpTmdBZFpKeEJ2dEthTm1JdzYtd3FnZDlRQ2dQaFl0S2k4VXRuMUNZMzBTU1Nqa1lYWHRMNlh5RE84ZHhJOHRjeWpuRVZFdGdsVTk5TGw4TkVpU2VtY1oxREQ2OV85OFZXY0E0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSElOSnE1aHp4TFQwUEV2THhCYmdIclhGSnV6WG1ETzcyYktDcU50VUp5bmNVSGxpc3o4UW5JVll6endrS0QwVEhYZVlNTVRxVWtnbDc5X21ubHVGaFo4S25UZnc2UFRCVE5RYUFjaEJ6czVibFp0UmtVMTNLNXBvRGRSX2M0anFWSExoYTBpTXRyVmd5UXFvT19fREpfdTBnSnB1ZW9NYmV6ZjdiQWlIeTNBakdxMmfSAbwBQVVfeXFMTWtiMFM2YS1BSE03SVFhbUJQVTd3UGwyNEN1dy1EcktWOE1mLUctNmxvT1duWWJpcUlKNzZNNjRPc1lfX09hTHg2Tm9xd0RNMjd3ek9ZSVJTM2lOZ0FkWkp4QnZ0S2FObUl3Ni13cWdkOVFDZ1BoWXRLaThVdG4xQ1kzMFNTU2prWVhYdEw2WHlETzhkeEk4dGN5am5FVkV0Z2xVOTlMbDhORWlTZW1jWjFERDY5Xzk4VldjQTQ?oc=5",
    "sumber": "nst",
    "masa": "2026-12-20T09:47:13Z",
    "ringkasan": "",
@@ -7878,6 +7915,19 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Pelajar jadi wira, selamatkan rakan dengan CPR selama 10 minit",
+   "url": "https://www.hmetro.com.my/global/asia/2026/12/1452921/pelajar-jadi-wira-selamatkan-rakan-dengan-cpr-selama-10-minit",
+   "sumber": "hmetro",
+   "masa": "2026-12-25T07:08:45Z",
+   "ringkasan": "Jingmen: Seorang pelajar sekolah menengah di China menerima pujian ramai selepas menyelamatkan nyawa rakan sekolahnya dengan melakukan bantuan pernafasan kardiopulmonari (CPR) selama 10 minit, lapor South China Morning…",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "disemak": true,
+   "hiburan": false,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
   {
    "tajuk": "QuickCheck: Has the 2027 school session been postponed to Jan 19?",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVzljYU80cmVxREticTg3VFJ5Q00zZXhMRm13dFZjeXNZVXJDdVVhR0sxOF8yOWhLcUJ3Z2NRUmtMTFJGY0JzUVg5ZzdCbFB3dzlodE1OQjdKR2VKVW90OF82NlFDWFcxYy1CbmRyRVRWRld4NVkyU2pNRzlBVVFGUXozSGpqRF9qa2IyZmF0d01qRk5nSXl6TFl3U0RqLXpjOU51eHJfU2V5QzdlWmc3Wm5xd1Q5bE11NGc?oc=5",
