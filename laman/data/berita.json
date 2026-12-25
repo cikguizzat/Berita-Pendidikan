@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-25T00:41:21Z",
+ "dikemaskini": "2026-12-25T01:29:41Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 297
+   "bil": 302
   },
   {
    "bulan": "2026-11",
@@ -635,9 +635,22 @@
    "id": "bantuan-awal-persekolahan",
    "tajuk": "Bantuan Awal Persekolahan 2027",
    "terang": "Kadar baharu RM200 seorang murid dan tarikh penyaluran.",
-   "laporan": 11,
+   "laporan": 12,
    "portal": 9,
    "hari": [
+    {
+     "tarikh": "2026-12-25",
+     "peristiwa": [
+      {
+       "tajuk": "750 pelajar terima manfaat bantuan awal persekolahan",
+       "url": "https://www.sinarharian.com.my/article/809927/berita/nasional/750-pelajar-terima-manfaat-bantuan-awal-persekolahan",
+       "sumber": "sinar",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
     {
      "tarikh": "2026-12-16",
      "peristiwa": [
@@ -793,17 +806,102 @@
  ],
  "berita": [
   {
-   "id": "42975367c689",
+   "id": "0914a0011b87",
+   "tajuk": "750 pelajar terima manfaat bantuan awal persekolahan",
+   "url": "https://www.sinarharian.com.my/article/809927/berita/nasional/750-pelajar-terima-manfaat-bantuan-awal-persekolahan",
+   "sumber": "sinar",
+   "masa": "2026-12-25T01:19:00Z",
+   "ringkasan": "SHAH ALAM - Kumpulan Semesta Sdn Bhd (KSSB) meneruskan inisiatif tanggungjawab sosial korporatnya dengan menyalurkan sumbangan kelengkapan persekolahan kepada 750 pelajar sekolah rendah dan sekolah menengah di Selangor.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "fd24f0ac8be5",
+   "tajuk": "Digelar ‘kalendar manusia’, murid 12 tahun mampu teka hari sepantas 2 saat",
+   "url": "https://www.sinarharian.com.my/article/809964/global/digelar-kalendar-manusia-murid-12-tahun-mampu-teka-hari-sepantas-2-saat",
+   "sumber": "sinar",
+   "masa": "2026-12-25T01:04:00Z",
+   "ringkasan": "BAREILLY – Seorang murid berusia 12 tahun di India memiliki keupayaan luar biasa apabila mampu menentukan hari bagi sesuatu tarikh antara tahun 1950 hingga 2050 hanya dalam tempoh dua hingga lima saat.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
+  {
+   "id": "75df5c53f7ae",
+   "tajuk": "Ibarat macam kanak-kanak tadika belajar baca Al-Quran – Angeline Tan",
+   "url": "https://www.utusan.com.my/gaya/hiburan/2026/12/ibarat-macam-kanak-kanak-tadika-belajar-baca-al-quran-angeline-tan/",
+   "sumber": "utusan",
+   "masa": "2026-12-25T01:00:26Z",
+   "ringkasan": "Ibarat macam kanak-kanak tadika belajar baca Al-Quran - Angeline Tan",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false
+  },
+  {
+   "id": "ba5285deb4ff",
+   "tajuk": "Pustakawan profesional perkasa pendidikan",
+   "url": "https://www.utusan.com.my/rencana/forum/2026/12/pustakawan-profesional-perkasa-pendidikan/",
+   "sumber": "utusan",
+   "masa": "2026-12-25T01:00:00Z",
+   "ringkasan": "Peranan pustakawan profesional bukan sekadar mengurus koleksi dan pinjaman buku.",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "rencana",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "seksyen_rencana": "Forum"
+  },
+  {
+   "id": "ce2703b44a6e",
+   "tajuk": "Budaya rendah karbon bermula di sekolah",
+   "url": "https://www.utusan.com.my/rencana/forum/2026/12/budaya-rendah-karbon-bermula-di-sekolah/",
+   "sumber": "utusan",
+   "masa": "2026-12-25T01:00:00Z",
+   "ringkasan": "Sekolah boleh melaksanakan pemantauan penggunaan elektrik, kempen memadamkan suis selepas kelas dan aktiviti penilaian tenaga secara berkala.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "seksyen_rencana": "Forum"
+  },
+  {
+   "id": "351e6c9f5b53",
    "tajuk": "Universiti jangan sewenangnya iktiraf pakar industri",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQmdwZlRJQ0pQMy1sYnVXNEVJVmh5NGc1TjhtaXBsaDdlakQtaVh6Q1JXWlItVnA4QkR5MzkzSE8yLVl4SkJDYnBhX3ZmcjhwT1pDNnRmQ016Vkg2Y0MtVEF1TGRycUIwby1EYVM2SXBJYjZjQjZSMDItVDBXejVwekNPeXRaRDlGYjlPUEU3RllxbEczQlJDSW9FTQ?oc=5",
+   "url": "https://www.utusan.com.my/rencana/2026/12/universiti-jangan-sewenangnya-iktiraf-pakar-industri/",
    "sumber": "utusan",
    "masa": "2026-12-25T00:00:00Z",
-   "ringkasan": "",
+   "ringkasan": "Prinsip asas perlu difahami oleh pengurusan universiti ialah reputasi sesebuah organisasi tidak boleh diwarisi secara automatik sebagai kepakaran individu.",
    "bahasa": "ms",
    "kategori": [
     "ipt"
    ],
    "jenis": "rencana",
+   "disemak": true,
+   "isi_sokong": false,
    "seksyen_rencana": "bahagian rencana"
   },
   {
@@ -4145,9 +4243,9 @@
    "jenis": "berita"
   },
   {
-   "id": "f45acfe5a411",
+   "id": "97225342afca",
    "tajuk": "Fadhlina tekad pastikan projek sekolah terbengkalai tidak terus tertangguh",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV0c5UHdOSWpWZ1habjdsTjJvWG12amZELUQ5OWtjZVQ3elM5bVVyT1BQcXEzM1JfaC1SOE82VFBaelQ5ZUdPanJwaGhXS3p5Vm1aNXkwalBNNDRMSm9Xa0d3SVlieWNDd0xEam9yYzRfcWpkU1VNeHVWM3dmZU9IdDlUYTlScUwzeE9FSDZXZG1ad1RmdTdSOFNxVDJ4eFFWNkdpWGNDd2Vac0dPVl9GMVhudFVDYXFNMnExX3UzU3pqeS16TmwwdWJiSE14QWd0MkFoczdR0gHIAUFVX3lxTE8zamY5UGc5STJSUk5weXRnUFR6WVhXd214cTZTTVpKYkxYYkxTRWxpMUtVd2FZQXhESzVUY0YyLVJIQmIwck1KeHF1bExKRFlsLV9xQUVkYzFsN3JsUXZyQ2xIbHJvS05vd3dRYVFpWHBxQ1VPZHVxajRVRlhBc1Q5ejRHdXhwd05Cbnh4dWxfd3pVMnptNmRTZnFzZzh2a0xYQmZWV19LMGFNdE5Femk2a09oTmI4VndMdFZsQ2RfMmtKRkZuQVNu?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2dub2RNZlh4NHJmeG90bEt4dWJfOFc5aXE5Nm8yajZuTHp1RXVKYU8zSDBHMTkyd293UlNfbzd4WlZKcmVyckhfdXBtalAyd3JSNnpTd2Q1eHZFQ2ZzZzNuMWJZM0hGODlDaTd6VHBfU0hldmZLVUhrcXZhdUtlSkhqNTA5a19NWGRPdUh2Mm0yUmc2V3FOSURWNXRlVG1wVG5MY1ZEYndFNEhYV2x6bkxfaEI4Y05UTjdBSk9kWWJpLU3SAcgBQVVfeXFMTzNqZjlQZzlJMlJSTnB5dGdQVHpZWFd3bXhxNlNNWkpiTFhiTFNFbGkxS1V3YVlBeERLNVRjRjItUkhCYjByTUp4cXVsTEpEWWwtX3FBRWRjMWw3cmxRdnJDbEhscm9LTm93d1FhUWlYcHFDVU9kdXFqNFVGWEFzVDl6NEd1eHB3TkJueHh1bF93elUyem02ZFNmcXNnOHZrTFhCZlZXX0swYU10TkV6aTZrT2hOYjhWd0x0VmxDZF8ya0pGRm5BU24?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-19T05:32:16Z",
    "ringkasan": "",
@@ -4762,9 +4860,9 @@
    "kumpulan": "adc8b303fa9e"
   },
   {
-   "id": "14823f78aa1b",
+   "id": "0d1ead769584",
    "tajuk": "Pilu terima berita bapa meninggal dunia selepas selesai jawab peperiksaan SPM",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRU9sWFhmNDlmRjZET3VISnR6UUNoX2VVQk12MTZZMEVfanM1dlowN19kLUlTZGFkMWZ4NkItbkJqRExvSzd1S1gwQTZNZHNvYnYzS1RYVzZaX1d0TDNZS3dfUWZxZmxvanp3ZU5PUGJ4eUhZQnpmVVdsV0ktZDNZZFZXTGt4OUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaUw0RVVja00tTjBTRFdpTWFVNmJpX092V1VjQjF3SjQweVF1ZFZGU0JIdldWa3I4WWpWVlQ3bkVYVFdkYVRDR1BJcVV1NTBoa0pBUWc1MzMtQk1rZXpmQ0kzN1h5SFFmZnpZZmJuY2l0aHJXQ20wSTBvMndNbkhqM0NwNHpmS2t1U1hPRHJ4ZDRjVS1CTC1RLXUwTzJWSFd3SEtvMXdaeVl3WVBoZjhSb3BZemZTbXZGZ2xmUnJJU0pmZ9IBxwFBVV95cUxOazhKbkE1MnI4WFFSR0NBTERPRzVybGxKV3pfMjJQSHdIWS1HT0h5STRpNi1Ca080clZMV003MHBlclIyTzlHMXo2YlRxeW1rbFA1T0E1eHpfVXNtblh6dWI2M1dWX3VLQzNjNzM1NV96TjNma3h4Qko3WTV5ZWhaR1YxVGdQa2JYYUd3UndrMm1LZUtoOXFFWUtWdnpyQTMxbjdxOFdMdU9mOHRSRmVpb3FjVDdNLVpZbWthYW1Zejh6TjZIbGFN?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T06:57:38Z",
    "ringkasan": "",
@@ -7938,6 +8036,18 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "US student loan firm Navient investigates alleged theft of 1.1 million records",
+   "url": "https://www.nst.com.my/world/world/2026/12/1605869/us-student-loan-firm-navient-investigates-alleged-theft-11-million",
+   "sumber": "nst",
+   "masa": "2026-12-25T00:58:49Z",
+   "ringkasan": "DETROIT: US student loan finance company Navient is investigating claims by a cyber extortion group that it stole roughly 1.1 million loan records, a company spokesperson said on Thursday.",
+   "sebab": "tiada kata sokongan",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "luar"
+  },
   {
    "tajuk": "Fenomena menghantar anak ke kem motivasi musim cuti sekolah",
    "url": "https://berita.rtm.gov.my/fokus/perspektif/senarai-berita-fokus/perspektif/senarai-artikel/fenomena-menghantar-anak-ke-kem-motivasi-musim-cuti-sekolah/",
