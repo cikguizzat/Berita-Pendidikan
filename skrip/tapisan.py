@@ -56,11 +56,23 @@ PROMOSI = _re(r"takaful|insurans|insurance|pakej percutian|promosi|business foru
 NAHAS = _re(r"nahas|kemalangan|langgar(?: lari)?|dilanggar|melanggar|dirempuh|merempuh|pandu laju|lori|lorry|crash(?:es)?|"
             r"accident|rams?|hit[- ]and[- ]run|lemas|drown(?:s|ed)?|motosikal|motorcycles?|road rage")
 JENAYAH = _re(r"bunuh|rogol|dadah|drugs?|rompak|samun|curi|culik|tikam|tembak|maut|mati|jaminan|ikat jamin|bail|murder|"
-              r"rape[ds]?|stab(?:s|bed|bing)?|shot|robbery|scam|kidnap\w*|penyakit kelamin|kahwin lari")
+              r"rape[ds]?|stab(?:s|bed|bing)?|shot|robbery|kidnap\w*|penyakit kelamin|kahwin lari")
 KAITAN_NAHAS = _re(r"bas sekolah|van sekolah|school (?:bus|van)|(?:kawasan|perkarangan|depan|dalam|luar) sekolah|asrama|hostel|"
                    r"rombongan|lawatan|kokurikulum|kpm|kementerian pendidikan|education ministry|keselamatan (?:murid|pelajar)")
 KAITAN = _re(r"sekolah|sekelas|schools?|classmates?|guru|cikgu|teachers?|pengetua|asrama|hostel|tahfiz|kpm|kementerian pendidikan|"
              r"education|pendidikan|spm|stpm|peperiksaan|buli|bully\w*|bullied|kampus|campus|pensyarah|lecturers?|jpn|ppd")
+# Penipuan wang yang mangsanya kebetulan guru, pesara atau pelajar.
+TIPU = _re(r"scam(?:s|med|mers?)?|bogus|cheated (?:of|out of)|swindled?|conned|fraud|love scam|ditipu|tertipu|penipuan|diperdaya|"
+           r"terpedaya|skim (?:pelaburan|cepat kaya)|pelaburan (?:saham )?(?:palsu|tidak wujud)|(?:investment|phone|job) scheme")
+KAITAN_TIPU = _re(r"sekolah|schools?|universit\w+|kolej|college|kampus|campus|institusi|kpm|kpt|kementerian pendidikan|"
+                  r"education (?:ministry|minister)|jpn|ppd|biasiswa|scholarships?|ptptn|yuran|(?:tuition|school) fees|"
+                  r"pinjaman pelajar\w*|student loans?|kemasukan|admissions?|spm|stpm|peperiksaan|exams?|sijil|ijazah|degrees?|"
+                  r"kertas soalan|bantuan awal|bap|literasi|kesedaran|awareness")
+# Sesat atau hilang semasa aktiviti peribadi. Program sekolah atau universiti tetap diterima.
+HILANG = _re(r"sesat|hilang|missing|lost|stranded|terkandas")
+REKREASI = _re(r"mendaki|pendaki(?:an)?|hik(?:e|es|ing|ers?)|climb(?:ing|ers?)?|(?:di|dalam|in|at) (?:hutan|gunung|jungle|forest)|on (?:bukit|gunung|mount)|air terjun|waterfall|"
+               r"berkelah|picnic|berkhemah|camping|berkayak|kayak\w*|snorkel\w*|menyelam|diving|memancing|fishing")
+KAITAN_PROGRAM = _re(r"program\w*|kursus|perkhemahan|(?:school|university) (?:trip|camp)|kem|ekspedisi|expedition|field trip")
 SUKAN = _re(r"sukan universiti|university games|sukma|sukan sea|sea games|kejuaraan|kejohanan|championships?|pingat (?:emas|perak|"
             r"gangsa)|(?:gold|silver|bronze) medals?|medal tally|bola sepak|football|badminton|futsal|petanque|pencak silat")
 SUKAN_SEKOLAH = _re(r"kokurikulum|pilihan sukan|sukan pilihan|sekolah sukan|sports school|kolej kediaman|kurikulum")
@@ -182,6 +194,10 @@ def nilai(tajuk, ringkasan="", paksa=False):
             return None, "sukan"
         if (NAHAS.search(t) and not KAITAN_NAHAS.search(t)) or (JENAYAH.search(t) and not KAITAN.search(t)):
             return None, "tragedi atau jenayah tanpa kaitan pendidikan"
+        if TIPU.search(t) and not KAITAN_TIPU.search(t):
+            return None, "penipuan wang tanpa kaitan pendidikan"
+        if HILANG.search(t) and REKREASI.search(t) and not (KAITAN_NAHAS.search(t) or KAITAN_PROGRAM.search(t)):
+            return None, "sesat atau hilang semasa aktiviti peribadi"
     if not paksa and not TEGAS.search(t):
         if LONGGAR.search(t) and (bukan_jpn or not SAMAR.search(t)):
             if PROMOSI.search(t):

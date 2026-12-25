@@ -332,6 +332,16 @@ class Kumpul(unittest.TestCase):
             self.assertTrue(ISU_LUAR.search(t), t)
         self.assertFalse(ISU_LUAR.search("Potong bulu mata sebelum jawab peperiksaan"))
 
+    def test_penipuan_dan_sesat(self):
+        for t in ("Retired Kuching teacher cheated of RM619,040 in bogus share investment scheme", "Guru pesara rugi RM200,000 ditipu skim pelaburan",
+                  "Pelajar kerugian RM10,000 ditipu love scam", "Dua mahasiswa sesat ketika mendaki Gunung Ledang ditemui selamat",
+                  "Two UMT students found safe after going missing while hiking at Bukit Maras"):
+            self.assertIsNone(kategorikan(t), t)
+        for t in ("Pelajar ditipu tawaran biasiswa palsu", "Murid sesat semasa program perkhemahan sekolah di Gunung Ledang",
+                  "Universiti ingatkan pelajar elak jadi mangsa scam", "Guru bimbang murid hilang minat belajar",
+                  "KPM beri taklimat elak penipuan kepada guru", "SMK Bukit Jelutong hilang status sekolah kluster", "Murid hilang di Bukit Mertajam ditemui selamat"):
+            self.assertIsNotNone(kategorikan(t), t)
+
     def test_isi_artikel_menyokong(self):
         kini, t = dt.datetime(2026, 12, 23, tzinfo=UTC), "Sekolah pilihan ramai"
         self.assertTrue(isi_sokong("Ibu bapa menghantar anak ke sekolah itu"))
