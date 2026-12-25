@@ -2,6 +2,58 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "005de2994af6",
+   "tajuk": "3,000 bantuan Back To School diterima pelajar Parlimen Titiwangsa",
+   "url": "https://www.utusan.com.my/nasional/2026/12/3000-bantuan-back-to-school-diterima-pelajar-parlimen-titiwangsa/",
+   "sumber": "utusan",
+   "masa": "2026-12-25T05:15:35Z",
+   "ringkasan": "KUALA LUMPUR: Sebanyak 3,000 murid sekolah sekitar Parlimen Titiwangsa menerima bantuan wang tunai serta pek MILO menerusi program Back To School di bawah Parlimen Titiwangsa.",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "005de2994af6"
+  },
+  {
+   "id": "a9ff49fb8061",
+   "tajuk": "Five jailed over Thai school bus fire that killed 23",
+   "url": "https://www.nst.com.my/world/region/2026/12/1605994/five-jailed-over-thai-school-bus-fire-killed-23",
+   "sumber": "nst",
+   "masa": "2026-12-25T05:12:28Z",
+   "ringkasan": "BANGKOK: Five people were sentenced to prison over falsified vehicle safety inspections linked to a Thai school bus fire that killed 23 people, mostly children — the first custodial sentences for one of the kingdom's…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
+  {
+   "id": "60b57bb160af",
+   "tajuk": "Lebih 3,000 terima bantuan Back To School Parlimen Titiwangsa",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZEFiVXlHdEdtdTVIWVVzV2JpTWtsTXJXZE11di1uUzBTRHR3enUwOG51UjFVV2dyeUNCaThsbXJZZ3dkRHFmdFdEdnBGWUlwTFh4bE5zTDBMUHhiOGYtTVBRXzJBdld1NmliRDRmS09zRHcyanZHeWZCSXA3T3VyTy1KSGFKcTY0M29FVTlnS2dVWnIyTHJEWExteXNhUQ?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-25T04:48:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "005de2994af6"
+  },
+  {
    "id": "0914a0011b87",
    "tajuk": "750 pelajar terima manfaat bantuan awal persekolahan",
    "url": "https://www.sinarharian.com.my/article/809927/berita/nasional/750-pelajar-terima-manfaat-bantuan-awal-persekolahan",
@@ -3193,9 +3245,9 @@
    "kumpulan": "ecaeaac54663"
   },
   {
-   "id": "97225342afca",
+   "id": "f45acfe5a411",
    "tajuk": "Fadhlina tekad pastikan projek sekolah terbengkalai tidak terus tertangguh",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN2dub2RNZlh4NHJmeG90bEt4dWJfOFc5aXE5Nm8yajZuTHp1RXVKYU8zSDBHMTkyd293UlNfbzd4WlZKcmVyckhfdXBtalAyd3JSNnpTd2Q1eHZFQ2ZzZzNuMWJZM0hGODlDaTd6VHBfU0hldmZLVUhrcXZhdUtlSkhqNTA5a19NWGRPdUh2Mm0yUmc2V3FOSURWNXRlVG1wVG5MY1ZEYndFNEhYV2x6bkxfaEI4Y05UTjdBSk9kWWJpLU3SAcgBQVVfeXFMTzNqZjlQZzlJMlJSTnB5dGdQVHpZWFd3bXhxNlNNWkpiTFhiTFNFbGkxS1V3YVlBeERLNVRjRjItUkhCYjByTUp4cXVsTEpEWWwtX3FBRWRjMWw3cmxRdnJDbEhscm9LTm93d1FhUWlYcHFDVU9kdXFqNFVGWEFzVDl6NEd1eHB3TkJueHh1bF93elUyem02ZFNmcXNnOHZrTFhCZlZXX0swYU10TkV6aTZrT2hOYjhWd0x0VmxDZF8ya0pGRm5BU24?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV0c5UHdOSWpWZ1habjdsTjJvWG12amZELUQ5OWtjZVQ3elM5bVVyT1BQcXEzM1JfaC1SOE82VFBaelQ5ZUdPanJwaGhXS3p5Vm1aNXkwalBNNDRMSm9Xa0d3SVlieWNDd0xEam9yYzRfcWpkU1VNeHVWM3dmZU9IdDlUYTlScUwzeE9FSDZXZG1ad1RmdTdSOFNxVDJ4eFFWNkdpWGNDd2Vac0dPVl9GMVhudFVDYXFNMnExX3UzU3pqeS16TmwwdWJiSE14QWd0MkFoczdR0gHIAUFVX3lxTE8zamY5UGc5STJSUk5weXRnUFR6WVhXd214cTZTTVpKYkxYYkxTRWxpMUtVd2FZQXhESzVUY0YyLVJIQmIwck1KeHF1bExKRFlsLV9xQUVkYzFsN3JsUXZyQ2xIbHJvS05vd3dRYVFpWHBxQ1VPZHVxajRVRlhBc1Q5ejRHdXhwd05Cbnh4dWxfd3pVMnptNmRTZnFzZzh2a0xYQmZWV19LMGFNdE5Femk2a09oTmI4VndMdFZsQ2RfMmtKRkZuQVNu?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-19T05:32:16Z",
    "ringkasan": "",
@@ -3810,9 +3862,9 @@
    "kumpulan": "adc8b303fa9e"
   },
   {
-   "id": "14823f78aa1b",
+   "id": "88bb30952381",
    "tajuk": "Pilu terima berita bapa meninggal dunia selepas selesai jawab peperiksaan SPM",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRU9sWFhmNDlmRjZET3VISnR6UUNoX2VVQk12MTZZMEVfanM1dlowN19kLUlTZGFkMWZ4NkItbkJqRExvSzd1S1gwQTZNZHNvYnYzS1RYVzZaX1d0TDNZS3dfUWZxZmxvanp3ZU5PUGJ4eUhZQnpmVVdsV0ktZDNZZFZXTGt4OUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPXzNiYU5EcmZ2MTcyWHI4Uld1Q1dXVUxDZGs2RkJkOF9fdmFJcTZSQTJiWjUzSEpsSExDLWNNRnl0ZUJyQkJZQV9DSjVsVHFhenU2X0R0SDB0bUFqcTZ3ejRzVEx2MjFkeHR5c1hLakVTblowWk9ITGtHamw5cC02ZUJGTWdsN1A3RFJsZXVTNUZmWmljcmJGbW8zV2tQc1RkMDFXVnRoOHkxdDhOZ0FnQmt2aVpyczBVT0RNb0RpYXRTVjZQS3h4cnpVWXJWYVlGV0t3ddIBxwFBVV95cUxOazhKbkE1MnI4WFFSR0NBTERPRzVybGxKV3pfMjJQSHdIWS1HT0h5STRpNi1Ca080clZMV003MHBlclIyTzlHMXo2YlRxeW1rbFA1T0E1eHpfVXNtblh6dWI2M1dWX3VLQzNjNzM1NV96TjNma3h4Qko3WTV5ZWhaR1YxVGdQa2JYYUd3UndrMm1LZUtoOXFFWUtWdnpyQTMxbjdxOFdMdU9mOHRSRmVpb3FjVDdNLVpZbWthYW1Zejh6TjZIbGFN?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-18T06:57:38Z",
    "ringkasan": "",
