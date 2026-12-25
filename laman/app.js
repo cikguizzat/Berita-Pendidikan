@@ -262,7 +262,20 @@ function lukisTapis() {
   const n = ["tempoh", "sumber", "bahasa", "lokasi"].filter((id) => $(id).value && !$(id).hidden).length;
   $("tapis").textContent = n ? `Tapis (${n})` : "Tapis";
   $("tapis").classList.toggle("aktif", n > 0);
+  $("kosongkan").hidden = !(n || $("cari").value || tapis.kategori || tapis.disimpan);
 }
+$("kosongkan").onclick = () => { // kembali kepada paparan asal: tiada carian, kategori atau pilihan Tapis
+  const tempoh = $("tempoh").value;
+  for (const id of ["cari", "tempoh", "sumber", "bahasa", "lokasi"]) $(id).value = "";
+  tapis.kategori = "";
+  tapis.disimpan = false;
+  clearTimeout(tunda);
+  rekodCarian(); // batalkan rekod carian yang belum dihantar
+  $("kategori").scrollLeft = 0;
+  // Di telefon, jangan buka papan kekunci: fokus pada butang Tapis di sebelah.
+  $(matchMedia("(hover:hover)").matches ? "cari" : "tapis").focus({ preventScroll: true });
+  if (data) tempoh ? tukarTempoh() : mula();
+};
 $("tapis").onclick = () => {
   const buka = $("menu-tapis").hidden;
   $("menu-tapis").hidden = !buka;

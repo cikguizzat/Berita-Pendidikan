@@ -15,7 +15,7 @@
 <title>Berita Pendidikan</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23cfe3d6'/%3E%3Cpath d='M7 10h18M7 16h18M7 22h11' stroke='%232f6650' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preload" href="fon/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="gaya.css?v=33">
+<link rel="stylesheet" href="gaya.css?v=34">
 </head>
 <body>
 <header class="kepala">
@@ -28,7 +28,10 @@
 <div id="penapis" class="penapis">
   <div class="lebar">
     <div class="baris">
-      <input id="cari" type="search" placeholder="Cari tajuk atau penulis" aria-label="Cari tajuk atau penulis">
+      <div class="kotak-cari">
+        <input id="cari" type="search" placeholder="Cari tajuk atau penulis" aria-label="Cari tajuk atau penulis">
+        <button id="kosongkan" type="button" aria-label="Kosongkan tapisan" hidden>Kosongkan<span> tapisan</span></button>
+      </div>
       <button id="tapis" type="button" aria-expanded="false" aria-controls="menu-tapis">Tapis</button>
     </div>
     <div id="menu-tapis" class="menu-tapis" hidden>
@@ -70,7 +73,7 @@
 </footer>
 <button id="ke-atas" type="button" hidden>Ke atas</button>
 <noscript><p class="lebar">Dashboard ini memerlukan JavaScript.</p></noscript>
-<script src="glosari.js?v=33" defer></script>
-<script src="app.js?v=33" defer></script>
+<script src="glosari.js?v=34" defer></script>
+<script src="app.js?v=34" defer></script>
 </body>
 </html>

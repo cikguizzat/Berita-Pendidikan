@@ -20,7 +20,12 @@ h1 a:hover{text-decoration:underline}
 #status{margin:.5rem 0 0}
 .penapis{position:sticky;top:0;z-index:2;background:var(--latar);border-bottom:1px solid var(--garis);padding-block:.75rem}
 .baris{display:flex;gap:.5rem}
-.baris input{flex:1}
+.kotak-cari{flex:1;min-width:0;display:flex;align-items:center;background:var(--sel);border:1px solid var(--garis);border-radius:8px}
+.kotak-cari:focus-within{outline:3px solid var(--pautan);outline-offset:2px}
+.kotak-cari input{flex:1;border:0;background:none;outline:0;-webkit-appearance:none;appearance:none}
+.kotak-cari input::-webkit-search-cancel-button{display:none}
+#kosongkan{flex:none;min-height:36px;margin-right:4px;padding:0 .7rem;border:0;background:var(--kepala);color:var(--pautan);font-weight:700;font-size:.95rem}
+#kosongkan:focus-visible{outline-offset:-3px}
 #tapis{font-weight:700;color:var(--pautan);padding-inline:1.1rem}
 #tapis::after{content:"";display:inline-block;width:.45em;height:.45em;margin:0 0 .18em .5em;border:solid;border-width:0 2px 2px 0;transform:rotate(45deg)}
 #tapis[aria-expanded=true]::after{transform:rotate(225deg);margin-bottom:-.05em}
@@ -192,5 +197,6 @@ h3{font-size:1.05rem;margin:1.5rem 0 .5rem}
 /* Kembali ke atas */
 #ke-atas{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:3;min-height:48px;padding-inline:1.1rem;background:var(--pautan);border-color:var(--pautan);color:#fff;font-weight:700;box-shadow:0 2px 10px #24382f40}
 #ke-atas::before{content:"\2191";margin-right:.4rem}
-@media(max-width:40rem){.kongsi button,.simpan,.kalendar button{min-height:44px}.utama li>details:not([open]){align-self:center}.utama summary{padding-block:.6rem}.utama .teratas .ringkasan{display:none}.tarikh,.utama section{padding:.8rem}}
+@media(max-width:40rem){.kongsi button,.simpan,.kalendar button{min-height:44px}.utama li>details:not([open]){align-self:center}.utama summary{padding-block:.6rem}.utama .teratas .ringkasan{display:none}#kosongkan span{display:none}#kosongkan{min-height:40px;margin-right:2px;padding-inline:.6rem}.tarikh,.utama section{padding:.8rem}}
 @media print{#ke-atas,.penapis{display:none}}
+@media(max-width:22.4rem){#kosongkan{font-size:0;width:40px;padding:0}#kosongkan::after{content:"\00d7";font-size:1.5rem;line-height:1}}
