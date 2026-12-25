@@ -73,6 +73,7 @@ footer{color:var(--pudar);font-size:.92rem;padding-block:1.5rem 3rem}
 footer p{margin:.4rem 0}
 .cadang{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-bottom:1rem}
 .cadang a{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;background:var(--pautan);color:#fff;font-weight:700;font-size:1rem;border-radius:6px;text-decoration:none}
+#pelawat{margin-top:1rem;text-align:center}
 .cadang a:hover{text-decoration:underline}
 @media(max-width:40rem){
   .tab a{padding-inline:.7rem;font-size:.95rem}
