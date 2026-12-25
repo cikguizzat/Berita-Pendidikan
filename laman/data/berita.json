@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-25T01:42:00Z",
+ "dikemaskini": "2026-12-25T01:44:10Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 300
+   "bil": 294
   },
   {
    "bulan": "2026-11",
@@ -115,7 +115,7 @@
   }
  ],
  "isu": [
-  "9c2d0aba886c",
+  "352d9c49ce01",
   "28287ba2dfda",
   "0a506be57e8a",
   "013456ee624b",
@@ -1029,23 +1029,6 @@
    "kumpulan": "79cb84c1d759"
   },
   {
-   "id": "aa15f0a2ac66",
-   "tajuk": "Potong bulu mata sebelum jawab peperiksaan",
-   "url": "https://www.hmetro.com.my/global/asia/2026/12/1452645/potong-bulu-mata-sebelum-jawab-peperiksaan",
-   "sumber": "hmetro",
-   "masa": "2026-12-24T08:00:28Z",
-   "ringkasan": "Beijing: Pihak berkuasa peperiksaan kemasukan ke institusi pengajian tinggi dalam bidang seni di timur China mencetuskan kemarahan orang ramai selepas calon mendakwa diarahkan memotong bulu mata masing-masing kerana…",
-   "bahasa": "ms",
-   "kategori": [
-    "peperiksaan"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "luar"
-  },
-  {
    "id": "03d4cfae07ee",
    "tajuk": "Education minister steps in to fund Nibong Tebal student’s RM20,000 scoliosis surgery",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/24/education-minister-steps-in-to-fund-nibong-tebal-students-rm20000-scoliosis-surgery/248347",
@@ -1226,7 +1209,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "9c2d0aba886c"
+   "kumpulan": "352d9c49ce01"
   },
   {
    "id": "7bd9da10a69b",
@@ -1312,23 +1295,6 @@
    "isi_sokong": false,
    "lokasi": "my",
    "kumpulan": "3094c169be20"
-  },
-  {
-   "id": "48a752cfb5b6",
-   "tajuk": "South Korea's top court upholds SK chairman Chey's divorce settlement",
-   "url": "https://www.nst.com.my/world/world/2026/12/1605217/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement",
-   "sumber": "nst",
-   "masa": "2026-12-24T01:55:02Z",
-   "ringkasan": "SEOUL: South Korea's Supreme Court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to pay 944 billion won (US$706 million) to his former wife, Roh Soh-yeong, bringing a years-long…",
-   "bahasa": "en",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "luar"
   },
   {
    "id": "3094c169be20",
@@ -1509,7 +1475,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "9c2d0aba886c"
+   "utama": true,
+   "kumpulan": "352d9c49ce01"
   },
   {
    "id": "9c2d0aba886c",
@@ -1527,8 +1494,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "9c2d0aba886c"
+   "kumpulan": "352d9c49ce01"
   },
   {
    "id": "e9ba8cd78640",
@@ -1564,7 +1530,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "9c2d0aba886c"
+   "kumpulan": "352d9c49ce01"
   },
   {
    "id": "54d8c61cce90",
@@ -1931,41 +1897,6 @@
     "murid"
    ],
    "jenis": "berita"
-  },
-  {
-   "id": "79487c96e7b4",
-   "tajuk": "Explainer-Why are South Korean university students protesting a chief justice's impeachment?",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLTRaVEkxWlIyeWctakhKWlZiRG1MaUdoV1VTOHBHbWF0MzZwSnZaR2I3UU9nMWEtdEhucjViYk5hLWh3VGpDb1ZBRUU0RnFaZjVMdUJwaGc5MTljQjZFYkppZGRsZzhQQmdqdGlkVTh5YWVIT0ZZLVhDX0VTWU1pOFNpTi02N3pRdXQ3aDNrVFlNTko0MnVKekctY21seGJPamdQdHRyeHdEdURpSG5BQ2FDTlhmY0EtOU8tVTVmeHhfMlI5U1dGbjcxRm1keGhHbmpiRGlTazhKZw?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-23T05:58:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid",
-    "ipt"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "kumpulan": "a0f87274116b"
-  },
-  {
-   "id": "a0f87274116b",
-   "tajuk": "South Korean students to march on parliament over chief justice's impeachment",
-   "url": "https://www.nst.com.my/world/world/2026/12/1604683/south-korean-students-march-parliament-over-chief-justices-impeachment",
-   "sumber": "nst",
-   "masa": "2026-12-23T05:30:28Z",
-   "ringkasan": "SEOUL: Thousands of South Korean university students are set to rally in Seoul on Wednesday to protest parliament's impeachment of Supreme Court Chief Justice Jo Hee-de, as a campus backlash against the move by the…",
-   "bahasa": "en",
-   "kategori": [
-    "murid"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "luar",
-   "utama": true,
-   "kumpulan": "a0f87274116b"
   },
   {
    "id": "e9cf27b4c8b2",
@@ -3264,24 +3195,6 @@
    "kumpulan": "c9c85b2b2e7e"
   },
   {
-   "id": "aa52baf4b281",
-   "tajuk": "Murid naik jengkaut redah banjir lahar",
-   "url": "https://www.utusan.com.my/luar-negara/2026/12/murid-naik-jengkaut-redah-banjir-lahar/",
-   "sumber": "utusan",
-   "masa": "2026-12-21T02:30:00Z",
-   "ringkasan": "LUMAJANG: Puluhan murid sekolah rendah Desa Jugosari, wilayah Candipuro di Lumajang terpaksa menggunakan jengkaut untuk menyeberangi Sungai Regoyo yang dilanda banjir lahar Gunung Semeru.",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "keselamatan"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "luar"
-  },
-  {
    "id": "e2aa0aff7ea0",
    "tajuk": "Pertemuan indah Menteri Pendidikan dengan pelajar",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdy1yazFRbXBsbldHNnFUb2VsaEo4QTVRSGVEbU9fekVKbnZJaDlCbFNXNm9mV1k3eGtFemZScmQ4R2VaeWVmeUdZWmI0N29jSUx2NTN1akQySW05ZHpUUHBrZWd2RmtyYmhfYTRQT2pDNU9rUktLV0NFRGFLNTdyZ1lQZWxWNUp0WlFZV1BkVXFCa1pxeXVyMW5ZR2JIZjVxbFVqZHRnZGlHYkk0TDBMSmZlUkJhcG5BQWc?oc=5",
@@ -3617,20 +3530,6 @@
    ],
    "jenis": "berita",
    "kumpulan": "588f86349a6b"
-  },
-  {
-   "id": "8313240ff622",
-   "tajuk": "From the Gulf to Singapore: What Families Should Consider When Exploring University Options in Asia",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbkcxNlpwaVdkZGpTbGVqaTVSRHBXWmVlWVFuaW1uck1aOVVCTlZEajFMTy1fbDRTbEJ4N2ltUi1jT0lST2lWSkM3TFVuWWNWbHRHRTJNUU8ycFJWV3l2ZDVZakl0VG1xeGJsNTI5NnBrdWFVUGlWdzBRalNGSGN1eGJURExNRFJkYmpoQWN5bFVOSHhNSkV1V1FxX0NRNXljV2VnU2FqUnRqQ0wyaDNnRUozMHJOQi1LOTF0d2s2VlpiRkxycDJVLWlwQzBZMTJTQXJUQXRoakpjLTBNTDhOYUswRGZJdWltNDV0Tk9ES3J1TkEzTTRFTGFlZ9IBgAJBVV95cUxNNVloaHVxV2ZPR0RXUkJWTXFaY0VDRDlJSTY2NzJFbGEtU2kzbE0yWE9fSVlUdWpWRVlpcEJPNVFiZXZSVS0zY0JjUWZRM2dfYU5IWmUwa0dielFwakhRTFQ1NzdKc21YY3Y0RHRhYnd2cXdlZTV6aFpQRnU2WDREZTFOd0hLb3RiVElHbnlZakc5dnpjcnpBRHdZd1kxSEpTbHlTdnd6Z0ZJN1BfY3NUUzE5N0Jxa05ZUjE0cWVTbUdvV1pxTWhwNGVQNzN2eHJfUEkyUk1ZXzhjdVBlTVUyYTNCTDBKTGZIdDhHRkFMRUJKNHlPbEgtZE1rWk9iWFJ5?oc=5",
-   "sumber": "malaymail",
-   "masa": "2026-12-20T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "ipt"
-   ],
-   "jenis": "berita",
-   "luar": "tajuk"
   },
   {
    "id": "e68c28eeba95",
@@ -4042,20 +3941,6 @@
    "kumpulan": "6c7e08b1d520"
   },
   {
-   "id": "7e8844cfcf72",
-   "tajuk": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSTZWSXhxX2wxODQ2azlqV0V4QXF1RkZOd0w4LXdJTFZUTWEweVBUbzF4THcxUTFPSHlHOXRsOGVzLVViOXZJUmVhLTl6LURRRUZlWDdEMXUtaktBTk11S0ZiSDlxejA2TnRNd0xOa2JDT25ySFg5dTdrcHc4SUVvNzBNbTVnVGtQVTJsMV9jRmtsb0pIM3N5d0REVWZfRGhzNzJfVTUtc00yY2Y3bGpieVBYN0FlSTlMWDlVNHl0emlBcGxLMm4zLTgwRmYzNEpMVGZyVDBEeG5QWVltaGc?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-19T08:56:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "ipt"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian"
-  },
-  {
    "id": "2274a7fda1c9",
    "tajuk": "Kenyataan Media - Status Pelantikan Naib Canselor Universiti Teknologi MARA (UiTM)",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeDgta2dMenMyTVk1SnBsMXQwTmJ3UnlUZUFfTW9DeUZWaTRNeGpydE15cHRxc0U2bDJOT1pGcG5hYmVLeENCNlgtRkNia3NuZXZOMnBwckNoV1AxdjJjV1U3OW5iYXRpbFAxeDIxcWdDNk5weWdMNUs1SV9vWWdjTkdsRFpqXzRCQVpBdHFKbGRmZTJnMEtJOTBZSEVRWjlHejBUMERnZThxM25ydS1DTVlRdVBaNFA3QU8xa1ZwUElzbTBz?oc=5",
@@ -4238,9 +4123,9 @@
    "jenis": "berita"
   },
   {
-   "id": "28684a5c2f20",
+   "id": "2bea6032a931",
    "tajuk": "Rescue contractors to tackle delayed school projects, says Fadhlina",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTDIxZjc4bGFNMW90ZC00SzBUYU9tLS1GTEViMWdmOUNkeWpqMnhBZm5Yc01aTmgweDA4VUlCeHB3bmdlaHdBbVE0ZzhBd1licTNaT1hlQklZbVJEeGRtaXlkMUg1YVlFLTRzVmFEZU51THN2WkhKc2xnMHhOOVRHNWFELXNWcXBrXzN4OG5FMno2VUh5STd0R2UxM1RlcDlFM2k3R2lWd3dadktVUlhTZHNQbm0yOXlCVUd1bUlTdUpUdWpLM2tn0gG6AUFVX3lxTE5GTVpraWdqLVRDT3hLbXdDM2ZCX0JFb2NEcl8tMHB0STNvR0I5YjRHc05vLTd0YWhDS2V5Sk96VGdsajFRVlhtcTVwNlNrRnpZSnZ1c1M3N3A2MlY5MjZkUzhNU3lZMmpzTk1mUkFXdEprUk94X2w2OTBaUWRSemF5aGhDaU1Vb3BYbVpJOGwtTmlHbmdwWDFfMzRITFNuX29YbkU1SXdZMGZ0dDlIZ3pNQ0c1V3JCNXRFZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYkJPeGNrY1I4ZWNGaGZ3Q2VrYldJSnRSX25kZDJQN0E5aDlJTTRBaXN0ZkFKTzNiNko4Ymxmd01pT1FoeWNMNUY4V2k2S083N1l2bHRyVE9YWGUweXlSdDlRcjdTRG9TSWkyRzNWMFhuNHdvY2FYSEVJZEZrZE1wTFJjdC1kMUJUenBveTMtQnJmdDBQYWRJQU5uaUpYdWhZdkhzRVJiSmN1dmdZa0kzV0pLUEPSAboBQVVfeXFMTkZNWmtpZ2otVENPeEttd0MzZkJfQkVvY0RyXy0wcHRJM29HQjliNEdzTm8tN3RhaENLZXlKT3pUZ2xqMVFWWG1xNXA2U2tGellKdnVzUzc3cDYyVjkyNmRTOE1TeVkyanNOTWZSQVd0SmtST3hfbDY5MFpRZFJ6YXloaENpTVVvcFhtWkk4bC1OaUduZ3BYMV8zNEhMU25fb1huRTVJd1kwZnR0OUhnek1DRzVXckI1dEVn?oc=5",
    "sumber": "nst",
    "masa": "2026-12-19T05:13:51Z",
    "ringkasan": "",
@@ -7143,9 +7028,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -7320,9 +7205,9 @@
    "kumpulan": "44397e686a67"
   },
   {
-   "id": "b3e537d7fa62",
+   "id": "29caf0664912",
    "tajuk": "Murid bukan setakat perlu cemerlang peperiksaan, bahkan robotik, teknologi antarabangsa",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUURRQV9Zb2RiMXRpN0UxOXRIdWlMd3k3b1BOMW1sNnZEbVRUeUJBc1FaMnR1aFBnTENodDNpaDRMREhZcVlyTFJ2OXhiNlhKQTZhcGEyTkl1WE84T2RxXzJyeGJ5TXk4ZXE3dU5Sd2ptZlRoZUpDblhCWng5Q2hud1EwNlhJNzUxWWJhdWhMRnZYbFhRUThkeVctSXJlUG5LR1VidFZ5UXRDY2htdnZxMmlhbkhyS1FIalJza1dfSTRYcEtOVHY3OUlzMXF6OG9veEc40gHGAUFVX3lxTE1tU2t6bjZFSmQ2a0d2UzMxX3B4S0I5dktDeVU5MmN6VmRGai02Z0lxSmduS2oxVkx1cVdFbVFIUk53dW9RcUpTeHY0SDY0WF9wMUcxd1daWjcxa3Uxa3JoY0JjVmh3cGZaQTJTZG9kSC10NF9WdEFCY1NqMGtwZTFjNTNzT21iZnR2d2JtdWxQWFBrZUM1ZHlCMVVTdEt3QXd5SmJOSW5tQlpMaWRMQ24tem41a0d0MnBZekZiTzNUQUpNaGlpQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWVzZDJCWDZMdnZhTVZfN0I3UVVoNE44alJLOU95UjI2b1FQVXF5QjVXaWVsbDVjeGtQZ05BS1RtRDdZV3AzQUdtZmVuUlBOcVEwUzJSX1REQm9OS3JHNWVMdWc0TUoxT0psdHBHTjJHRHZSYnowZURod2NVbGYwY2JROVU2SU1FQmdQbW02TC1YTGFVajZ0WUlydGtfTVR2dzhIc0htRUFEaWEzTUhJaENNTk5hS3ZyOWFiSDRyb2HSAcYBQVVfeXFMTW1Ta3puNkVKZDZrR3ZTMzFfcHhLQjl2S0N5VTkyY3pWZEZqLTZnSXFKZ25LajFWTHVxV0VtUUhSTnd1b1FxSlN4djRINjRYX3AxRzF3V1paNzFrdTFrcmhjQmNWaHdwZlpBMlNkb2RILXQ0X1Z0QUJjU2owa3BlMWM1M3NPbWJmdHZ3Ym11bFBYUGtlQzVkeUIxVVN0S3dBd3lKYk5Jbm1CWkxpZExDbi16bjVrR3QycFl6RmJPM1RBSk1oaWlB?oc=5",
    "sumber": "bharian",
    "masa": "2026-11-26T08:00:00Z",
    "ringkasan": "",
@@ -8065,6 +7950,18 @@
    "hiburan": false
   },
   {
+   "tajuk": "Potong bulu mata sebelum jawab peperiksaan",
+   "url": "https://www.hmetro.com.my/global/asia/2026/12/1452645/potong-bulu-mata-sebelum-jawab-peperiksaan",
+   "sumber": "hmetro",
+   "masa": "2026-12-24T08:00:28Z",
+   "ringkasan": "Beijing: Pihak berkuasa peperiksaan kemasukan ke institusi pengajian tinggi dalam bidang seni di timur China mencetuskan kemarahan orang ramai selepas calon mendakwa diarahkan memotong bulu mata masing-masing kerana…",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
+  {
    "tajuk": "Godam sistem, ubah markah pelajar, ponteng kerja",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUE9EQTFkc2pobVRxMDYxdFBfaHU2MURUbUZvd0VjRnZpVkZZZmZnRi1DT0hVSl8xbVhwcHlzaXNVSnAzeU1BTXRTTzhxN1h5bWY5NjNWQWJMbGJGcHhDY1A1OVMyY182ZEZzeERXcFFoNDI2VHNRWXdYYnZnVU1JeG5XRTdZdw?oc=5",
    "sumber": "awani",
@@ -8114,6 +8011,18 @@
    "masa": "2026-12-24T02:36:22Z",
    "ringkasan": "ROMPIN, 24 DISEMBER – Dua pelajar perempuan berusia 18 tahun maut manakala dua lagi cedera parah dalam satu insiden membabitkan sebuah lori dan kereta di Kilometer 132, Jalan Kuantan-Seremban, dekat Rompin, petang…",
    "sebab": "tragedi atau jenayah tanpa kaitan pendidikan"
+  },
+  {
+   "tajuk": "South Korea's top court upholds SK chairman Chey's divorce settlement",
+   "url": "https://www.nst.com.my/world/world/2026/12/1605217/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement",
+   "sumber": "nst",
+   "masa": "2026-12-24T01:55:02Z",
+   "ringkasan": "SEOUL: South Korea's Supreme Court on Thursday upheld an appeals court ruling ordering SK Group chairman Chey Tae-won to pay 944 billion won (US$706 million) to his former wife, Roh Soh-yeong, bringing a years-long…",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "luar"
   },
   {
    "tajuk": "Dua pelajar maut kereta terjunam gaung",
@@ -8221,6 +8130,28 @@
    "masa": "2026-12-23T06:09:07Z",
    "ringkasan": "AYER KEROH: Mahkamah Tinggi di sini hari ini menaikkan jumlah jaminan sekali ganda terhadap remaja perempuan Bangladesh yang berdepan pertuduhan memandu laju hingga menyebabkan kematian seorang pengawal keselamatan awal…",
    "sebab": "tragedi atau jenayah tanpa kaitan pendidikan"
+  },
+  {
+   "tajuk": "Explainer-Why are South Korean university students protesting a chief justice's impeachment?",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLTRaVEkxWlIyeWctakhKWlZiRG1MaUdoV1VTOHBHbWF0MzZwSnZaR2I3UU9nMWEtdEhucjViYk5hLWh3VGpDb1ZBRUU0RnFaZjVMdUJwaGc5MTljQjZFYkppZGRsZzhQQmdqdGlkVTh5YWVIT0ZZLVhDX0VTWU1pOFNpTi02N3pRdXQ3aDNrVFlNTko0MnVKekctY21seGJPamdQdHRyeHdEdURpSG5BQ2FDTlhmY0EtOU8tVTVmeHhfMlI5U1dGbjcxRm1keGhHbmpiRGlTazhKZw?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-23T05:58:00Z",
+   "ringkasan": "",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "hiburan": false
+  },
+  {
+   "tajuk": "South Korean students to march on parliament over chief justice's impeachment",
+   "url": "https://www.nst.com.my/world/world/2026/12/1604683/south-korean-students-march-parliament-over-chief-justices-impeachment",
+   "sumber": "nst",
+   "masa": "2026-12-23T05:30:28Z",
+   "ringkasan": "SEOUL: Thousands of South Korean university students are set to rally in Seoul on Wednesday to protest parliament's impeachment of Supreme Court Chief Justice Jo Hee-de, as a campus backlash against the move by the…",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "luar"
   },
   {
    "tajuk": "ECRL tawar 6,800 tempat duduk sempena cuti sekolah, tahun baharu",
@@ -8470,6 +8401,18 @@
    "hiburan": false
   },
   {
+   "tajuk": "Murid naik jengkaut redah banjir lahar",
+   "url": "https://www.utusan.com.my/luar-negara/2026/12/murid-naik-jengkaut-redah-banjir-lahar/",
+   "sumber": "utusan",
+   "masa": "2026-12-21T02:30:00Z",
+   "ringkasan": "LUMAJANG: Puluhan murid sekolah rendah Desa Jugosari, wilayah Candipuro di Lumajang terpaksa menggunakan jengkaut untuk menyeberangi Sungai Regoyo yang dilanda banjir lahar Gunung Semeru.",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
+  {
    "tajuk": "Dua beradik maut dirempuh kereta dipandu guru",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV1dMOTlzeDlCc0xfM2h1VEFwR1Y2Und6Rzg0RDM0Zm9OaVdPMDRvUm5VWDR4TXlRcmkzeV9KZ1BCR2JWUGtCVUEyMnlvLVRtRjZ3VDlfWjRvRU9TNWgwVnJ2TjRCS0g2d3VEQ3puTkN2UjNkbC1GcVZCWUJTcVc1UURnZzNjUXE5NVJuWnI3amtXaGVpNXp1Y1JSbi15RnhQSHlCbXZGYnjSAVxBVV95cUxPd3RIeW9fVWhtTGIwbTNrSTdGeElvOFd4SF9VZktyRWVYTnFvYU5MUTZlVGJPZmppS2pONDRfQm5SdXhXZlV3RFU1R3lpdFl5aDlfNzVHZVhPck1tMA?oc=5",
    "sumber": "sinar",
@@ -8503,6 +8446,15 @@
    "masa": "2026-12-20T08:04:00Z",
    "ringkasan": "",
    "sebab": "hanya menyebut cuti sekolah",
+   "hiburan": false
+  },
+  {
+   "tajuk": "From the Gulf to Singapore: What Families Should Consider When Exploring University Options in Asia",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbkcxNlpwaVdkZGpTbGVqaTVSRHBXWmVlWVFuaW1uck1aOVVCTlZEajFMTy1fbDRTbEJ4N2ltUi1jT0lST2lWSkM3TFVuWWNWbHRHRTJNUU8ycFJWV3l2ZDVZakl0VG1xeGJsNTI5NnBrdWFVUGlWdzBRalNGSGN1eGJURExNRFJkYmpoQWN5bFVOSHhNSkV1V1FxX0NRNXljV2VnU2FqUnRqQ0wyaDNnRUozMHJOQi1LOTF0d2s2VlpiRkxycDJVLWlwQzBZMTJTQXJUQXRoakpjLTBNTDhOYUswRGZJdWltNDV0Tk9ES3J1TkEzTTRFTGFlZ9IBgAJBVV95cUxNNVloaHVxV2ZPR0RXUkJWTXFaY0VDRDlJSTY2NzJFbGEtU2kzbE0yWE9fSVlUdWpWRVlpcEJPNVFiZXZSVS0zY0JjUWZRM2dfYU5IWmUwa0dielFwakhRTFQ1NzdKc21YY3Y0RHRhYnd2cXdlZTV6aFpQRnU2WDREZTFOd0hLb3RiVElHbnlZakc5dnpjcnpBRHdZd1kxSEpTbHlTdnd6Z0ZJN1BfY3NUUzE5N0Jxa05ZUjE0cWVTbUdvV1pxTWhwNGVQNzN2eHJfUEkyUk1ZXzhjdVBlTVUyYTNCTDBKTGZIdDhHRkFMRUJKNHlPbEgtZE1rWk9iWFJ5?oc=5",
+   "sumber": "malaymail",
+   "masa": "2026-12-20T08:00:00Z",
+   "ringkasan": "",
+   "sebab": "berita luar negara tanpa isu pendidikan",
    "hiburan": false
   },
   {
@@ -8557,6 +8509,16 @@
    "masa": "2026-12-19T10:41:16Z",
    "ringkasan": "",
    "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSTZWSXhxX2wxODQ2azlqV0V4QXF1RkZOd0w4LXdJTFZUTWEweVBUbzF4THcxUTFPSHlHOXRsOGVzLVViOXZJUmVhLTl6LURRRUZlWDdEMXUtaktBTk11S0ZiSDlxejA2TnRNd0xOa2JDT25ySFg5dTdrcHc4SUVvNzBNbTVnVGtQVTJsMV9jRmtsb0pIM3N5d0REVWZfRGhzNzJfVTUtc00yY2Y3bGpieVBYN0FlSTlMWDlVNHl0emlBcGxLMm4zLTgwRmYzNEpMVGZyVDBEeG5QWVltaGc?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-19T08:56:00Z",
+   "ringkasan": "",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
    "hiburan": false
   },
   {
