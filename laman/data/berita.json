@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-25T12:41:22Z",
+ "dikemaskini": "2026-12-25T13:12:35Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 297
+   "bil": 298
   },
   {
    "bulan": "2026-11",
@@ -741,14 +741,14 @@
        "lain": []
       },
       {
-       "tajuk": "Bring back UPSR, PT3? Not so fast, Anwar says education quality comes first",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTRNZTFKc0JUYkhYT1NWanVWOGpIdVlhTGwzSmNRNTJrd1dmSGVEVjJWSGdqMmt0c3NhTkhJZmZXdWlRejhvczZuMEUxTVhSckZEWFRJdl9SUXJoWjY3SWF1RUhDTEo1WGdLb1JlWnJBaVNoTkowWlprQ0FITVc0cXZlRS1EeFhqNlhwT0NCenYyclpoMkRBX0pIal9lWlVvMThUTlQxWkRXekp0UHpSLVhoNlJIUWstSTg4YXlieXNEbEVETWR0aDdn0gHPAUFVX3lxTE9KWFpHUGdmN3hVTTlzUEt6REdUTkdJWGt1WkJRX2NBUGNFZWhEaEFCNWlrYnF3VlV0U2NIY3BGd3NoUFBQeVRhSkxkOGl1NV9mTldSMlNEMjBwNTlGZm4wN1BzVzh1a2tfVXY4d2RvaWxOUVNyX3VMUE4tTDVKdUU5WHlGQ0VqeXNBT1JhY1RlRGdrb2VvYlNHTFQ3T0JpNTY2UEhfeWVaZERZQUwtM0ZBNkZTNlgyODhPbXMyMW5zYnlGbzhzclhGWHNZc3hxSQ?oc=5",
-       "sumber": "malaymail",
-       "bahasa": "en",
+       "tajuk": "Pengembalian UPSR, PT3 perlu penilaian teliti - PM",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMnd5b2NMNHRUUV91OENQa3NlekFicTBlYlZQWmJCTVBOODAyMTVhVFNINGJRTGV1RWswSzFHaUN6ZFV5alZ4d2pIN0FWQVdlSWJZS0xLMzc5V1NuTDJodzBoWWdpdjZYNnRKTG8yM1huaklWaVRZRU13Y2Z6RHpTbVlTYnQ4WVU?oc=5",
+       "sumber": "awani",
+       "bahasa": "ms",
        "lain": []
       }
      ],
-     "lagi": 0
+     "lagi": 1
     },
     {
      "tarikh": "2026-12-17",
@@ -895,6 +895,20 @@
    "lokasi": "my"
   },
   {
+   "id": "f975cd8f2c80",
+   "tajuk": "More than 11,000 English teachers in Vietnam fail to meet standards",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3pIdDJBQnR3cUpncGR4bDlCcG50M3BPdlpveXYxb21jNWxUaWlIZG81b3BhZlRXaXBNdmJXMjhfS21FSEN3R200Wm93WU5PTzZxakJ4UkFEUlgxTVAtZFhQd05QOHVoSWFKZ3FxaGFadHBkMGluWlpWbF80ekpPVkhMT0ltc0taZGZDQmxpU2dWdHZacnFrMmhDbEpKMUdNdU80Z3BfUHlscnk3MWtNN2JRaW9hUzhJNmxldThqajdhdExyckdkZg?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-25T08:55:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian"
+  },
+  {
    "id": "ceeb8f20a2bc",
    "tajuk": "Selesai gaji sebulan beli keperluan sekolah anak-anak",
    "url": "https://www.kosmo.com.my/2026/12/25/selesai-gaji-sebulan-beli-keperluan-sekolah-anak-anak/",
@@ -949,25 +963,6 @@
    "kumpulan": "8025ef977a46"
   },
   {
-   "id": "3f3c06f28583",
-   "tajuk": "Five sentenced over falsified inspections linked to Thai school bus fire that killed 23",
-   "url": "https://www.malaymail.com/news/world/2026/12/25/five-sentenced-over-falsified-inspections-linked-to-thai-school-bus-fire-that-killed-23/248444",
-   "sumber": "malaymail",
-   "masa": "2026-12-25T05:54:28Z",
-   "ringkasan": "BANGKOK, Dec 25 — Five people were sentenced to prison over falsified vehicle safety inspections linked to a Thai school bus fire that killed 23 people, mostly children — the first custodial terms for one of the…",
-   "bahasa": "en",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "luar",
-   "utama": true,
-   "kumpulan": "3f3c06f28583"
-  },
-  {
    "id": "005de2994af6",
    "tajuk": "3,000 bantuan Back To School diterima pelajar Parlimen Titiwangsa",
    "url": "https://www.utusan.com.my/nasional/2026/12/3000-bantuan-back-to-school-diterima-pelajar-parlimen-titiwangsa/",
@@ -985,24 +980,6 @@
    "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "8025ef977a46"
-  },
-  {
-   "id": "a9ff49fb8061",
-   "tajuk": "Five jailed over Thai school bus fire that killed 23",
-   "url": "https://www.nst.com.my/world/region/2026/12/1605994/five-jailed-over-thai-school-bus-fire-killed-23",
-   "sumber": "nst",
-   "masa": "2026-12-25T05:12:28Z",
-   "ringkasan": "BANGKOK: Five people were sentenced to prison over falsified vehicle safety inspections linked to a Thai school bus fire that killed 23 people, mostly children — the first custodial sentences for one of the kingdom's…",
-   "bahasa": "en",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "luar",
-   "kumpulan": "3f3c06f28583"
   },
   {
    "id": "a755ff492270",
@@ -2741,9 +2718,9 @@
    "jenis": "berita"
   },
   {
-   "id": "18163cd39e63",
+   "id": "9c1026ed2598",
    "tajuk": "Remaja berhenti sekolah demi jaga adik-adik selepas bapa sakit dibantu sambung belajar",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbV9oeGo5blNXdzNEc2pMMUdmYTJWcWIzNUFQNVZNMElhLVdEM0FfcGEyb0k1QTZPWDR4UHNLaDZhdmRodXBYcjVjdEZsLUU5OW1FS0Y4a2w2MENaQ05FRDBEYTRVdmxJZE96V240OW5nbmh4T2FKeDZpOE94WTNyX0JWc1RRbWpjdElVc2gtbEFkMVlvN2lEajVZWllKYWpzclBmejlSUGVKR2dfc0ZFMWtfc1plazZsUlItVWV30gHDAUFVX3lxTE0xTFBBTDlLc2FkUDAtVlhoMk5CRi0xb3UxQWQwVlZzcmttRFRFaTZVNnBKLXd1WGVEZklSSUF1RDh1N1RZU3NaRkNPYUNrM0JqRkZNMmJ2dkxuanFXNVFfMm9kaFZkNzVrWUFOUEZIbG45dGQ4YWdzcTF6VVg4WWZWazRoRTVhYTcxSUg0c3FGUnRWdmVqMTR1VEtaaFhHQk1OMGZpZk1IeHhUcl8xaVVJTkxxZlZ3X25MVGtkdXg1czF3RQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVE1ZlAwNEx1M3pITG9ENDF2NWxzSVNtbk1RN0QyLU9rVTNmWEVIc2RPYWMtRUgxUEwtSzdTMlRXQXk5SHB3a1piX2piSzZuMWwzc1NMZi1oRFBnWGdjMVdGOTZRdkVTMmJNMGJJbzVJZi03QmRfaldEMGM5SEtvVDJpLWNmYnc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-22T02:20:04Z",
    "ringkasan": "",
@@ -5156,8 +5133,7 @@
    "kategori": [
     "peperiksaan"
    ],
-   "jenis": "berita",
-   "kumpulan": "2a67c18ed9ef"
+   "jenis": "berita"
   },
   {
    "id": "1ff7626e87e8",
@@ -8018,6 +7994,16 @@
  ],
  "ditolak": [
   {
+   "tajuk": "School VPNs? Why some Chinese universities are helping students bypass ‘Great Firewall’",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWTQ2OTFqSGdxX0tRd2RIOWNPZXo4dlp0UlYzZG92Nkk2WHkyYWg4YURJU3BTLU8xSHh2TW43Y2JxSi1BVkE4eGpVUk9TT2JBM2FyOGN1WjJMSG9tZzlzeUZma2dUT2NUMWdqSnp0SGc2bGpqWTZOSkNKSXU3RDRVTjRzbzIzZ0c2anByaTRTVEpHN2JobUVoZ1NRMk8tNXNCSm93dTJ0R1Jia1hXY0tzT0NqdDBjSldpRmFxZHhyQ083ZDZBUkpPdXN0SVlINzQ2SDlPNEJsYUVuUHFqSjctZExR?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-25T12:41:00Z",
+   "ringkasan": "",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "hiburan": false
+  },
+  {
    "tajuk": "China teachers removed from posts after filming, scolding student for taking extra rice",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR0pPNWRQQVBJSWNVOE5nZXBOdUlTVDZqWER1MV9nVm9aVXJMbVZwQ2M2MVZDUlM0c0E4TXg0N3o1WF9Cd1FtcjMtbzR6M3dQRG9KUEJCZTc0ZUN4aXNwS0tmQ1VEbWdvckRuSU45RFpLT3VHa0EwZ0paY1Z2Wjh2V2JrY1lrTzBVM3BEWmlRM1c0d2dNSzByakR3WnRMWTA3R0szRll0NWgwZlc3STlNLUQ4X0tNclAwdkNBcHN4WUhrZEU0YnB0NEpGLTJ2X1l6SDdrVEIyMUF1bDU1WmtLYlZudw?oc=5",
    "sumber": "thestar",
@@ -8068,16 +8054,6 @@
    "lokasi": "luar"
   },
   {
-   "tajuk": "More than 11,000 English teachers in Vietnam fail to meet standards",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3pIdDJBQnR3cUpncGR4bDlCcG50M3BPdlpveXYxb21jNWxUaWlIZG81b3BhZlRXaXBNdmJXMjhfS21FSEN3R200Wm93WU5PTzZxakJ4UkFEUlgxTVAtZFhQd05QOHVoSWFKZ3FxaGFadHBkMGluWlpWbF80ekpPVkhMT0ltc0taZGZDQmxpU2dWdHZacnFrMmhDbEpKMUdNdU80Z3BfUHlscnk3MWtNN2JRaW9hUzhJNmxldThqajdhdExyckdkZg?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-25T08:55:00Z",
-   "ringkasan": "",
-   "sebab": "berita luar negara tanpa isu pendidikan",
-   "luar": "bahagian",
-   "hiburan": false
-  },
-  {
    "tajuk": "Pelajar jadi wira, selamatkan rakan dengan CPR selama 10 minit",
    "url": "https://www.hmetro.com.my/global/asia/2026/12/1452921/pelajar-jadi-wira-selamatkan-rakan-dengan-cpr-selama-10-minit",
    "sumber": "hmetro",
@@ -8087,6 +8063,30 @@
    "luar": "bahagian",
    "disemak": true,
    "hiburan": false,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
+  {
+   "tajuk": "Five sentenced over falsified inspections linked to Thai school bus fire that killed 23",
+   "url": "https://www.malaymail.com/news/world/2026/12/25/five-sentenced-over-falsified-inspections-linked-to-thai-school-bus-fire-that-killed-23/248444",
+   "sumber": "malaymail",
+   "masa": "2026-12-25T05:54:28Z",
+   "ringkasan": "BANGKOK, Dec 25 — Five people were sentenced to prison over falsified vehicle safety inspections linked to a Thai school bus fire that killed 23 people, mostly children — the first custodial terms for one of the…",
+   "sebab": "dibuang oleh pengurus",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
+  {
+   "tajuk": "Five jailed over Thai school bus fire that killed 23",
+   "url": "https://www.nst.com.my/world/region/2026/12/1605994/five-jailed-over-thai-school-bus-fire-killed-23",
+   "sumber": "nst",
+   "masa": "2026-12-25T05:12:28Z",
+   "ringkasan": "BANGKOK: Five people were sentenced to prison over falsified vehicle safety inspections linked to a Thai school bus fire that killed 23 people, mostly children — the first custodial sentences for one of the kingdom's…",
+   "sebab": "dibuang oleh pengurus",
+   "luar": "bahagian",
+   "disemak": true,
    "isi_sokong": true,
    "lokasi": "luar"
   },
