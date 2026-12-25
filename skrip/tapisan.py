@@ -39,6 +39,7 @@ SOKONGAN = _re(
     r"kelas|sekelas|bilik darjah|class(?:room|mate)s?|mengajar|diajar|didik|exams?|meniru|kampus|campus|asrama|"
     r"kokurikulum|sukan pilihan|pilihan sukan|perpustakaan|stres|cope|academic|akademik|cemerlang|anugerah|"
     # projek dan pencapaian sekolah
+    r"pisa|timss|penguasaan|proficiency|literacy|numeracy|learning outcomes?|"
     r"projek|projects?|infrastruktur|infrastructure|bangunan|buildings?|naik taraf|dinaik taraf|upgrad(?:e|es|ed|ing)|"
     r"awards?|johan|menang|memenangi|juara|wins?|won|"
     # kebajikan dan bantuan
@@ -92,6 +93,11 @@ ISU_LUAR = _re(
     r"shut(?:s|ting)? schools?|clos(?:es?|ing) schools?|"
     # guru
     r"kekurangan guru|(?:teacher|staff) shortages?|shortage of teachers|gaji guru|teachers?['’]? (?:pay|salar\w+|strike)|mogok|strikes?|"
+    r"(?:standard|mutu|kualiti|kelayakan|latihan) guru|guru.*(?:standard|kelayakan|berkelayakan|tidak layak|mutu|kualiti)|"
+    r"teachers?.*(?:standards?|(?:un)?qualifi\w+|certifi\w+|training)|(?:standards?|(?:un)?qualified|training|certification).*teachers?|"
+    # pencapaian pelajar dan mutu pendidikan
+    r"pisa|timss|(?:tahap )?penguasaan|proficiency|numeracy|learning outcomes?|pencapaian (?:pelajar|murid|akademik)|"
+    r"(?:students?['’]?|academic|exam) (?:performance|achievements?|results)|(?:mutu|kualiti|standard) pendidikan|education (?:quality|standards?)|"
     # teknologi
     r"ai|kecerdasan buatan|artificial intelligence|telefon(?: pintar| bimbit)?|(?:smart)?phones?|media sosial|social media|"
     # keselamatan dan disiplin
@@ -119,7 +125,7 @@ SAMAR = _re(r"guru|guru-guru|cikgu|pengetua|" + JPN + r"|ppd")
 KONTEKS = _re(
     r"mengajar|kelas|bilik darjah|gred|opsyen|penempatan|pertukaran|pelantikan|dilantik|interim|"
     r"kontrak|gaji|elaun|persaraan|bersara|beban tugas|tugas|perkeranian|nutp|kesatuan|"
-    r"hari guru|kokurikulum|pdpr?|delima|spp|kelayakan|latihan|buli|rotan|disiplin|bertugas")
+    r"hari guru|kokurikulum|pdpr?|delima|spp|kelayakan|berkelayakan|latihan|buli|rotan|disiplin|bertugas")
 
 BUKAN_JPN = _re(r"pendaftaran negara|mykad|mykid|kad pengenalan|sijil kelahiran|national registration|"
                 r"kewarganegaraan|citizenship")

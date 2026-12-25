@@ -330,6 +330,11 @@ class Kumpul(unittest.TestCase):
         self.assertEqual(sorted(b["sebab"] for b in tolak), ["bahagian hiburan"] * 2 + ["berita luar negara tanpa isu pendidikan"])
         for t in ("Yogyakarta police probe alleged school bullying", "Students using smart glasses in exams", "Universiti Jepun perkenal kuota"):
             self.assertTrue(ISU_LUAR.search(t), t)
+        for t in ("More than 11,000 English teachers in Vietnam fail to meet standards", "Indonesia: separuh guru tidak berkelayakan",
+                  "Singapore students top PISA rankings", "Tahap penguasaan matematik murid Thailand merosot"):
+            self.assertTrue(ISU_LUAR.search(t) and kategorikan(t) is not None, t)
+        for t in ("Teacher in China dances with students", "Guru di Jepun jadi model"):
+            self.assertFalse(ISU_LUAR.search(t), t)
         self.assertFalse(ISU_LUAR.search("Potong bulu mata sebelum jawab peperiksaan"))
 
     def test_penipuan_dan_sesat(self):
