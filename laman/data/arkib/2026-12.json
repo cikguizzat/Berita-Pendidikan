@@ -2,6 +2,20 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "d1eeac55b55c",
+   "tajuk": "MITRA Diminta Kekalkan Kaedah Agihan Subsidi Tadika",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwMFM1aVc0X295YUNOdUh0dTBDT2IzR0RWYXJsV0g3WjY2MXNEbTdVVTUyOGJhMDFTVE9UOVRPelJfb214ZmZjcHpzcUdWSjc0NFZja2ZiOHM?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-25T11:50:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "2f9c040d707a",
    "tajuk": "Fadhlina hadiah 100 set buku kanak-kanak kepada murid tadika Lembah Klang",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/fadhlina-hadiah-100-set-buku-kanak-kanak-kepada-murid-tadika-lembah-klang/",
@@ -19,6 +33,23 @@
    "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "54eaea04a371"
+  },
+  {
+   "id": "c815fab47ba8",
+   "tajuk": "Gaji RM2,500 ke bawah boleh tangguh bayaran PTPTN",
+   "url": "https://www.kosmo.com.my/2026/12/25/gaji-rm2500-ke-bawah-boleh-tangguh-bayaran-ptptn/",
+   "sumber": "kosmo",
+   "masa": "2026-12-25T10:26:04Z",
+   "ringkasan": "PETALING JAYA – Peminjam Perbadanan Tabung Pendidikan Tinggi Nasional (PTPTN) yang berpendapatan kasar RM2,500 sebulan dan ke bawah boleh memohon penangguhan bayaran balik pinjaman sepanjang tahun 2027.",
+   "bahasa": "ms",
+   "kategori": [
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "bba818bb2943"
   },
   {
    "id": "71b4714e103e",
@@ -1900,9 +1931,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9c1026ed2598",
+   "id": "18163cd39e63",
    "tajuk": "Remaja berhenti sekolah demi jaga adik-adik selepas bapa sakit dibantu sambung belajar",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVE1ZlAwNEx1M3pITG9ENDF2NWxzSVNtbk1RN0QyLU9rVTNmWEVIc2RPYWMtRUgxUEwtSzdTMlRXQXk5SHB3a1piX2piSzZuMWwzc1NMZi1oRFBnWGdjMVdGOTZRdkVTMmJNMGJJbzVJZi03QmRfaldEMGM5SEtvVDJpLWNmYnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbV9oeGo5blNXdzNEc2pMMUdmYTJWcWIzNUFQNVZNMElhLVdEM0FfcGEyb0k1QTZPWDR4UHNLaDZhdmRodXBYcjVjdEZsLUU5OW1FS0Y4a2w2MENaQ05FRDBEYTRVdmxJZE96V240OW5nbmh4T2FKeDZpOE94WTNyX0JWc1RRbWpjdElVc2gtbEFkMVlvN2lEajVZWllKYWpzclBmejlSUGVKR2dfc0ZFMWtfc1plazZsUlItVWV30gHDAUFVX3lxTE0xTFBBTDlLc2FkUDAtVlhoMk5CRi0xb3UxQWQwVlZzcmttRFRFaTZVNnBKLXd1WGVEZklSSUF1RDh1N1RZU3NaRkNPYUNrM0JqRkZNMmJ2dkxuanFXNVFfMm9kaFZkNzVrWUFOUEZIbG45dGQ4YWdzcTF6VVg4WWZWazRoRTVhYTcxSUg0c3FGUnRWdmVqMTR1VEtaaFhHQk1OMGZpZk1IeHhUcl8xaVVJTkxxZlZ3X25MVGtkdXg1czF3RQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-22T02:20:04Z",
    "ringkasan": "",
@@ -4315,7 +4346,8 @@
    "kategori": [
     "peperiksaan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "2a67c18ed9ef"
   },
   {
    "id": "1ff7626e87e8",
