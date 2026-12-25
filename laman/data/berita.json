@@ -1,10 +1,9 @@
 {
- "dikemaskini": "2026-12-25T09:41:19Z",
+ "dikemaskini": "2026-12-25T10:41:30Z",
  "suapan": {
-  "berjaya": 69,
+  "berjaya": 70,
   "gagal": [
-   "Google News KPT 3",
-   "Google News Bernama 1"
+   "Google News Utusan Malaysia 3"
   ]
  },
  "sumber": [
@@ -110,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 294
+   "bil": 296
   },
   {
    "bulan": "2026-11",
@@ -814,6 +813,36 @@
   }
  ],
  "berita": [
+  {
+   "id": "71b4714e103e",
+   "tajuk": "Apabila universiti gagal mendidik kekuasaan",
+   "url": "https://berita.rtm.gov.my/fokus/perspektif/senarai-berita-fokus/perspektif/senarai-artikel/apabila-universiti-gagal-mendidik-kekuasaan/",
+   "sumber": "rtm",
+   "masa": "2026-12-25T09:40:34Z",
+   "ringkasan": "Barangkali ironi terbesar sebuah universiti ialah institusi yang mengajar manusia supaya mempersoalkan segala-galanya akhirnya boleh menjadi institusi yang paling tidak selesa…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "seksyen_rencana": "bahagian rencana"
+  },
+  {
+   "id": "bc2491025bd2",
+   "tajuk": "‘Lepas ini dah boleh ambil SPM’",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OendJRjFkcEJ4LXhid1RQbGNabzB0NS1yN2psNnk2V01OdGRUeTRwU1A3YWVwWXgzcnNmc3kwb0hIdm5BNWFUZFozSmZBUnRHQ0hHUXBYWUJjUE5kN2llUVdhVUNkSk04VVVreUtwZTMtQ1Jp?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-25T09:40:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "8025ef977a46",
    "tajuk": "Lebih 3,000 pelajar di Parlimen Titiwangsa Zon Keramat terima bantuan",
@@ -7921,6 +7950,37 @@
  ],
  "ditolak": [
   {
+   "tajuk": "PM ingatkan ibu bapa manfaatkan cuti sekolah didik anak",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452982/pm-ingatkan-ibu-bapa-manfaatkan-cuti-sekolah-didik-anak",
+   "sumber": "hmetro",
+   "masa": "2026-12-25T10:31:16Z",
+   "ringkasan": "Langkawi: Ibu bapa diingatkan supaya memanfaatkan cuti sekolah dengan meluangkan lebih banyak masa bersama dengan anak-anak bagi memperkukuh hubungan kekeluargaan serta membentuk keperibadian mereka, kata Perdana…",
+   "sebab": "hanya menyebut cuti sekolah",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Anwar ingatkan ibu bapa manfaatkan cuti sekolah didik anak",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1775749/anwar-ingatkan-ibu-bapa-manfaatkan-cuti-sekolah-didik-anak",
+   "sumber": "bharian",
+   "masa": "2026-12-25T10:06:02Z",
+   "ringkasan": "LANGKAWI: Ibu bapa diingatkan supaya memanfaatkan cuti sekolah dengan meluangkan lebih banyak masa bersama dengan anak-anak bagi memperkukuh hubungan kekeluargaan serta membentuk keperibadian mereka, kata Perdana…",
+   "sebab": "hanya menyebut cuti sekolah",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Tragedi bas sekolah Thailand: Lima individu dipenjara",
+   "url": "https://berita.rtm.gov.my/global/senarai-berita-global/senarai-artikel/tragedi-bas-sekolah-thailand-lima-individu-dipenjara/",
+   "sumber": "rtm",
+   "masa": "2026-12-25T10:02:52Z",
+   "ringkasan": "BANGKOK, 25 Disember -Lima individu dijatuhi hukuman penjara berhubung pemalsuan pemeriksaan keselamatan kenderaan yang dikaitkan dengan tragedi kebakaran bas sekolah di Thailand pada 2024, mengorbankan 23 nyawa…",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "disemak": true,
+   "hiburan": false,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
+  {
    "tajuk": "More than 11,000 English teachers in Vietnam fail to meet standards",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY3pIdDJBQnR3cUpncGR4bDlCcG50M3BPdlpveXYxb21jNWxUaWlIZG81b3BhZlRXaXBNdmJXMjhfS21FSEN3R200Wm93WU5PTzZxakJ4UkFEUlgxTVAtZFhQd05QOHVoSWFKZ3FxaGFadHBkMGluWlpWbF80ekpPVkhMT0ltc0taZGZDQmxpU2dWdHZacnFrMmhDbEpKMUdNdU80Z3BfUHlscnk3MWtNN2JRaW9hUzhJNmxldThqajdhdExyckdkZg?oc=5",
    "sumber": "thestar",
@@ -8441,7 +8501,7 @@
   },
   {
    "tajuk": "Dulu merangkak ke sekolah, kini remaja OKU raih emas sukan",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR1NfU2hjVWVMRTlqdXM1ckhsd0RXVDZmX3I1RlV6YjFSWHVwNEJuWG9tc2t4Z215OUExZkNMUkZTN0VtNGlVS2pNNXc5LTQyQmZka1c2eTNkQ2ZPc2xQZUZZTmx2bVNwdjAwLXpRRkJiOUY5d0hKdFA2SjhjQWN1R1lpVV9rTk1UV0oya2tEWU03NGxnX0x2dlR4RW9EQTBrczBkV0x6dFhyZGJlaUVkeVI1amNMQdIBtgFBVV95cUxPR1NfU2hjVWVMRTlqdXM1ckhsd0RXVDZmX3I1RlV6YjFSWHVwNEJuWG9tc2t4Z215OUExZkNMUkZTN0VtNGlVS2pNNXc5LTQyQmZka1c2eTNkQ2ZPc2xQZUZZTmx2bVNwdjAwLXpRRkJiOUY5d0hKdFA2SjhjQWN1R1lpVV9rTk1UV0oya2tEWU03NGxnX0x2dlR4RW9EQTBrczBkV0x6dFhyZGJlaUVkeVI1amNMQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSDdHUVBMazU0NGpHMEN6R1lsUVBwdVY3Zzd1Mm5GY2R4Z1poOFB0ZHhlQmtNejlOYk1ReDQyRm5va2pRekRneGRkOXJDT25Wc2xLeEh2WTd6ZDJNVGstTEFEZXYxcm0wNUlLQU5JVnFFOVpGYmUyb096MUc5OGR2aEpHc2RYOUU1eTlPeEZVeDhVX3dvU2xkcXNETHJqc3NEbVYtNXpZMEIzZTdPY0tUMdIBtgFBVV95cUxPR1NfU2hjVWVMRTlqdXM1ckhsd0RXVDZmX3I1RlV6YjFSWHVwNEJuWG9tc2t4Z215OUExZkNMUkZTN0VtNGlVS2pNNXc5LTQyQmZka1c2eTNkQ2ZPc2xQZUZZTmx2bVNwdjAwLXpRRkJiOUY5d0hKdFA2SjhjQWN1R1lpVV9rTk1UV0oya2tEWU03NGxnX0x2dlR4RW9EQTBrczBkV0x6dFhyZGJlaUVkeVI1amNMQQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-21T12:00:25Z",
    "ringkasan": "",
