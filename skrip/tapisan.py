@@ -93,8 +93,11 @@ ISU_LUAR = _re(
     r"shut(?:s|ting)? schools?|clos(?:es?|ing) schools?|"
     # guru
     r"kekurangan guru|(?:teacher|staff) shortages?|shortage of teachers|gaji guru|teachers?['’]? (?:pay|salar\w+|strike)|mogok|strikes?|"
-    r"(?:standard|mutu|kualiti|kelayakan|latihan) guru|guru.*(?:standard|kelayakan|berkelayakan|tidak layak|mutu|kualiti)|"
-    r"teachers?.*(?:standards?|(?:un)?qualifi\w+|certifi\w+|training)|(?:standards?|(?:un)?qualified|training|certification).*teachers?|"
+    r"(?:standard|mutu|kualiti|kelayakan|latihan) guru|guru(?: \w+){0,3} (?:berkelayakan|tidak layak)|"
+    r"guru(?: \w+){0,4} (?:gagal|capai|mencapai|penuhi|memenuhi|menepati|bawah)(?: \w+){0,2} (?:standard|kelayakan)|"
+    r"teachers?['’]? (?:training|standards?|qualifications?|certification)|(?:training|standards?|qualifications?|certification) (?:of|for)(?: \w+){0,2} teachers?|"
+    r"(?:un)?(?:qualified|certified|trained)(?: \w+)? teachers?|teachers?(?: \w+){0,3} (?:un)?qualified|"
+    r"teachers?(?: \w+){0,6} (?:fail(?:s|ed)?|meets?|lacks?|below)(?: \w+){0,3} (?:standards?|qualifications?)|"
     # pencapaian pelajar dan mutu pendidikan
     r"pisa|timss|(?:tahap )?penguasaan|proficiency|numeracy|learning outcomes?|pencapaian (?:pelajar|murid|akademik)|"
     r"(?:students?['’]?|academic|exam) (?:performance|achievements?|results)|(?:mutu|kualiti|standard) pendidikan|education (?:quality|standards?)|"

@@ -231,8 +231,15 @@ function lukisUtama() {
   kepala.append(el("h2", "", "Isu Utama"));
   s.append(kepala, ul);
   kotak.replaceChildren(s);
-  const kongsi = $("ringkasan").querySelector(":scope > button"); // duduk di sebelah tajuk untuk menjimatkan ruang
-  if (kongsi) { kepala.append(kongsi); $("ringkasan").hidden = !ringkasanBuka; }
+  letakKongsi();
+}
+// Butang Kongsi ringkasan duduk di sebelah tajuk Isu Utama; tanpa Isu Utama, ia kekal dalam #ringkasan.
+function letakKongsi() {
+  const kongsi = $("ringkasan").querySelector(":scope > button"), kepala = $("utama").querySelector(".kepala-kotak");
+  if (!kongsi || !kepala || $("utama").hidden) return;
+  kepala.querySelector("button")?.remove();
+  kepala.append(kongsi);
+  $("ringkasan").hidden = !ringkasanBuka;
 }
 
 const namaSumber = () => Object.fromEntries(data.sumber.map((s) => [s.id, s.nama]));
@@ -405,7 +412,7 @@ function lukisRingkasan(sembunyi) {
   const b = el("button", "", ringkasanBuka ? "Tutup ringkasan" : "Kongsi ringkasan");
   b.type = "button";
   b.setAttribute("aria-expanded", String(ringkasanBuka));
-  b.onclick = () => { ringkasanBuka = !ringkasanBuka; lukisUtama(); document.querySelector(".kepala-kotak button, #ringkasan > button")?.focus(); };
+  b.onclick = () => { ringkasanBuka = !ringkasanBuka; lukisRingkasan(false); letakKongsi(); document.querySelector("#utama .kepala-kotak button, #ringkasan > button")?.focus(); };
   kotak.replaceChildren(b);
   if (!ringkasanBuka) return;
   const isi = [...r.berita, r.tarikh].filter(Boolean).join("\n\n"), e = encodeURIComponent;

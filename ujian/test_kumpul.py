@@ -316,6 +316,16 @@ class Kumpul(unittest.TestCase):
         self.assertEqual([b["tajuk"] for b in g], ["Murid tadika terima bantuan"])
         self.assertEqual([b["sebab"] for b in tolak], ["dibuang oleh pengurus"])
 
+    def test_isu_guru_luar_frasa(self):
+        import tapisan
+        for t in ("Former teacher wins award for training dogs in Japan", "Student praises teacher after marathon training in US",
+                  "Guru yoga di India dakwa standard hidup lebih baik"):
+            self.assertFalse(tapisan.ISU_LUAR.search(t), t)
+        for t in ("More than 11,000 English teachers in Vietnam fail to meet standards", "Indonesia: separuh guru tidak berkelayakan",
+                  "Unqualified teachers hired in rural India", "Japan expands teacher training", "New standards for primary teachers in Vietnam",
+                  "Ribuan guru di Vietnam gagal capai standard"):
+            self.assertTrue(tapisan.ISU_LUAR.search(t), t)
+
     def test_hiburan_dan_luar_negara_tanpa_isu(self):
         kini, tolak = dt.datetime(2026, 12, 23, tzinfo=UTC), []
         g = gabung([berita("Artis kongsi kisah murid tadika", url="https://www.utusan.com.my/gaya/hiburan/2026/12/a/"),
