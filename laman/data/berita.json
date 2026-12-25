@@ -1,10 +1,8 @@
 {
- "dikemaskini": "2026-12-25T10:41:30Z",
+ "dikemaskini": "2026-12-25T11:42:13Z",
  "suapan": {
-  "berjaya": 70,
-  "gagal": [
-   "Google News Utusan Malaysia 3"
-  ]
+  "berjaya": 71,
+  "gagal": []
  },
  "sumber": [
   {
@@ -109,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 296
+   "bil": 297
   },
   {
    "bulan": "2026-11",
@@ -814,6 +812,25 @@
  ],
  "berita": [
   {
+   "id": "2f9c040d707a",
+   "tajuk": "Fadhlina hadiah 100 set buku kanak-kanak kepada murid tadika Lembah Klang",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/fadhlina-hadiah-100-set-buku-kanak-kanak-kepada-murid-tadika-lembah-klang/",
+   "sumber": "rtm",
+   "masa": "2026-12-25T11:27:03Z",
+   "ringkasan": "SUBANG JAYA, 25 Disember – Menteri Pendidikan Datuk Seri Fadhlina Sidek menghadiahkan sebanyak 100 set buku kanak-kanak hasil royalti jualan karyanya kepada murid tadika di sekitar Lembah Klang bagi menyemai budaya…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "54eaea04a371"
+  },
+  {
    "id": "71b4714e103e",
    "tajuk": "Apabila universiti gagal mendidik kekuasaan",
    "url": "https://berita.rtm.gov.my/fokus/perspektif/senarai-berita-fokus/perspektif/senarai-artikel/apabila-universiti-gagal-mendidik-kekuasaan/",
@@ -831,17 +848,36 @@
    "seksyen_rencana": "bahagian rencana"
   },
   {
-   "id": "bc2491025bd2",
+   "id": "601c34291de1",
    "tajuk": "‘Lepas ini dah boleh ambil SPM’",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OendJRjFkcEJ4LXhid1RQbGNabzB0NS1yN2psNnk2V01OdGRUeTRwU1A3YWVwWXgzcnNmc3kwb0hIdm5BNWFUZFozSmZBUnRHQ0hHUXBYWUJjUE5kN2llUVdhVUNkSk04VVVreUtwZTMtQ1Jp?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/25/lepas-ini-dah-boleh-ambil-spm/",
    "sumber": "kosmo",
    "masa": "2026-12-25T09:40:00Z",
-   "ringkasan": "",
+   "ringkasan": "LANGKAWI – Kebimbangan seorang pesakit kanser limfoma tahap empat mengenai masa depan empat anaknya terlerai apabila nasib keluarga berkenaan mendapat perhatian pihak prihatin yang tampil menghulurkan pelbagai bantuan…",
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "ceeb8f20a2bc",
+   "tajuk": "Selesai gaji sebulan beli keperluan sekolah anak-anak",
+   "url": "https://www.kosmo.com.my/2026/12/25/selesai-gaji-sebulan-beli-keperluan-sekolah-anak-anak/",
+   "sumber": "kosmo",
+   "masa": "2026-12-25T07:40:00Z",
+   "ringkasan": "PETALING JAYA – Sebahagian ibu bapa terpaksa memperuntukkan perbelanjaan besar sehingga mencecah ribuan ringgit bagi menyediakan kelengkapan persekolahan anak-anak menjelang sesi akademik baharu tahun depan.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
   },
   {
    "id": "8025ef977a46",
@@ -1255,9 +1291,9 @@
    "lokasi": "my"
   },
   {
-   "id": "997099528ac9",
+   "id": "a9503d90cfb6",
    "tajuk": "50 Murid Ceria Terima Bantuan Persekolahan",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HODdKX2JpbkNlY3Z0dS0zTUJDcV8wLWhFNm1rT1R2X3FLUF9lamtBWVM2VWV0TU5oSVNNQkpfU09QeTlsS3h4YXphazBsUW1pc0c2QUVzYjdlVGhYSVE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Y2ZGZ09MUUo1NFNBcEQtNmlDNmZCbDBFb1ZscDc0X3JfZ21NQkpwYU5LR1RZakxva3hWWVAwcHk4Qy1ZZXVuaGRpY1kzTXBPNXlHaVA1c1J6VER3aDhB?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-24T06:00:00Z",
    "ringkasan": "",
@@ -1269,7 +1305,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "997099528ac9"
+   "kumpulan": "a9503d90cfb6"
   },
   {
    "id": "8c318329eb74",
@@ -1315,7 +1351,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "997099528ac9"
+   "kumpulan": "a9503d90cfb6"
   },
   {
    "id": "41b28f1bbc8b",
@@ -7950,6 +7986,25 @@
  ],
  "ditolak": [
   {
+   "tajuk": "China teachers removed from posts after filming, scolding student for taking extra rice",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR0pPNWRQQVBJSWNVOE5nZXBOdUlTVDZqWER1MV9nVm9aVXJMbVZwQ2M2MVZDUlM0c0E4TXg0N3o1WF9Cd1FtcjMtbzR6M3dQRG9KUEJCZTc0ZUN4aXNwS0tmQ1VEbWdvckRuSU45RFpLT3VHa0EwZ0paY1Z2Wjh2V2JrY1lrTzBVM3BEWmlRM1c0d2dNSzByakR3WnRMWTA3R0szRll0NWgwZlc3STlNLUQ4X0tNclAwdkNBcHN4WUhrZEU0YnB0NEpGLTJ2X1l6SDdrVEIyMUF1bDU1WmtLYlZudw?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-25T11:00:00Z",
+   "ringkasan": "",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Anwar ingatkan ibu bapa manfaat cuti sekolah didik anak",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDkzbFBoVnU2V2VBVXpQeHFxYUtqWVZ5VEJXTXdyVVNITnRKUWVZblcwVTVDOVQ1czhkaVYzdDcweWRHckhOQk5CRW5jSzhYS0R5dDIxSGZhUTVJX1NoMW5lbU9UczNDaEFLZTFBMHllb25iZFN1d1pWVjF1bVIyRVdOUGJ6UDMtb2s2YkNzMWMwZ21QcWo4?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-25T10:51:00Z",
+   "ringkasan": "",
+   "sebab": "hanya menyebut cuti sekolah",
+   "hiburan": false
+  },
+  {
    "tajuk": "PM ingatkan ibu bapa manfaatkan cuti sekolah didik anak",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452982/pm-ingatkan-ibu-bapa-manfaatkan-cuti-sekolah-didik-anak",
    "sumber": "hmetro",
@@ -7988,15 +8043,6 @@
    "ringkasan": "",
    "sebab": "berita luar negara tanpa isu pendidikan",
    "luar": "bahagian",
-   "hiburan": false
-  },
-  {
-   "tajuk": "Selesai gaji sebulan beli keperluan sekolah anak-anak",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUjhOZ2pWd3JieFg0ZUtsekdYUXVsYmV3b18tU0QzQnRfM2ppY1djbGFXaWl3dnVFb1RSQ1ljek1DaW1ZX0gxbUpVdmxTMGlSSnNvQ21rMFlmbENoazdrb0dtX1BzMHhUNUppczlOUXlpQ0pRQkhzWUQzUW1YNnBRaU1xZldhSGNnaV9mbmFvQnJjNW1Z?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-25T07:40:00Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan",
    "hiburan": false
   },
   {
@@ -8683,7 +8729,7 @@
   },
   {
    "tajuk": "KPT janji bantu misi pertahan kejuaraan di Kemboja",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU5Ta1U1RWFXcHg0U3JseHFiVC00WDBiM0Rab3JHX1NKdm1wN1FubTd5dEdjRDRsakEtTUdVa04xVGdmN2FZRGNhSUtRdWlGeFdqZDFEWlM1NmtTTmNaYkt1U0tweTVBc3dzUi1TeGpoR1hJaFRzRm0tZXNRR0dlRGl3aGNraU85UTI4ZDRTV2lQTDhZTkx6a3FBY2pWVEwyaW1kTmFsSF8xTjRoUzBNYTJOMVh1cWZW0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXNQTmdxMEItVmV2a2lwRUhmRlVjcXFVWER5NC1DTlFaN2hGMXZOSFFFa3ZpYnhWS1NBS2tUSkpDNy1sTEJfemI1UUIxVUZCUjlmNHh2cmpuX1doVVlvR2hlNmVFS0VrV1dWaTVFWlhxbDlhczA0UnZ1V1RPZlVQQWFPOGpCVHJhYU83X3A5Z1RweVY2MUlfRTFYVGl5QXFXajFUeEJB0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-20T05:24:52Z",
    "ringkasan": "",
