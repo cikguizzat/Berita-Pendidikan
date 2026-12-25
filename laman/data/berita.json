@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-25T07:41:19Z",
+ "dikemaskini": "2026-12-25T08:08:13Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -609,21 +609,27 @@
      "lagi": 1
     },
     {
-     "tarikh": "2026-11-25",
+     "tarikh": "2026-11-26",
      "peristiwa": [
       {
        "tajuk": "Kelas Tahun Satu perlu dihadkan kepada 25 murid",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHYxX2V3LVVJLURxQ0lWR21pOEQ3bXJNTTV4alpZNHQ1ZndyNEFoeEZrdUpKY09ncGxNU3ZyZmJtSU55cHR0SGM0QUY0QS02TTE0dHVCT2lMaTFVT2NqSV9kR1lZR1Buenhhd0tYUVJxeHhHd0N0UnVXeXktS2VqU2toc284T0JsTExjVmFHRWtoQ3U0akE?oc=5",
        "sumber": "utusan",
        "bahasa": "ms",
-       "lain": [
-        {
-         "tajuk": "Hadkan 25 murid setiap kelas Tahun Satu - Anuar",
-         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY2hIRU04OER5aW90WExBZHdFZUlUSHRjQi00ai04aFBwaUxGbk9MS09WbW1FLWNuTWJVMUhLczlwampncnVOR1A5ZVdBYTNmSkYteUt4ek12WG5YakF2SDNBdUFtdVRjYnotT0gxMnFad25RYjNybHg2VTdYWlY0Y1FrQlY0NU1oejRSTDMtSFlULWN5ZnVscGdDV3lNVlJNdjAzTU5xb9IBrAFBVV95cUxOdjZ0cVJybTVfY1M2WmN6MWRvRkJleWpDX3dBYWEyT3NGZlQ5YXVOX2FZcGxrVEZGYlhxQjE0STJkMHRXZmlYZ2tLRFZZWWY3S0JoWThsZzVjZHFDU295WTB2QkMtWVRJckJUdDNDc1kxYTlrYjhLMTFnQWpnT0xfa2VNRWNrUlRHZUpITXNicmJ5WVNjQkdTLXdtN0pJd2R0UUdsMWptTFIwZ2F6?oc=5",
-         "sumber": "bharian",
-         "bahasa": "ms"
-        }
-       ]
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
+    {
+     "tarikh": "2026-11-25",
+     "peristiwa": [
+      {
+       "tajuk": "Hadkan 25 murid setiap kelas Tahun Satu - Anuar",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY2hIRU04OER5aW90WExBZHdFZUlUSHRjQi00ai04aFBwaUxGbk9MS09WbW1FLWNuTWJVMUhLczlwampncnVOR1A5ZVdBYTNmSkYteUt4ek12WG5YakF2SDNBdUFtdVRjYnotT0gxMnFad25RYjNybHg2VTdYWlY0Y1FrQlY0NU1oejRSTDMtSFlULWN5ZnVscGdDV3lNVlJNdjAzTU5xb9IBrAFBVV95cUxOdjZ0cVJybTVfY1M2WmN6MWRvRkJleWpDX3dBYWEyT3NGZlQ5YXVOX2FZcGxrVEZGYlhxQjE0STJkMHRXZmlYZ2tLRFZZWWY3S0JoWThsZzVjZHFDU295WTB2QkMtWVRJckJUdDNDc1kxYTlrYjhLMTFnQWpnT0xfa2VNRWNrUlRHZUpITXNicmJ5WVNjQkdTLXdtN0pJd2R0UUdsMWptTFIwZ2F6?oc=5",
+       "sumber": "bharian",
+       "bahasa": "ms",
+       "lain": []
       }
      ],
      "lagi": 0
@@ -7227,9 +7233,7 @@
     "murid",
     "sekolah"
    ],
-   "jenis": "berita",
-   "utama": true,
-   "kumpulan": "44397e686a67"
+   "jenis": "berita"
   },
   {
    "id": "29caf0664912",
@@ -7257,21 +7261,6 @@
    "jenis": "rencana",
    "kategori": [],
    "disemak": true
-  },
-  {
-   "id": "fd484278c90f",
-   "tajuk": "Hadkan 25 murid setiap kelas Tahun Satu - Anuar",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY2hIRU04OER5aW90WExBZHdFZUlUSHRjQi00ai04aFBwaUxGbk9MS09WbW1FLWNuTWJVMUhLczlwampncnVOR1A5ZVdBYTNmSkYteUt4ek12WG5YakF2SDNBdUFtdVRjYnotT0gxMnFad25RYjNybHg2VTdYWlY0Y1FrQlY0NU1oejRSTDMtSFlULWN5ZnVscGdDV3lNVlJNdjAzTU5xb9IBrAFBVV95cUxOdjZ0cVJybTVfY1M2WmN6MWRvRkJleWpDX3dBYWEyT3NGZlQ5YXVOX2FZcGxrVEZGYlhxQjE0STJkMHRXZmlYZ2tLRFZZWWY3S0JoWThsZzVjZHFDU295WTB2QkMtWVRJckJUdDNDc1kxYTlrYjhLMTFnQWpnT0xfa2VNRWNrUlRHZUpITXNicmJ5WVNjQkdTLXdtN0pJd2R0UUdsMWptTFIwZ2F6?oc=5",
-   "sumber": "bharian",
-   "masa": "2026-11-25T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "kumpulan": "44397e686a67"
   },
   {
    "id": "976163b6263c",
@@ -7915,6 +7904,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Selesai gaji sebulan beli keperluan sekolah anak-anak",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUjhOZ2pWd3JieFg0ZUtsekdYUXVsYmV3b18tU0QzQnRfM2ppY1djbGFXaWl3dnVFb1RSQ1ljek1DaW1ZX0gxbUpVdmxTMGlSSnNvQ21rMFlmbENoazdrb0dtX1BzMHhUNUppczlOUXlpQ0pRQkhzWUQzUW1YNnBRaU1xZldhSGNnaV9mbmFvQnJjNW1Z?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-25T07:40:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "Pelajar jadi wira, selamatkan rakan dengan CPR selama 10 minit",
    "url": "https://www.hmetro.com.my/global/asia/2026/12/1452921/pelajar-jadi-wira-selamatkan-rakan-dengan-cpr-selama-10-minit",
