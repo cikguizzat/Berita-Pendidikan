@@ -1,9 +1,11 @@
 {
- "dikemaskini": "2026-12-26T14:27:55Z",
+ "dikemaskini": "2026-12-26T14:41:19Z",
  "suapan": {
-  "berjaya": 70,
+  "berjaya": 68,
   "gagal": [
-   "Google News Bernama 2"
+   "Google News KPT 1",
+   "Google News Berita RTM 2",
+   "Google News Berita RTM 3"
   ]
  },
  "sumber": [
@@ -927,9 +929,9 @@
    "jenis": "berita"
   },
   {
-   "id": "6c06ee0093ef",
-   "tajuk": "PROGRAM JOM KE SEKOLAH 2027 RINGANKAN BEBAN 500 KELUARGA ASNAF",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RelE1RGlFdi1oMTlrSkRSTElwdW83S3NNOGZfWDNNX3AxQjdPa3F0NG8tSTAwY2pFN1N0M2pLYU51blI0UlJweVNadEZqN1FRUUUyMHM3TFlydlFpZHc?oc=5",
+   "id": "a7e03271276b",
+   "tajuk": "Program Jom Ke Sekolah 2027 Ringankan Beban 500 Keluarga Asnaf",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zZU9CSzZWVDNfUHpkVno0aEJXam9WLWdOX2J4UzFQUE8tdkU1WGdiOWNNYXUyWVJvZktSLS1raHRLOEhhRjNnZFZTdTVWeVZCZUczUHBNSkxRUQ?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-26T10:43:00Z",
    "ringkasan": "",
@@ -1420,9 +1422,9 @@
    "jenis": "berita"
   },
   {
-   "id": "8a9292969458",
+   "id": "223d53f330db",
    "tajuk": "MITRA Diminta Kekalkan Kaedah Agihan Subsidi Tadika",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43b2JnZTJaOUlFa0RPdW5PWEVwUnk3WWQzLVpLWXFZV1A5RE5veERnOEUta2o2ZkxrUXhYWThWSXRDOEVtbHRFdVgtZVkyM1R2REduSkFhejg0R1h1OHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5haGtZZ2t0anJVaHk2blVIengzOG5RdjZRLWxQaUtsYW1naEFmb1FqMmYtNnRILU9fd1MybElCcFFaamsyN0hoNE5rMVZSRF9raGN5dkdKdmw2Zw?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-25T11:50:00Z",
    "ringkasan": "",
