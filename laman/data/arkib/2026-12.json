@@ -2,6 +2,93 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "146d2b363c4e",
+   "tajuk": "Bincang persiapan sekolah anak kenangan terakhir Siti Aisyah bersama arwah suami",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1777139/bincang-persiapan-sekolah-anak-kenangan-terakhir-siti-aisyah-bersama",
+   "sumber": "bharian",
+   "masa": "2026-12-26T16:08:28Z",
+   "ringkasan": "SABAK BERNAM: Perbualan mengenai persiapan untuk anak-anak sempena penggal baharu persekolahan menjadi kenangan terakhir buat Siti Aisyah Ismail, 39, selepas suaminya maut dalam kemalangan, semalam.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "146d2b363c4e"
+  },
+  {
+   "id": "96ac9c18217b",
+   "tajuk": "Perbualan persiapan buka sekolah anak kenangan terakhir Siti Aisyah",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453342/perbualan-persiapan-buka-sekolah-anak-kenangan-terakhir-siti-aisyah",
+   "sumber": "hmetro",
+   "masa": "2026-12-26T16:08:13Z",
+   "ringkasan": "Sabak Bernam: Perbualan mengenai persiapan untuk anak-anak sempena penggal baharu persekolahan menjadi kenangan terakhir buat Siti Aisyah Ismail, 39, selepas suaminya maut dalam kemalangan, semalam.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "146d2b363c4e"
+  },
+  {
+   "id": "bb8633271267",
+   "tajuk": "7 maut, 60 cedera dalam serangan ke atas sekolah di Taiz, Yaman",
+   "url": "https://www.bharian.com.my/dunia/asia/2026/12/1777127/7-maut-60-cedera-dalam-serangan-ke-atas-sekolah-di-taiz-yaman",
+   "sumber": "bharian",
+   "masa": "2026-12-26T16:01:14Z",
+   "ringkasan": "SANAA: Tujuh maut dan 60 lagi cedera dalam serangan ke atas sebuah sekolah yang menempatkan keluarga yang kehilangan tempat tinggal di bandar Taiz, barat daya Yaman, menurut tentera kerajaan pada Sabtu, ketika pihak…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "luar"
+  },
+  {
+   "id": "0580b86254b2",
+   "tajuk": "Lembaga Peperiksaan 'cari' individu periksa, tanda kertas SPM sebelum menonton wayang",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453340/lembaga-peperiksaan-cari-individu-periksa-tanda-kertas-spm-sebelum-menonton",
+   "sumber": "hmetro",
+   "masa": "2026-12-26T15:45:59Z",
+   "ringkasan": "Kuala Lumpur: Tindakan seorang individu memuat naik gambar menunjukkan dirinya memeriksa kertas peperiksaan Sijil Pelajaran Malaysia (SPM) di kawasan awam, mengundang kecaman selepas perkongsian itu tular di media…",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "83d7f06da45e"
+  },
+  {
+   "id": "c86339db7e14",
+   "tajuk": "Examinations Board seeks teacher over viral SPM marking photo",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1606794/examinations-board-seeks-teacher-over-viral-spm-marking-photo",
+   "sumber": "nst",
+   "masa": "2026-12-26T15:44:47Z",
+   "ringkasan": "KUALA LUMPUR: The Examinations Board is seeking information about a teacher who was photographed marking Sijil Pelajaran Malaysia (SPM) examination papers in a public place, prompting criticism on social media.",
+   "bahasa": "en",
+   "kategori": [
+    "guru",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
    "id": "83d7f06da45e",
    "tajuk": "Lembaga Peperiksaan cari individu dalam foto tular didakwa tanda kertas SPM di tempat awam",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1777118/lembaga-peperiksaan-cari-individu-dalam-foto-tular-didakwa-tanda",
@@ -3421,9 +3508,9 @@
    "jenis": "berita"
   },
   {
-   "id": "137e871c1116",
+   "id": "84cbd7be9402",
    "tajuk": "Jom Ke Sekolah MBMB Ringankan Beban Keluarga Memerlukan - Exco",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKNEJvaVltWl9oU2VOTFJDbk53YjBwWXplMjVBRGVuUmd2UjZnMk51VEExRU53ZkRfR2FUdHM3aWNaazREWFVyUkE4Tm1IWlNfMGpmTVlOUnlUZkdhR0E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41OHRpUy0wUGhSUkRqbXZuZmpuaVM1Znowai1VODBGMlN4MG1QSFl2MDRiVHFad3R4Vk9Rby1saVV1MnFWRlRaeGN0SDFfLXgtVElETA?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-20T08:21:00Z",
    "ringkasan": "",
@@ -7008,9 +7095,9 @@
    "jenis": "berita"
   },
   {
-   "id": "bc088d0532c8",
+   "id": "9d0663ae7395",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
