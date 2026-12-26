@@ -2,6 +2,54 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "b41bac422bae",
+   "tajuk": "Sesi persekolahan 2027, ibu bapa mulai sibuk buat persiapan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sesi-persekolahan-2027-ibu-bapa-mulai-sibuk-buat-persiapan/",
+   "sumber": "rtm",
+   "masa": "2026-12-26T08:21:48Z",
+   "ringkasan": "KUALA LUMPUR, 26 Disember – Bantuan kelengkapan persekolahan dan kewangan daripada kerajaan serta badan bukan kerajaan (NGO) sedikit sebanyak membantu meringankan beban ibu bapa dalam membuat persiapan menjelang…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "f1bf0b5ed929",
+   "tajuk": "201 murid terima khidmat gunting rambut percuma",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/201-murid-terima-khidmat-gunting-rambut-percuma/",
+   "sumber": "rtm",
+   "masa": "2026-12-26T07:49:59Z",
+   "ringkasan": "KLANG, 26 Disember – Seramai 201 murid sekolah rendah dan menengah menerima khidmat gunting rambut percuma menerusi program komuniti di Surau Ubudiah, Taman Klang Jaya, di sini.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "29fbe922fad8",
+   "tajuk": "ADUN Chenderiang belanja kelengkapan sekolah RM100",
+   "url": "https://www.kosmo.com.my/2026/12/26/adun-chenderiang-belanja-kelengkapan-sekolah-rm100/",
+   "sumber": "kosmo",
+   "masa": "2026-12-26T07:44:21Z",
+   "ringkasan": "TAPAH – Dua buah keluarga menyifatkan bantuan persekolahan sebanyak RM100 yang diterima sangat bermakna dalam meringankan beban menyediakan kelengkapan persekolahan anak mereka.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "2339509ec584",
    "tajuk": "Ibu bapa terpaksa beli pakaian sekolah jenama biasa untuk anak",
    "url": "https://www.utusan.com.my/nasional/2026/12/ibu-bapa-terpaksa-beli-pakaian-sekolah-jenama-biasa-untuk-anak/",
@@ -2843,9 +2891,9 @@
    "jenis": "berita"
   },
   {
-   "id": "26ede20d5e24",
+   "id": "462501bc6eb2",
    "tajuk": "Lupakan SPM demi adik-adik",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2xCQVJ2M2tKcFlEeWV0SlE1cnB3UnB0VlRDRGpRck9PQzRYVERLSXVSOU9laGhuYzFUN0xfNnJDamdKYXByQ1FWa0FBaTBYVGNVODM3ajA4aDRtWV91dnBQU29FVkItNW96NldxOVAwUlQxZDJNeFdsZHFCTldKNmFYdk9ZRjBmdUVMWNIBkgFBVV95cUxPRFNKSl95TE5NU0d4ZFFiRjd1TGJLTTZ0ZkJfZmpfY281cWUwUlMyMTA4TkxSZmNzU1poUy0xd0FpSXEyWW9RbVc1VExla2MtR2l6V0JIaktBU01tZ2dNZi1UelZ6X3RZTVZtYlkwa2ZHbENGOWtZNy1udlhscTllZm85T1dtblp0alBaa2QzWHdYdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONDJoblJES3Y5UVo0MjdkcjNnbjFCelJHMGFSaEsxS1VpZjVFTmlTeGRuUWxfakZUdkFhQ3h0TWk5TGwyRjJwR2J6dzdvZTBpdmtjd0lkcjZId3ZFV3NWdVVfVFFfcVlpZDU4alhKYllQcS11Q1BIbjZTQkpZQkxNTFFFUG5RYk41VFRUemhPdTlqMWZPSlp6c2o2NWRYYVXSAZIBQVVfeXFMT0RTSkpfeUxOTVNHeGRRYkY3dUxiS002dGZCX2ZqX2NvNXFlMFJTMjEwOE5MUmZjc1NaaFMtMXdBaUlxMllvUW1XNVRMZWtjLUdpeldCSGpLQVNNbWdnTWYtVHpWel90WU1WbWJZMGtmR2xDRjlrWTctbnZYbHE5ZWZvOU9XbW5adGpQWmtkM1h3WHc?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-21T01:57:59Z",
    "ringkasan": "",
@@ -6709,9 +6757,9 @@
    "jenis": "berita"
   },
   {
-   "id": "bc088d0532c8",
+   "id": "9d0663ae7395",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
