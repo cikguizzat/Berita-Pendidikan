@@ -1,9 +1,9 @@
 {
- "dikemaskini": "2026-12-26T13:41:18Z",
+ "dikemaskini": "2026-12-26T14:27:55Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
-   "Google News Bernama 3"
+   "Google News Bernama 2"
   ]
  },
  "sumber": [
@@ -120,8 +120,8 @@
   "3587d497b4df",
   "8025ef977a46",
   "352d9c49ce01",
-  "30581b89dcfe",
-  "54eaea04a371"
+  "e60caae8f17f",
+  "30581b89dcfe"
  ],
  "jejak": [
   {
@@ -840,6 +840,24 @@
  ],
  "berita": [
   {
+   "id": "df4dae00219b",
+   "tajuk": "Yayasan Taqwa MAIWP salur bantuan RM4.39 juta sumbang kelengkapan persekolahan",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453319/yayasan-taqwa-maiwp-salur-bantuan-rm439-juta-sumbang-kelengkapan",
+   "sumber": "hmetro",
+   "masa": "2026-12-26T13:56:06Z",
+   "ringkasan": "Kuala Terengganu: Yayasan Taqwa Majlis Agama Islam Wilayah Persekutuan (MAIWP) menyumbangkan RM4.39 juta untuk membantu murid dan pelajar miskin menyediakan kelengkapan sekolah.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "e60caae8f17f"
+  },
+  {
    "id": "19f34b8d42f6",
    "tajuk": "60 residents, students evacuated from flood-hit pondok school in Kuala Berang",
    "url": "https://www.nst.com.my/news/regional/2026/12/1606723/60-residents-students-evacuated-flood-hit-pondok-school-kuala-berang",
@@ -909,9 +927,9 @@
    "jenis": "berita"
   },
   {
-   "id": "a7e03271276b",
-   "tajuk": "Program Jom Ke Sekolah 2027 Ringankan Beban 500 Keluarga Asnaf",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zZU9CSzZWVDNfUHpkVno0aEJXam9WLWdOX2J4UzFQUE8tdkU1WGdiOWNNYXUyWVJvZktSLS1raHRLOEhhRjNnZFZTdTVWeVZCZUczUHBNSkxRUQ?oc=5",
+   "id": "6c06ee0093ef",
+   "tajuk": "PROGRAM JOM KE SEKOLAH 2027 RINGANKAN BEBAN 500 KELUARGA ASNAF",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RelE1RGlFdi1oMTlrSkRSTElwdW83S3NNOGZfWDNNX3AxQjdPa3F0NG8tSTAwY2pFN1N0M2pLYU51blI0UlJweVNadEZqN1FRUUUyMHM3TFlydlFpZHc?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-26T10:43:00Z",
    "ringkasan": "",
@@ -1402,9 +1420,9 @@
    "jenis": "berita"
   },
   {
-   "id": "223d53f330db",
+   "id": "8a9292969458",
    "tajuk": "MITRA Diminta Kekalkan Kaedah Agihan Subsidi Tadika",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5haGtZZ2t0anJVaHk2blVIengzOG5RdjZRLWxQaUtsYW1naEFmb1FqMmYtNnRILU9fd1MybElCcFFaamsyN0hoNE5rMVZSRF9raGN5dkdKdmw2Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43b2JnZTJaOUlFa0RPdW5PWEVwUnk3WWQzLVpLWXFZV1A5RE5veERnOEUta2o2ZkxrUXhYWThWSXRDOEVtbHRFdVgtZVkyM1R2REduSkFhejg0R1h1OHc?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-25T11:50:00Z",
    "ringkasan": "",
@@ -9683,6 +9701,15 @@
    "masa": "2026-12-17T11:48:35Z",
    "ringkasan": "",
    "sebab": "sukan"
+  },
+  {
+   "tajuk": "HPUSM kesan 400 pelajar Kelantan alami masalah mata juling",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQVFkc19aN1phMHpKaUZfLXJTdTZJUGRhNkx5UU1USGUzbkM5RkFZcmNQSmhrVDJzOW5obkZORFgwOWM0QnpJRXM1MGFRRjhaOVR0WGRMc21sdWdpcDlyZ01XU0xOcFBpQXhEM21NTVVLVFprYXNZdVdWRjdmbk5zY1g3Y3AyVU9haE9qM01GVVc3X0tBakNRM2xjTGhnQVJfNjl2RFpwYXlwaTAzTEl3Z1FtQ1d0SGxx0gG-AUFVX3lxTE1vdE8wa054MmR2SHZYcWl6bVpSb3o5MnZUdkRCY3pKQ0FwOGNPWHhXX191WEFTU1p2YWtKS1ctVTFYeWUweDFMcXpScUNsaGhKSVZzWkJBQ0JlMy13YXczZ2x4N1VBLW1TMUkwSUhMalhLeG5FeVo5ZW1QWTFKMnNwRFZncW9UTHFyempxQmoxejFNMlV0b1JXaUZ1TDNISTQ5NnNRbDZkdUFpTE5JM25ReGpLNTlLYkZ6T2FsUHc?oc=5",
+   "sumber": "bharian",
+   "masa": "2026-12-17T08:00:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
   },
   {
    "tajuk": "Calon SPM maut nahas dua motosikal",
