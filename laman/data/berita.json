@@ -1,10 +1,8 @@
 {
- "dikemaskini": "2026-12-26T09:41:19Z",
+ "dikemaskini": "2026-12-26T10:41:18Z",
  "suapan": {
-  "berjaya": 70,
-  "gagal": [
-   "Google News KPT 3"
-  ]
+  "berjaya": 71,
+  "gagal": []
  },
  "sumber": [
   {
@@ -109,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 319
+   "bil": 322
   },
   {
    "bulan": "2026-11",
@@ -839,6 +837,53 @@
   }
  ],
  "berita": [
+  {
+   "id": "b833372c5f64",
+   "tajuk": "Lembaga Peperiksaan beri peringatan, tamat tugas pemeriksa gagal ikut SOP",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDVSOG8wdFJtZmZIRGZhRnNhMmk1N0t4V2tvM1Y3TTVNZnlzWklHLTg1T1lIWGNTWldYSUxYd0hXcDAxQXZPaFNLNjZQUXBYMWRqT19ZcWtyamZlMFdMYWd6OVJHb0UxYnI3ZHNFNDJRX29QeXpDc2cwTnNYU3J0dGN6YlJhMXRwVkZ5NjE1SGdHNkUwdU5WWE1HbUF5WmtuZV9yTG1od05vUWNwS1E?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-26T10:28:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "0e452f5fcdd9",
+   "tajuk": "Zahid mahu Bagan Datuk muncul nombor satu keputusan SPM 2027",
+   "url": "https://www.utusan.com.my/nasional/2026/12/zahid-mahu-bagan-datuk-muncul-nombor-satu-keputusan-spm-2027/",
+   "sumber": "utusan",
+   "masa": "2026-12-26T10:18:43Z",
+   "ringkasan": "BAGAN DATUK: Datuk Seri Dr. Ahmad Zahid Hamidi mahu daerah Bagan Datuk muncul sebagai antara daerah terbaik di Perak, khususnya dalam pencapaian peperiksaan Sijil Pelajaran Malaysia (SPM) 2027.",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "0631e367285b",
+   "tajuk": "500 pelajar di Kuala Terengganu terima sumbangan kelengkapan sekolah Yayasan Taqwa",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/500-pelajar-di-kuala-terengganu-terima-sumbangan-kelengkapan-sekolah-yayasan-taqwa/",
+   "sumber": "rtm",
+   "masa": "2026-12-26T09:42:44Z",
+   "ringkasan": "KUALA TERENGGANU, 26 Disember – Seramai 500 pelajar di daerah ini menerima sumbangan kelengkapan sekolah bernilai RM200 setiap seorang daripada Yayasan Taqwa Wilayah Persekutuan-Majlis Agama Islam Wilayah Persekutuan…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
   {
    "id": "837cc59b9571",
    "tajuk": "Usahawan, syarikat swasta perlu tampil bantu pendidikan keluarga miskin",
@@ -2768,17 +2813,6 @@
    "kumpulan": "013456ee624b"
   },
   {
-   "id": "6c6afc16679c",
-   "tajuk": "Shared hopes for the future of education",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSWUzUzVuMjJOcjRscHBHR0g3TFRnYnIxcmR0TkZRZFZWSkFlNUR2NGxmNzRKX1JZOUlQcExDd0ptUWVoN3RHV2lQWjc2MmFtdHhaTXZueHhZdXJnaE9nQ3NRbjgyMUR5WEtPSGNyMjhrQ1BTS1ltRktCZFk3RjdBeWplaDJyM1RMZUpPdDNGX1UtUQ?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-23T00:40:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [],
-   "jenis": "berita"
-  },
-  {
    "id": "c3878a58d6a5",
    "tajuk": "Belanjawan 2027, pendidikan dan perlindungan sosial fokus sidang akhir Dewan Negara 2026",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdDJzMlNod1A1Y29IOWp0OXVNcWtqSjZndUtsQzJmUllyVEZNZnVFME54Z2lKUkhkV3VVajRjaEhHbllubjNmRVd3U2laNmlBc1pPQWc2ZUVuQjlmNnpMNE5EUHpJbG1YX1NOUTV6WFFIaUJMWDU1TWdUNXc2OWpGTEJoWTd3cldXYzVqZWZmMzk2cnZERVJEbXBFNDVhY09qLXVfcmxoRlV0SXdUTW1yQjBQNmJISlU1d2NqT3ZvWFdQT1FZUDRBZGJn?oc=5",
@@ -2791,6 +2825,17 @@
    ],
    "jenis": "berita",
    "kumpulan": "013456ee624b"
+  },
+  {
+   "id": "6c6afc16679c",
+   "tajuk": "Shared hopes for the future of education",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSWUzUzVuMjJOcjRscHBHR0g3TFRnYnIxcmR0TkZRZFZWSkFlNUR2NGxmNzRKX1JZOUlQcExDd0ptUWVoN3RHV2lQWjc2MmFtdHhaTXZueHhZdXJnaE9nQ3NRbjgyMUR5WEtPSGNyMjhrQ1BTS1ltRktCZFk3RjdBeWplaDJyM1RMZUpPdDNGX1UtUQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-23T00:40:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [],
+   "jenis": "berita"
   },
   {
    "id": "b9c39359a9e5",
@@ -9313,7 +9358,7 @@
   },
   {
    "tajuk": "KPT janji bantu misi pertahan kejuaraan di Kemboja",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU5Ta1U1RWFXcHg0U3JseHFiVC00WDBiM0Rab3JHX1NKdm1wN1FubTd5dEdjRDRsakEtTUdVa04xVGdmN2FZRGNhSUtRdWlGeFdqZDFEWlM1NmtTTmNaYkt1U0tweTVBc3dzUi1TeGpoR1hJaFRzRm0tZXNRR0dlRGl3aGNraU85UTI4ZDRTV2lQTDhZTkx6a3FBY2pWVEwyaW1kTmFsSF8xTjRoUzBNYTJOMVh1cWZW0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXNQTmdxMEItVmV2a2lwRUhmRlVjcXFVWER5NC1DTlFaN2hGMXZOSFFFa3ZpYnhWS1NBS2tUSkpDNy1sTEJfemI1UUIxVUZCUjlmNHh2cmpuX1doVVlvR2hlNmVFS0VrV1dWaTVFWlhxbDlhczA0UnZ1V1RPZlVQQWFPOGpCVHJhYU83X3A5Z1RweVY2MUlfRTFYVGl5QXFXajFUeEJB0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-20T05:24:52Z",
    "ringkasan": "",
