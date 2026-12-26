@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-26T07:38:00Z",
+ "dikemaskini": "2026-12-26T07:41:17Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 313
+   "bil": 314
   },
   {
    "bulan": "2026-11",
@@ -837,6 +837,22 @@
   }
  ],
  "berita": [
+  {
+   "id": "2339509ec584",
+   "tajuk": "Ibu bapa terpaksa beli pakaian sekolah jenama biasa untuk anak",
+   "url": "https://www.utusan.com.my/nasional/2026/12/ibu-bapa-terpaksa-beli-pakaian-sekolah-jenama-biasa-untuk-anak/",
+   "sumber": "utusan",
+   "masa": "2026-12-26T07:31:40Z",
+   "ringkasan": "SUNGAI PETANI: Kenaikan pelbagai barangan sekolah antara lima hingga 15 peratus yang merangkumi semua jenama tahun ini merimaskan ibu-bapa pelajar terutamanya yang berpendapatan rendah.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
   {
    "id": "2dde6283aa95",
    "tajuk": "Pendidikan jalan keluar kemiskinan",
@@ -3663,9 +3679,9 @@
    "jenis": "berita"
   },
   {
-   "id": "462501bc6eb2",
+   "id": "26ede20d5e24",
    "tajuk": "Lupakan SPM demi adik-adik",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONDJoblJES3Y5UVo0MjdkcjNnbjFCelJHMGFSaEsxS1VpZjVFTmlTeGRuUWxfakZUdkFhQ3h0TWk5TGwyRjJwR2J6dzdvZTBpdmtjd0lkcjZId3ZFV3NWdVVfVFFfcVlpZDU4alhKYllQcS11Q1BIbjZTQkpZQkxNTFFFUG5RYk41VFRUemhPdTlqMWZPSlp6c2o2NWRYYVXSAZIBQVVfeXFMT0RTSkpfeUxOTVNHeGRRYkY3dUxiS002dGZCX2ZqX2NvNXFlMFJTMjEwOE5MUmZjc1NaaFMtMXdBaUlxMllvUW1XNVRMZWtjLUdpeldCSGpLQVNNbWdnTWYtVHpWel90WU1WbWJZMGtmR2xDRjlrWTctbnZYbHE5ZWZvOU9XbW5adGpQWmtkM1h3WHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2xCQVJ2M2tKcFlEeWV0SlE1cnB3UnB0VlRDRGpRck9PQzRYVERLSXVSOU9laGhuYzFUN0xfNnJDamdKYXByQ1FWa0FBaTBYVGNVODM3ajA4aDRtWV91dnBQU29FVkItNW96NldxOVAwUlQxZDJNeFdsZHFCTldKNmFYdk9ZRjBmdUVMWNIBkgFBVV95cUxPRFNKSl95TE5NU0d4ZFFiRjd1TGJLTTZ0ZkJfZmpfY281cWUwUlMyMTA4TkxSZmNzU1poUy0xd0FpSXEyWW9RbVc1VExla2MtR2l6V0JIaktBU01tZ2dNZi1UelZ6X3RZTVZtYlkwa2ZHbENGOWtZNy1udlhscTllZm85T1dtblp0alBaa2QzWHdYdw?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-21T01:57:59Z",
    "ringkasan": "",
@@ -3898,9 +3914,9 @@
    "jenis": "berita"
   },
   {
-   "id": "88c9f4138a7c",
+   "id": "ab10ddd47c63",
    "tajuk": "Tahfiz student's death: Family takes action against state Islamic foundation, school",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSElOSnE1aHp4TFQwUEV2THhCYmdIclhGSnV6WG1ETzcyYktDcU50VUp5bmNVSGxpc3o4UW5JVll6endrS0QwVEhYZVlNTVRxVWtnbDc5X21ubHVGaFo4S25UZnc2UFRCVE5RYUFjaEJ6czVibFp0UmtVMTNLNXBvRGRSX2M0anFWSExoYTBpTXRyVmd5UXFvT19fREpfdTBnSnB1ZW9NYmV6ZjdiQWlIeTNBakdxMmfSAbwBQVVfeXFMTWtiMFM2YS1BSE03SVFhbUJQVTd3UGwyNEN1dy1EcktWOE1mLUctNmxvT1duWWJpcUlKNzZNNjRPc1lfX09hTHg2Tm9xd0RNMjd3ek9ZSVJTM2lOZ0FkWkp4QnZ0S2FObUl3Ni13cWdkOVFDZ1BoWXRLaThVdG4xQ1kzMFNTU2prWVhYdEw2WHlETzhkeEk4dGN5am5FVkV0Z2xVOTlMbDhORWlTZW1jWjFERDY5Xzk4VldjQTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHNoZmhkQms4VzQwcXZpaEtTSUxORjYxRU5FLUVzNm1qTEp4U3lIa2gzd3J0ZFdwNW1KTFJZUTlkUUQxbzBjN1ZfTkhYYWZ0c3hON3RuWWt3SFQ1UjVRMDhjVHktR0swNDNXdS00MUJQTExDNkUtdUljUVVYeFB5OTd0cUZMWmoyUEZFS0VyQVBhYU1kWW5mN1p5YmRfSmk2eXhOVjlXZ2FSOHlVRFlkS0kxdHZmZ0poajM2ZlNpRkYwcm5jOG03azJ30gG8AUFVX3lxTE1rYjBTNmEtQUhNN0lRYW1CUFU3d1BsMjRDdXctRHJLVjhNZi1HLTZsb09XblliaXFJSjc2TTY0T3NZX19PYUx4Nk5vcXdETTI3d3pPWUlSUzNpTmdBZFpKeEJ2dEthTm1JdzYtd3FnZDlRQ2dQaFl0S2k4VXRuMUNZMzBTU1Nqa1lYWHRMNlh5RE84ZHhJOHRjeWpuRVZFdGdsVTk5TGw4TkVpU2VtY1oxREQ2OV85OFZXY0E0?oc=5",
    "sumber": "nst",
    "masa": "2026-12-20T09:47:13Z",
    "ringkasan": "",
@@ -7704,9 +7720,9 @@
    "jenis": "berita"
   },
   {
-   "id": "29caf0664912",
+   "id": "b3e537d7fa62",
    "tajuk": "Murid bukan setakat perlu cemerlang peperiksaan, bahkan robotik, teknologi antarabangsa",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWVzZDJCWDZMdnZhTVZfN0I3UVVoNE44alJLOU95UjI2b1FQVXF5QjVXaWVsbDVjeGtQZ05BS1RtRDdZV3AzQUdtZmVuUlBOcVEwUzJSX1REQm9OS3JHNWVMdWc0TUoxT0psdHBHTjJHRHZSYnowZURod2NVbGYwY2JROVU2SU1FQmdQbW02TC1YTGFVajZ0WUlydGtfTVR2dzhIc0htRUFEaWEzTUhJaENNTk5hS3ZyOWFiSDRyb2HSAcYBQVVfeXFMTW1Ta3puNkVKZDZrR3ZTMzFfcHhLQjl2S0N5VTkyY3pWZEZqLTZnSXFKZ25LajFWTHVxV0VtUUhSTnd1b1FxSlN4djRINjRYX3AxRzF3V1paNzFrdTFrcmhjQmNWaHdwZlpBMlNkb2RILXQ0X1Z0QUJjU2owa3BlMWM1M3NPbWJmdHZ3Ym11bFBYUGtlQzVkeUIxVVN0S3dBd3lKYk5Jbm1CWkxpZExDbi16bjVrR3QycFl6RmJPM1RBSk1oaWlB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUURRQV9Zb2RiMXRpN0UxOXRIdWlMd3k3b1BOMW1sNnZEbVRUeUJBc1FaMnR1aFBnTENodDNpaDRMREhZcVlyTFJ2OXhiNlhKQTZhcGEyTkl1WE84T2RxXzJyeGJ5TXk4ZXE3dU5Sd2ptZlRoZUpDblhCWng5Q2hud1EwNlhJNzUxWWJhdWhMRnZYbFhRUThkeVctSXJlUG5LR1VidFZ5UXRDY2htdnZxMmlhbkhyS1FIalJza1dfSTRYcEtOVHY3OUlzMXF6OG9veEc40gHGAUFVX3lxTE1tU2t6bjZFSmQ2a0d2UzMxX3B4S0I5dktDeVU5MmN6VmRGai02Z0lxSmduS2oxVkx1cVdFbVFIUk53dW9RcUpTeHY0SDY0WF9wMUcxd1daWjcxa3Uxa3JoY0JjVmh3cGZaQTJTZG9kSC10NF9WdEFCY1NqMGtwZTFjNTNzT21iZnR2d2JtdWxQWFBrZUM1ZHlCMVVTdEt3QXd5SmJOSW5tQlpMaWRMQ24tem41a0d0MnBZekZiTzNUQUpNaGlpQQ?oc=5",
    "sumber": "bharian",
    "masa": "2026-11-26T08:00:00Z",
    "ringkasan": "",
@@ -8372,15 +8388,6 @@
   }
  ],
  "ditolak": [
-  {
-   "tajuk": "Ibu bapa terpaksa beli pakaian sekolah jenama biasa untuk anak",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmRhWG5DeThCYnlGZUlPQ2RoZC1ZQmpMNXJWM1VneTJmV0ZTcnoybktYZ0ZjRk1ZUnMtcU9IbEFDbFJlVExyWjBRREwwLUcwVEdZckFqMFRZLVdZWHhQeEZVTjZVaHhhQ0NfREJMV2RHMlMxdk10c3ZFTlRVblJDZHdhRVJHSjcxS2pId3hPNV93UWVLMnJPblZKd0tUZlZ4OGJCaTNqQlg5UQ?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-26T07:31:00Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan",
-   "hiburan": false
-  },
   {
    "tajuk": "Cuti sekolah bukan musim menghadap skrin",
    "url": "https://berita.rtm.gov.my/fokus/perspektif/senarai-berita-fokus/perspektif/senarai-artikel/cuti-sekolah-bukan-musim-menghadap-skrin/",

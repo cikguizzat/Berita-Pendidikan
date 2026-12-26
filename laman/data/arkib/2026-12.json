@@ -2,6 +2,22 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "2339509ec584",
+   "tajuk": "Ibu bapa terpaksa beli pakaian sekolah jenama biasa untuk anak",
+   "url": "https://www.utusan.com.my/nasional/2026/12/ibu-bapa-terpaksa-beli-pakaian-sekolah-jenama-biasa-untuk-anak/",
+   "sumber": "utusan",
+   "masa": "2026-12-26T07:31:40Z",
+   "ringkasan": "SUNGAI PETANI: Kenaikan pelbagai barangan sekolah antara lima hingga 15 peratus yang merangkumi semua jenama tahun ini merimaskan ibu-bapa pelajar terutamanya yang berpendapatan rendah.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "2dde6283aa95",
    "tajuk": "Pendidikan jalan keluar kemiskinan",
    "url": "https://www.utusan.com.my/terkini/2026/12/pendidikan-jalan-keluar-kemiskinan/",
@@ -2827,9 +2843,9 @@
    "jenis": "berita"
   },
   {
-   "id": "462501bc6eb2",
+   "id": "26ede20d5e24",
    "tajuk": "Lupakan SPM demi adik-adik",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONDJoblJES3Y5UVo0MjdkcjNnbjFCelJHMGFSaEsxS1VpZjVFTmlTeGRuUWxfakZUdkFhQ3h0TWk5TGwyRjJwR2J6dzdvZTBpdmtjd0lkcjZId3ZFV3NWdVVfVFFfcVlpZDU4alhKYllQcS11Q1BIbjZTQkpZQkxNTFFFUG5RYk41VFRUemhPdTlqMWZPSlp6c2o2NWRYYVXSAZIBQVVfeXFMT0RTSkpfeUxOTVNHeGRRYkY3dUxiS002dGZCX2ZqX2NvNXFlMFJTMjEwOE5MUmZjc1NaaFMtMXdBaUlxMllvUW1XNVRMZWtjLUdpeldCSGpLQVNNbWdnTWYtVHpWel90WU1WbWJZMGtmR2xDRjlrWTctbnZYbHE5ZWZvOU9XbW5adGpQWmtkM1h3WHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2xCQVJ2M2tKcFlEeWV0SlE1cnB3UnB0VlRDRGpRck9PQzRYVERLSXVSOU9laGhuYzFUN0xfNnJDamdKYXByQ1FWa0FBaTBYVGNVODM3ajA4aDRtWV91dnBQU29FVkItNW96NldxOVAwUlQxZDJNeFdsZHFCTldKNmFYdk9ZRjBmdUVMWNIBkgFBVV95cUxPRFNKSl95TE5NU0d4ZFFiRjd1TGJLTTZ0ZkJfZmpfY281cWUwUlMyMTA4TkxSZmNzU1poUy0xd0FpSXEyWW9RbVc1VExla2MtR2l6V0JIaktBU01tZ2dNZi1UelZ6X3RZTVZtYlkwa2ZHbENGOWtZNy1udlhscTllZm85T1dtblp0alBaa2QzWHdYdw?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-21T01:57:59Z",
    "ringkasan": "",
@@ -3062,9 +3078,9 @@
    "jenis": "berita"
   },
   {
-   "id": "88c9f4138a7c",
+   "id": "ab10ddd47c63",
    "tajuk": "Tahfiz student's death: Family takes action against state Islamic foundation, school",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSElOSnE1aHp4TFQwUEV2THhCYmdIclhGSnV6WG1ETzcyYktDcU50VUp5bmNVSGxpc3o4UW5JVll6endrS0QwVEhYZVlNTVRxVWtnbDc5X21ubHVGaFo4S25UZnc2UFRCVE5RYUFjaEJ6czVibFp0UmtVMTNLNXBvRGRSX2M0anFWSExoYTBpTXRyVmd5UXFvT19fREpfdTBnSnB1ZW9NYmV6ZjdiQWlIeTNBakdxMmfSAbwBQVVfeXFMTWtiMFM2YS1BSE03SVFhbUJQVTd3UGwyNEN1dy1EcktWOE1mLUctNmxvT1duWWJpcUlKNzZNNjRPc1lfX09hTHg2Tm9xd0RNMjd3ek9ZSVJTM2lOZ0FkWkp4QnZ0S2FObUl3Ni13cWdkOVFDZ1BoWXRLaThVdG4xQ1kzMFNTU2prWVhYdEw2WHlETzhkeEk4dGN5am5FVkV0Z2xVOTlMbDhORWlTZW1jWjFERDY5Xzk4VldjQTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHNoZmhkQms4VzQwcXZpaEtTSUxORjYxRU5FLUVzNm1qTEp4U3lIa2gzd3J0ZFdwNW1KTFJZUTlkUUQxbzBjN1ZfTkhYYWZ0c3hON3RuWWt3SFQ1UjVRMDhjVHktR0swNDNXdS00MUJQTExDNkUtdUljUVVYeFB5OTd0cUZMWmoyUEZFS0VyQVBhYU1kWW5mN1p5YmRfSmk2eXhOVjlXZ2FSOHlVRFlkS0kxdHZmZ0poajM2ZlNpRkYwcm5jOG03azJ30gG8AUFVX3lxTE1rYjBTNmEtQUhNN0lRYW1CUFU3d1BsMjRDdXctRHJLVjhNZi1HLTZsb09XblliaXFJSjc2TTY0T3NZX19PYUx4Nk5vcXdETTI3d3pPWUlSUzNpTmdBZFpKeEJ2dEthTm1JdzYtd3FnZDlRQ2dQaFl0S2k4VXRuMUNZMzBTU1Nqa1lYWHRMNlh5RE84ZHhJOHRjeWpuRVZFdGdsVTk5TGw4TkVpU2VtY1oxREQ2OV85OFZXY0E0?oc=5",
    "sumber": "nst",
    "masa": "2026-12-20T09:47:13Z",
    "ringkasan": "",
