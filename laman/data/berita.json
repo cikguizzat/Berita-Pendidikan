@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-26T17:19:43Z",
+ "dikemaskini": "2026-12-26T17:22:34Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 326
+   "bil": 325
   },
   {
    "bulan": "2026-11",
@@ -1157,22 +1157,6 @@
    "bahasa": "ms",
    "kategori": [
     "sekolah"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "my"
-  },
-  {
-   "id": "f1bf0b5ed929",
-   "tajuk": "201 murid terima khidmat gunting rambut percuma",
-   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/201-murid-terima-khidmat-gunting-rambut-percuma/",
-   "sumber": "rtm",
-   "masa": "2026-12-26T07:49:59Z",
-   "ringkasan": "KLANG, 26 Disember – Seramai 201 murid sekolah rendah dan menengah menerima khidmat gunting rambut percuma menerusi program komuniti di Surau Ubudiah, Taman Klang Jaya, di sini.",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
    ],
    "jenis": "berita",
    "disemak": true,
@@ -8775,6 +8759,17 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "luar"
+  },
+  {
+   "tajuk": "201 murid terima khidmat gunting rambut percuma",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/201-murid-terima-khidmat-gunting-rambut-percuma/",
+   "sumber": "rtm",
+   "masa": "2026-12-26T07:49:59Z",
+   "ringkasan": "KLANG, 26 Disember – Seramai 201 murid sekolah rendah dan menengah menerima khidmat gunting rambut percuma menerusi program komuniti di Surau Ubudiah, Taman Klang Jaya, di sini.",
+   "sebab": "dibuang oleh pengurus",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
   },
   {
    "tajuk": "Cuti sekolah bukan musim menghadap skrin",
