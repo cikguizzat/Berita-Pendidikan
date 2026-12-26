@@ -2,6 +2,25 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "83d7f06da45e",
+   "tajuk": "Lembaga Peperiksaan cari individu dalam foto tular didakwa tanda kertas SPM di tempat awam",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1777118/lembaga-peperiksaan-cari-individu-dalam-foto-tular-didakwa-tanda",
+   "sumber": "bharian",
+   "masa": "2026-12-26T15:39:05Z",
+   "ringkasan": "KUALA LUMPUR: Lembaga Peperiksaan sedang mengesan seorang individu yang didakwa memeriksa kertas peperiksaan Sijil Pelajaran Malaysia (SPM) di kawasan awam.",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "83d7f06da45e"
+  },
+  {
    "id": "df4dae00219b",
    "tajuk": "Yayasan Taqwa MAIWP salur bantuan RM4.39 juta sumbang kelengkapan persekolahan",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453319/yayasan-taqwa-maiwp-salur-bantuan-rm439-juta-sumbang-kelengkapan",
@@ -115,9 +134,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my",
-   "utama": true,
-   "kumpulan": "ec90ce20c963"
+   "lokasi": "my"
   },
   {
    "id": "0e452f5fcdd9",
@@ -519,7 +536,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "ec90ce20c963"
+   "kumpulan": "83d7f06da45e"
   },
   {
    "id": "5c49782794fc",

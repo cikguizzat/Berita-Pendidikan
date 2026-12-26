@@ -1,12 +1,8 @@
 {
- "dikemaskini": "2026-12-26T14:41:19Z",
+ "dikemaskini": "2026-12-26T15:41:18Z",
  "suapan": {
-  "berjaya": 68,
-  "gagal": [
-   "Google News KPT 1",
-   "Google News Berita RTM 2",
-   "Google News Berita RTM 3"
-  ]
+  "berjaya": 71,
+  "gagal": []
  },
  "sumber": [
   {
@@ -111,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 325
+   "bil": 326
   },
   {
    "bulan": "2026-11",
@@ -842,6 +838,25 @@
  ],
  "berita": [
   {
+   "id": "83d7f06da45e",
+   "tajuk": "Lembaga Peperiksaan cari individu dalam foto tular didakwa tanda kertas SPM di tempat awam",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1777118/lembaga-peperiksaan-cari-individu-dalam-foto-tular-didakwa-tanda",
+   "sumber": "bharian",
+   "masa": "2026-12-26T15:39:05Z",
+   "ringkasan": "KUALA LUMPUR: Lembaga Peperiksaan sedang mengesan seorang individu yang didakwa memeriksa kertas peperiksaan Sijil Pelajaran Malaysia (SPM) di kawasan awam.",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "83d7f06da45e"
+  },
+  {
    "id": "df4dae00219b",
    "tajuk": "Yayasan Taqwa MAIWP salur bantuan RM4.39 juta sumbang kelengkapan persekolahan",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453319/yayasan-taqwa-maiwp-salur-bantuan-rm439-juta-sumbang-kelengkapan",
@@ -955,9 +970,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my",
-   "utama": true,
-   "kumpulan": "ec90ce20c963"
+   "lokasi": "my"
   },
   {
    "id": "0e452f5fcdd9",
@@ -1359,7 +1372,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "ec90ce20c963"
+   "kumpulan": "83d7f06da45e"
   },
   {
    "id": "5c49782794fc",
@@ -9706,7 +9719,7 @@
   },
   {
    "tajuk": "HPUSM kesan 400 pelajar Kelantan alami masalah mata juling",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQVFkc19aN1phMHpKaUZfLXJTdTZJUGRhNkx5UU1USGUzbkM5RkFZcmNQSmhrVDJzOW5obkZORFgwOWM0QnpJRXM1MGFRRjhaOVR0WGRMc21sdWdpcDlyZ01XU0xOcFBpQXhEM21NTVVLVFprYXNZdVdWRjdmbk5zY1g3Y3AyVU9haE9qM01GVVc3X0tBakNRM2xjTGhnQVJfNjl2RFpwYXlwaTAzTEl3Z1FtQ1d0SGxx0gG-AUFVX3lxTE1vdE8wa054MmR2SHZYcWl6bVpSb3o5MnZUdkRCY3pKQ0FwOGNPWHhXX191WEFTU1p2YWtKS1ctVTFYeWUweDFMcXpScUNsaGhKSVZzWkJBQ0JlMy13YXczZ2x4N1VBLW1TMUkwSUhMalhLeG5FeVo5ZW1QWTFKMnNwRFZncW9UTHFyempxQmoxejFNMlV0b1JXaUZ1TDNISTQ5NnNRbDZkdUFpTE5JM25ReGpLNTlLYkZ6T2FsUHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT0I1b0l5WlM4MDFfVXNidWdDcmNxVnJjendURUM1MVdBYVRDTkZLaVpmUkYzLWFIN0N0WG50ZUVoT24zT05tS1ZpdXZJako3TDhOMXp4RTdGblNsLTJtUEtFZ19jdzdENlVneHBJeUlyREFYTHRHeDJ5dmJuWWZNTXNDV2xtdE5wb1l1cFhhOUd1dTIyTUFxeFh3QjRPQ1ZiSWduTVlWeXRjVnlwWlo2YVNnQjhKMGpZeGxLWTV0SVpiNHRKWGNrcU5wMNIBvgFBVV95cUxNb3RPMGtOeDJkdkh2WHFpem1aUm96OTJ2VHZEQmN6SkNBcDhjT1h4V19fdVhBU1NadmFrSktXLVUxWHllMHgxTHF6UnFDbGhoSklWc1pCQUNCZTMtd2F3M2dseDdVQS1tUzFJMElITGpYS3huRXlaOWVtUFkxSjJzcERWZ3FvVExxcnpqcUJqMXoxTTJVdG9SV2lGdUwzSEk0OTZzUWw2ZHVBaUxOSTNuUXhqSzU5S2JGek9hbFB3?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-17T08:00:00Z",
    "ringkasan": "",
