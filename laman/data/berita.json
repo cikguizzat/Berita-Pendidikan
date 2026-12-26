@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-26T17:15:19Z",
+ "dikemaskini": "2026-12-26T17:19:43Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 327
+   "bil": 326
   },
   {
    "bulan": "2026-11",
@@ -872,41 +872,6 @@
    "isi_sokong": false,
    "lokasi": "my",
    "kumpulan": "83d7f06da45e"
-  },
-  {
-   "id": "146d2b363c4e",
-   "tajuk": "Bincang persiapan sekolah anak kenangan terakhir Siti Aisyah bersama arwah suami",
-   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1777139/bincang-persiapan-sekolah-anak-kenangan-terakhir-siti-aisyah-bersama",
-   "sumber": "bharian",
-   "masa": "2026-12-26T16:08:28Z",
-   "ringkasan": "SABAK BERNAM: Perbualan mengenai persiapan untuk anak-anak sempena penggal baharu persekolahan menjadi kenangan terakhir buat Siti Aisyah Ismail, 39, selepas suaminya maut dalam kemalangan, semalam.",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "my",
-   "utama": true,
-   "kumpulan": "146d2b363c4e"
-  },
-  {
-   "id": "96ac9c18217b",
-   "tajuk": "Perbualan persiapan buka sekolah anak kenangan terakhir Siti Aisyah",
-   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453342/perbualan-persiapan-buka-sekolah-anak-kenangan-terakhir-siti-aisyah",
-   "sumber": "hmetro",
-   "masa": "2026-12-26T16:08:13Z",
-   "ringkasan": "Sabak Bernam: Perbualan mengenai persiapan untuk anak-anak sempena penggal baharu persekolahan menjadi kenangan terakhir buat Siti Aisyah Ismail, 39, selepas suaminya maut dalam kemalangan, semalam.",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "my",
-   "kumpulan": "146d2b363c4e"
   },
   {
    "id": "0580b86254b2",
@@ -8776,6 +8741,28 @@
    "ringkasan": "SABAK BERNAM: A conversation about preparing their children for the new school year became the last cherished memory for Siti Aisyah Ismail, 39, before her husband was killed in a road accident yesterday.",
    "sebab": "tragedi atau jenayah tanpa kaitan pendidikan",
    "hiburan": false
+  },
+  {
+   "tajuk": "Bincang persiapan sekolah anak kenangan terakhir Siti Aisyah bersama arwah suami",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1777139/bincang-persiapan-sekolah-anak-kenangan-terakhir-siti-aisyah-bersama",
+   "sumber": "bharian",
+   "masa": "2026-12-26T16:08:28Z",
+   "ringkasan": "SABAK BERNAM: Perbualan mengenai persiapan untuk anak-anak sempena penggal baharu persekolahan menjadi kenangan terakhir buat Siti Aisyah Ismail, 39, selepas suaminya maut dalam kemalangan, semalam.",
+   "sebab": "dibuang oleh pengurus",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "tajuk": "Perbualan persiapan buka sekolah anak kenangan terakhir Siti Aisyah",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453342/perbualan-persiapan-buka-sekolah-anak-kenangan-terakhir-siti-aisyah",
+   "sumber": "hmetro",
+   "masa": "2026-12-26T16:08:13Z",
+   "ringkasan": "Sabak Bernam: Perbualan mengenai persiapan untuk anak-anak sempena penggal baharu persekolahan menjadi kenangan terakhir buat Siti Aisyah Ismail, 39, selepas suaminya maut dalam kemalangan, semalam.",
+   "sebab": "dibuang oleh pengurus",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
   },
   {
    "tajuk": "7 maut, 60 cedera dalam serangan ke atas sekolah di Taiz, Yaman",
