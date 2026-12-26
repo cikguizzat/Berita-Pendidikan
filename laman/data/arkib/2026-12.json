@@ -2,6 +2,77 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "3587d497b4df",
+   "tajuk": "RM1 juta perkasa pendidikan di Hang Tuah Jaya",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/rm1-juta-perkasa-pendidikan-di-hang-tuah-jaya/",
+   "sumber": "rtm",
+   "masa": "2026-12-26T03:24:14Z",
+   "ringkasan": "BATU BERENDAM, 26 Disember – Peruntukan kira-kira RM1 juta disediakan bagi memperkukuh sektor pendidikan di Parlimen Hang Tuah Jaya, Melaka, sepanjang tahun ini, meningkat berbanding RM600,000 pada tahun lalu.",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "3587d497b4df"
+  },
+  {
+   "id": "cc5c5b22b6ef",
+   "tajuk": "Urusan KPT Beroperasi Seperti Biasa - Adam Adli",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85cVdaeXJBUWlVWVViR2U4M2JYdUFHOFNEY0tNa1RUa3RmNzQ1SHdlLWNMNXZhb2JqUFdFRXM1SnZoMVhzMUh2SUFFYzJIMXJMZ3BLa3Y2bi10QQ?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T02:58:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "a155170673d9",
+   "tajuk": "Pusat Khidmat Rakyat Parlimen Hang Tuah Jaya Peruntuk RM1 Juta Bagi Sektor Pendidikan",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcXVzcElkdWZ3S19oaEhiSXYtU2ZIUnhodEZkLVpWYU9sWXpXbjN1ejllSFZMc2oyUVlmMFgtXzl1X2JWSFJqMnU5TU5zX1NvMkFRN2g5aVY1Zw?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T02:53:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "berita",
+   "kumpulan": "3587d497b4df"
+  },
+  {
+   "id": "fb050f42c404",
+   "tajuk": "Isu kepimpinan tidak jejas pentadbiran KPT",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/isu-kepimpinan-tidak-jejas-pentadbiran-kpt/",
+   "sumber": "rtm",
+   "masa": "2026-12-26T02:49:11Z",
+   "ringkasan": "BATU BERENDAM, 26 Disember – Urusan pentadbiran Kementerian Pendidikan Tinggi (KPT) berjalan seperti biasa dan tidak terjejas meskipun kementerian itu berdepan beberapa isu berkaitan kepimpinan ketika ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "3587d497b4df"
+  },
+  {
+   "id": "8d29094144f0",
+   "tajuk": "Lembaga Peperiksaan cari individu semak kertas SPM di tempat awam",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTU5keFk1blBmUzNDMW1jOEEtVDg3bktlVE5jWE9maFdjZk8yd05pSG5YQkdJNzExM2FNZTViZ3JWcXRla2ZnMEprbHZZRDVxblFsNUd6YnYtbHFTdkwyc0RqcVpkczdqOTZsQW9xdlNJeEdYT1pxYUtST011cTBDRTg3Z3BaSml1bHFvLTVQVlVpWUVDUkhLWTBuUVNIZThFM1g1Mg?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-26T02:41:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "287f019021f6",
    "tajuk": "Empat pelajar perempuan ditahan jadi mat rempit",
    "url": "https://www.kosmo.com.my/2026/12/26/empat-pelajar-perempuan-ditahan-jadi-mat-rempit/",
@@ -3466,9 +3537,9 @@
    "jenis": "berita"
   },
   {
-   "id": "58e0a3345e3b",
+   "id": "96d2e561c038",
    "tajuk": "Aduan terus kepada PM bukti pendekatan tanpa birokrasi - Fadhlina",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYnhPV0RqVjFIdkw4MU1oYjVka0dxSExTWjBJTzJMX29NVnFCVFE4OWFwdW84YmxJX3dSelk4WFRQajBaZlE5Qk1ReEJPRFF2d0NwU1d5TWY0UHJaS0ZXakIzcU1SdlFBajZTN3BIcGw4WWxRS1EyREZvLTJkWXkxTG9Scm1pV2czQml5a3pMSGJTWE5MWTczNDlnM0JXS00tc0hKa05NQVF4NFBNRGFHTzc4YzfSAboBQVVfeXFMTTVCMG5RUmphMWhFOFFCM2UxTHliRXlmRzc3MGRMWlU3SFFTSnJoaEhPTFZpenZKQjF0UFFMTUJnZjl3cWU3T1BTXzA3RVlSZHhEcnJkVzY1MVJpM0t1dlBJWnVoY1ZhSk9zWWpRNjBWbXljWThPdHVvTHhDbmpqVV8ybGNsY253Vnh5bXlUNXhnaWdacldZV2tHYjEyZkY5UDlab1NQT0d1a2RZZ0l5UXZqUTZGUXB3bXpB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORTZXRUM0SmJ1TVByZHNmOXZHSDhnWmxDS3g5MTdZdHRoQnFtY0xJRDVuUDBPVklMRXNoaEJUSmNfUWNHTkN5Z0lwYWZBa0dndVRTYXl4TUFxYWdiVngybVpDTk9Xb1dONzYwQTNfaU1YU1kwRHhOaXljdl9aSVZxZ3ptd3RkY0NDUEQ0R0ctd2d1V2xKeVBmZ1A5NVNCMFBQTWpIT1NZdjFyX1M2V2hlc1BhVVRZUlNzQ0JKVWtjdXQ4andCYnZr0gG6AUFVX3lxTE01QjBuUVJqYTFoRThRQjNlMUx5YkV5Zkc3NzBkTFpVN0hRU0pyaGhIT0xWaXp2SkIxdFBRTE1CZ2Y5d3FlN09QU18wN0VZUmR4RHJyZFc2NTFSaTNLdXZQSVp1aGNWYUpPc1lqUTYwVm15Y1k4T3R1b0x4Q25qalVfMmxjbGNud1Z4eW15VDV4Z2lnWnJXWVdrR2IxMmZGOVA5Wm9TUE9HdWtkWWdJeVF2alE2RlFwd216QQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-19T05:51:38Z",
    "ringkasan": "",

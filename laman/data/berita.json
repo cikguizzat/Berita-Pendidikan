@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-26T02:41:16Z",
+ "dikemaskini": "2026-12-26T03:41:28Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 304
+   "bil": 307
   },
   {
    "bulan": "2026-11",
@@ -837,6 +837,77 @@
   }
  ],
  "berita": [
+  {
+   "id": "3587d497b4df",
+   "tajuk": "RM1 juta perkasa pendidikan di Hang Tuah Jaya",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/rm1-juta-perkasa-pendidikan-di-hang-tuah-jaya/",
+   "sumber": "rtm",
+   "masa": "2026-12-26T03:24:14Z",
+   "ringkasan": "BATU BERENDAM, 26 Disember – Peruntukan kira-kira RM1 juta disediakan bagi memperkukuh sektor pendidikan di Parlimen Hang Tuah Jaya, Melaka, sepanjang tahun ini, meningkat berbanding RM600,000 pada tahun lalu.",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "3587d497b4df"
+  },
+  {
+   "id": "cc5c5b22b6ef",
+   "tajuk": "Urusan KPT Beroperasi Seperti Biasa - Adam Adli",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85cVdaeXJBUWlVWVViR2U4M2JYdUFHOFNEY0tNa1RUa3RmNzQ1SHdlLWNMNXZhb2JqUFdFRXM1SnZoMVhzMUh2SUFFYzJIMXJMZ3BLa3Y2bi10QQ?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T02:58:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "a155170673d9",
+   "tajuk": "Pusat Khidmat Rakyat Parlimen Hang Tuah Jaya Peruntuk RM1 Juta Bagi Sektor Pendidikan",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcXVzcElkdWZ3S19oaEhiSXYtU2ZIUnhodEZkLVpWYU9sWXpXbjN1ejllSFZMc2oyUVlmMFgtXzl1X2JWSFJqMnU5TU5zX1NvMkFRN2g5aVY1Zw?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T02:53:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "berita",
+   "kumpulan": "3587d497b4df"
+  },
+  {
+   "id": "fb050f42c404",
+   "tajuk": "Isu kepimpinan tidak jejas pentadbiran KPT",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/isu-kepimpinan-tidak-jejas-pentadbiran-kpt/",
+   "sumber": "rtm",
+   "masa": "2026-12-26T02:49:11Z",
+   "ringkasan": "BATU BERENDAM, 26 Disember – Urusan pentadbiran Kementerian Pendidikan Tinggi (KPT) berjalan seperti biasa dan tidak terjejas meskipun kementerian itu berdepan beberapa isu berkaitan kepimpinan ketika ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "3587d497b4df"
+  },
+  {
+   "id": "8d29094144f0",
+   "tajuk": "Lembaga Peperiksaan cari individu semak kertas SPM di tempat awam",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTU5keFk1blBmUzNDMW1jOEEtVDg3bktlVE5jWE9maFdjZk8yd05pSG5YQkdJNzExM2FNZTViZ3JWcXRla2ZnMEprbHZZRDVxblFsNUd6YnYtbHFTdkwyc0RqcVpkczdqOTZsQW9xdlNJeEdYT1pxYUtST011cTBDRTg3Z3BaSml1bHFvLTVQVlVpWUVDUkhLWTBuUVNIZThFM1g1Mg?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-26T02:41:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "287f019021f6",
    "tajuk": "Empat pelajar perempuan ditahan jadi mat rempit",
@@ -4302,9 +4373,9 @@
    "jenis": "berita"
   },
   {
-   "id": "58e0a3345e3b",
+   "id": "96d2e561c038",
    "tajuk": "Aduan terus kepada PM bukti pendekatan tanpa birokrasi - Fadhlina",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYnhPV0RqVjFIdkw4MU1oYjVka0dxSExTWjBJTzJMX29NVnFCVFE4OWFwdW84YmxJX3dSelk4WFRQajBaZlE5Qk1ReEJPRFF2d0NwU1d5TWY0UHJaS0ZXakIzcU1SdlFBajZTN3BIcGw4WWxRS1EyREZvLTJkWXkxTG9Scm1pV2czQml5a3pMSGJTWE5MWTczNDlnM0JXS00tc0hKa05NQVF4NFBNRGFHTzc4YzfSAboBQVVfeXFMTTVCMG5RUmphMWhFOFFCM2UxTHliRXlmRzc3MGRMWlU3SFFTSnJoaEhPTFZpenZKQjF0UFFMTUJnZjl3cWU3T1BTXzA3RVlSZHhEcnJkVzY1MVJpM0t1dlBJWnVoY1ZhSk9zWWpRNjBWbXljWThPdHVvTHhDbmpqVV8ybGNsY253Vnh5bXlUNXhnaWdacldZV2tHYjEyZkY5UDlab1NQT0d1a2RZZ0l5UXZqUTZGUXB3bXpB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORTZXRUM0SmJ1TVByZHNmOXZHSDhnWmxDS3g5MTdZdHRoQnFtY0xJRDVuUDBPVklMRXNoaEJUSmNfUWNHTkN5Z0lwYWZBa0dndVRTYXl4TUFxYWdiVngybVpDTk9Xb1dONzYwQTNfaU1YU1kwRHhOaXljdl9aSVZxZ3ptd3RkY0NDUEQ0R0ctd2d1V2xKeVBmZ1A5NVNCMFBQTWpIT1NZdjFyX1M2V2hlc1BhVVRZUlNzQ0JKVWtjdXQ4andCYnZr0gG6AUFVX3lxTE01QjBuUVJqYTFoRThRQjNlMUx5YkV5Zkc3NzBkTFpVN0hRU0pyaGhIT0xWaXp2SkIxdFBRTE1CZ2Y5d3FlN09QU18wN0VZUmR4RHJyZFc2NTFSaTNLdXZQSVp1aGNWYUpPc1lqUTYwVm15Y1k4T3R1b0x4Q25qalVfMmxjbGNud1Z4eW15VDV4Z2lnWnJXWVdrR2IxMmZGOVA5Wm9TUE9HdWtkWWdJeVF2alE2RlFwd216QQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-19T05:51:38Z",
    "ringkasan": "",
@@ -8969,7 +9040,7 @@
   },
   {
    "tajuk": "KPT janji bantu misi pertahan kejuaraan di Kemboja",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXNQTmdxMEItVmV2a2lwRUhmRlVjcXFVWER5NC1DTlFaN2hGMXZOSFFFa3ZpYnhWS1NBS2tUSkpDNy1sTEJfemI1UUIxVUZCUjlmNHh2cmpuX1doVVlvR2hlNmVFS0VrV1dWaTVFWlhxbDlhczA0UnZ1V1RPZlVQQWFPOGpCVHJhYU83X3A5Z1RweVY2MUlfRTFYVGl5QXFXajFUeEJB0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU5Ta1U1RWFXcHg0U3JseHFiVC00WDBiM0Rab3JHX1NKdm1wN1FubTd5dEdjRDRsakEtTUdVa04xVGdmN2FZRGNhSUtRdWlGeFdqZDFEWlM1NmtTTmNaYkt1U0tweTVBc3dzUi1TeGpoR1hJaFRzRm0tZXNRR0dlRGl3aGNraU85UTI4ZDRTV2lQTDhZTkx6a3FBY2pWVEwyaW1kTmFsSF8xTjRoUzBNYTJOMVh1cWZW0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-20T05:24:52Z",
    "ringkasan": "",
@@ -9042,7 +9113,7 @@
   },
   {
    "tajuk": "Pelajar dakwa diperdaya jadi orang tengah sindiket tipu tiket konsert",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd2J2NjN2VHQ1Y3FpV1JwcmtfYWkyWHZfVmpMMnh6YTk5UHc5QVJEbldIdVJoMVp2UHkyazJpTU5OSjlzeUFPaWFMV1JWMWRyTUFlTnF2bjU2VzJRbnl1WGgxN2JPeEs4TUxpam9YU1QtV3NsdXlfWGdVQktxQy1RTUNvdDVGcXd2LURLSXlFNlA2emw5SU8ydmJiOVUyS2xBMU9KVzI1Nk9iVzV3X2R4Q1p5bnFSMEktdGlsTDE2Z0tSa3B4d19kQ3gzVndIX3JjeVFZ0gHGAUFVX3lxTE9ZazNseEZuRWZfeVNmaWRVT2drRVlwcG5TajdMUlhTelIydzFEZnpiWHIweVlHanhXOTVNWl9xc3UzMU44aUQ1OGpjRW50MEJCbkFjZUVYR09lbDBvSkRUemJQQ1h2Z1p0SG80SVpEZ0dRd05aaDhRenBlb3JUN2hXMy1CMmdHaFJqQlNLZ3U2WVFlNGV1dl9lT3ZDNHhrWjM2aXZQb3J3Q3pYcGFIc0EtdWZPdDhnWmZLNWhicDNMNkJUV2prZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcGVrZWhIV25iNlprUGY4dm9FVWVZNmRjQ3RFa2FrRkFuQk4tYUNYTFhGZDU5OG91b291TXUyMHZlNUpaTEVOb2ZQSEI3YkphZU9RN3ZnODhMS0czMzV3U3J2UUpQbk5YcG9Oc295SDhQalgzR212RmxpZy1mWXpqYldmMmhTWllQazhwVlNGWkNRRE5Pa2hkR191bmZNcHpVcTlmWkhqNlA1aGZzRHV0eE1POW44VWc1OEVGbVpzdl_SAcYBQVVfeXFMT1lrM2x4Rm5FZl95U2ZpZFVPZ2tFWXBwblNqN0xSWFN6UjJ3MURmemJYcjB5WUdqeFc5NU1aX3FzdTMxTjhpRDU4amNFbnQwQkJuQWNlRVhHT2VsMG9KRFR6YlBDWHZnWnRIbzRJWkRnR1F3TlpoOFF6cGVvclQ3aFczLUIyZ0doUmpCU0tndTZZUWU0ZXV2X2VPdkM0eGtaMzZpdlBvcndDelhwYUhzQS11Zk90OGdaZks1aGJwM0w2QlRXamtn?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-19T06:55:30Z",
    "ringkasan": "",
