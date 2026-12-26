@@ -2,6 +2,19 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "76f8a7b16abb",
+   "tajuk": "Program Jom Ke Sekolah 2027 Ringankan Beban 500 Keluarga Asnaf",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pUDAtVk5VTmE3bHNjSUxwcTVtQ01wWHI1ZGIxc0d2QTlwYjNJeGFqeUtZU252eUNRWV94cUUyRXI0QXRwUkxpTDk5TmR0LTFMWW1JQUZpV3NQTUNwNWc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T10:43:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "b833372c5f64",
    "tajuk": "Lembaga Peperiksaan beri peringatan, tamat tugas pemeriksa gagal ikut SOP",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDVSOG8wdFJtZmZIRGZhRnNhMmk1N0t4V2tvM1Y3TTVNZnlzWklHLTg1T1lIWGNTWldYSUxYd0hXcDAxQXZPaFNLNjZQUXBYMWRqT19ZcWtyamZlMFdMYWd6OVJHb0UxYnI3ZHNFNDJRX29QeXpDc2cwTnNYU3J0dGN6YlJhMXRwVkZ5NjE1SGdHNkUwdU5WWE1HbUF5WmtuZV9yTG1od05vUWNwS1E?oc=5",
@@ -65,15 +78,18 @@
    "kumpulan": "837cc59b9571"
   },
   {
-   "id": "8195fb297ac6",
+   "id": "52ec9f58b69d",
    "tajuk": "Usahawan perlu tampil bantu pendidikan anak miskin bandar – Johari",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnhzbTljRWJIanNmT053ZG5aU08xVHhsNUtBR1RpN29NM0x6d281T3dLVDlwZVVUc2FDQlNsaDhqTUFtZFRsaWc2anVJVXJ6eXhsVlBCckc2d2xXVTBkS2k2U0hXUXE5dVFvbVJSdUZ2ZlFlVnk2dmRYNmVJamJwNWlKOFc1X1lqRF9PaTlxVEJONUdVQ3hzNVJFZzRpbXVlTDNv?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/26/usahawan-perlu-tampil-bantu-pendidikan-anak-miskin-bandar-johari/",
    "sumber": "kosmo",
-   "masa": "2026-12-26T09:00:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-26T09:00:28Z",
+   "ringkasan": "KUALA LUMPUR – Lebih ramai usahawan dan syarikat swasta digesa tampil membantu pendidikan anak-anak daripada keluarga miskin bandar bagi memastikan mereka tidak tercicir hanya disebabkan kekangan kewangan.",
    "bahasa": "ms",
    "kategori": [],
    "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
    "kumpulan": "837cc59b9571"
   },
   {
@@ -90,7 +106,26 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "3632f72ed87e"
+  },
+  {
+   "id": "3887ec823a36",
+   "tajuk": "Pelajar perlu kuasai bahasa Melayu dan Inggeris, Mandarin jadi nilai tambah - Johari Ghani",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453239/pelajar-perlu-kuasai-bahasa-melayu-dan-inggeris-mandarin-jadi-nilai-tambah",
+   "sumber": "hmetro",
+   "masa": "2026-12-26T08:48:22Z",
+   "ringkasan": "Kuala Lumpur: Selaras perubahan landskap ekonomi dan perdagangan global, pelajar perlu menguasai sekurang-kurangnya dua bahasa, iaitu bahasa Melayu dan bahasa Inggeris sebagai kemahiran asas sebelum melangkah ke alam…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "3632f72ed87e"
   },
   {
    "id": "b41bac422bae",

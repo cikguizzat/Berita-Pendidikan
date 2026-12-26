@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-26T10:41:18Z",
+ "dikemaskini": "2026-12-26T11:09:37Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 322
+   "bil": 323
   },
   {
    "bulan": "2026-11",
@@ -838,6 +838,19 @@
  ],
  "berita": [
   {
+   "id": "76f8a7b16abb",
+   "tajuk": "Program Jom Ke Sekolah 2027 Ringankan Beban 500 Keluarga Asnaf",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pUDAtVk5VTmE3bHNjSUxwcTVtQ01wWHI1ZGIxc0d2QTlwYjNJeGFqeUtZU252eUNRWV94cUUyRXI0QXRwUkxpTDk5TmR0LTFMWW1JQUZpV3NQTUNwNWc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T10:43:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "b833372c5f64",
    "tajuk": "Lembaga Peperiksaan beri peringatan, tamat tugas pemeriksa gagal ikut SOP",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDVSOG8wdFJtZmZIRGZhRnNhMmk1N0t4V2tvM1Y3TTVNZnlzWklHLTg1T1lIWGNTWldYSUxYd0hXcDAxQXZPaFNLNjZQUXBYMWRqT19ZcWtyamZlMFdMYWd6OVJHb0UxYnI3ZHNFNDJRX29QeXpDc2cwTnNYU3J0dGN6YlJhMXRwVkZ5NjE1SGdHNkUwdU5WWE1HbUF5WmtuZV9yTG1od05vUWNwS1E?oc=5",
@@ -901,15 +914,18 @@
    "kumpulan": "837cc59b9571"
   },
   {
-   "id": "8195fb297ac6",
+   "id": "52ec9f58b69d",
    "tajuk": "Usahawan perlu tampil bantu pendidikan anak miskin bandar – Johari",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQnhzbTljRWJIanNmT053ZG5aU08xVHhsNUtBR1RpN29NM0x6d281T3dLVDlwZVVUc2FDQlNsaDhqTUFtZFRsaWc2anVJVXJ6eXhsVlBCckc2d2xXVTBkS2k2U0hXUXE5dVFvbVJSdUZ2ZlFlVnk2dmRYNmVJamJwNWlKOFc1X1lqRF9PaTlxVEJONUdVQ3hzNVJFZzRpbXVlTDNv?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/26/usahawan-perlu-tampil-bantu-pendidikan-anak-miskin-bandar-johari/",
    "sumber": "kosmo",
-   "masa": "2026-12-26T09:00:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-26T09:00:28Z",
+   "ringkasan": "KUALA LUMPUR – Lebih ramai usahawan dan syarikat swasta digesa tampil membantu pendidikan anak-anak daripada keluarga miskin bandar bagi memastikan mereka tidak tercicir hanya disebabkan kekangan kewangan.",
    "bahasa": "ms",
    "kategori": [],
    "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
    "kumpulan": "837cc59b9571"
   },
   {
@@ -926,7 +942,26 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "3632f72ed87e"
+  },
+  {
+   "id": "3887ec823a36",
+   "tajuk": "Pelajar perlu kuasai bahasa Melayu dan Inggeris, Mandarin jadi nilai tambah - Johari Ghani",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453239/pelajar-perlu-kuasai-bahasa-melayu-dan-inggeris-mandarin-jadi-nilai-tambah",
+   "sumber": "hmetro",
+   "masa": "2026-12-26T08:48:22Z",
+   "ringkasan": "Kuala Lumpur: Selaras perubahan landskap ekonomi dan perdagangan global, pelajar perlu menguasai sekurang-kurangnya dua bahasa, iaitu bahasa Melayu dan bahasa Inggeris sebagai kemahiran asas sebelum melangkah ke alam…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "3632f72ed87e"
   },
   {
    "id": "b41bac422bae",
@@ -8500,18 +8535,6 @@
  ],
  "ditolak": [
   {
-   "tajuk": "Pelajar perlu kuasai bahasa Melayu dan Inggeris, Mandarin jadi nilai tambah - Johari Ghani",
-   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453239/pelajar-perlu-kuasai-bahasa-melayu-dan-inggeris-mandarin-jadi-nilai-tambah",
-   "sumber": "hmetro",
-   "masa": "2026-12-26T08:48:22Z",
-   "ringkasan": "Kuala Lumpur: Selaras perubahan landskap ekonomi dan perdagangan global, pelajar perlu menguasai sekurang-kurangnya dua bahasa, iaitu bahasa Melayu dan bahasa Inggeris sebagai kemahiran asas sebelum melangkah ke alam…",
-   "sebab": "berita luar negara tanpa isu pendidikan",
-   "disemak": true,
-   "hiburan": false,
-   "isi_sokong": true,
-   "lokasi": "luar"
-  },
-  {
    "tajuk": "Cuti sekolah bukan musim menghadap skrin",
    "url": "https://berita.rtm.gov.my/fokus/perspektif/senarai-berita-fokus/perspektif/senarai-artikel/cuti-sekolah-bukan-musim-menghadap-skrin/",
    "sumber": "rtm",
@@ -9358,7 +9381,7 @@
   },
   {
    "tajuk": "KPT janji bantu misi pertahan kejuaraan di Kemboja",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXNQTmdxMEItVmV2a2lwRUhmRlVjcXFVWER5NC1DTlFaN2hGMXZOSFFFa3ZpYnhWS1NBS2tUSkpDNy1sTEJfemI1UUIxVUZCUjlmNHh2cmpuX1doVVlvR2hlNmVFS0VrV1dWaTVFWlhxbDlhczA0UnZ1V1RPZlVQQWFPOGpCVHJhYU83X3A5Z1RweVY2MUlfRTFYVGl5QXFXajFUeEJB0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU5Ta1U1RWFXcHg0U3JseHFiVC00WDBiM0Rab3JHX1NKdm1wN1FubTd5dEdjRDRsakEtTUdVa04xVGdmN2FZRGNhSUtRdWlGeFdqZDFEWlM1NmtTTmNaYkt1U0tweTVBc3dzUi1TeGpoR1hJaFRzRm0tZXNRR0dlRGl3aGNraU85UTI4ZDRTV2lQTDhZTkx6a3FBY2pWVEwyaW1kTmFsSF8xTjRoUzBNYTJOMVh1cWZW0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-20T05:24:52Z",
    "ringkasan": "",
