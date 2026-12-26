@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-26T17:24:12Z",
+ "dikemaskini": "2026-12-26T17:26:01Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -115,8 +115,8 @@
   }
  ],
  "isu": [
+  "ec8ab41fc0ff",
   "83d7f06da45e",
-  "3587d497b4df",
   "30581b89dcfe",
   "8025ef977a46",
   "e60caae8f17f"
@@ -1242,7 +1242,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "3587d497b4df"
+   "kumpulan": "ec8ab41fc0ff"
   },
   {
    "id": "30581b89dcfe",
@@ -1337,7 +1337,7 @@
     "ipt"
    ],
    "jenis": "berita",
-   "kumpulan": "3587d497b4df"
+   "kumpulan": "ec8ab41fc0ff"
   },
   {
    "id": "e81d46ca5dbc",
@@ -1370,7 +1370,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "3587d497b4df"
+   "kumpulan": "ec8ab41fc0ff"
   },
   {
    "id": "3587d497b4df",
