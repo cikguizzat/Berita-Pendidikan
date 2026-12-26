@@ -21,7 +21,7 @@ from artikel import Pembaca
 from isu import cadangan_tarikh, jejak
 from jenis import rencana, seksyen_rencana
 from kumpulan import isu_utama, kaitkan_kpm, kumpulkan, samakan_lokasi
-from lokasi import dari_bahagian, luar_negara
+from lokasi import dari_bahagian, dari_malaysia, luar_negara
 from tapisan import BUKAN_ISU_LUAR, ISU_LUAR, KATEGORI, TIADA_SOKONGAN, bahasa, hiburan, nilai
 
 AKAR = pathlib.Path(__file__).resolve().parent.parent
@@ -218,7 +218,7 @@ def asal_luar(b, manual=False):
     if b.get("bahagian_luar") or manual:
         return "bahagian"
     if b.get("lokasi"):  # isi artikel sudah dibaca dan memberi jawapan
-        return "isi" if b["lokasi"] == "luar" else None
+        return "isi" if b["lokasi"] == "luar" and not dari_malaysia(b["ringkasan"]) else None
     return "tajuk" if luar_negara(b["tajuk"], b["ringkasan"], b["url"]) else None
 
 

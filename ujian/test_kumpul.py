@@ -316,6 +316,16 @@ class Kumpul(unittest.TestCase):
         self.assertEqual([b["tajuk"] for b in g], ["Murid tadika terima bantuan"])
         self.assertEqual([b["sebab"] for b in tolak], ["dibuang oleh pengurus"])
 
+    def test_tempat_malaysia_di_awal_berita(self):
+        from kumpul import asal_luar
+        from lokasi import lokasi_isi
+        isi = " Pelajar perlu kuasai Mandarin kerana China, Jepun dan Korea Selatan rakan dagang utama. China terbesar."
+        self.assertEqual(lokasi_isi("Pelajar perlu kuasai bahasa", "Kuala Lumpur:" + isi), "my")
+        self.assertEqual(lokasi_isi("Pelajar perlu kuasai bahasa", "Beijing:" + isi), "luar")
+        b = {"sumber": "hmetro", "tajuk": "Pelajar perlu kuasai bahasa", "url": "https://x", "lokasi": "luar"}
+        self.assertIsNone(asal_luar({**b, "ringkasan": "Kuala Lumpur:" + isi}))
+        self.assertEqual(asal_luar({**b, "ringkasan": "Beijing:" + isi}), "isi")
+
     def test_rempit_tanpa_kaitan_sekolah(self):
         import tapisan
         sebab = "rempit atau lumba haram tanpa kaitan sekolah"

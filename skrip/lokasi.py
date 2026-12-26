@@ -102,10 +102,18 @@ MALAYSIA_ISI = re.compile(
     r"Dewan (?:Negara|Rakyat)|Kementerian Pendidikan|MADANI|Madani|UiTM|UKM|UPM|USM|UUM|UPSI|UTeM|Bernama)\b")
 
 
+def dari_malaysia(teks):
+    """Benar jika berita bermula dengan nama tempat di Malaysia, contohnya "KUALA LUMPUR:" atau "Kuala Lumpur:"."""
+    m = TARIKH_TEMPAT.match(teks)
+    return bool(m and TEMPAT_MALAYSIA.fullmatch(m[1].strip()))
+
+
 def lokasi_isi(tajuk, isi, seksyen=()):
     """Tentukan lokasi daripada isi artikel: "luar", "my", atau None jika tiada petunjuk yang cukup."""
     if any(k.strip().lower() in BAHAGIAN_NAMA for k in seksyen):
         return "luar"
+    if dari_malaysia(isi):
+        return "my"
     asing = len(ASING.findall(isi)) + len(ASING_KHAS.findall(isi))
     malaysia = len(TEMPAT_MALAYSIA.findall(isi)) + len(MALAYSIA_ISI.findall(isi))
     m = TARIKH_TEMPAT.match(isi)
