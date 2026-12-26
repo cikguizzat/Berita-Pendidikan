@@ -2,6 +2,114 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "1161784b08e4",
+   "tajuk": "Parents must ensure children stay in school despite hardship, says Johari Ghani",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1606447/parents-must-ensure-children-stay-school-despite-hardship-says-johari",
+   "sumber": "nst",
+   "masa": "2026-12-26T04:39:28Z",
+   "ringkasan": "KUALA LUMPUR: Parents must ensure their children continue going to school, no matter how difficult their financial circumstances, says Titiwangsa member of Parliament Datuk Seri Johari Abdul Ghani.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "a96922695c39",
+   "tajuk": "Hadiahkan anak buku sempena cuti sekolah – Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXNPMjJXVm0wM29na0RWZ05QNFlWS1hOQ0tkTHQtYlp4Y1N1LXRUbm4wQWFPZ3o0WmMzMHJKRWFaa1o4TG9IVU9KX00weFVScXpqTVNYaDBKTThxWnVLc09RTUpkbEQwVDFXYnNrbmNRR0ZyZE5ycXJtWFd6Y3pWZlBScC13T3dZNEVRZG9rOA?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-26T04:27:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "0b51992867c2",
+   "tajuk": "[KOLUMNIS] Pengalaman mahasiswa bermakna bermula di Kolej Kediaman",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUpleVUtWTN4cExCUk5ueU9wYVhNUU9XVUNNMk14cDZ6LVEtbFY1ZVVPQWtLU2MxT3IySlJtcWVmSXp4WUJVdk15VGtvclpFV2NMdjlNUXdFNkQ0SEhWU3phZFQyLVM4RkdjNUNXQVpFVVctUjJyblZocHBNb0tKLVRTdU80YjFidFk5dlFTZ28zdndhQ2VFdGJFaWhNMjdpdkhha05QZ0hwNW41bHc?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-26T04:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "rencana"
+  },
+  {
+   "id": "ec8ab41fc0ff",
+   "tajuk": "Urusan KPT berjalan seperti biasa",
+   "url": "https://www.utusan.com.my/nasional/2026/12/urusan-kpt-berjalan-seperti-biasa/",
+   "sumber": "utusan",
+   "masa": "2026-12-26T03:57:36Z",
+   "ringkasan": "AYER KEROH: Urusan Kementerian Pendidikan Tinggi (KPT) berjalan seperti biasa meskipun belum ada ketetapan berhubung kedudukan menteri.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "ec8ab41fc0ff"
+  },
+  {
+   "id": "c6e90198551d",
+   "tajuk": "Higher Education Ministry ops unaffected by uncertainty over minister's position, says Adam Adli",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQmowQTA0eFFpNWFIMk1pTmNYeWxQMm41bjZtRkZyTVR4c2VXRGthQVd0eFUwbWVfRThHWTQ3azZ6Ykx4cXQwUmF6OXd6RkVVZ1NoaGNkUmpwbEJVNHlxY2ctajVQQkVpLXlsclh3ZDh3Wi1KRFdUYkhCald2VFBlazBkcmdHLUJ1NC1sZlgzMzg2Wl96d2JVeXJuLU44dEVZVEhadnNlclU4M3ZiZTUyX0h3Zks4WnM5aHVaZ3E5Nm05eVRpZ1dVWXJfT0xEZWdtLWttYmlMSm9ndlVvSEVJTQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-26T03:57:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "kumpulan": "3587d497b4df"
+  },
+  {
+   "id": "e81d46ca5dbc",
+   "tajuk": "Pemecatan pensyarah UTeM: Adam arah pertemuan pengurusan universiti, pihak berkaitan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/pemecatan-pensyarah-utem-adam-arah-pertemuan-pengurusan-universiti-pihak-berkaitan/",
+   "sumber": "rtm",
+   "masa": "2026-12-26T03:55:38Z",
+   "ringkasan": "BATU BERENDAM, 26 Disember – Isu pemecatan lima pensyarah Universiti Teknikal Malaysia Melaka (UTeM) tidak seharusnya dipolitikkan oleh mana-mana pihak, sebaliknya perlu ditangani mengikut prosedur dan prinsip keadilan.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "6d6d90d2b962",
+   "tajuk": "Higher Education Ministry running as usual despite uncertainty over minister’s position, says Adam Adli",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/26/higher-education-ministry-running-as-usual-despite-uncertainty-over-ministers-position-says-adam-adli/248522",
+   "sumber": "malaymail",
+   "masa": "2026-12-26T03:50:00Z",
+   "ringkasan": "AYER KEROH, Dec 26 — Higher Education Ministry (MOHE) operations are continuing as usual despite the uncertainty surrounding the minister’s position, said Deputy Higher Education Minister Adam Adli Abd Halim.",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "3587d497b4df"
+  },
+  {
    "id": "3587d497b4df",
    "tajuk": "RM1 juta perkasa pendidikan di Hang Tuah Jaya",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/rm1-juta-perkasa-pendidikan-di-hang-tuah-jaya/",
@@ -28,7 +136,8 @@
    "kategori": [
     "ipt"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "ec8ab41fc0ff"
   },
   {
    "id": "a155170673d9",
