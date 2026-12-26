@@ -2,6 +2,22 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "d470c47451fa",
+   "tajuk": "Sabah landfill fire burns into 10th day, air quality near Kota Kinabalu Polytechnic unhealthy",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/26/sabah-landfill-fire-burns-into-10th-day-air-quality-near-kota-kinabalu-polytechnic-unhealthy/248505",
+   "sumber": "malaymail",
+   "masa": "2026-12-26T01:22:00Z",
+   "ringkasan": "KOTA KINABALU, Dec 26 — Firefighting operations at the Kayu Madang landfill site entered the 10th day today, with 2.1 acres of land still ablaze out of the 21 acres affected by the fire.",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
    "id": "63b1049fb999",
    "tajuk": "Empat pelajar perempuan usia 14 tahun ditahan sertai lumba haram",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453048/empat-pelajar-perempuan-usia-14-tahun-ditahan-sertai-lumba-haram",
@@ -1988,9 +2004,9 @@
    "jenis": "berita"
   },
   {
-   "id": "18163cd39e63",
+   "id": "9c1026ed2598",
    "tajuk": "Remaja berhenti sekolah demi jaga adik-adik selepas bapa sakit dibantu sambung belajar",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbV9oeGo5blNXdzNEc2pMMUdmYTJWcWIzNUFQNVZNMElhLVdEM0FfcGEyb0k1QTZPWDR4UHNLaDZhdmRodXBYcjVjdEZsLUU5OW1FS0Y4a2w2MENaQ05FRDBEYTRVdmxJZE96V240OW5nbmh4T2FKeDZpOE94WTNyX0JWc1RRbWpjdElVc2gtbEFkMVlvN2lEajVZWllKYWpzclBmejlSUGVKR2dfc0ZFMWtfc1plazZsUlItVWV30gHDAUFVX3lxTE0xTFBBTDlLc2FkUDAtVlhoMk5CRi0xb3UxQWQwVlZzcmttRFRFaTZVNnBKLXd1WGVEZklSSUF1RDh1N1RZU3NaRkNPYUNrM0JqRkZNMmJ2dkxuanFXNVFfMm9kaFZkNzVrWUFOUEZIbG45dGQ4YWdzcTF6VVg4WWZWazRoRTVhYTcxSUg0c3FGUnRWdmVqMTR1VEtaaFhHQk1OMGZpZk1IeHhUcl8xaVVJTkxxZlZ3X25MVGtkdXg1czF3RQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVE1ZlAwNEx1M3pITG9ENDF2NWxzSVNtbk1RN0QyLU9rVTNmWEVIc2RPYWMtRUgxUEwtSzdTMlRXQXk5SHB3a1piX2piSzZuMWwzc1NMZi1oRFBnWGdjMVdGOTZRdkVTMmJNMGJJbzVJZi03QmRfaldEMGM5SEtvVDJpLWNmYnc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-22T02:20:04Z",
    "ringkasan": "",
