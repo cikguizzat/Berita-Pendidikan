@@ -1,8 +1,10 @@
 {
- "dikemaskini": "2026-12-26T00:41:32Z",
+ "dikemaskini": "2026-12-26T01:26:08Z",
  "suapan": {
-  "berjaya": 71,
-  "gagal": []
+  "berjaya": 70,
+  "gagal": [
+   "Google News Harian Metro 3"
+  ]
  },
  "sumber": [
   {
@@ -838,6 +840,25 @@
  ],
  "berita": [
   {
+   "id": "63b1049fb999",
+   "tajuk": "Empat pelajar perempuan usia 14 tahun ditahan sertai lumba haram",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453048/empat-pelajar-perempuan-usia-14-tahun-ditahan-sertai-lumba-haram",
+   "sumber": "hmetro",
+   "masa": "2026-12-26T01:11:39Z",
+   "ringkasan": "Kota Bharu: Sanggup menunggang motosikal sejauh puluhan kilometer dari Tanah Merah ke bandar ini semata-mata untuk menyertai perlumbaan haram.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "63b1049fb999"
+  },
+  {
    "id": "527e58e084bf",
    "tajuk": "4 pelajar 14 tahun kes pertama remaja perempuan ditahan merempit di Kelantan - JPJ",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1775971/4-pelajar-14-tahun-kes-pertama-remaja-perempuan-ditahan-merempit-di",
@@ -852,7 +873,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "63b1049fb999"
   },
   {
    "id": "bfa90c24bd30",
