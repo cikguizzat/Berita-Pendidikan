@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-26T05:41:20Z",
+ "dikemaskini": "2026-12-26T06:35:30Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 311
+   "bil": 310
   },
   {
    "bulan": "2026-11",
@@ -119,7 +119,7 @@
   "8025ef977a46",
   "352d9c49ce01",
   "28287ba2dfda",
-  "287f019021f6"
+  "54eaea04a371"
  ],
  "jejak": [
   {
@@ -962,20 +962,6 @@
    "kumpulan": "3587d497b4df"
   },
   {
-   "id": "cc5c5b22b6ef",
-   "tajuk": "Urusan KPT Beroperasi Seperti Biasa - Adam Adli",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85cVdaeXJBUWlVWVViR2U4M2JYdUFHOFNEY0tNa1RUa3RmNzQ1SHdlLWNMNXZhb2JqUFdFRXM1SnZoMVhzMUh2SUFFYzJIMXJMZ3BLa3Y2bi10QQ?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-26T02:58:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "ipt"
-   ],
-   "jenis": "berita",
-   "kumpulan": "ec8ab41fc0ff"
-  },
-  {
    "id": "b0b42ce9b59c",
    "tajuk": "PUSAT KHIDMAT RAKYAT PARLIMEN HANG TUAH JAYA PERUNTUK RM1 JUTA BAGI SEKTOR PENDIDIKAN",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoRG1lcFd5emdJczJJTXBibG9lU0c5STd3cC15UEQwQVIybFRmalpMd3pKWjFQQ01EanE0RE5nRi10RTRiQklwSE5YMURGa0kyMFM1UnB2Z3RiNm91cXc?oc=5",
@@ -1005,36 +991,34 @@
    "kumpulan": "3587d497b4df"
   },
   {
-   "id": "8d29094144f0",
+   "id": "22f3ccf13437",
    "tajuk": "Lembaga Peperiksaan cari individu semak kertas SPM di tempat awam",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTU5keFk1blBmUzNDMW1jOEEtVDg3bktlVE5jWE9maFdjZk8yd05pSG5YQkdJNzExM2FNZTViZ3JWcXRla2ZnMEprbHZZRDVxblFsNUd6YnYtbHFTdkwyc0RqcVpkczdqOTZsQW9xdlNJeEdYT1pxYUtST011cTBDRTg3Z3BaSml1bHFvLTVQVlVpWUVDUkhLWTBuUVNIZThFM1g1Mg?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/26/lembaga-peperiksaan-cari-individu-semak-kertas-spm-di-tempat-awam/",
    "sumber": "kosmo",
-   "masa": "2026-12-26T02:41:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-26T02:41:33Z",
+   "ringkasan": "PETALING JAYA – Tindakan seorang indvidu yang memuat naik sekeping gambar sedang memeriksa kertas Sijil Pelajaran Malaysia (SPM) mengundang padah apabila hantaran tersebut mendapat perhatian pihak Lembaga Peperiksaan…",
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
    ],
-   "jenis": "berita"
-  },
-  {
-   "id": "287f019021f6",
-   "tajuk": "Empat pelajar perempuan ditahan jadi mat rempit",
-   "url": "https://www.kosmo.com.my/2026/12/26/empat-pelajar-perempuan-ditahan-jadi-mat-rempit/",
-   "sumber": "kosmo",
-   "masa": "2026-12-26T02:03:00Z",
-   "ringkasan": "KOTA BHARU – Empat pelajar perempuan berusia 14 tahun sanggup menunggang motosikal sejauh puluhan kilometer dari Tanah Merah ke bandar ini semata-mata untuk menyertai perlumbaan haram sebelum ditahan Jabatan…",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "keselamatan"
-   ],
    "jenis": "berita",
    "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "my",
-   "utama": true,
-   "kumpulan": "287f019021f6"
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "5c49782794fc",
+   "tajuk": "Urusan KPT Beroperasi Seperti Biasa - Adam Adli",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWh2V0laRmc4SThmdjlpM1NKRnVyU1NjVUM3dVpxZkl2MG9mbnFVVDRhNDdZZUpScXkxbTJOdkxPc2lqblpjMGRJYUsyS0lEUUpHLUpqeFVtMDBXN3pySlB2emdWYU1ES0p6Wkp5eG1Ybmpnem1OOFBGZzloZVZJaGdUU2d5ejJXaWhpOEJ1dDJ5VV8za2d4cmt5aWZTZXhHVVF5SHY2dG9UalU?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T02:34:58Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "kumpulan": "ec8ab41fc0ff"
   },
   {
    "id": "d470c47451fa",
@@ -1051,42 +1035,6 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my"
-  },
-  {
-   "id": "63b1049fb999",
-   "tajuk": "Empat pelajar perempuan usia 14 tahun ditahan sertai lumba haram",
-   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453048/empat-pelajar-perempuan-usia-14-tahun-ditahan-sertai-lumba-haram",
-   "sumber": "hmetro",
-   "masa": "2026-12-26T01:11:39Z",
-   "ringkasan": "Kota Bharu: Sanggup menunggang motosikal sejauh puluhan kilometer dari Tanah Merah ke bandar ini semata-mata untuk menyertai perlumbaan haram.",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "keselamatan"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "287f019021f6"
-  },
-  {
-   "id": "527e58e084bf",
-   "tajuk": "4 pelajar 14 tahun kes pertama remaja perempuan ditahan merempit di Kelantan - JPJ",
-   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1775971/4-pelajar-14-tahun-kes-pertama-remaja-perempuan-ditahan-merempit-di",
-   "sumber": "bharian",
-   "masa": "2026-12-26T00:27:56Z",
-   "ringkasan": "KOTA BHARU: Empat pelajar perempuan berusia 14 tahun sanggup menunggang motosikal sejauh puluhan kilometer dari Tanah Merah ke bandar ini semata-mata untuk menyertai perlumbaan haram, sebelum ditahan Jabatan…",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "keselamatan"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "287f019021f6"
   },
   {
    "id": "bfa90c24bd30",
@@ -7501,9 +7449,9 @@
    "jenis": "berita"
   },
   {
-   "id": "bc088d0532c8",
+   "id": "9d0663ae7395",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -7676,9 +7624,9 @@
    "jenis": "berita"
   },
   {
-   "id": "29caf0664912",
+   "id": "b3e537d7fa62",
    "tajuk": "Murid bukan setakat perlu cemerlang peperiksaan, bahkan robotik, teknologi antarabangsa",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWVzZDJCWDZMdnZhTVZfN0I3UVVoNE44alJLOU95UjI2b1FQVXF5QjVXaWVsbDVjeGtQZ05BS1RtRDdZV3AzQUdtZmVuUlBOcVEwUzJSX1REQm9OS3JHNWVMdWc0TUoxT0psdHBHTjJHRHZSYnowZURod2NVbGYwY2JROVU2SU1FQmdQbW02TC1YTGFVajZ0WUlydGtfTVR2dzhIc0htRUFEaWEzTUhJaENNTk5hS3ZyOWFiSDRyb2HSAcYBQVVfeXFMTW1Ta3puNkVKZDZrR3ZTMzFfcHhLQjl2S0N5VTkyY3pWZEZqLTZnSXFKZ25LajFWTHVxV0VtUUhSTnd1b1FxSlN4djRINjRYX3AxRzF3V1paNzFrdTFrcmhjQmNWaHdwZlpBMlNkb2RILXQ0X1Z0QUJjU2owa3BlMWM1M3NPbWJmdHZ3Ym11bFBYUGtlQzVkeUIxVVN0S3dBd3lKYk5Jbm1CWkxpZExDbi16bjVrR3QycFl6RmJPM1RBSk1oaWlB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUURRQV9Zb2RiMXRpN0UxOXRIdWlMd3k3b1BOMW1sNnZEbVRUeUJBc1FaMnR1aFBnTENodDNpaDRMREhZcVlyTFJ2OXhiNlhKQTZhcGEyTkl1WE84T2RxXzJyeGJ5TXk4ZXE3dU5Sd2ptZlRoZUpDblhCWng5Q2hud1EwNlhJNzUxWWJhdWhMRnZYbFhRUThkeVctSXJlUG5LR1VidFZ5UXRDY2htdnZxMmlhbkhyS1FIalJza1dfSTRYcEtOVHY3OUlzMXF6OG9veEc40gHGAUFVX3lxTE1tU2t6bjZFSmQ2a0d2UzMxX3B4S0I5dktDeVU5MmN6VmRGai02Z0lxSmduS2oxVkx1cVdFbVFIUk53dW9RcUpTeHY0SDY0WF9wMUcxd1daWjcxa3Uxa3JoY0JjVmh3cGZaQTJTZG9kSC10NF9WdEFCY1NqMGtwZTFjNTNzT21iZnR2d2JtdWxQWFBrZUM1ZHlCMVVTdEt3QXd5SmJOSW5tQlpMaWRMQ24tem41a0d0MnBZekZiTzNUQUpNaGlpQQ?oc=5",
    "sumber": "bharian",
    "masa": "2026-11-26T08:00:00Z",
    "ringkasan": "",
@@ -8352,6 +8300,39 @@
    "ringkasan": "SAUDARA PENGARANG “Sekejap lagi, mak. Video ini belum habis.” Lima minit diberikan. Namun, apabila ibu kembali menjenguk ke ruang tamu, video tadi sudah lama tamat. Anak sedang menonton video lain, manakala telefon…",
    "sebab": "hanya menyebut cuti sekolah",
    "hiburan": false
+  },
+  {
+   "tajuk": "Empat pelajar perempuan ditahan jadi mat rempit",
+   "url": "https://www.kosmo.com.my/2026/12/26/empat-pelajar-perempuan-ditahan-jadi-mat-rempit/",
+   "sumber": "kosmo",
+   "masa": "2026-12-26T02:03:00Z",
+   "ringkasan": "KOTA BHARU – Empat pelajar perempuan berusia 14 tahun sanggup menunggang motosikal sejauh puluhan kilometer dari Tanah Merah ke bandar ini semata-mata untuk menyertai perlumbaan haram sebelum ditahan Jabatan…",
+   "sebab": "dibuang oleh pengurus",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "tajuk": "Empat pelajar perempuan usia 14 tahun ditahan sertai lumba haram",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453048/empat-pelajar-perempuan-usia-14-tahun-ditahan-sertai-lumba-haram",
+   "sumber": "hmetro",
+   "masa": "2026-12-26T01:11:39Z",
+   "ringkasan": "Kota Bharu: Sanggup menunggang motosikal sejauh puluhan kilometer dari Tanah Merah ke bandar ini semata-mata untuk menyertai perlumbaan haram.",
+   "sebab": "dibuang oleh pengurus",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "tajuk": "4 pelajar 14 tahun kes pertama remaja perempuan ditahan merempit di Kelantan - JPJ",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1775971/4-pelajar-14-tahun-kes-pertama-remaja-perempuan-ditahan-merempit-di",
+   "sumber": "bharian",
+   "masa": "2026-12-26T00:27:56Z",
+   "ringkasan": "KOTA BHARU: Empat pelajar perempuan berusia 14 tahun sanggup menunggang motosikal sejauh puluhan kilometer dari Tanah Merah ke bandar ini semata-mata untuk menyertai perlumbaan haram, sebelum ditahan Jabatan…",
+   "sebab": "dibuang oleh pengurus",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
   },
   {
    "tajuk": "Manfaat cuti sekolah untuk didik anak - PM Anwar",
@@ -9158,7 +9139,7 @@
   },
   {
    "tajuk": "KPT janji bantu misi pertahan kejuaraan di Kemboja",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXNQTmdxMEItVmV2a2lwRUhmRlVjcXFVWER5NC1DTlFaN2hGMXZOSFFFa3ZpYnhWS1NBS2tUSkpDNy1sTEJfemI1UUIxVUZCUjlmNHh2cmpuX1doVVlvR2hlNmVFS0VrV1dWaTVFWlhxbDlhczA0UnZ1V1RPZlVQQWFPOGpCVHJhYU83X3A5Z1RweVY2MUlfRTFYVGl5QXFXajFUeEJB0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU5Ta1U1RWFXcHg0U3JseHFiVC00WDBiM0Rab3JHX1NKdm1wN1FubTd5dEdjRDRsakEtTUdVa04xVGdmN2FZRGNhSUtRdWlGeFdqZDFEWlM1NmtTTmNaYkt1U0tweTVBc3dzUi1TeGpoR1hJaFRzRm0tZXNRR0dlRGl3aGNraU85UTI4ZDRTV2lQTDhZTkx6a3FBY2pWVEwyaW1kTmFsSF8xTjRoUzBNYTJOMVh1cWZW0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-20T05:24:52Z",
    "ringkasan": "",
@@ -9231,7 +9212,7 @@
   },
   {
    "tajuk": "Pelajar dakwa diperdaya jadi orang tengah sindiket tipu tiket konsert",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcGVrZWhIV25iNlprUGY4dm9FVWVZNmRjQ3RFa2FrRkFuQk4tYUNYTFhGZDU5OG91b291TXUyMHZlNUpaTEVOb2ZQSEI3YkphZU9RN3ZnODhMS0czMzV3U3J2UUpQbk5YcG9Oc295SDhQalgzR212RmxpZy1mWXpqYldmMmhTWllQazhwVlNGWkNRRE5Pa2hkR191bmZNcHpVcTlmWkhqNlA1aGZzRHV0eE1POW44VWc1OEVGbVpzdl_SAcYBQVVfeXFMT1lrM2x4Rm5FZl95U2ZpZFVPZ2tFWXBwblNqN0xSWFN6UjJ3MURmemJYcjB5WUdqeFc5NU1aX3FzdTMxTjhpRDU4amNFbnQwQkJuQWNlRVhHT2VsMG9KRFR6YlBDWHZnWnRIbzRJWkRnR1F3TlpoOFF6cGVvclQ3aFczLUIyZ0doUmpCU0tndTZZUWU0ZXV2X2VPdkM0eGtaMzZpdlBvcndDelhwYUhzQS11Zk90OGdaZks1aGJwM0w2QlRXamtn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd2J2NjN2VHQ1Y3FpV1JwcmtfYWkyWHZfVmpMMnh6YTk5UHc5QVJEbldIdVJoMVp2UHkyazJpTU5OSjlzeUFPaWFMV1JWMWRyTUFlTnF2bjU2VzJRbnl1WGgxN2JPeEs4TUxpam9YU1QtV3NsdXlfWGdVQktxQy1RTUNvdDVGcXd2LURLSXlFNlA2emw5SU8ydmJiOVUyS2xBMU9KVzI1Nk9iVzV3X2R4Q1p5bnFSMEktdGlsTDE2Z0tSa3B4d19kQ3gzVndIX3JjeVFZ0gHGAUFVX3lxTE9ZazNseEZuRWZfeVNmaWRVT2drRVlwcG5TajdMUlhTelIydzFEZnpiWHIweVlHanhXOTVNWl9xc3UzMU44aUQ1OGpjRW50MEJCbkFjZUVYR09lbDBvSkRUemJQQ1h2Z1p0SG80SVpEZ0dRd05aaDhRenBlb3JUN2hXMy1CMmdHaFJqQlNLZ3U2WVFlNGV1dl9lT3ZDNHhrWjM2aXZQb3J3Q3pYcGFIc0EtdWZPdDhnWmZLNWhicDNMNkJUV2prZw?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-19T06:55:30Z",
    "ringkasan": "",

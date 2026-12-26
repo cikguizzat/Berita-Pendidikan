@@ -126,20 +126,6 @@
    "kumpulan": "3587d497b4df"
   },
   {
-   "id": "cc5c5b22b6ef",
-   "tajuk": "Urusan KPT Beroperasi Seperti Biasa - Adam Adli",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85cVdaeXJBUWlVWVViR2U4M2JYdUFHOFNEY0tNa1RUa3RmNzQ1SHdlLWNMNXZhb2JqUFdFRXM1SnZoMVhzMUh2SUFFYzJIMXJMZ3BLa3Y2bi10QQ?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-26T02:58:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "ipt"
-   ],
-   "jenis": "berita",
-   "kumpulan": "ec8ab41fc0ff"
-  },
-  {
    "id": "b0b42ce9b59c",
    "tajuk": "PUSAT KHIDMAT RAKYAT PARLIMEN HANG TUAH JAYA PERUNTUK RM1 JUTA BAGI SEKTOR PENDIDIKAN",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoRG1lcFd5emdJczJJTXBibG9lU0c5STd3cC15UEQwQVIybFRmalpMd3pKWjFQQ01EanE0RE5nRi10RTRiQklwSE5YMURGa0kyMFM1UnB2Z3RiNm91cXc?oc=5",
@@ -169,36 +155,34 @@
    "kumpulan": "3587d497b4df"
   },
   {
-   "id": "8d29094144f0",
+   "id": "22f3ccf13437",
    "tajuk": "Lembaga Peperiksaan cari individu semak kertas SPM di tempat awam",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTU5keFk1blBmUzNDMW1jOEEtVDg3bktlVE5jWE9maFdjZk8yd05pSG5YQkdJNzExM2FNZTViZ3JWcXRla2ZnMEprbHZZRDVxblFsNUd6YnYtbHFTdkwyc0RqcVpkczdqOTZsQW9xdlNJeEdYT1pxYUtST011cTBDRTg3Z3BaSml1bHFvLTVQVlVpWUVDUkhLWTBuUVNIZThFM1g1Mg?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/26/lembaga-peperiksaan-cari-individu-semak-kertas-spm-di-tempat-awam/",
    "sumber": "kosmo",
-   "masa": "2026-12-26T02:41:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-26T02:41:33Z",
+   "ringkasan": "PETALING JAYA – Tindakan seorang indvidu yang memuat naik sekeping gambar sedang memeriksa kertas Sijil Pelajaran Malaysia (SPM) mengundang padah apabila hantaran tersebut mendapat perhatian pihak Lembaga Peperiksaan…",
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
    ],
-   "jenis": "berita"
-  },
-  {
-   "id": "287f019021f6",
-   "tajuk": "Empat pelajar perempuan ditahan jadi mat rempit",
-   "url": "https://www.kosmo.com.my/2026/12/26/empat-pelajar-perempuan-ditahan-jadi-mat-rempit/",
-   "sumber": "kosmo",
-   "masa": "2026-12-26T02:03:00Z",
-   "ringkasan": "KOTA BHARU – Empat pelajar perempuan berusia 14 tahun sanggup menunggang motosikal sejauh puluhan kilometer dari Tanah Merah ke bandar ini semata-mata untuk menyertai perlumbaan haram sebelum ditahan Jabatan…",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "keselamatan"
-   ],
    "jenis": "berita",
    "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "my",
-   "utama": true,
-   "kumpulan": "287f019021f6"
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "5c49782794fc",
+   "tajuk": "Urusan KPT Beroperasi Seperti Biasa - Adam Adli",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWh2V0laRmc4SThmdjlpM1NKRnVyU1NjVUM3dVpxZkl2MG9mbnFVVDRhNDdZZUpScXkxbTJOdkxPc2lqblpjMGRJYUsyS0lEUUpHLUpqeFVtMDBXN3pySlB2emdWYU1ES0p6Wkp5eG1Ybmpnem1OOFBGZzloZVZJaGdUU2d5ejJXaWhpOEJ1dDJ5VV8za2d4cmt5aWZTZXhHVVF5SHY2dG9UalU?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T02:34:58Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "kumpulan": "ec8ab41fc0ff"
   },
   {
    "id": "d470c47451fa",
@@ -215,42 +199,6 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my"
-  },
-  {
-   "id": "63b1049fb999",
-   "tajuk": "Empat pelajar perempuan usia 14 tahun ditahan sertai lumba haram",
-   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453048/empat-pelajar-perempuan-usia-14-tahun-ditahan-sertai-lumba-haram",
-   "sumber": "hmetro",
-   "masa": "2026-12-26T01:11:39Z",
-   "ringkasan": "Kota Bharu: Sanggup menunggang motosikal sejauh puluhan kilometer dari Tanah Merah ke bandar ini semata-mata untuk menyertai perlumbaan haram.",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "keselamatan"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "287f019021f6"
-  },
-  {
-   "id": "527e58e084bf",
-   "tajuk": "4 pelajar 14 tahun kes pertama remaja perempuan ditahan merempit di Kelantan - JPJ",
-   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1775971/4-pelajar-14-tahun-kes-pertama-remaja-perempuan-ditahan-merempit-di",
-   "sumber": "bharian",
-   "masa": "2026-12-26T00:27:56Z",
-   "ringkasan": "KOTA BHARU: Empat pelajar perempuan berusia 14 tahun sanggup menunggang motosikal sejauh puluhan kilometer dari Tanah Merah ke bandar ini semata-mata untuk menyertai perlumbaan haram, sebelum ditahan Jabatan…",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "keselamatan"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "287f019021f6"
   },
   {
    "id": "bfa90c24bd30",
@@ -6665,9 +6613,9 @@
    "jenis": "berita"
   },
   {
-   "id": "bc088d0532c8",
+   "id": "9d0663ae7395",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
