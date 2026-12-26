@@ -1,67 +1,8 @@
 {
- "dikemaskini": "2026-12-26T22:54:41Z",
+ "dikemaskini": "2026-12-26T23:17:30Z",
  "suapan": {
-  "berjaya": 13,
-  "gagal": [
-   "Google News KPT 1",
-   "Google News KPT 2",
-   "Google News KPT 3",
-   "Google News Bernama 1",
-   "Google News Bernama 2",
-   "Google News Bernama 3",
-   "Google News Berita RTM 1",
-   "Google News Berita RTM 2",
-   "Google News Berita RTM 3",
-   "Google News Berita Harian 1",
-   "Google News Berita Harian 2",
-   "Google News Berita Harian 3",
-   "Google News Harian Metro 1",
-   "Google News Harian Metro 2",
-   "Google News Harian Metro 3",
-   "Google News Sinar Harian 1",
-   "Google News Sinar Harian 2",
-   "Google News Sinar Harian 3",
-   "Google News Utusan Malaysia 1",
-   "Google News Utusan Malaysia 2",
-   "Google News Utusan Malaysia 3",
-   "Google News Kosmo 1",
-   "Google News Kosmo 2",
-   "Google News Kosmo 3",
-   "Google News Astro Awani 1",
-   "Google News Astro Awani 2",
-   "Google News Astro Awani 3",
-   "Google News The Star 1",
-   "Google News The Star 2",
-   "Google News New Straits Times 1",
-   "Google News New Straits Times 2",
-   "Google News Malay Mail 1",
-   "Google News Malay Mail 2",
-   "Tanda luar thestar.com.my/aseanplus",
-   "Tanda luar thestar.com.my/news/world",
-   "Tanda luar malaymail.com/news/world",
-   "Tanda luar nst.com.my/world",
-   "Tanda luar astroawani.com/berita-dunia",
-   "Tanda luar utusan.com.my/luar-negara",
-   "Tanda luar bharian.com.my/dunia",
-   "Tanda luar hmetro.com.my/global",
-   "Tanda rencana thestar.com.my/opinion",
-   "Tanda rencana nst.com.my/opinion",
-   "Tanda rencana malaymail.com/news/what-you-think",
-   "Tanda rencana bharian.com.my/rencana",
-   "Tanda rencana hmetro.com.my/rencana",
-   "Tanda rencana hmetro.com.my/addin",
-   "Tanda rencana utusan.com.my/rencana",
-   "Tanda rencana berita.rtm.gov.my/fokus/perspektif",
-   "Tanda rencana sinarharian.com.my/suara-sinar",
-   "Tanda rencana astroawani.com/kolumnis",
-   "Google News penulis site:utusan.com.my",
-   "Google News penulis site:sinarharian.com.my OR site:astroawani.com",
-   "Google News penulis site:bharian.com.my OR site:hmetro.com.my OR site:nst.com.my",
-   "Google News penulis site:berita.rtm.gov.my OR site:bernama.com OR site:utusan.com.my",
-   "Google News penulis site:malaymail.com",
-   "Google News khas 1",
-   "Google News khas 2"
-  ]
+  "berjaya": 71,
+  "gagal": []
  },
  "sumber": [
   {
@@ -166,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 323
+   "bil": 325
   },
   {
    "bulan": "2026-11",
@@ -185,7 +126,7 @@
    "id": "kebocoran-spm",
    "tajuk": "Kebocoran kertas SPM 2026",
    "terang": "Dakwaan kebocoran soalan, kes mahkamah dan peperiksaan yang dijadualkan semula.",
-   "laporan": 54,
+   "laporan": 55,
    "portal": 12,
    "hari": [
     {
@@ -488,7 +429,7 @@
        "lain": []
       }
      ],
-     "lagi": 2
+     "lagi": 3
     },
     {
      "tarikh": "2026-12-02",
@@ -865,34 +806,7 @@
    "rencana": []
   }
  ],
- "gabungan_ragu": [
-  [
-   [
-    "54eaea04a371",
-    "449f66c62633"
-   ],
-   [
-    "2f9c040d707a"
-   ]
-  ],
-  [
-   [
-    "c815fab47ba8",
-    "bba818bb2943"
-   ],
-   [
-    "c2c4d6122f3d"
-   ]
-  ],
-  [
-   [
-    "f5d2ea293917"
-   ],
-   [
-    "25458303342f"
-   ]
-  ]
- ],
+ "gabungan_ragu": [],
  "cadangan_tarikh": [
   {
    "tajuk": "Bantuan awal persekolahan mula diagihkan 4 Januari 2027",
@@ -2469,9 +2383,9 @@
    "jenis": "berita"
   },
   {
-   "id": "df8104b712c5",
-   "tajuk": "FINCO SALUR LEBIH RM123,000 KEPADA 26 SEKOLAH MENERUSI GERAN KESIAPSIAGAAN BANJIR 2026",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zUldVeWN1T2tKUzdEWXVGbGVXZmJHTHJnTG9iZ1BFWDhPZk9OYTZLRkR6WU55NG1NNVFrNkFfTFdGaHA1NnNBdWRsc1lvY2VpWFBNNTFnLVQ?oc=5",
+   "id": "03439c99fbe7",
+   "tajuk": "FINCO Salur Lebih RM123,000 Kepada 26 Sekolah Menerusi Geran Kesiapsiagaan Banjir 2026",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lVERmUFdicnFQMXp5VHpNRnVidXRyUm12dTJrbTc3R0hfLXAwYXRJOXRMQVVMR3J5LUhocDBjM3lQWExfTE5kVzZqdEkwT181QmhXWlVRN1U?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-23T14:54:00Z",
    "ringkasan": "",
@@ -2935,6 +2849,19 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false
+  },
+  {
+   "id": "cf25c394aa8e",
+   "tajuk": "MoHE - Search - Results from #260",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCT29yRTlMbFNNMzExMnhYVHR5MGs4ZXRnc2Fia2pKQnNRN0xPczQ4VHFqcERzQXpraE5YOVlnZVgtN3FTVUZqbG5UZkhsVDlGT2xOWFNWanVMdl9JdWc?oc=5",
+   "sumber": "kpt",
+   "masa": "2026-12-23T03:32:59Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "a235c4878aa3",
@@ -7949,6 +7876,20 @@
    "tanpa_jam": true
   },
   {
+   "id": "3445e0e13e6a",
+   "tajuk": "Melaka Cadang Guna AI Pada CCTV Bilik Kebal, Elak Kebocoran Kertas Peperiksaan",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82Y3dkZjNkTmo4TENZbVV6S21yTnRuY1NzY1RBT0p0WDhSQzdnWGVNQVVTd1ZtdVRHOHUzbkNwWjVzTmhqRURQQzBoa2tyenVNMl9kVlhqWnQ0MmstVnc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-03T08:38:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "9a925d8a2e9a",
    "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
@@ -9706,7 +9647,7 @@
   },
   {
    "tajuk": "KPT janji bantu misi pertahan kejuaraan di Kemboja",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXNQTmdxMEItVmV2a2lwRUhmRlVjcXFVWER5NC1DTlFaN2hGMXZOSFFFa3ZpYnhWS1NBS2tUSkpDNy1sTEJfemI1UUIxVUZCUjlmNHh2cmpuX1doVVlvR2hlNmVFS0VrV1dWaTVFWlhxbDlhczA0UnZ1V1RPZlVQQWFPOGpCVHJhYU83X3A5Z1RweVY2MUlfRTFYVGl5QXFXajFUeEJB0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU5Ta1U1RWFXcHg0U3JseHFiVC00WDBiM0Rab3JHX1NKdm1wN1FubTd5dEdjRDRsakEtTUdVa04xVGdmN2FZRGNhSUtRdWlGeFdqZDFEWlM1NmtTTmNaYkt1U0tweTVBc3dzUi1TeGpoR1hJaFRzRm0tZXNRR0dlRGl3aGNraU85UTI4ZDRTV2lQTDhZTkx6a3FBY2pWVEwyaW1kTmFsSF8xTjRoUzBNYTJOMVh1cWZW0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-20T05:24:52Z",
    "ringkasan": "",

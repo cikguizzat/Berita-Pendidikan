@@ -1546,9 +1546,9 @@
    "jenis": "berita"
   },
   {
-   "id": "df8104b712c5",
-   "tajuk": "FINCO SALUR LEBIH RM123,000 KEPADA 26 SEKOLAH MENERUSI GERAN KESIAPSIAGAAN BANJIR 2026",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zUldVeWN1T2tKUzdEWXVGbGVXZmJHTHJnTG9iZ1BFWDhPZk9OYTZLRkR6WU55NG1NNVFrNkFfTFdGaHA1NnNBdWRsc1lvY2VpWFBNNTFnLVQ?oc=5",
+   "id": "03439c99fbe7",
+   "tajuk": "FINCO Salur Lebih RM123,000 Kepada 26 Sekolah Menerusi Geran Kesiapsiagaan Banjir 2026",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lVERmUFdicnFQMXp5VHpNRnVidXRyUm12dTJrbTc3R0hfLXAwYXRJOXRMQVVMR3J5LUhocDBjM3lQWExfTE5kVzZqdEkwT181QmhXWlVRN1U?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-23T14:54:00Z",
    "ringkasan": "",
@@ -2012,6 +2012,19 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false
+  },
+  {
+   "id": "cf25c394aa8e",
+   "tajuk": "MoHE - Search - Results from #260",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCT29yRTlMbFNNMzExMnhYVHR5MGs4ZXRnc2Fia2pKQnNRN0xPczQ4VHFqcERzQXpraE5YOVlnZVgtN3FTVUZqbG5UZkhsVDlGT2xOWFNWanVMdl9JdWc?oc=5",
+   "sumber": "kpt",
+   "masa": "2026-12-23T03:32:59Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "a235c4878aa3",
@@ -7024,6 +7037,20 @@
    ],
    "jenis": "kpm",
    "tanpa_jam": true
+  },
+  {
+   "id": "3445e0e13e6a",
+   "tajuk": "Melaka Cadang Guna AI Pada CCTV Bilik Kebal, Elak Kebocoran Kertas Peperiksaan",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82Y3dkZjNkTmo4TENZbVV6S21yTnRuY1NzY1RBT0p0WDhSQzdnWGVNQVVTd1ZtdVRHOHUzbkNwWjVzTmhqRURQQzBoa2tyenVNMl9kVlhqWnQ0MmstVnc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-03T08:38:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "9a925d8a2e9a",
