@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-26T17:22:34Z",
+ "dikemaskini": "2026-12-26T17:24:12Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 325
+   "bil": 323
   },
   {
    "bulan": "2026-11",
@@ -117,9 +117,9 @@
  "isu": [
   "83d7f06da45e",
   "3587d497b4df",
+  "30581b89dcfe",
   "8025ef977a46",
-  "e60caae8f17f",
-  "30581b89dcfe"
+  "e60caae8f17f"
  ],
  "jejak": [
   {
@@ -1274,7 +1274,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "30581b89dcfe"
   },
   {
    "id": "c6f4096b7dca",
@@ -1388,18 +1389,6 @@
    "kumpulan": "3587d497b4df"
   },
   {
-   "id": "b0b42ce9b59c",
-   "tajuk": "PUSAT KHIDMAT RAKYAT PARLIMEN HANG TUAH JAYA PERUNTUK RM1 JUTA BAGI SEKTOR PENDIDIKAN",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoRG1lcFd5emdJczJJTXBibG9lU0c5STd3cC15UEQwQVIybFRmalpMd3pKWjFQQ01EanE0RE5nRi10RTRiQklwSE5YMURGa0kyMFM1UnB2Z3RiNm91cXc?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-26T02:53:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [],
-   "jenis": "berita",
-   "kumpulan": "3587d497b4df"
-  },
-  {
    "id": "fb050f42c404",
    "tajuk": "Isu kepimpinan tidak jejas pentadbiran KPT",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/isu-kepimpinan-tidak-jejas-pentadbiran-kpt/",
@@ -1413,7 +1402,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "ec8ab41fc0ff"
   },
   {
    "id": "22f3ccf13437",
@@ -1445,6 +1435,18 @@
    ],
    "jenis": "berita",
    "kumpulan": "ec8ab41fc0ff"
+  },
+  {
+   "id": "e12b7164115c",
+   "tajuk": "Pusat Khidmat Rakyat Parlimen Hang Tuah Jaya Peruntuk RM1 Juta Bagi Sektor Pendidikan",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbURGNEh3YkZtaDMtaWRwSTlCTWhXNlNSRm1pRFhackV4TDN3bDNDTjlCUmZUVWpkTWFYaHpvTUxjemZNME9pU1BwRFVQejBRdjdKbUtuekdDVDduVTl1dHF4ckszMlVpOTA5bENIZU1rS0ZhY0tBV3l5aDc3OEJxU2pPdHA3b2VEeGxmUS1ycWs0dG9UbjJONVpEbU9fOWJZdk9zZHQzbHZTUDhSNnZsUWZHZXBqeWFRaWVSemp1MGhadUw2SXhlOW45eFctRFJGWktia2hLbjd2MlNSVWlvaw?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T02:34:54Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "berita",
+   "kumpulan": "3587d497b4df"
   },
   {
    "id": "d470c47451fa",
