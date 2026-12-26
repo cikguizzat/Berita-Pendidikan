@@ -323,8 +323,12 @@ class Kumpul(unittest.TestCase):
         senarai = [b("a", "Board seeks marker", "en"), b("b", "Lembaga cari pemeriksa kertas", "ms"), b("c", "Murid terima beg sekolah", "ms")]
         kumpulkan(senarai)
         self.assertFalse(any("kumpulan" in x for x in senarai))
-        kumpulkan(senarai, [["Board seeks marker", "Lembaga cari pemeriksa kertas", "Tajuk yang tiada"]])
-        self.assertEqual([x.get("kumpulan") for x in senarai], ["b", "b", None])  # BM menjadi laporan utama
+        kumpulkan(senarai, [["Lembaga cari pemeriksa kertas", "Board seeks marker", "Tajuk yang tiada"]])
+        self.assertEqual([x.get("kumpulan") for x in senarai], ["b", "b", None])
+        senarai[0]["ringkasan"], senarai[0]["disemak"] = "The board seeks a marker.", True
+        for pertama, lain in (("Lembaga cari pemeriksa kertas", "Board seeks marker"), ("Board seeks marker", "Lembaga cari pemeriksa kertas")):
+            kumpulkan(senarai, [[pertama, lain]])
+            self.assertEqual([x["tajuk"] for x in senarai if x.get("utama")], [pertama])
 
     def test_tempat_malaysia_di_awal_berita(self):
         from kumpul import asal_luar

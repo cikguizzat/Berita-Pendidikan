@@ -228,7 +228,8 @@ def kumpulkan(berita, gabung_manual=()):
     Purata persamaan antara dua kumpulan mesti mencapai had, dan tiada pasangan yang jauh berbeza, supaya dua
     perkembangan berlainan tidak bercantum secara berantai. Tajuk dibandingkan dahulu, kemudian isi artikel. Laporan utama ialah yang paling menyerupai majoriti
     laporan lain; BM, laporan yang ada ringkasan dan laporan yang isinya sudah dibaca diutamakan.
-    `gabung_manual`: senarai kumpulan tajuk yang pengurus tetapkan sebagai berita yang sama.
+    `gabung_manual`: senarai kumpulan tajuk yang pengurus tetapkan sebagai berita yang sama;
+    tajuk pertama menjadi laporan utama.
     """
     for b in berita:
         b.pop("kumpulan", None)
@@ -303,7 +304,8 @@ def kumpulkan(berita, gabung_manual=()):
         def wakil(i):
             return (-bool(berita[i].get("tarikh_lain")) + sum(nilai(i, j) for j in g if j != i) / (len(g) - 1) + 0.25 * (berita[i]["bahasa"] == "ms")
                     + 0.15 * bool(berita[i].get("ringkasan")) + 0.2 * bool(berita[i].get("disemak")))
-        utama = max(g, key=wakil)
+        ketua = {kunci(t[0]) for t in gabung_manual if t}
+        utama = max(g, key=lambda i: (kunci(berita[i]["tajuk"]) in ketua, wakil(i)))
         berita[utama]["utama"] = True
         for i in g:
             berita[i]["kumpulan"] = berita[utama]["id"]
