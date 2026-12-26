@@ -19,6 +19,7 @@ Workflow berjadual hanya berjalan daripada branch utama (default branch).
 - Berita yang bukan tentang pendidikan tetapi terlepas masuk: salin tajuknya ke `buang_manual` dalam `skrip/sumber.json`
 - Berita dalam bahagian hiburan portal ditolak (`HIBURAN_URL` dalam `skrip/tapisan.py`). Jika `tapis_luar` dalam `skrip/sumber.json` ialah `true`, berita luar negara diterima hanya apabila tajuknya menyebut isu pendidikan (`ISU_LUAR`)
 - Laporan berita yang sama tetapi tidak bergabung sendiri: salin tajuk-tajuknya sebagai satu kumpulan ke `gabung_manual` dalam `skrip/sumber.json`. Tajuk pertama menjadi tajuk utama kad
+- Laporan yang tersilap gabung: salin tajuknya ke `pisah_manual`. Ia tidak lagi digabung sendiri, tetapi masih boleh digabung melalui `gabung_manual`
 - Gabungan laporan berulang: `skrip/kumpulan.py`. Tajuk dan ringkasan dibandingkan dahulu, kemudian isi artikel yang boleh dibaca. Hanya cap kata kunci artikel disimpan (`data/kandungan.json`), bukan artikel atau nama
 - Bahagian (tab): KPM ialah kandungan laman rasmi moe.gov.my; Rencana (termasuk kolum dan surat pembaca) dikenal pasti oleh `skrip/jenis.py`; selebihnya Berita
 - Pembacaan artikel untuk mengesahkan lokasi: `skrip/artikel.py`. `"baca": false` dalam `skrip/sumber.json` bermaksud artikel laman itu tidak dibaca (The Star melarangnya dalam terma lamannya)

@@ -330,6 +330,19 @@ class Kumpul(unittest.TestCase):
             kumpulkan(senarai, [[pertama, lain]])
             self.assertEqual([x["tajuk"] for x in senarai if x.get("utama")], [pertama])
 
+    def test_pisah_manual(self):
+        from kumpulan import kumpulkan
+        masa = dt.datetime(2026, 12, 26, tzinfo=UTC)
+        b = lambda i, t: {"id": i, "tajuk": t, "sumber": i, "masa": masa, "bahasa": "ms", "ringkasan": ""}
+        t = "Bantuan persekolahan murid asnaf Klang diagihkan"
+        senarai = [b("a", t), b("b", t + " awal"), b("c", "Urusan kementerian seperti biasa")]
+        kumpulkan(senarai)
+        self.assertEqual(senarai[0]["kumpulan"], senarai[1]["kumpulan"])
+        kumpulkan(senarai, (), [t + " awal"])
+        self.assertFalse(any("kumpulan" in x for x in senarai))
+        kumpulkan(senarai, [["Urusan kementerian seperti biasa", t + " awal"]], [t + " awal"])
+        self.assertEqual([x.get("kumpulan") for x in senarai], [None, "c", "c"])
+
     def test_tempat_malaysia_di_awal_berita(self):
         from kumpul import asal_luar
         from lokasi import lokasi_isi

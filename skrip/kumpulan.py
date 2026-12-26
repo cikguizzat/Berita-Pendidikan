@@ -222,24 +222,28 @@ def kaitkan_kpm(berita):
     return berita
 
 
-def kumpulkan(berita, gabung_manual=()):
+def kumpulkan(berita, gabung_manual=(), pisah_manual=()):
     """Tambah "kumpulan" (id laporan utama) dan "utama" bagi berita yang dilaporkan lebih daripada sekali.
 
     Purata persamaan antara dua kumpulan mesti mencapai had, dan tiada pasangan yang jauh berbeza, supaya dua
     perkembangan berlainan tidak bercantum secara berantai. Tajuk dibandingkan dahulu, kemudian isi artikel. Laporan utama ialah yang paling menyerupai majoriti
     laporan lain; BM, laporan yang ada ringkasan dan laporan yang isinya sudah dibaca diutamakan.
     `gabung_manual`: senarai kumpulan tajuk yang pengurus tetapkan sebagai berita yang sama;
-    tajuk pertama menjadi laporan utama.
+    tajuk pertama menjadi laporan utama. `pisah_manual`: tajuk yang tidak digabung secara automatik, hanya melalui
+    `gabung_manual`.
     """
     for b in berita:
         b.pop("kumpulan", None)
         b.pop("utama", None)
         b.pop("tarikh_lain", None)
     calon = [i for i, b in enumerate(berita) if b["sumber"] != "kpm" and b.get("jenis") != "rencana"]
+    kunci = lambda t: " ".join(re.findall(r"\w+", t.lower()))
+    pisah = {kunci(t) for t in pisah_manual}
+    auto = [i for i in calon if kunci(berita[i]["tajuk"]) not in pisah]
     ukur = Banding(berita)
     skor = {}
-    for x, i in enumerate(calon):
-        for j in calon[x + 1:]:
+    for x, i in enumerate(auto):
+        for j in auto[x + 1:]:
             if (s := ukur.skor(i, j)) >= 0.55:
                 skor[i, j] = s
     nilai = lambda i, j: skor.get((min(i, j), max(i, j)), 0)
@@ -255,8 +259,8 @@ def kumpulkan(berita, gabung_manual=()):
                 milik[x] = a
     # Kemudian ikut isi artikel. Hanya laporan yang sudah dibaca dibandingkan; yang lain mengikut kumpulannya.
     isi = {}
-    for x, i in enumerate(calon):
-        for j in calon[x + 1:]:
+    for x, i in enumerate(auto):
+        for j in auto[x + 1:]:
             if s := ukur.skor_kandungan(i, j):
                 isi[i, j] = s
                 skor[i, j] = max(s, skor.get((i, j), 0))
@@ -271,7 +275,7 @@ def kumpulkan(berita, gabung_manual=()):
                 milik[x] = a
     # Semua laporan tentang kenyataan KPM yang sama menjadi satu berita.
     ikut_rasmi = {}
-    for i in calon:
+    for i in auto:
         if r := berita[i].get("rasmi"):
             a, b = ikut_rasmi.setdefault(r, milik[i]), milik[i]
             if a is not b:
@@ -279,7 +283,6 @@ def kumpulkan(berita, gabung_manual=()):
                 for x in b:
                     milik[x] = a
     # Akhir sekali, gabungan yang ditetapkan oleh pengurus.
-    kunci = lambda t: " ".join(re.findall(r"\w+", t.lower()))
     for tajuk in gabung_manual:
         pilihan = {kunci(t) for t in tajuk}
         ahli = [i for i in calon if kunci(berita[i]["tajuk"]) in pilihan]
