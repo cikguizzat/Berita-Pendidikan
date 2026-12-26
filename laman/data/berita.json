@@ -1,10 +1,8 @@
 {
- "dikemaskini": "2026-12-26T07:08:56Z",
+ "dikemaskini": "2026-12-26T07:38:00Z",
  "suapan": {
-  "berjaya": 70,
-  "gagal": [
-   "Google News Astro Awani 1"
-  ]
+  "berjaya": 71,
+  "gagal": []
  },
  "sumber": [
   {
@@ -109,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 312
+   "bil": 313
   },
   {
    "bulan": "2026-11",
@@ -120,7 +118,7 @@
   "3587d497b4df",
   "8025ef977a46",
   "352d9c49ce01",
-  "28287ba2dfda",
+  "30581b89dcfe",
   "54eaea04a371"
  ],
  "jejak": [
@@ -840,6 +838,38 @@
  ],
  "berita": [
   {
+   "id": "2dde6283aa95",
+   "tajuk": "Pendidikan jalan keluar kemiskinan",
+   "url": "https://www.utusan.com.my/terkini/2026/12/pendidikan-jalan-keluar-kemiskinan/",
+   "sumber": "utusan",
+   "masa": "2026-12-26T07:13:04Z",
+   "ringkasan": "KUALA LUMPUR: Hanya pendidikan dapat mengeluarkan sesebuah keluarga berpendapatan rendah daripada kepompong kemiskinan dan menjamin masa depan generasi seterusnya.",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "30581b89dcfe"
+  },
+  {
+   "id": "375fbb8e69f5",
+   "tajuk": "Ibu bapa B40 perlu utamakan pendidikan, susun semula perbelanjaan sekolah",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453187/ibu-bapa-b40-perlu-utamakan-pendidikan-susun-semula-perbelanjaan-sekolah",
+   "sumber": "hmetro",
+   "masa": "2026-12-26T07:11:26Z",
+   "ringkasan": "Kuala Lumpur: Ibu bapa perlu menjadikan pendidikan sebagai keutamaan, khususnya dalam kalangan keluarga berpendapatan rendah (B40), kerana ia antara jalan yang membolehkan generasi seterusnya keluar daripada kepompong…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "30581b89dcfe"
+  },
+  {
    "id": "4c0fc32066f7",
    "tajuk": "No disruption to Higher Education Ministry operations, says Adam Adli",
    "url": "https://www.nst.com.my/news/nation/2026/12/1606538/no-disruption-higher-education-ministry-operations-says-adam-adli",
@@ -868,7 +898,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "30581b89dcfe"
   },
   {
    "id": "1161784b08e4",
@@ -887,18 +919,21 @@
    "lokasi": "my"
   },
   {
-   "id": "a96922695c39",
+   "id": "c6f4096b7dca",
    "tajuk": "Hadiahkan anak buku sempena cuti sekolah – Fadhlina",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXNPMjJXVm0wM29na0RWZ05QNFlWS1hOQ0tkTHQtYlp4Y1N1LXRUbm4wQWFPZ3o0WmMzMHJKRWFaa1o4TG9IVU9KX00weFVScXpqTVNYaDBKTThxWnVLc09RTUpkbEQwVDFXYnNrbmNRR0ZyZE5ycXJtWFd6Y3pWZlBScC13T3dZNEVRZG9rOA?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/26/hadiahkan-anak-buku-sempena-cuti-sekolah-fadhlina/",
    "sumber": "kosmo",
    "masa": "2026-12-26T04:27:00Z",
-   "ringkasan": "",
+   "ringkasan": "PETALING JAYA – Ibu bapa digalakkan menjadikan buku sebagai hadiah kepada anak-anak sempena cuti sekolah bagi memupuk minat membaca sejak usia muda.",
    "bahasa": "ms",
    "kategori": [
     "kementerian",
     "sekolah"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
   },
   {
    "id": "0b51992867c2",
@@ -1296,6 +1331,19 @@
    "bahasa": "en",
    "kategori": [
     "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "e631c438be90",
+   "tajuk": "Transformasi, Keselamatan Dan Integriti Corak Landskap Pendidikan Negara 2026",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VLXlNT25lZ0RhUnJQNVppbW10aWJaRzRGVUJFTllGVzdyS3VRRzV0SV82ZDhReTJfZUhiOF9LWXpVcFZraUdmQkpsYVFsWjZGVm5pbGdONHc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-25T02:19:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan"
    ],
    "jenis": "berita"
   },
@@ -3018,9 +3066,9 @@
    "jenis": "berita"
   },
   {
-   "id": "18163cd39e63",
+   "id": "d632660f0aeb",
    "tajuk": "Remaja berhenti sekolah demi jaga adik-adik selepas bapa sakit dibantu sambung belajar",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbV9oeGo5blNXdzNEc2pMMUdmYTJWcWIzNUFQNVZNMElhLVdEM0FfcGEyb0k1QTZPWDR4UHNLaDZhdmRodXBYcjVjdEZsLUU5OW1FS0Y4a2w2MENaQ05FRDBEYTRVdmxJZE96V240OW5nbmh4T2FKeDZpOE94WTNyX0JWc1RRbWpjdElVc2gtbEFkMVlvN2lEajVZWllKYWpzclBmejlSUGVKR2dfc0ZFMWtfc1plazZsUlItVWV30gHDAUFVX3lxTE0xTFBBTDlLc2FkUDAtVlhoMk5CRi0xb3UxQWQwVlZzcmttRFRFaTZVNnBKLXd1WGVEZklSSUF1RDh1N1RZU3NaRkNPYUNrM0JqRkZNMmJ2dkxuanFXNVFfMm9kaFZkNzVrWUFOUEZIbG45dGQ4YWdzcTF6VVg4WWZWazRoRTVhYTcxSUg0c3FGUnRWdmVqMTR1VEtaaFhHQk1OMGZpZk1IeHhUcl8xaVVJTkxxZlZ3X25MVGtkdXg1czF3RQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZGVGX1VGUDB6ekp0QnNBaE95Q2RLMnF2QmtkYW1scU03R3RDaWVCVHNIZmpMaVFyWXpkajdrMUcxUmxQUGlkaFkwelJVcjd4dDVpV2J0a1VwS3N4Tl90di1qQ19HR3k4M1NSX2xmNnZ6UUZMN2NBTGRodVhEdEJ3el9SQ1hKekxYUHRld0p2YTFVUFNCUnNEM1Z0aHNDdjRlMEFXTks5Q3VWQjFWN2drYUNObFFpZkJFU2tLTGQ5M0FJQXctYVdVUE1RTGRmaVZ20gHDAUFVX3lxTE0xTFBBTDlLc2FkUDAtVlhoMk5CRi0xb3UxQWQwVlZzcmttRFRFaTZVNnBKLXd1WGVEZklSSUF1RDh1N1RZU3NaRkNPYUNrM0JqRkZNMmJ2dkxuanFXNVFfMm9kaFZkNzVrWUFOUEZIbG45dGQ4YWdzcTF6VVg4WWZWazRoRTVhYTcxSUg0c3FGUnRWdmVqMTR1VEtaaFhHQk1OMGZpZk1IeHhUcl8xaVVJTkxxZlZ3X25MVGtkdXg1czF3RQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-22T02:20:04Z",
    "ringkasan": "",
@@ -3615,9 +3663,9 @@
    "jenis": "berita"
   },
   {
-   "id": "26ede20d5e24",
+   "id": "462501bc6eb2",
    "tajuk": "Lupakan SPM demi adik-adik",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2xCQVJ2M2tKcFlEeWV0SlE1cnB3UnB0VlRDRGpRck9PQzRYVERLSXVSOU9laGhuYzFUN0xfNnJDamdKYXByQ1FWa0FBaTBYVGNVODM3ajA4aDRtWV91dnBQU29FVkItNW96NldxOVAwUlQxZDJNeFdsZHFCTldKNmFYdk9ZRjBmdUVMWNIBkgFBVV95cUxPRFNKSl95TE5NU0d4ZFFiRjd1TGJLTTZ0ZkJfZmpfY281cWUwUlMyMTA4TkxSZmNzU1poUy0xd0FpSXEyWW9RbVc1VExla2MtR2l6V0JIaktBU01tZ2dNZi1UelZ6X3RZTVZtYlkwa2ZHbENGOWtZNy1udlhscTllZm85T1dtblp0alBaa2QzWHdYdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONDJoblJES3Y5UVo0MjdkcjNnbjFCelJHMGFSaEsxS1VpZjVFTmlTeGRuUWxfakZUdkFhQ3h0TWk5TGwyRjJwR2J6dzdvZTBpdmtjd0lkcjZId3ZFV3NWdVVfVFFfcVlpZDU4alhKYllQcS11Q1BIbjZTQkpZQkxNTFFFUG5RYk41VFRUemhPdTlqMWZPSlp6c2o2NWRYYVXSAZIBQVVfeXFMT0RTSkpfeUxOTVNHeGRRYkY3dUxiS002dGZCX2ZqX2NvNXFlMFJTMjEwOE5MUmZjc1NaaFMtMXdBaUlxMllvUW1XNVRMZWtjLUdpeldCSGpLQVNNbWdnTWYtVHpWel90WU1WbWJZMGtmR2xDRjlrWTctbnZYbHE5ZWZvOU9XbW5adGpQWmtkM1h3WHc?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-21T01:57:59Z",
    "ringkasan": "",
@@ -7656,9 +7704,9 @@
    "jenis": "berita"
   },
   {
-   "id": "b3e537d7fa62",
+   "id": "29caf0664912",
    "tajuk": "Murid bukan setakat perlu cemerlang peperiksaan, bahkan robotik, teknologi antarabangsa",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUURRQV9Zb2RiMXRpN0UxOXRIdWlMd3k3b1BOMW1sNnZEbVRUeUJBc1FaMnR1aFBnTENodDNpaDRMREhZcVlyTFJ2OXhiNlhKQTZhcGEyTkl1WE84T2RxXzJyeGJ5TXk4ZXE3dU5Sd2ptZlRoZUpDblhCWng5Q2hud1EwNlhJNzUxWWJhdWhMRnZYbFhRUThkeVctSXJlUG5LR1VidFZ5UXRDY2htdnZxMmlhbkhyS1FIalJza1dfSTRYcEtOVHY3OUlzMXF6OG9veEc40gHGAUFVX3lxTE1tU2t6bjZFSmQ2a0d2UzMxX3B4S0I5dktDeVU5MmN6VmRGai02Z0lxSmduS2oxVkx1cVdFbVFIUk53dW9RcUpTeHY0SDY0WF9wMUcxd1daWjcxa3Uxa3JoY0JjVmh3cGZaQTJTZG9kSC10NF9WdEFCY1NqMGtwZTFjNTNzT21iZnR2d2JtdWxQWFBrZUM1ZHlCMVVTdEt3QXd5SmJOSW5tQlpMaWRMQ24tem41a0d0MnBZekZiTzNUQUpNaGlpQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWVzZDJCWDZMdnZhTVZfN0I3UVVoNE44alJLOU95UjI2b1FQVXF5QjVXaWVsbDVjeGtQZ05BS1RtRDdZV3AzQUdtZmVuUlBOcVEwUzJSX1REQm9OS3JHNWVMdWc0TUoxT0psdHBHTjJHRHZSYnowZURod2NVbGYwY2JROVU2SU1FQmdQbW02TC1YTGFVajZ0WUlydGtfTVR2dzhIc0htRUFEaWEzTUhJaENNTk5hS3ZyOWFiSDRyb2HSAcYBQVVfeXFMTW1Ta3puNkVKZDZrR3ZTMzFfcHhLQjl2S0N5VTkyY3pWZEZqLTZnSXFKZ25LajFWTHVxV0VtUUhSTnd1b1FxSlN4djRINjRYX3AxRzF3V1paNzFrdTFrcmhjQmNWaHdwZlpBMlNkb2RILXQ0X1Z0QUJjU2owa3BlMWM1M3NPbWJmdHZ3Ym11bFBYUGtlQzVkeUIxVVN0S3dBd3lKYk5Jbm1CWkxpZExDbi16bjVrR3QycFl6RmJPM1RBSk1oaWlB?oc=5",
    "sumber": "bharian",
    "masa": "2026-11-26T08:00:00Z",
    "ringkasan": "",
@@ -8324,6 +8372,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Ibu bapa terpaksa beli pakaian sekolah jenama biasa untuk anak",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmRhWG5DeThCYnlGZUlPQ2RoZC1ZQmpMNXJWM1VneTJmV0ZTcnoybktYZ0ZjRk1ZUnMtcU9IbEFDbFJlVExyWjBRREwwLUcwVEdZckFqMFRZLVdZWHhQeEZVTjZVaHhhQ0NfREJMV2RHMlMxdk10c3ZFTlRVblJDZHdhRVJHSjcxS2pId3hPNV93UWVLMnJPblZKd0tUZlZ4OGJCaTNqQlg5UQ?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-26T07:31:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "Cuti sekolah bukan musim menghadap skrin",
    "url": "https://berita.rtm.gov.my/fokus/perspektif/senarai-berita-fokus/perspektif/senarai-artikel/cuti-sekolah-bukan-musim-menghadap-skrin/",
@@ -9171,7 +9228,7 @@
   },
   {
    "tajuk": "KPT janji bantu misi pertahan kejuaraan di Kemboja",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU5Ta1U1RWFXcHg0U3JseHFiVC00WDBiM0Rab3JHX1NKdm1wN1FubTd5dEdjRDRsakEtTUdVa04xVGdmN2FZRGNhSUtRdWlGeFdqZDFEWlM1NmtTTmNaYkt1U0tweTVBc3dzUi1TeGpoR1hJaFRzRm0tZXNRR0dlRGl3aGNraU85UTI4ZDRTV2lQTDhZTkx6a3FBY2pWVEwyaW1kTmFsSF8xTjRoUzBNYTJOMVh1cWZW0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXNQTmdxMEItVmV2a2lwRUhmRlVjcXFVWER5NC1DTlFaN2hGMXZOSFFFa3ZpYnhWS1NBS2tUSkpDNy1sTEJfemI1UUIxVUZCUjlmNHh2cmpuX1doVVlvR2hlNmVFS0VrV1dWaTVFWlhxbDlhczA0UnZ1V1RPZlVQQWFPOGpCVHJhYU83X3A5Z1RweVY2MUlfRTFYVGl5QXFXajFUeEJB0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-20T05:24:52Z",
    "ringkasan": "",
