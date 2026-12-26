@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-26T17:13:54Z",
+ "dikemaskini": "2026-12-26T17:15:19Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -1048,8 +1048,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "utama": true,
-   "kumpulan": "0fa155c6b04b"
+   "kumpulan": "a7e03271276b"
   },
   {
    "id": "a7e03271276b",
@@ -1063,7 +1062,8 @@
     "sekolah"
    ],
    "jenis": "berita",
-   "kumpulan": "0fa155c6b04b"
+   "utama": true,
+   "kumpulan": "a7e03271276b"
   },
   {
    "id": "ec90ce20c963",

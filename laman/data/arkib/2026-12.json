@@ -212,8 +212,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "utama": true,
-   "kumpulan": "0fa155c6b04b"
+   "kumpulan": "a7e03271276b"
   },
   {
    "id": "a7e03271276b",
@@ -227,7 +226,8 @@
     "sekolah"
    ],
    "jenis": "berita",
-   "kumpulan": "0fa155c6b04b"
+   "utama": true,
+   "kumpulan": "a7e03271276b"
   },
   {
    "id": "ec90ce20c963",
