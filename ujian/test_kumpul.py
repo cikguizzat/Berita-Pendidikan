@@ -316,6 +316,16 @@ class Kumpul(unittest.TestCase):
         self.assertEqual([b["tajuk"] for b in g], ["Murid tadika terima bantuan"])
         self.assertEqual([b["sebab"] for b in tolak], ["dibuang oleh pengurus"])
 
+    def test_gabung_manual(self):
+        from kumpulan import kumpulkan
+        masa = dt.datetime(2026, 12, 26, tzinfo=UTC)
+        b = lambda i, t, bhs: {"id": i, "tajuk": t, "sumber": i, "masa": masa, "bahasa": bhs, "ringkasan": ""}
+        senarai = [b("a", "Board seeks marker", "en"), b("b", "Lembaga cari pemeriksa kertas", "ms"), b("c", "Murid terima beg sekolah", "ms")]
+        kumpulkan(senarai)
+        self.assertFalse(any("kumpulan" in x for x in senarai))
+        kumpulkan(senarai, [["Board seeks marker", "Lembaga cari pemeriksa kertas", "Tajuk yang tiada"]])
+        self.assertEqual([x.get("kumpulan") for x in senarai], ["b", "b", None])  # BM menjadi laporan utama
+
     def test_tempat_malaysia_di_awal_berita(self):
         from kumpul import asal_luar
         from lokasi import lokasi_isi

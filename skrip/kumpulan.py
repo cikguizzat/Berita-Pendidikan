@@ -222,12 +222,13 @@ def kaitkan_kpm(berita):
     return berita
 
 
-def kumpulkan(berita):
+def kumpulkan(berita, gabung_manual=()):
     """Tambah "kumpulan" (id laporan utama) dan "utama" bagi berita yang dilaporkan lebih daripada sekali.
 
     Purata persamaan antara dua kumpulan mesti mencapai had, dan tiada pasangan yang jauh berbeza, supaya dua
     perkembangan berlainan tidak bercantum secara berantai. Tajuk dibandingkan dahulu, kemudian isi artikel. Laporan utama ialah yang paling menyerupai majoriti
     laporan lain; BM, laporan yang ada ringkasan dan laporan yang isinya sudah dibaca diutamakan.
+    `gabung_manual`: senarai kumpulan tajuk yang pengurus tetapkan sebagai berita yang sama.
     """
     for b in berita:
         b.pop("kumpulan", None)
@@ -272,6 +273,17 @@ def kumpulkan(berita):
     for i in calon:
         if r := berita[i].get("rasmi"):
             a, b = ikut_rasmi.setdefault(r, milik[i]), milik[i]
+            if a is not b:
+                a += b
+                for x in b:
+                    milik[x] = a
+    # Akhir sekali, gabungan yang ditetapkan oleh pengurus.
+    kunci = lambda t: " ".join(re.findall(r"\w+", t.lower()))
+    for tajuk in gabung_manual:
+        pilihan = {kunci(t) for t in tajuk}
+        ahli = [i for i in calon if kunci(berita[i]["tajuk"]) in pilihan]
+        for i in ahli[1:]:
+            a, b = milik[ahli[0]], milik[i]
             if a is not b:
                 a += b
                 for x in b:

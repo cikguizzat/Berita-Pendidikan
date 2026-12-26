@@ -459,7 +459,7 @@ def main():
     } for b in diterima]
     samakan_lokasi(berita)
     kaitkan_kpm(berita)
-    kumpulkan(berita)
+    kumpulkan(berita, konfig.get("gabung_manual", ()))
     FAIL_KANDUNGAN.parent.mkdir(exist_ok=True)
     FAIL_KANDUNGAN.write_text(json.dumps({b["id"]: " ".join(b.pop("kandungan")) for b in sorted(berita, key=lambda b: b["id"])
                                           if "kandungan" in b}, indent=0) + "\n", "utf-8")
