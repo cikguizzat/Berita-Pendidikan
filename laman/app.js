@@ -627,7 +627,21 @@ function lukisDitolak() {
     ul.append(...li);
     return [el("h2", "", `${tajuk} (${li.length})`), ul];
   };
+  const ikutId = new Map(data.berita.map((b) => [b.id, b]));
+  const ragu = (data.gabungan_ragu || []).map((kad) => {
+    const li = el("li"), ul = el("ul");
+    li.append(el("b", "", `Kad: ${ikutId.get(kad[0][0])?.tajuk || ""}`), ul);
+    kad.forEach((kisah, n) => {
+      const x = el("li", "", `Kisah ${n + 1}: `);
+      kisah.map((id) => ikutId.get(id)).filter(Boolean).forEach((b, i) => x.append(i ? "; " : "", pautan(b, "", b.tajuk), ` ${nS[b.sumber] || b.sumber}`));
+      ul.append(x);
+    });
+    return li;
+  });
+  const [tajukRagu, senaraiRagu] = senaraiTarikh("Kad gabungan untuk disemak", ragu);
   $("cadangan").replaceChildren(
+    tajukRagu, el("p", "nota", ragu.length ? "Adakah semua laporan dalam kad ini tentang kisah yang sama? Jika tidak, laporan yang berbeza perlu dipisahkan."
+      : "Tiada kad yang meragukan."), senaraiRagu,
     ...senaraiTarikh("Tarikh menunggu pengesahan", akanDatang(tarikh.filter((t) => !t.sah)).map(barisTarikh)),
     ...senaraiTarikh("Tarikh yang dikesan dalam berita", (data.cadangan_tarikh || []).map((b) => {
       const li = el("li", "", `${tarikhPendek(b.tarikh)}: `);

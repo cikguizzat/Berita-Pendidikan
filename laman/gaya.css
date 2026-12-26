@@ -102,8 +102,9 @@ footer h2{margin:0 0 .5rem;font-size:1.1rem}
 .kaki-lajur ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
 .kaki-lajur li{margin:0}
 #kaki-tab{gap:0 1.4rem;margin-top:-.5rem}
-#cadangan{margin-top:1.75rem}
-#cadangan h2+h2{margin-top:1.25rem}
+#cadangan{margin-top:1.75rem;scroll-margin-top:10rem}
+#cadangan h2:not(:first-child){margin-top:1.25rem}
+#cadangan .nota{color:var(--dakwat)}
 #kaki-tab a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:.2em}
 #kaki-tab a[aria-current]{color:var(--dakwat);text-decoration-thickness:3px}
 #sumber-info li{padding:.15rem .65rem;background:#e9f4ed;border-radius:6px}

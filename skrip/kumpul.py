@@ -20,7 +20,7 @@ import xml.etree.ElementTree as ET
 from artikel import Pembaca
 from isu import cadangan_tarikh, jejak
 from jenis import rencana, seksyen_rencana
-from kumpulan import isu_utama, kaitkan_kpm, kumpulkan, samakan_lokasi
+from kumpulan import gabungan_ragu, isu_utama, kaitkan_kpm, kumpulkan, samakan_lokasi
 from lokasi import dari_bahagian, dari_malaysia, luar_negara
 from tapisan import BUKAN_ISU_LUAR, ISU_LUAR, KATEGORI, TIADA_SOKONGAN, bahasa, hiburan, nilai
 
@@ -460,6 +460,7 @@ def main():
     samakan_lokasi(berita)
     kaitkan_kpm(berita)
     kumpulkan(berita, konfig.get("gabung_manual", ()), konfig.get("pisah_manual", ()))
+    ragu = gabungan_ragu(berita, konfig.get("gabung_manual", ()))
     FAIL_KANDUNGAN.parent.mkdir(exist_ok=True)
     FAIL_KANDUNGAN.write_text(json.dumps({b["id"]: " ".join(b.pop("kandungan")) for b in sorted(berita, key=lambda b: b["id"])
                                           if "kandungan" in b}, indent=0) + "\n", "utf-8")
@@ -486,6 +487,7 @@ def main():
         "arkib": arkib,
         "isu": isu,
         "jejak": jejak(berita + lama, senarai_isu),
+        "gabungan_ragu": ragu,
         "cadangan_tarikh": cadangan_tarikh(berita, sekarang),
         "berita": berita,
         "ditolak": ditolak,

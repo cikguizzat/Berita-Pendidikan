@@ -315,6 +315,38 @@ def kumpulkan(berita, gabung_manual=(), pisah_manual=()):
     return berita
 
 
+def gabungan_ragu(berita, gabung_manual=()):
+    """Kad yang bahagiannya disambung oleh isi artikel sahaja: mungkin dua kisah berbeza, jadi pengurus perlu menyemak.
+
+    Pulangkan senarai kad; setiap kad ialah senarai kisah, dan setiap kisah ialah senarai id laporan. Gabungan dalam
+    `gabung_manual` dan laporan tentang kenyataan KPM yang sama dianggap sudah pasti.
+    """
+    kunci = lambda t: " ".join(re.findall(r"\w+", t.lower()))
+    manual = [{kunci(t) for t in g} for g in gabung_manual]
+    ukur, kad, hasil = Banding(berita), {}, []
+    for i, b in enumerate(berita):
+        if b.get("kumpulan"):
+            kad.setdefault(b["kumpulan"], []).append(i)
+
+    def pasti(i, j):
+        a, b = berita[i], berita[j]
+        return (bool(a.get("rasmi")) and a["rasmi"] == b.get("rasmi")
+                or any(kunci(a["tajuk"]) in g and kunci(b["tajuk"]) in g for g in manual) or ukur.skor(i, j) >= 0.55)
+
+    for ahli in kad.values():
+        baki, kisah = sorted(ahli, key=lambda i: not berita[i].get("utama")), []
+        while baki:
+            k = [baki.pop(0)]
+            for i in k:  # k bertambah semasa gelung: ikut semua sambungan
+                sambung = [j for j in baki if pasti(i, j)]
+                k += sambung
+                baki = [j for j in baki if j not in sambung]
+            kisah.append([berita[i]["id"] for i in k])
+        if len(kisah) > 1:
+            hasil.append(kisah)
+    return hasil
+
+
 def isu_utama(berita, sekarang):
     """Id kumpulan yang dilaporkan paling banyak portal dalam tiga hari terakhir."""
     portal, akhir = {}, {}

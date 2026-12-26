@@ -343,6 +343,17 @@ class Kumpul(unittest.TestCase):
         kumpulkan(senarai, [["Urusan kementerian seperti biasa", t + " awal"]], [t + " awal"])
         self.assertEqual([x.get("kumpulan") for x in senarai], [None, "c", "c"])
 
+    def test_gabungan_ragu(self):
+        from kumpulan import gabungan_ragu
+        masa = dt.datetime(2026, 12, 26, tzinfo=UTC)
+        b = lambda i, t, **k: {"id": i, "tajuk": t, "sumber": i, "masa": masa, "bahasa": "ms", "ringkasan": "", "kumpulan": "a", **k}
+        t = "Bantuan persekolahan murid asnaf Klang diagihkan"
+        senarai = [b("c", "Urusan kementerian seperti biasa"), b("a", t, utama=True), b("b", t + " awal")]
+        self.assertEqual(gabungan_ragu(senarai), [[["a", "b"], ["c"]]])
+        self.assertEqual(gabungan_ragu(senarai, [["Urusan kementerian seperti biasa", t]]), [])  # sudah disahkan
+        self.assertEqual(gabungan_ragu(senarai[1:]), [])
+        self.assertEqual(gabungan_ragu([b(i, x, rasmi="k") for i, x in (("a", t), ("c", "Urusan kementerian seperti biasa"))]), [])
+
     def test_tempat_malaysia_di_awal_berita(self):
         from kumpul import asal_luar
         from lokasi import lokasi_isi
