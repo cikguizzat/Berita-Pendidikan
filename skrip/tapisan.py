@@ -85,6 +85,8 @@ SUKAN = _re(r"sukan universiti|university games|sukma|sukan sea|sea games|kejuar
             r"gangsa)|(?:gold|silver|bronze) medals?|medal tally|bola sepak|football|badminton|futsal|petanque|pencak silat")
 SUKAN_SEKOLAH = _re(r"kokurikulum|pilihan sukan|sukan pilihan|sekolah sukan|sports school|kolej kediaman|kurikulum")
 SIARAN = re.compile(r"^awani \d|\belitery\b|(?:universit\w+ (?:islam |of )*|islamic university of )madinah|ngee ann polytechnic", re.I)
+# Halaman hasil carian laman web yang diindeks oleh Google News sebagai berita.
+HALAMAN = re.compile(r"(?:^|[-–|:] )(?:search|carian)(?: [-–|]|$)|^(?:search results?|hasil carian|keputusan carian)\b|\bresults from #\d", re.I)
 
 # Berita luar negara diterima hanya jika tajuknya menyebut dasar, sistem atau isu pendidikan, bukan kisah individu.
 ISU_LUAR = _re(
@@ -204,6 +206,8 @@ def nilai(tajuk, ringkasan="", paksa=False):
     semua = t + " \n " + BUANG.sub(" ", ringkasan)
     bukan_jpn = bool(BUKAN_JPN.search(semua))
     if not paksa and (TEGAS.search(t) or LONGGAR.search(t) or SAMAR.search(t)):
+        if HALAMAN.search(t):
+            return None, "halaman hasil carian, bukan berita"
         if SIARAN.search(t):
             return None, "siaran promosi atau buletin"
         if SUKAN.search(t) and not SUKAN_SEKOLAH.search(t):

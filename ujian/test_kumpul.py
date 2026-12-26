@@ -354,6 +354,14 @@ class Kumpul(unittest.TestCase):
         self.assertEqual(gabungan_ragu(senarai[1:]), [])
         self.assertEqual(gabungan_ragu([b(i, x, rasmi="k") for i, x in (("a", t), ("c", "Urusan kementerian seperti biasa"))]), [])
 
+    def test_halaman_hasil_carian(self):
+        import tapisan
+        for t in ("MoHE - Search - Results from #260", "KPM | Carian", "Hasil carian: guru sekolah", "Search results for school"):
+            self.assertEqual(tapisan.nilai(t), (None, "halaman hasil carian, bukan berita"), t)
+        for t in ("Google setuju bayar AS$1 bilion, benarkan sekolah sekat ciri AI dalam carian", "KPM umum keputusan SPM 2026",
+                  "Search for missing student continues, says school"):
+            self.assertNotEqual(tapisan.nilai(t)[1], "halaman hasil carian, bukan berita", t)
+
     def test_tempat_malaysia_di_awal_berita(self):
         from kumpul import asal_luar
         from lokasi import lokasi_isi
