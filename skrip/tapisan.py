@@ -77,6 +77,10 @@ HILANG = _re(r"sesat|hilang|missing|lost|stranded|terkandas")
 REKREASI = _re(r"mendaki|pendaki(?:an)?|hik(?:e|es|ing|ers?)|climb(?:ing|ers?)?|(?:di|dalam|in|at) (?:hutan|gunung|jungle|forest)|on (?:bukit|gunung|mount)|air terjun|waterfall|"
                r"berkelah|picnic|berkhemah|camping|berkayak|kayak\w*|snorkel\w*|menyelam|diving|memancing|fishing")
 KAITAN_PROGRAM = _re(r"program\w*|kursus|perkhemahan|(?:school|university) (?:trip|camp)|kem|ekspedisi|expedition|field trip")
+# Merempit dan lumba haram: ditolak kecuali tajuk menyebut sekolah, guru atau KPM, contohnya program pencegahan.
+REMPIT = _re(r"(?:me)?rempit|(?:per)?lumba(?:an)?(?: \w+)? haram|(?:illegal|street) (?:\w+ )?rac(?:e|es|ers?|ing)")
+KAITAN_REMPIT = _re(r"sekolah|guru|cikgu|pengetua|pendidikan|kpm|jpn|ppd|schools?|teachers?|principals?|"
+                    r"education|moe")
 SUKAN = _re(r"sukan universiti|university games|sukma|sukan sea|sea games|kejuaraan|kejohanan|championships?|pingat (?:emas|perak|"
             r"gangsa)|(?:gold|silver|bronze) medals?|medal tally|bola sepak|football|badminton|futsal|petanque|pencak silat")
 SUKAN_SEKOLAH = _re(r"kokurikulum|pilihan sukan|sukan pilihan|sekolah sukan|sports school|kolej kediaman|kurikulum")
@@ -210,6 +214,8 @@ def nilai(tajuk, ringkasan="", paksa=False):
             return None, "penipuan wang tanpa kaitan pendidikan"
         if HILANG.search(t) and REKREASI.search(t) and not (KAITAN_NAHAS.search(t) or KAITAN_PROGRAM.search(t)):
             return None, "sesat atau hilang semasa aktiviti peribadi"
+        if REMPIT.search(t) and not KAITAN_REMPIT.search(t):
+            return None, "rempit atau lumba haram tanpa kaitan sekolah"
     if not paksa and not TEGAS.search(t):
         if LONGGAR.search(t) and (bukan_jpn or not SAMAR.search(t)):
             if PROMOSI.search(t):

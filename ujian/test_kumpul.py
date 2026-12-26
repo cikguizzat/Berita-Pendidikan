@@ -316,6 +316,17 @@ class Kumpul(unittest.TestCase):
         self.assertEqual([b["tajuk"] for b in g], ["Murid tadika terima bantuan"])
         self.assertEqual([b["sebab"] for b in tolak], ["dibuang oleh pengurus"])
 
+    def test_rempit_tanpa_kaitan_sekolah(self):
+        import tapisan
+        sebab = "rempit atau lumba haram tanpa kaitan sekolah"
+        for t in ("Empat pelajar perempuan ditahan jadi mat rempit", "Pelajar 14 tahun ditahan sertai lumba haram",
+                  "Pelajar kolej sertai perlumbaan haram", "Four students detained for illegal street racing"):
+            self.assertEqual(tapisan.nilai(t), (None, sebab), t)
+        for t in ("KPM lancar program cegah murid merempit", "Sekolah anjur kempen elak pelajar terlibat lumba haram",
+                  "Murid juara lumba lari peringkat sekolah", "Pelajar cemerlang SPM terima anugerah"):
+            self.assertNotEqual(tapisan.nilai(t)[1], sebab, t)
+        self.assertIsNotNone(tapisan.nilai("KPM lancar program cegah murid merempit")[0])
+
     def test_isu_guru_luar_frasa(self):
         import tapisan
         for t in ("Former teacher wins award for training dogs in Japan", "Student praises teacher after marathon training in US",
