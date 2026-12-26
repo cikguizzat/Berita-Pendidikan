@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-26T16:41:19Z",
+ "dikemaskini": "2026-12-26T17:13:54Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 329
+   "bil": 327
   },
   {
    "bulan": "2026-11",
@@ -115,9 +115,9 @@
   }
  ],
  "isu": [
+  "83d7f06da45e",
   "3587d497b4df",
   "8025ef977a46",
-  "83d7f06da45e",
   "e60caae8f17f",
   "30581b89dcfe"
  ],
@@ -838,6 +838,42 @@
  ],
  "berita": [
   {
+   "id": "9d41899118ff",
+   "tajuk": "Why are South Korean university students protesting a chief justice's impeachment?",
+   "url": "https://www.nst.com.my/opinion/columnists/2026/12/1606811/why-are-south-korean-university-students-protesting-chief",
+   "sumber": "nst",
+   "masa": "2026-12-26T17:03:19Z",
+   "ringkasan": "THOUSANDS of South Korean university students on Wednesday protested in central Seoul against the impeachment of Supreme Court Chief Justice Jo Hee-de, the vote for which was passed by the country's parliament earlier…",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "ipt"
+   ],
+   "jenis": "rencana",
+   "luar": "isi",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "luar",
+   "seksyen_rencana": "bahagian rencana"
+  },
+  {
+   "id": "511980533d99",
+   "tajuk": "LP sedang mengesan individu menanda kertas SPM di tempat awam",
+   "url": "https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/lp-sedang-mengesan-individu-menanda-kertas-spm-di-tempat-awam/",
+   "sumber": "rtm",
+   "masa": "2026-12-26T17:00:30Z",
+   "ringkasan": "KUALA LUMPUR, 27 Disember – Lembaga Peperiksaan (LP) sedang mengenal pasti individu yang didakwa menanda kertas peperiksaan Sijil Pelajaran Malaysia (SPM) di tempat awam sebelum menonton wayang.",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "83d7f06da45e"
+  },
+  {
    "id": "146d2b363c4e",
    "tajuk": "Bincang persiapan sekolah anak kenangan terakhir Siti Aisyah bersama arwah suami",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1777139/bincang-persiapan-sekolah-anak-kenangan-terakhir-siti-aisyah-bersama",
@@ -873,24 +909,6 @@
    "kumpulan": "146d2b363c4e"
   },
   {
-   "id": "bb8633271267",
-   "tajuk": "7 maut, 60 cedera dalam serangan ke atas sekolah di Taiz, Yaman",
-   "url": "https://www.bharian.com.my/dunia/asia/2026/12/1777127/7-maut-60-cedera-dalam-serangan-ke-atas-sekolah-di-taiz-yaman",
-   "sumber": "bharian",
-   "masa": "2026-12-26T16:01:14Z",
-   "ringkasan": "SANAA: Tujuh maut dan 60 lagi cedera dalam serangan ke atas sebuah sekolah yang menempatkan keluarga yang kehilangan tempat tinggal di bandar Taiz, barat daya Yaman, menurut tentera kerajaan pada Sabtu, ketika pihak…",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah",
-    "keselamatan"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "luar"
-  },
-  {
    "id": "0580b86254b2",
    "tajuk": "Lembaga Peperiksaan 'cari' individu periksa, tanda kertas SPM sebelum menonton wayang",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453340/lembaga-peperiksaan-cari-individu-periksa-tanda-kertas-spm-sebelum-menonton",
@@ -922,7 +940,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "83d7f06da45e"
   },
   {
    "id": "83d7f06da45e",
@@ -1028,7 +1047,9 @@
     "sekolah",
     "bantuan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "0fa155c6b04b"
   },
   {
    "id": "a7e03271276b",
@@ -1041,7 +1062,8 @@
    "kategori": [
     "sekolah"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "0fa155c6b04b"
   },
   {
    "id": "ec90ce20c963",
@@ -1569,7 +1591,8 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "bba818bb2943"
+   "utama": true,
+   "kumpulan": "c815fab47ba8"
   },
   {
    "id": "71b4714e103e",
@@ -1871,7 +1894,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "bba818bb2943"
+   "kumpulan": "c815fab47ba8"
   },
   {
    "id": "449f66c62633",
@@ -1923,8 +1946,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "bba818bb2943"
+   "kumpulan": "c815fab47ba8"
   },
   {
    "id": "98e02b679a45",
@@ -7931,9 +7953,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -8754,6 +8776,18 @@
    "ringkasan": "SABAK BERNAM: A conversation about preparing their children for the new school year became the last cherished memory for Siti Aisyah Ismail, 39, before her husband was killed in a road accident yesterday.",
    "sebab": "tragedi atau jenayah tanpa kaitan pendidikan",
    "hiburan": false
+  },
+  {
+   "tajuk": "7 maut, 60 cedera dalam serangan ke atas sekolah di Taiz, Yaman",
+   "url": "https://www.bharian.com.my/dunia/asia/2026/12/1777127/7-maut-60-cedera-dalam-serangan-ke-atas-sekolah-di-taiz-yaman",
+   "sumber": "bharian",
+   "masa": "2026-12-26T16:01:14Z",
+   "ringkasan": "SANAA: Tujuh maut dan 60 lagi cedera dalam serangan ke atas sebuah sekolah yang menempatkan keluarga yang kehilangan tempat tinggal di bandar Taiz, barat daya Yaman, menurut tentera kerajaan pada Sabtu, ketika pihak…",
+   "sebab": "dibuang oleh pengurus",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "luar"
   },
   {
    "tajuk": "Cuti sekolah bukan musim menghadap skrin",
@@ -9602,7 +9636,7 @@
   },
   {
    "tajuk": "KPT janji bantu misi pertahan kejuaraan di Kemboja",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU5Ta1U1RWFXcHg0U3JseHFiVC00WDBiM0Rab3JHX1NKdm1wN1FubTd5dEdjRDRsakEtTUdVa04xVGdmN2FZRGNhSUtRdWlGeFdqZDFEWlM1NmtTTmNaYkt1U0tweTVBc3dzUi1TeGpoR1hJaFRzRm0tZXNRR0dlRGl3aGNraU85UTI4ZDRTV2lQTDhZTkx6a3FBY2pWVEwyaW1kTmFsSF8xTjRoUzBNYTJOMVh1cWZW0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXNQTmdxMEItVmV2a2lwRUhmRlVjcXFVWER5NC1DTlFaN2hGMXZOSFFFa3ZpYnhWS1NBS2tUSkpDNy1sTEJfemI1UUIxVUZCUjlmNHh2cmpuX1doVVlvR2hlNmVFS0VrV1dWaTVFWlhxbDlhczA0UnZ1V1RPZlVQQWFPOGpCVHJhYU83X3A5Z1RweVY2MUlfRTFYVGl5QXFXajFUeEJB0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-20T05:24:52Z",
    "ringkasan": "",
