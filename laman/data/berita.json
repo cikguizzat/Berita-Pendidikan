@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-26T11:41:19Z",
+ "dikemaskini": "2026-12-26T12:41:19Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 323
+   "bil": 325
   },
   {
    "bulan": "2026-11",
@@ -838,6 +838,75 @@
  ],
  "berita": [
   {
+   "id": "19f34b8d42f6",
+   "tajuk": "60 residents, students evacuated from flood-hit pondok school in Kuala Berang",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1606723/60-residents-students-evacuated-flood-hit-pondok-school-kuala-berang",
+   "sumber": "nst",
+   "masa": "2026-12-26T12:19:11Z",
+   "ringkasan": "KUALA BERANG: Sixty residents and students of Madrasah Addinniah Azzakiah, better known as Pondok Lubuk Periuk, have been moved to safer ground after floodwaters began inundating the area.",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "kumpulan": "3b3e50868687"
+  },
+  {
+   "id": "e60caae8f17f",
+   "tajuk": "Yayasan Taqwa MAIWP sumbang lebih RM4j bantu pelajar miskin sedia kelengkapan sekolah",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1776898/yayasan-taqwa-maiwp-sumbang-lebih-rm4j-bantu-pelajar-miskin-sedia",
+   "sumber": "bharian",
+   "masa": "2026-12-26T12:18:23Z",
+   "ringkasan": "KUALA TERENGGANU: Yayasan Taqwa Majlis Agama Islam Wilayah Persekutuan (MAIWP) menyumbang RM4.39 juta untuk membantu murid dan pelajar miskin menyediakan kelengkapan sekolah.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "e60caae8f17f"
+  },
+  {
+   "id": "3b3e50868687",
+   "tajuk": "60 pelajar Pondok Lubuk Periuk pindah akibat banjir",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1776857/60-pelajar-pondok-lubuk-periuk-pindah-akibat-banjir",
+   "sumber": "bharian",
+   "masa": "2026-12-26T11:59:14Z",
+   "ringkasan": "KUALA BERANG: Seramai 60 penghuni Madrasah Addinniah Azzakiah atau lebih dikenali Pondok Lubuk Periuk, di sini dipindahkan ke tempat lebih selamat selepas kawasan itu mula dinaiki air berikutan hujan berterusan sejak…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "utama": true,
+   "kumpulan": "3b3e50868687"
+  },
+  {
+   "id": "0fa155c6b04b",
+   "tajuk": "Jom Ke Sekolah 2027 School Aid Eases Financial Burden For Asnaf Families",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oUGk0NUd2LW9IbTkySEZmd1VXZ2pSS0ZuWnpBYzZiU0NNcjlkcnVFYzMzUjJDZjR1UUpFTGwxRkhoOTNmX1l4VHlHYWRZUEh1NjFSTGYySGVrQTk0ZGZB?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T11:27:17Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "a7e03271276b",
    "tajuk": "Program Jom Ke Sekolah 2027 Ringankan Beban 500 Keluarga Asnaf",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zZU9CSzZWVDNfUHpkVno0aEJXam9WLWdOX2J4UzFQUE8tdkU1WGdiOWNNYXUyWVJvZktSLS1raHRLOEhhRjNnZFZTdTVWeVZCZUczUHBNSkxRUQ?oc=5",
@@ -851,17 +920,22 @@
    "jenis": "berita"
   },
   {
-   "id": "b833372c5f64",
+   "id": "ec90ce20c963",
    "tajuk": "Lembaga Peperiksaan beri peringatan, tamat tugas pemeriksa gagal ikut SOP",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDVSOG8wdFJtZmZIRGZhRnNhMmk1N0t4V2tvM1Y3TTVNZnlzWklHLTg1T1lIWGNTWldYSUxYd0hXcDAxQXZPaFNLNjZQUXBYMWRqT19ZcWtyamZlMFdMYWd6OVJHb0UxYnI3ZHNFNDJRX29QeXpDc2cwTnNYU3J0dGN6YlJhMXRwVkZ5NjE1SGdHNkUwdU5WWE1HbUF5WmtuZV9yTG1od05vUWNwS1E?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/26/lembaga-peperiksaan-beri-peringatan-tamat-tugas-pemeriksa-gagal-ikut-sop/",
    "sumber": "kosmo",
    "masa": "2026-12-26T10:28:00Z",
-   "ringkasan": "",
+   "ringkasan": "Lembaga Peperiksaan memberi peringatan tegas kepada semua petugas pemeriksaan Sijil Pelajaran Malaysia (SPM) untuk sentiasa mematuhi prosedur operasi standard (SOP) yang telah ditetapkan.",
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "ec90ce20c963"
   },
   {
    "id": "0e452f5fcdd9",
@@ -895,7 +969,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "e60caae8f17f"
   },
   {
    "id": "837cc59b9571",
@@ -1261,7 +1336,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "ec90ce20c963"
   },
   {
    "id": "5c49782794fc",
@@ -2207,6 +2283,20 @@
    "bahasa": "ms",
    "kategori": [
     "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "df8104b712c5",
+   "tajuk": "FINCO SALUR LEBIH RM123,000 KEPADA 26 SEKOLAH MENERUSI GERAN KESIAPSIAGAAN BANJIR 2026",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zUldVeWN1T2tKUzdEWXVGbGVXZmJHTHJnTG9iZ1BFWDhPZk9OYTZLRkR6WU55NG1NNVFrNkFfTFdGaHA1NnNBdWRsc1lvY2VpWFBNNTFnLVQ?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-23T14:54:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
    ],
    "jenis": "berita"
   },
@@ -7719,9 +7809,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -9381,7 +9471,7 @@
   },
   {
    "tajuk": "KPT janji bantu misi pertahan kejuaraan di Kemboja",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU5Ta1U1RWFXcHg0U3JseHFiVC00WDBiM0Rab3JHX1NKdm1wN1FubTd5dEdjRDRsakEtTUdVa04xVGdmN2FZRGNhSUtRdWlGeFdqZDFEWlM1NmtTTmNaYkt1U0tweTVBc3dzUi1TeGpoR1hJaFRzRm0tZXNRR0dlRGl3aGNraU85UTI4ZDRTV2lQTDhZTkx6a3FBY2pWVEwyaW1kTmFsSF8xTjRoUzBNYTJOMVh1cWZW0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXNQTmdxMEItVmV2a2lwRUhmRlVjcXFVWER5NC1DTlFaN2hGMXZOSFFFa3ZpYnhWS1NBS2tUSkpDNy1sTEJfemI1UUIxVUZCUjlmNHh2cmpuX1doVVlvR2hlNmVFS0VrV1dWaTVFWlhxbDlhczA0UnZ1V1RPZlVQQWFPOGpCVHJhYU83X3A5Z1RweVY2MUlfRTFYVGl5QXFXajFUeEJB0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-20T05:24:52Z",
    "ringkasan": "",
