@@ -2,6 +2,23 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "4c0fc32066f7",
+   "tajuk": "No disruption to Higher Education Ministry operations, says Adam Adli",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1606538/no-disruption-higher-education-ministry-operations-says-adam-adli",
+   "sumber": "nst",
+   "masa": "2026-12-26T06:43:01Z",
+   "ringkasan": "AYER KEROH: The Higher Education Ministry's operations are continuing as usual despite the uncertainty surrounding the minister's position, said its deputy minister Adam Adli Abd Halim.",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "3587d497b4df"
+  },
+  {
    "id": "30581b89dcfe",
    "tajuk": "Utamakan pendidikan sebagai jalan keluar daripada kemiskinan - Johari",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1776432/utamakan-pendidikan-sebagai-jalan-keluar-daripada-kemiskinan-johari",
@@ -165,8 +182,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "3587d497b4df"
+   "lokasi": "my"
   },
   {
    "id": "22f3ccf13437",
