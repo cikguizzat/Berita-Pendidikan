@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-27T22:41:20Z",
+ "dikemaskini": "2026-12-27T23:41:19Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 338
+   "bil": 340
   },
   {
    "bulan": "2026-11",
@@ -128,7 +128,7 @@
    "id": "kebocoran-spm",
    "tajuk": "Kebocoran kertas SPM 2026",
    "terang": "Dakwaan kebocoran soalan, kes mahkamah dan peperiksaan yang dijadualkan semula.",
-   "laporan": 55,
+   "laporan": 56,
    "portal": 12,
    "hari": [
     {
@@ -139,6 +139,13 @@
        "url": "https://www.malaymail.com/news/malaysia/2026/12/26/year-one-at-six-bullying-fears-and-spm-leaks-shape-malaysias-education-story-in-2026/248460",
        "sumber": "malaymail",
        "bahasa": "en",
+       "lain": []
+      },
+      {
+       "tajuk": "Soalan bocor: PM minta peperiksaan ulangan SPM disegerakan",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbnR2SER4ZHZ5UzZmYTE2cERPVnpCd0p3aUJzV0l4YnZVcWdENktmTDBpSXhoVXlNLWNlSHFfaENaUGZ6ZldJeHpKdWpaQlVzYjctejhIVER6azYyZ1BTdG82dEFSXzZsc29zVVBFaUdydnpXYnhoUjZsU2dUdUNZREZkMHBGNXRv?oc=5",
+       "sumber": "bharian",
+       "bahasa": "ms",
        "lain": []
       }
      ],
@@ -481,9 +488,22 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 19,
+   "laporan": 20,
    "portal": 10,
    "hari": [
+    {
+     "tarikh": "2026-12-28",
+     "peristiwa": [
+      {
+       "tajuk": "Over 3,700 pupils aged six to begin Year One classes",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOWZIQ1ZvNTdZMHJSVlc0Q1pJLTd3cjJ6dTZuYUpZZjR2T3VzTlc5X1VKNHBQRWxTd1JneG9yNkFnblVoZ1dKVE1EVVR1ejM1NVN5X0VLRGlmdXpkR2JMeER4VmhJN1R4MURCaXpuYWRxVlZmMFUtb3NVeHVxdWRRVHdUQ05QcUlzSF9XWVJGbWxQU0Y5c1RLdjNYZG82ZFNhcktj?oc=5",
+       "sumber": "thestar",
+       "bahasa": "en",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
     {
      "tarikh": "2026-12-26",
      "peristiwa": [
@@ -840,6 +860,19 @@
   }
  ],
  "berita": [
+  {
+   "id": "9d2998971fbe",
+   "tajuk": "Over 3,700 pupils aged six to begin Year One classes",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOWZIQ1ZvNTdZMHJSVlc0Q1pJLTd3cjJ6dTZuYUpZZjR2T3VzTlc5X1VKNHBQRWxTd1JneG9yNkFnblVoZ1dKVE1EVVR1ejM1NVN5X0VLRGlmdXpkR2JMeER4VmhJN1R4MURCaXpuYWRxVlZmMFUtb3NVeHVxdWRRVHdUQ05QcUlzSF9XWVJGbWxQU0Y5c1RLdjNYZG82ZFNhcktj?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-27T23:29:02Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "c31d4f545440",
    "tajuk": "MITRA buka permohonan Subsidi Pendidikan Awal Celik MADANI Januari ini",
@@ -1479,6 +1512,20 @@
    "lokasi": "my",
    "utama": true,
    "kumpulan": "30581b89dcfe"
+  },
+  {
+   "id": "aec0572934c2",
+   "tajuk": "Soalan bocor: PM minta peperiksaan ulangan SPM disegerakan",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbnR2SER4ZHZ5UzZmYTE2cERPVnpCd0p3aUJzV0l4YnZVcWdENktmTDBpSXhoVXlNLWNlSHFfaENaUGZ6ZldJeHpKdWpaQlVzYjctejhIVER6azYyZ1BTdG82dEFSXzZsc29zVVBFaUdydnpXYnhoUjZsU2dUdUNZREZkMHBGNXRv?oc=5",
+   "sumber": "bharian",
+   "masa": "2026-12-26T05:10:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "1161784b08e4",

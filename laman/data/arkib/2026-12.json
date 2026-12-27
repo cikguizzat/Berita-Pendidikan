@@ -2,6 +2,19 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "9d2998971fbe",
+   "tajuk": "Over 3,700 pupils aged six to begin Year One classes",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOWZIQ1ZvNTdZMHJSVlc0Q1pJLTd3cjJ6dTZuYUpZZjR2T3VzTlc5X1VKNHBQRWxTd1JneG9yNkFnblVoZ1dKVE1EVVR1ejM1NVN5X0VLRGlmdXpkR2JMeER4VmhJN1R4MURCaXpuYWRxVlZmMFUtb3NVeHVxdWRRVHdUQ05QcUlzSF9XWVJGbWxQU0Y5c1RLdjNYZG82ZFNhcktj?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-27T23:29:02Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "c31d4f545440",
    "tajuk": "MITRA buka permohonan Subsidi Pendidikan Awal Celik MADANI Januari ini",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453668/mitra-buka-permohonan-subsidi-pendidikan-awal-celik-madani-januari-ini",
@@ -640,6 +653,20 @@
    "lokasi": "my",
    "utama": true,
    "kumpulan": "30581b89dcfe"
+  },
+  {
+   "id": "aec0572934c2",
+   "tajuk": "Soalan bocor: PM minta peperiksaan ulangan SPM disegerakan",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbnR2SER4ZHZ5UzZmYTE2cERPVnpCd0p3aUJzV0l4YnZVcWdENktmTDBpSXhoVXlNLWNlSHFfaENaUGZ6ZldJeHpKdWpaQlVzYjctejhIVER6azYyZ1BTdG82dEFSXzZsc29zVVBFaUdydnpXYnhoUjZsU2dUdUNZREZkMHBGNXRv?oc=5",
+   "sumber": "bharian",
+   "masa": "2026-12-26T05:10:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "1161784b08e4",
