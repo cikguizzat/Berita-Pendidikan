@@ -2,20 +2,6 @@
  "bulan": "2026-12",
  "berita": [
   {
-   "id": "6aa2870828c9",
-   "tajuk": "'Abang janji nak balik beli kelengkapan sekolah kami, tak sangka jenazahnya yang pulang' I 27 Disember 2026",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQM0lUUGtITDV5aGZWYTJQZllHeng3eUd1UVdDWDVjM1ptRzVBbnVhU0Z6bTQyRE02UHNXZktWLVJxOGNPNlNXZmVoZFNfbmRuZjAwNGNvWlJjOEE4dHN1aFVOZThEM2UtNV9RWVk4YWhRYW5nWUlSaHlLamRZbTNpTXdwSzdvMHVyeWcyMTdVSWVNcExBQmJNQTdzbEFPTUtVS0NUNXlqbTdOWkZDUGZnY3N3b0tEdmcyNjA5T0k0cjUxR0xqOExlN184MWFRZk95cXhJdEVpNGpuWlJDam1oY0V2blVMRmU1M2F2V2p2ZjJ6V21IaXIzOWJmLTFRb2QyNTVQLVdIaUl3UQ?oc=5",
-   "sumber": "sinar",
-   "masa": "2026-12-27T09:26:14Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "kumpulan": "222a4b2b6ba2"
-  },
-  {
    "id": "5339995d4e01",
    "tajuk": "Jangan sampai anak tertekan ke sekolah kerana masalah kewangan – Johari",
    "url": "https://www.utusan.com.my/nasional/2026/12/jangan-sampai-anak-tertekan-ke-sekolah-kerana-masalah-kewangan-johari/",
@@ -97,83 +83,15 @@
    "kumpulan": "7e484d2872e4"
   },
   {
-   "id": "2fa3d6948a73",
-   "tajuk": "'Janji pulang beli baju sekolah adik-adik, tapi kami sambut jenazah abang'",
-   "url": "https://www.hmetro.com.my/utama/2026/12/1453533/janji-pulang-beli-baju-sekolah-adik-adik-tapi-kami-sambut-jenazah-abang",
-   "sumber": "hmetro",
-   "masa": "2026-12-27T07:23:42Z",
-   "ringkasan": "Kota Bharu: “Abang sepatutnya pulang pada 30 Disember ini untuk beli kelengkapan sekolah adik-adik, namun hasrat itu tidak kesampaian apabila dia ditemukan lemas ketika bertugas,” kata Nur Faqihah Irdina Mohd Zawawi, 17.",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "my",
-   "kumpulan": "222a4b2b6ba2"
-  },
-  {
-   "id": "222a4b2b6ba2",
-   "tajuk": "'Abang janji nak balik beli kelengkapan sekolah kami, tak sangka jenazahnya yang pulang'",
-   "url": "https://www.sinarharian.com.my/article/810167/edisi/kelantan/abang-janji-nak-balik-beli-kelengkapan-sekolah-kami-tak-sangka-jenazahnya-yang-pulang",
+   "id": "98165edcb739",
+   "tajuk": "[VIDEO] 'Abang janji nak balik beli kelengkapan sekolah kami, tak sangka jenazahnya yang pulang'",
+   "url": "https://www.sinarharian.com.my/article/810167/edisi/kelantan/video-abang-janji-nak-balik-beli-kelengkapan-sekolah-kami-tak-sangka-jenazahnya-yang-pulang",
    "sumber": "sinar",
    "masa": "2026-12-27T07:19:00Z",
    "ringkasan": "KOTA BHARU - Hasrat anggota tentera, Allahyarham Prebet Muammar Thaqif Mohd Zawawi, 19, untuk pulang ke kampung Rabu ini bagi membeli kelengkapan sekolah adik-adiknya tidak kesampaian apabila dia ditemukan meninggal…",
    "bahasa": "ms",
    "kategori": [
     "sekolah"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "my",
-   "utama": true,
-   "kumpulan": "222a4b2b6ba2"
-  },
-  {
-   "id": "7dfb5a1d6f28",
-   "tajuk": "Hasrat beli kelengkapan sekolah adik tidak kesampaian",
-   "url": "https://www.utusan.com.my/nasional/2026/12/hasrat-beli-kelengkapan-sekolah-adik-tidak-kesampaian/",
-   "sumber": "utusan",
-   "masa": "2026-12-27T06:58:06Z",
-   "ringkasan": "KOTA BHARU: Adik kepada Allahyarham Prebet Muammar Thaqif Mohd Zawawi, 19 yang ditemui lemas di Sungai Sedili di Tanjung Sedili, Kota Tinggi, Johor pada pukul 10.15 pagi semalam, mendedahkan arwah sepatutnya balik…",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "my",
-   "kumpulan": "222a4b2b6ba2"
-  },
-  {
-   "id": "5fd1eb8d29c1",
-   "tajuk": "‘Abang janji guna gaji bulan kedua beli peralatan sekolah’",
-   "url": "https://www.kosmo.com.my/2026/12/27/abang-janji-guna-gaji-bulan-kedua-beli-peralatan-sekolah/",
-   "sumber": "kosmo",
-   "masa": "2026-12-27T06:02:14Z",
-   "ringkasan": "KOTA BHARU – Hasrat anggota tentera yang ditemui lemas selepas terjatuh ke Sungai Sedili di Kota Tinggi pada Jumaat lalu untuk membelikan persiapan sekolah untuk empat adiknya menggunakan wang gaji bulan kedua tidak…",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "my"
-  },
-  {
-   "id": "c2b60728f3cc",
-   "tajuk": "Penuntut universiti dicekup khalwat di hotel",
-   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453503/penuntut-universiti-dicekup-khalwat-di-hotel",
-   "sumber": "hmetro",
-   "masa": "2026-12-27T05:57:13Z",
-   "ringkasan": "Johor Bahru: Seorang penuntut universiti dan teman lelakinya masing-masing berusia 21 tahun dicekup penguat kuasa Jabatan Agama Islam Negeri Johor (JAINJ) selepas disyaki berkhalwat di hotel di bandar raya ini, awal…",
-   "bahasa": "ms",
-   "kategori": [
-    "ipt"
    ],
    "jenis": "berita",
    "disemak": true,
@@ -213,24 +131,6 @@
    "lokasi": "my"
   },
   {
-   "id": "8608db9eb925",
-   "tajuk": "Tujuh maut, 60 cedera sekolah dibedil",
-   "url": "https://www.utusan.com.my/luar-negara/2026/12/tujuh-maut-60-cedera-sekolah-dibedil/",
-   "sumber": "utusan",
-   "masa": "2026-12-27T01:00:18Z",
-   "ringkasan": "SANAA: Sekurang-kurangnya tujuh orang terbunuh manakala 60 lagi cedera dalam serangan ke atas sebuah sekolah yang dijadikan tempat perlindungan keluarga kehilangan tempat tinggal di bandar Taiz, barat daya Yemen, pada…",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah",
-    "keselamatan"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "luar"
-  },
-  {
    "id": "367ff1c661ec",
    "tajuk": "Autistic pupils at age six",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ29DWi1vR1h1eHlIMFBzaHNwTjBzU3pjMW4zdUk0c0ExakxSdElSMG9XMTY0VmFZVU1VOE03TDFCNE9qZjZKSWtZeFBFWHFfMnRVb0pKc29ERHRvQklqUUdLVkM4MkNMNEFvLTRsaWxzSG1NQjFDbVJMV1hpWWtyamk2Q2tZQQ?oc=5",
@@ -255,21 +155,6 @@
     "ipt"
    ],
    "jenis": "berita"
-  },
-  {
-   "id": "717c08cea872",
-   "tajuk": "No kids, no regrets: Two Malaysian educators on finding purpose beyond parenthood",
-   "url": "https://www.nst.com.my/lifestyle/sunday-vibes/2026/12/1606936/no-kids-no-regrets-two-malaysian-educators-finding-purpose",
-   "sumber": "nst",
-   "masa": "2026-12-27T00:00:52Z",
-   "ringkasan": "WHEN late December arrives, Christmas brings with it familiar images: children tearing through wrapping paper, tables filled with roast chicken and side dishes, and families gathering for photographs.",
-   "bahasa": "en",
-   "kategori": [
-    "guru"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": true
   },
   {
    "id": "a704f6d8d468",
@@ -1361,9 +1246,9 @@
    "kumpulan": "c815fab47ba8"
   },
   {
-   "id": "98e02b679a45",
-   "tajuk": "Melaka Salur Bantuan Persekolahan RM84,400 Di Hang Tuah Jaya",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZRU9zM1lvQ2tOc2FyT0JMSzhQczlNbTlZNGdZMkxqek8zTmJMWURBV3N4VEF5cFdrSXFnNmZwRmZqT3I4ZGhXNDZSM09QNWM3TkNfU3V1ZWNmaWFnS1E?oc=5",
+   "id": "047543294dc9",
+   "tajuk": "MELAKA SALUR BANTUAN PERSEKOLAHAN RM84,400 DI HANG TUAH JAYA",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMYll3SVVXd0w2OVdqSXRlTzNibFAzUWxtT1hRYVhwY0J2Mjh2R0ZWNld5eWhyWUFQcDdYOXJiN0JPUEpVbTFTbTdEREhyRUVzSkVpZmV2eGk?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-24T08:45:00Z",
    "ringkasan": "",
