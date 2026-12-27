@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-27T21:03:07Z",
+ "dikemaskini": "2026-12-27T21:41:19Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -2615,9 +2615,9 @@
    "jenis": "berita"
   },
   {
-   "id": "03439c99fbe7",
-   "tajuk": "FINCO Salur Lebih RM123,000 Kepada 26 Sekolah Menerusi Geran Kesiapsiagaan Banjir 2026",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lVERmUFdicnFQMXp5VHpNRnVidXRyUm12dTJrbTc3R0hfLXAwYXRJOXRMQVVMR3J5LUhocDBjM3lQWExfTE5kVzZqdEkwT181QmhXWlVRN1U?oc=5",
+   "id": "df8104b712c5",
+   "tajuk": "FINCO SALUR LEBIH RM123,000 KEPADA 26 SEKOLAH MENERUSI GERAN KESIAPSIAGAAN BANJIR 2026",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zUldVeWN1T2tKUzdEWXVGbGVXZmJHTHJnTG9iZ1BFWDhPZk9OYTZLRkR6WU55NG1NNVFrNkFfTFdGaHA1NnNBdWRsc1lvY2VpWFBNNTFnLVQ?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-23T14:54:00Z",
    "ringkasan": "",
@@ -8975,6 +8975,16 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Urgent:Radomir Saicic wins Serbia's presidential election: citizens' group \"Students Win Again!\"",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbC1LeUw4X0l6NWtzeXFibDlfay03c1VRM05sZlZjSlZaZjRrTG1XY2MzaXNjMWl1TF93OXRFeTN5YzNQQW9YRWZlWE5RQnVJa3dfYTlSRXc5ZE9zcE1iNEFZVEd1TUhFV1RkR3BKYkhNSmloNUNSVGdXRldaNVE1TkRORHQ2b0lpZkc4QVJiTHM2VmNQXzk2Q29kRXRpdTNlX1pfNmk2cEt2NnNHbEZKZEJtcG91WXhqR3FFVDFRWDZ4bEdsUXMxMjBfSWY4clVOaElIMHRXSFg3THJq?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-27T20:15:00Z",
+   "ringkasan": "",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "hiburan": false
+  },
   {
    "tajuk": "'Thousand-ringgit slippers', but school toilets still broken",
    "url": "https://www.nst.com.my/news/nation/2026/12/1607364/thousand-ringgit-slippers-school-toilets-still-broken",
