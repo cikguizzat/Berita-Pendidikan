@@ -1,8 +1,10 @@
 {
- "dikemaskini": "2026-12-27T12:41:16Z",
+ "dikemaskini": "2026-12-27T13:41:19Z",
  "suapan": {
-  "berjaya": 71,
-  "gagal": []
+  "berjaya": 70,
+  "gagal": [
+   "Google News Bernama 2"
+  ]
  },
  "sumber": [
   {
@@ -107,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 335
+   "bil": 336
   },
   {
    "bulan": "2026-11",
@@ -839,6 +841,22 @@
  ],
  "berita": [
   {
+   "id": "6886523356a1",
+   "tajuk": "UTM students help build 3D-printed prosthetic hand for Palestinian children, with trials planned in Malaysia",
+   "url": "https://www.malaymail.com/news/life/2026/12/27/utm-students-help-build-3d-printed-prosthetic-hand-for-palestinian-children-with-trials-planned-in-malaysia/248614",
+   "sumber": "malaymail",
+   "masa": "2026-12-27T13:03:25Z",
+   "ringkasan": "JOHOR BAHRU, Dec 27 — Universiti Teknologi Malaysia (UTM) has developed a 3D-printed prosthetic hand prototype to assist children with disabilities (PwDs) affected by the conflict in Palestine through an innovation…",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
    "id": "5339995d4e01",
    "tajuk": "Jangan sampai anak tertekan ke sekolah kerana masalah kewangan – Johari",
    "url": "https://www.utusan.com.my/nasional/2026/12/jangan-sampai-anak-tertekan-ke-sekolah-kerana-masalah-kewangan-johari/",
@@ -1166,12 +1184,12 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "a7e03271276b"
+   "kumpulan": "6c06ee0093ef"
   },
   {
-   "id": "a7e03271276b",
-   "tajuk": "Program Jom Ke Sekolah 2027 Ringankan Beban 500 Keluarga Asnaf",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zZU9CSzZWVDNfUHpkVno0aEJXam9WLWdOX2J4UzFQUE8tdkU1WGdiOWNNYXUyWVJvZktSLS1raHRLOEhhRjNnZFZTdTVWeVZCZUczUHBNSkxRUQ?oc=5",
+   "id": "6c06ee0093ef",
+   "tajuk": "PROGRAM JOM KE SEKOLAH 2027 RINGANKAN BEBAN 500 KELUARGA ASNAF",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RelE1RGlFdi1oMTlrSkRSTElwdW83S3NNOGZfWDNNX3AxQjdPa3F0NG8tSTAwY2pFN1N0M2pLYU51blI0UlJweVNadEZqN1FRUUUyMHM3TFlydlFpZHc?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-26T10:43:00Z",
    "ringkasan": "",
@@ -1181,7 +1199,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "a7e03271276b"
+   "kumpulan": "6c06ee0093ef"
   },
   {
    "id": "ec90ce20c963",
@@ -1649,9 +1667,9 @@
    "jenis": "berita"
   },
   {
-   "id": "223d53f330db",
+   "id": "8a9292969458",
    "tajuk": "MITRA Diminta Kekalkan Kaedah Agihan Subsidi Tadika",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5haGtZZ2t0anJVaHk2blVIengzOG5RdjZRLWxQaUtsYW1naEFmb1FqMmYtNnRILU9fd1MybElCcFFaamsyN0hoNE5rMVZSRF9raGN5dkdKdmw2Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43b2JnZTJaOUlFa0RPdW5PWEVwUnk3WWQzLVpLWXFZV1A5RE5veERnOEUta2o2ZkxrUXhYWThWSXRDOEVtbHRFdVgtZVkyM1R2REduSkFhejg0R1h1OHc?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-25T11:50:00Z",
    "ringkasan": "",
@@ -2067,9 +2085,9 @@
    "kumpulan": "c815fab47ba8"
   },
   {
-   "id": "98e02b679a45",
-   "tajuk": "Melaka Salur Bantuan Persekolahan RM84,400 Di Hang Tuah Jaya",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZRU9zM1lvQ2tOc2FyT0JMSzhQczlNbTlZNGdZMkxqek8zTmJMWURBV3N4VEF5cFdrSXFnNmZwRmZqT3I4ZGhXNDZSM09QNWM3TkNfU3V1ZWNmaWFnS1E?oc=5",
+   "id": "047543294dc9",
+   "tajuk": "MELAKA SALUR BANTUAN PERSEKOLAHAN RM84,400 DI HANG TUAH JAYA",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMYll3SVVXd0w2OVdqSXRlTzNibFAzUWxtT1hRYVhwY0J2Mjh2R0ZWNld5eWhyWUFQcDdYOXJiN0JPUEpVbTFTbTdEREhyRUVzSkVpZmV2eGk?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-24T08:45:00Z",
    "ringkasan": "",
@@ -8909,6 +8927,18 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "'Thousand-ringgit slippers', but school toilets still broken",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1607364/thousand-ringgit-slippers-school-toilets-still-broken",
+   "sumber": "nst",
+   "masa": "2026-12-27T13:31:43Z",
+   "ringkasan": "KUALA LUMPUR: Prime Minister Datuk Seri Anwar Ibrahim has criticised certain leaders for enriching themselves while allowing basic public amenities, including school toilets, to remain in disrepair for years.",
+   "sebab": "tiada kata sokongan",
+   "disemak": true,
+   "hiburan": false,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
   {
    "tajuk": "Over 2,000 South Korean middle and high school students march against Chief Justice's impeachment",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNX2RDT3dZZG5vOFpWUTdoamg4Yzl6NWt6M2w5NmV3NFNRYS0zVFB4elFGeGNuTEk3M2JsMXNjOEZ0UUZIUnN3NHJsaVdFeUdIYUstTVhNendycjBRdXIzeVkwSXFLa09CYkUyaHNyTmVaMmtSTkJmSkJNS21IV3g0a0NyRG1TVjR2eHNOOXYwdHRyU3huVUdjSXEtU3dOUUhIRjJzSTFWQWU4R0lCNm9NNlNuRmwtYkRJNzFXSEgxd2R1a2t0Unpzb3JxcFhTY1I0REN3T0pCTUxMRjh0RmRNVjJqYlM0X2dxVUZQdFNxemJkWG8?oc=5",
