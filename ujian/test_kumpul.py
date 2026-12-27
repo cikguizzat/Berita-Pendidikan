@@ -362,6 +362,16 @@ class Kumpul(unittest.TestCase):
                   "Search for missing student continues, says school"):
             self.assertNotEqual(tapisan.nilai(t)[1], "halaman hasil carian, bukan berita", t)
 
+    def test_buang_salinan_berawalan(self):
+        kini = dt.datetime(2026, 12, 27, tzinfo=UTC)
+        t = "Abang janji beli kelengkapan sekolah murid tadika"
+        calon = [berita("[VIDEO] " + t, url="https://a/1"), berita(t + " | 27 Disember", url="https://a/2"),
+                 berita("Murid tadika terima bantuan sekolah", url="https://a/3")]
+        for b in calon:
+            b["masa"] = kini
+        self.assertEqual([b["tajuk"] for b in gabung(calon, kini, buang_manual=[t])], ["Murid tadika terima bantuan sekolah"])
+        self.assertEqual(len(gabung(calon, kini, buang_manual=["Murid tadika"])), 3)  # terlalu pendek untuk padanan sebahagian
+
     def test_tempat_malaysia_di_awal_berita(self):
         from kumpul import asal_luar
         from lokasi import lokasi_isi

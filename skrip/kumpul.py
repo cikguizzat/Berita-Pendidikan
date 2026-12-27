@@ -228,6 +228,8 @@ def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None, buan
     Berita longgar yang gagal tapisan ditambah ke senarai `ditolak` (jika diberi) bersama sebabnya.
     """
     terima, buang = {kunci(t) for t in terima_manual}, {kunci(t) for t in buang_manual}
+    # Salinan dengan awalan atau akhiran, contohnya "[VIDEO] ...", turut dibuang. Tajuk pendek terlalu umum untuk ini.
+    salinan = [x for x in buang if len(x.split()) >= 6]
     had = sekarang - dt.timedelta(days=SIMPAN_HARI)
     diterima, ikut_tajuk, ikut_url, set_sumber = [], set(), set(), {}
     # Satu salinan dalam bahagian luar negara sudah memadai untuk semua salinan bertajuk sama.
@@ -251,7 +253,7 @@ def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None, buan
         kat, sebab = nilai(b["tajuk"], b["ringkasan"], k in terima)
         if sebab == TIADA_SOKONGAN and b.get("isi_sokong"):  # isi artikel membuktikan kaitan dengan pendidikan
             kat, sebab = nilai(b["tajuk"], b["ringkasan"], True)
-        if k in buang:
+        if k in buang or any(f" {x} " in f" {k} " for x in salinan):
             kat, sebab = None, "dibuang oleh pengurus"
         elif k not in terima and (b.get("hiburan") or hiburan(b["url"])):
             kat, sebab = None, "bahagian hiburan" if kat or sebab else None
