@@ -372,6 +372,35 @@ class Kumpul(unittest.TestCase):
         self.assertEqual([b["tajuk"] for b in gabung(calon, kini, buang_manual=[t])], ["Murid tadika terima bantuan sekolah"])
         self.assertEqual(len(gabung(calon, kini, buang_manual=["Murid tadika"])), 3)  # terlalu pendek untuk padanan sebahagian
 
+    def test_kisah_kematian_dan_khalwat(self):
+        import tapisan
+        duka, khalwat = "kisah kematian yang hanya menyebut persiapan sekolah", "khalwat atau kesalahan peribadi"
+        for t, r in (("'Abang janji nak balik beli kelengkapan sekolah kami, tak sangka jenazahnya yang pulang'", ""),
+                     ("Hasrat beli kelengkapan sekolah adik tidak kesampaian", "KOTA BHARU: Adik kepada Allahyarham Prebet yang ditemui lemas"),
+                     ("Perbualan persiapan buka sekolah anak kenangan terakhir ibu", "Suaminya maut dalam kemalangan")):
+            self.assertEqual(tapisan.nilai(t, r), (None, duka), t)
+        self.assertEqual(tapisan.nilai("Penuntut universiti dicekup khalwat di hotel"), (None, khalwat))
+        for t, r in (("Anak yatim terima bantuan barang sekolah", "Jika arwah bapa masih ada"),
+                     ("Murid maut ditimpa almari ketika beli kelengkapan sekolah", ""), ("Ibu bapa mula beli kelengkapan sekolah", ""),
+                     ("Universiti anjur program kesedaran khalwat di kampus", "")):
+            self.assertNotIn(tapisan.nilai(t, r)[1], (duka, khalwat), t)
+
+    def test_serangan_perang_luar_negara(self):
+        kini = dt.datetime(2026, 12, 27, tzinfo=UTC)
+        def sebab(t, ringkasan="", luar=True):
+            tolak = []
+            b = {**berita(t, url="https://a/1", lokasi="luar" if luar else "my"), "ringkasan": ringkasan, "masa": kini, "isi_sokong": True}
+            gabung([b], kini, ditolak=tolak)
+            return tolak[0]["sebab"] if tolak else None
+        perang = "serangan perang di luar negara"
+        for t in ("7 maut, 60 cedera dalam serangan ke atas sekolah di Taiz, Yaman", "Tujuh maut, 60 cedera sekolah dibedil",
+                  "Missile attack on primary school in Ukraine: 12 students killed"):
+            self.assertEqual(sebab(t), perang, t)
+        self.assertNotEqual(sebab("Three students killed in attack on school in Sweden", "A teen armed with a knife"), perang)
+        self.assertNotEqual(sebab("Iran arah semua sekolah adakan kelas dalam talian akibat perang"), perang)
+        self.assertNotEqual(sebab("Pelajar maut dalam kes buli di sekolah Jakarta"), perang)
+        self.assertNotEqual(sebab("Murid dedah ancaman bom sekolah dibom", luar=False), perang)
+
     def test_tempat_malaysia_di_awal_berita(self):
         from kumpul import asal_luar
         from lokasi import lokasi_isi

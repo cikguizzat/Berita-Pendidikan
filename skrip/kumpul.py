@@ -22,7 +22,8 @@ from isu import cadangan_tarikh, jejak
 from jenis import rencana, seksyen_rencana
 from kumpulan import gabungan_ragu, isu_utama, kaitkan_kpm, kumpulkan, samakan_lokasi
 from lokasi import dari_bahagian, dari_malaysia, luar_negara
-from tapisan import BUKAN_ISU_LUAR, ISU_LUAR, KATEGORI, TIADA_SOKONGAN, bahasa, hiburan, nilai
+from tapisan import (BUKAN_ISU_LUAR, ISU_LUAR, KAITAN_PERANG, KATEGORI, PERANG, TIADA_SOKONGAN, bahasa, hiburan,
+                     nilai)
 
 AKAR = pathlib.Path(__file__).resolve().parent.parent
 FAIL_SUMBER = AKAR / "skrip" / "sumber.json"
@@ -268,6 +269,9 @@ def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None, buan
         b["jenis"] = "kpm" if b["sumber"] == "kpm" else "rencana" if rencana(b) else "berita"
         if tapis_luar and b["luar"] and b["jenis"] == "berita" and k not in terima and not ISU_LUAR.search(b["tajuk"]):
             tolak(b, k, BUKAN_ISU_LUAR)
+            continue
+        if b["luar"] and k not in terima and PERANG.search(b["tajuk"]) and not KAITAN_PERANG.search(f"{b['tajuk']} {b['ringkasan']}"):
+            tolak(b, k, "serangan perang di luar negara")
             continue
         kata = set(k.split())
         lama = set_sumber.setdefault(b["sumber"], [])

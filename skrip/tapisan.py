@@ -81,6 +81,23 @@ KAITAN_PROGRAM = _re(r"program\w*|kursus|perkhemahan|(?:school|university) (?:tr
 REMPIT = _re(r"(?:me)?rempit|(?:per)?lumba(?:an)?(?: \w+)? haram|(?:illegal|street) (?:\w+ )?rac(?:e|es|ers?|ing)")
 KAITAN_REMPIT = _re(r"sekolah|guru|cikgu|pengetua|pendidikan|kpm|jpn|ppd|schools?|teachers?|principals?|"
                     r"education|moe")
+# Kisah kematian ahli keluarga yang hanya menyebut persiapan sekolah. Bantuan kepada anak yatim tetap diterima.
+DUKA = _re(r"maut|mati|meninggal(?: dunia)?|kematian|jenazah\w*|arwah|allahyarham\w*|lemas|terkorban|died|dies|death|killed|drown(?:ed|s)?|"
+           r"fatal|late (?:husband|father|mother|brother|son|daughter)|widow")
+PERSIAPAN = _re(r"(?:kelengkapan|peralatan|persiapan|persediaan|baju|pakaian|kasut|beg|barang|keperluan)(?: buka)? (?:sekolah|persekolahan)|"
+                r"school (?:preparations?|supplies|shoes|bags?|uniforms?|items|essentials)")
+KAITAN_DUKA = _re(r"bantu\w*|sumbang\w*|derma|tabung|agih\w*|yatim|asnaf|murid|pelajar|guru|program|kpm|kementerian pendidikan|"
+                  r"aid|donat\w*|orphans?|pupils?|students?|teachers?|education ministry")
+# Serangan perang di luar negara (hanya digunakan untuk berita luar negara). Kejadian oleh individu di sekolah tetap diterima.
+PERANG = _re(r"(?:di)?bedil\w*|serangan (?:udara|dron|peluru berpandu)|peluru berpandu|(?:di|penge)bom\w*|zon perang|akibat perang|"
+             r"militan|pemberontak|houthi|air ?strikes?|shell(?:ed|ing)|missiles?|drone (?:strikes?|attacks?)|bomb(?:ed|ing)s?|"
+             r"war[- ](?:zone|torn)|militants?|rebels?|"
+             r"serangan ke atas (?:sebuah )?sekolah|(?:strikes?|attacks?) on (?:a |an )?(?:\w+ )?schools?")
+KAITAN_PERANG = _re(r"dalam talian|online|peperiksaan|exams?|kurikulum|curriculum|dasar|polic(?:y|ies)|malaysia\w*|"
+                    r"pisau|parang|senapang|suspek|remaja|knife|stabb\w*|gunm[ae]n|shooter|shooting|suspects?|teen\w*")
+# Khalwat dan kesalahan peribadi seumpamanya.
+KHALWAT = _re(r"(?:ber)?khalwat|(?:ber)?zina|bersekedudukan|tangkap basah|close proximity")
+KAITAN_KHALWAT = _re(r"sekolah|schools?|asrama|hostel|kampus|campus|kpm|kpt|jpn|ppd|kempen|kesedaran|program|awareness")
 SUKAN = _re(r"sukan universiti|university games|sukma|sukan sea|sea games|kejuaraan|kejohanan|championships?|pingat (?:emas|perak|"
             r"gangsa)|(?:gold|silver|bronze) medals?|medal tally|bola sepak|football|badminton|futsal|petanque|pencak silat")
 SUKAN_SEKOLAH = _re(r"kokurikulum|pilihan sukan|sukan pilihan|sekolah sukan|sports school|kolej kediaman|kurikulum")
@@ -218,6 +235,10 @@ def nilai(tajuk, ringkasan="", paksa=False):
             return None, "penipuan wang tanpa kaitan pendidikan"
         if HILANG.search(t) and REKREASI.search(t) and not (KAITAN_NAHAS.search(t) or KAITAN_PROGRAM.search(t)):
             return None, "sesat atau hilang semasa aktiviti peribadi"
+        if DUKA.search(semua) and PERSIAPAN.search(t) and not KAITAN_DUKA.search(t):
+            return None, "kisah kematian yang hanya menyebut persiapan sekolah"
+        if KHALWAT.search(t) and not KAITAN_KHALWAT.search(t):
+            return None, "khalwat atau kesalahan peribadi"
         if REMPIT.search(t) and not KAITAN_REMPIT.search(t):
             return None, "rempit atau lumba haram tanpa kaitan sekolah"
     if not paksa and not TEGAS.search(t):
