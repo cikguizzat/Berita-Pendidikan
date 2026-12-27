@@ -1,11 +1,8 @@
 {
- "dikemaskini": "2026-12-27T03:41:17Z",
+ "dikemaskini": "2026-12-27T04:41:17Z",
  "suapan": {
-  "berjaya": 69,
-  "gagal": [
-   "Google News Bernama 1",
-   "Google News Berita RTM 3"
-  ]
+  "berjaya": 71,
+  "gagal": []
  },
  "sumber": [
   {
@@ -1976,9 +1973,9 @@
    "kumpulan": "c815fab47ba8"
   },
   {
-   "id": "98e02b679a45",
-   "tajuk": "Melaka Salur Bantuan Persekolahan RM84,400 Di Hang Tuah Jaya",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZRU9zM1lvQ2tOc2FyT0JMSzhQczlNbTlZNGdZMkxqek8zTmJMWURBV3N4VEF5cFdrSXFnNmZwRmZqT3I4ZGhXNDZSM09QNWM3TkNfU3V1ZWNmaWFnS1E?oc=5",
+   "id": "047543294dc9",
+   "tajuk": "MELAKA SALUR BANTUAN PERSEKOLAHAN RM84,400 DI HANG TUAH JAYA",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMYll3SVVXd0w2OVdqSXRlTzNibFAzUWxtT1hRYVhwY0J2Mjh2R0ZWNld5eWhyWUFQcDdYOXJiN0JPUEpVbTFTbTdEREhyRUVzSkVpZmV2eGk?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-24T08:45:00Z",
    "ringkasan": "",
@@ -2458,9 +2455,9 @@
    "jenis": "berita"
   },
   {
-   "id": "df8104b712c5",
-   "tajuk": "FINCO SALUR LEBIH RM123,000 KEPADA 26 SEKOLAH MENERUSI GERAN KESIAPSIAGAAN BANJIR 2026",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zUldVeWN1T2tKUzdEWXVGbGVXZmJHTHJnTG9iZ1BFWDhPZk9OYTZLRkR6WU55NG1NNVFrNkFfTFdGaHA1NnNBdWRsc1lvY2VpWFBNNTFnLVQ?oc=5",
+   "id": "03439c99fbe7",
+   "tajuk": "FINCO Salur Lebih RM123,000 Kepada 26 Sekolah Menerusi Geran Kesiapsiagaan Banjir 2026",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lVERmUFdicnFQMXp5VHpNRnVidXRyUm12dTJrbTc3R0hfLXAwYXRJOXRMQVVMR3J5LUhocDBjM3lQWExfTE5kVzZqdEkwT181QmhXWlVRN1U?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-23T14:54:00Z",
    "ringkasan": "",
@@ -8821,6 +8818,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Pelajar maut motosikal bertembung kereta di lampu isyarat",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1BqMUh4bDFUYi1BNmt3dDNkc09iemZrdVd4c1pXTk1lOWVxT1dmMVRGZl9qS0Vkem5nbTJHcTRFa3ZQTW5lTEZIR3J2TFp0cTdXeXNPYUdCa2dyaEZzczlEUElEZm9tN2QxY2VIcXg1dUF3bVNWdmdVVEVPVjllYmRyT0luMTBvQ192U2JFZGFHc2VTUElqaDVR?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-27T04:05:00Z",
+   "ringkasan": "",
+   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan",
+   "hiburan": false
+  },
   {
    "tajuk": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
    "url": "https://www.nst.com.my/business/corporate/2026/12/1607044/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry",
