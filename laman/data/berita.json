@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-26T23:41:19Z",
+ "dikemaskini": "2026-12-27T00:41:28Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 325
+   "bil": 328
   },
   {
    "bulan": "2026-11",
@@ -838,6 +838,47 @@
   }
  ],
  "berita": [
+  {
+   "id": "367ff1c661ec",
+   "tajuk": "Autistic pupils at age six",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ29DWi1vR1h1eHlIMFBzaHNwTjBzU3pjMW4zdUk0c0ExakxSdElSMG9XMTY0VmFZVU1VOE03TDFCNE9qZjZKSWtZeFBFWHFfMnRVb0pKc29ERHRvQklqUUdLVkM4MkNMNEFvLTRsaWxzSG1NQjFDbVJMV1hpWWtyamk2Q2tZQQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-27T00:25:21Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "09ed6f25acd0",
+   "tajuk": "Higher Education Ministry running as usual despite minister limbo",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTG5tTkRpc3AyS29PNFVfNGpQMU5DU0tuTktkSFc1VWR2SktyYy0wUk9mX2ZGdFNGUWRZRnFhbzdYaUxuV0NES1o3R0xjQjFSSFF5S05WTFpUNUFFS3pPbDBMU0JON3E1R1Rod1ZMVEpIZDNtNVNDdlZrRjRTZmQwVlJoNG9MVWVRUG5qMERDUEllelN1VjdHTXRnSnk2c3NocmlOOTNuSnYzck5GRV84SXBkMTUxdw?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-27T00:23:04Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "717c08cea872",
+   "tajuk": "No kids, no regrets: Two Malaysian educators on finding purpose beyond parenthood",
+   "url": "https://www.nst.com.my/lifestyle/sunday-vibes/2026/12/1606936/no-kids-no-regrets-two-malaysian-educators-finding-purpose",
+   "sumber": "nst",
+   "masa": "2026-12-27T00:00:52Z",
+   "ringkasan": "WHEN late December arrives, Christmas brings with it familiar images: children tearing through wrapping paper, tables filled with roast chicken and side dishes, and families gathering for photographs.",
+   "bahasa": "en",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true
+  },
   {
    "id": "9d41899118ff",
    "tajuk": "Why are South Korean university students protesting a chief justice's impeachment?",
@@ -8747,6 +8788,15 @@
  ],
  "ditolak": [
   {
+   "tajuk": "Five jailed over school bus fire that killed 23",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTzVuZ0J2S29hU05ra0ZnUm9JWVcxcWRPaURvdHhEWG1YVEtvRnBFb0NjZjN1eDhkUkNjOXRGNGw2OTEya29HWmRwTHhMekFrZzZwNVh1N2x1Q2cyZjduQ2ZLdl8xd29EYnYxQVRKOVRiZFlnM2lNZ0JxeG1KYm9sTDY2NnRRRWVSUEdUaUMzX2kzd0NhRmp6bnFzWGwxb3RfRnRaMVE0RkNFSDZwa3ZR?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-27T00:00:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
    "tajuk": "School preparations become widow's last memory of husband before fatal crash",
    "url": "https://www.nst.com.my/news/regional/2026/12/1606805/school-preparations-become-widows-last-memory-husband-fatal-crash",
    "sumber": "nst",
@@ -9655,7 +9705,7 @@
   },
   {
    "tajuk": "KPT janji bantu misi pertahan kejuaraan di Kemboja",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSU5Ta1U1RWFXcHg0U3JseHFiVC00WDBiM0Rab3JHX1NKdm1wN1FubTd5dEdjRDRsakEtTUdVa04xVGdmN2FZRGNhSUtRdWlGeFdqZDFEWlM1NmtTTmNaYkt1U0tweTVBc3dzUi1TeGpoR1hJaFRzRm0tZXNRR0dlRGl3aGNraU85UTI4ZDRTV2lQTDhZTkx6a3FBY2pWVEwyaW1kTmFsSF8xTjRoUzBNYTJOMVh1cWZW0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUXNQTmdxMEItVmV2a2lwRUhmRlVjcXFVWER5NC1DTlFaN2hGMXZOSFFFa3ZpYnhWS1NBS2tUSkpDNy1sTEJfemI1UUIxVUZCUjlmNHh2cmpuX1doVVlvR2hlNmVFS0VrV1dWaTVFWlhxbDlhczA0UnZ1V1RPZlVQQWFPOGpCVHJhYU83X3A5Z1RweVY2MUlfRTFYVGl5QXFXajFUeEJB0gGrAUFVX3lxTFBESERySHQwMkFBMjc4WG00T2VrUWNkempxa3J4MzFqZWItNVprbU00bHJzb2lYLVV1TkNrMEh1MmJHUzNBeGthNFhhSkxNN2FiZG9ZTlRJOWhBQVhaUExQaTJJSjMwdFF1SUUwZ0E5ZmlTZ21wbzRwT1BMZ1RUYjBvMWQtLW1QZTlhYmZEOGZiNWJDS0FFMkNpSzlwd0s5cUcwWmFWdFhhTjNCNA?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-20T05:24:52Z",
    "ringkasan": "",

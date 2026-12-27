@@ -2,6 +2,47 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "367ff1c661ec",
+   "tajuk": "Autistic pupils at age six",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ29DWi1vR1h1eHlIMFBzaHNwTjBzU3pjMW4zdUk0c0ExakxSdElSMG9XMTY0VmFZVU1VOE03TDFCNE9qZjZKSWtZeFBFWHFfMnRVb0pKc29ERHRvQklqUUdLVkM4MkNMNEFvLTRsaWxzSG1NQjFDbVJMV1hpWWtyamk2Q2tZQQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-27T00:25:21Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "09ed6f25acd0",
+   "tajuk": "Higher Education Ministry running as usual despite minister limbo",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTG5tTkRpc3AyS29PNFVfNGpQMU5DU0tuTktkSFc1VWR2SktyYy0wUk9mX2ZGdFNGUWRZRnFhbzdYaUxuV0NES1o3R0xjQjFSSFF5S05WTFpUNUFFS3pPbDBMU0JON3E1R1Rod1ZMVEpIZDNtNVNDdlZrRjRTZmQwVlJoNG9MVWVRUG5qMERDUEllelN1VjdHTXRnSnk2c3NocmlOOTNuSnYzck5GRV84SXBkMTUxdw?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-27T00:23:04Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "717c08cea872",
+   "tajuk": "No kids, no regrets: Two Malaysian educators on finding purpose beyond parenthood",
+   "url": "https://www.nst.com.my/lifestyle/sunday-vibes/2026/12/1606936/no-kids-no-regrets-two-malaysian-educators-finding-purpose",
+   "sumber": "nst",
+   "masa": "2026-12-27T00:00:52Z",
+   "ringkasan": "WHEN late December arrives, Christmas brings with it familiar images: children tearing through wrapping paper, tables filled with roast chicken and side dishes, and families gathering for photographs.",
+   "bahasa": "en",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true
+  },
+  {
    "id": "9d41899118ff",
    "tajuk": "Why are South Korean university students protesting a chief justice's impeachment?",
    "url": "https://www.nst.com.my/opinion/columnists/2026/12/1606811/why-are-south-korean-university-students-protesting-chief",
