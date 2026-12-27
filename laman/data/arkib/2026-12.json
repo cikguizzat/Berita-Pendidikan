@@ -2,6 +2,20 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "6aa2870828c9",
+   "tajuk": "'Abang janji nak balik beli kelengkapan sekolah kami, tak sangka jenazahnya yang pulang' I 27 Disember 2026",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQM0lUUGtITDV5aGZWYTJQZllHeng3eUd1UVdDWDVjM1ptRzVBbnVhU0Z6bTQyRE02UHNXZktWLVJxOGNPNlNXZmVoZFNfbmRuZjAwNGNvWlJjOEE4dHN1aFVOZThEM2UtNV9RWVk4YWhRYW5nWUlSaHlLamRZbTNpTXdwSzdvMHVyeWcyMTdVSWVNcExBQmJNQTdzbEFPTUtVS0NUNXlqbTdOWkZDUGZnY3N3b0tEdmcyNjA5T0k0cjUxR0xqOExlN184MWFRZk95cXhJdEVpNGpuWlJDam1oY0V2blVMRmU1M2F2V2p2ZjJ6V21IaXIzOWJmLTFRb2QyNTVQLVdIaUl3UQ?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-27T09:26:14Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "kumpulan": "222a4b2b6ba2"
+  },
+  {
    "id": "5339995d4e01",
    "tajuk": "Jangan sampai anak tertekan ke sekolah kerana masalah kewangan – Johari",
    "url": "https://www.utusan.com.my/nasional/2026/12/jangan-sampai-anak-tertekan-ke-sekolah-kerana-masalah-kewangan-johari/",
@@ -97,8 +111,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "2fa3d6948a73"
+   "kumpulan": "222a4b2b6ba2"
   },
   {
    "id": "222a4b2b6ba2",
@@ -115,7 +128,8 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "2fa3d6948a73"
+   "utama": true,
+   "kumpulan": "222a4b2b6ba2"
   },
   {
    "id": "7dfb5a1d6f28",
@@ -132,7 +146,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "2fa3d6948a73"
+   "kumpulan": "222a4b2b6ba2"
   },
   {
    "id": "5fd1eb8d29c1",
@@ -1334,9 +1348,9 @@
    "kumpulan": "c815fab47ba8"
   },
   {
-   "id": "047543294dc9",
-   "tajuk": "MELAKA SALUR BANTUAN PERSEKOLAHAN RM84,400 DI HANG TUAH JAYA",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMYll3SVVXd0w2OVdqSXRlTzNibFAzUWxtT1hRYVhwY0J2Mjh2R0ZWNld5eWhyWUFQcDdYOXJiN0JPUEpVbTFTbTdEREhyRUVzSkVpZmV2eGk?oc=5",
+   "id": "98e02b679a45",
+   "tajuk": "Melaka Salur Bantuan Persekolahan RM84,400 Di Hang Tuah Jaya",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZRU9zM1lvQ2tOc2FyT0JMSzhQczlNbTlZNGdZMkxqek8zTmJMWURBV3N4VEF5cFdrSXFnNmZwRmZqT3I4ZGhXNDZSM09QNWM3TkNfU3V1ZWNmaWFnS1E?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-24T08:45:00Z",
    "ringkasan": "",
@@ -2901,9 +2915,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9c1026ed2598",
+   "id": "d632660f0aeb",
    "tajuk": "Remaja berhenti sekolah demi jaga adik-adik selepas bapa sakit dibantu sambung belajar",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVE1ZlAwNEx1M3pITG9ENDF2NWxzSVNtbk1RN0QyLU9rVTNmWEVIc2RPYWMtRUgxUEwtSzdTMlRXQXk5SHB3a1piX2piSzZuMWwzc1NMZi1oRFBnWGdjMVdGOTZRdkVTMmJNMGJJbzVJZi03QmRfaldEMGM5SEtvVDJpLWNmYnc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZGVGX1VGUDB6ekp0QnNBaE95Q2RLMnF2QmtkYW1scU03R3RDaWVCVHNIZmpMaVFyWXpkajdrMUcxUmxQUGlkaFkwelJVcjd4dDVpV2J0a1VwS3N4Tl90di1qQ19HR3k4M1NSX2xmNnZ6UUZMN2NBTGRodVhEdEJ3el9SQ1hKekxYUHRld0p2YTFVUFNCUnNEM1Z0aHNDdjRlMEFXTks5Q3VWQjFWN2drYUNObFFpZkJFU2tLTGQ5M0FJQXctYVdVUE1RTGRmaVZ20gHDAUFVX3lxTE0xTFBBTDlLc2FkUDAtVlhoMk5CRi0xb3UxQWQwVlZzcmttRFRFaTZVNnBKLXd1WGVEZklSSUF1RDh1N1RZU3NaRkNPYUNrM0JqRkZNMmJ2dkxuanFXNVFfMm9kaFZkNzVrWUFOUEZIbG45dGQ4YWdzcTF6VVg4WWZWazRoRTVhYTcxSUg0c3FGUnRWdmVqMTR1VEtaaFhHQk1OMGZpZk1IeHhUcl8xaVVJTkxxZlZ3X25MVGtkdXg1czF3RQ?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-22T02:20:04Z",
    "ringkasan": "",
