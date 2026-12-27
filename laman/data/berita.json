@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-27T11:47:46Z",
+ "dikemaskini": "2026-12-27T11:53:29Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 336
+   "bil": 335
   },
   {
    "bulan": "2026-11",
@@ -4152,22 +4152,6 @@
     "murid"
    ],
    "jenis": "berita"
-  },
-  {
-   "id": "9b0502969159",
-   "tajuk": "Bapa terkilan anak belum sempat beli kasut sekolah",
-   "url": "https://www.utusan.com.my/nasional/2026/12/bapa-terkilan-anak-belum-sempat-beli-kasut-sekolah/",
-   "sumber": "utusan",
-   "masa": "2026-12-21T05:22:00Z",
-   "ringkasan": "ALOR GAJAH: Hasrat seorang bapa untuk membawa anak bongsunya membeli kasut sekolah selepas menerima gaji tidak kesampaian apabila remaja itu bersama abangnya maut dalam kemalangan di Jalan Padang Sebang-Gadek, di sini…",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "my"
   },
   {
    "id": "cdcf682fc4c5",
@@ -9905,6 +9889,17 @@
    "masa": "2026-12-21T06:10:00Z",
    "ringkasan": "",
    "sebab": "siaran promosi atau buletin"
+  },
+  {
+   "tajuk": "Bapa terkilan anak belum sempat beli kasut sekolah",
+   "url": "https://www.utusan.com.my/nasional/2026/12/bapa-terkilan-anak-belum-sempat-beli-kasut-sekolah/",
+   "sumber": "utusan",
+   "masa": "2026-12-21T05:22:00Z",
+   "ringkasan": "ALOR GAJAH: Hasrat seorang bapa untuk membawa anak bongsunya membeli kasut sekolah selepas menerima gaji tidak kesampaian apabila remaja itu bersama abangnya maut dalam kemalangan di Jalan Padang Sebang-Gadek, di sini…",
+   "sebab": "kisah kematian yang hanya menyebut persiapan sekolah",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
   },
   {
    "tajuk": "Myanmar students, MSMEs explore overseas education, business opportunities",
