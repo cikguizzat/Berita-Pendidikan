@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-27T07:41:20Z",
+ "dikemaskini": "2026-12-27T08:41:19Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 335
+   "bil": 340
   },
   {
    "bulan": "2026-11",
@@ -119,7 +119,7 @@
   "83d7f06da45e",
   "30581b89dcfe",
   "8025ef977a46",
-  "e60caae8f17f"
+  "2fa3d6948a73"
  ],
  "jejak": [
   {
@@ -839,6 +839,87 @@
  ],
  "berita": [
   {
+   "id": "5339995d4e01",
+   "tajuk": "Jangan sampai anak tertekan ke sekolah kerana masalah kewangan – Johari",
+   "url": "https://www.utusan.com.my/nasional/2026/12/jangan-sampai-anak-tertekan-ke-sekolah-kerana-masalah-kewangan-johari/",
+   "sumber": "utusan",
+   "masa": "2026-12-27T08:33:00Z",
+   "ringkasan": "KUALA LUMPUR: Ibu bapa perlu mengutamakan pendidikan anak-anak dalam menguruskan perbelanjaan keluarga meskipun berdepan dengan peningkatan kos sara hidup.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "771e894d04bb",
+   "tajuk": "Visually impaired face uphill battle for education, jobs",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1607232/visually-impaired-face-uphill-battle-education-jobs",
+   "sumber": "nst",
+   "masa": "2026-12-27T08:22:53Z",
+   "ringkasan": "KUALA LUMPUR: Difficulties registering as persons with disabilities (PwD), coupled with limited access to education and employment opportunities, remain among the pressing challenges facing the visually impaired…",
+   "bahasa": "en",
+   "kategori": [],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "757e0a450f5a",
+   "tajuk": "Perak terima 25 projek Langkah Pantas KPM bernilai RM24.93 juta",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/perak-terima-25-projek-langkah-pantas-kpm-bernilai-rm24-93-juta/",
+   "sumber": "rtm",
+   "masa": "2026-12-27T08:17:05Z",
+   "ringkasan": "IPOH, 27 Disember – Kementerian Pendidikan (KPM) melaksanakan sebanyak 25 projek pembangunan bernilai RM24.93 juta di Perak di bawah Projek Langkah Pantas menerusi Program Cakna MADANI negeri itu.",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "3cb4cb82afe9",
+   "tajuk": "Program Back To School: PERKIM Klang santuni 40 murid mualaf, asnaf dan anak yatim",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453550/program-back-school-perkim-klang-santuni-40-murid-mualaf-asnaf-dan-anak",
+   "sumber": "hmetro",
+   "masa": "2026-12-27T07:49:54Z",
+   "ringkasan": "Klang: Seramai 40 kanak-kanak daripada keluarga mualaf, asnaf dan anak yatim menerima bantuan kelengkapan persekolahan menerusi Program Back To School anjuran Pertubuhan Kebajikan Islam Malaysia (PERKIM) Cawangan Klang…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "7e484d2872e4",
+   "tajuk": "Ibu bapa mula sibuk buat persiapan sekolah 2027",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/ibu-bapa-mula-sibuk-buat-persiapan-sekolah-2027/",
+   "sumber": "rtm",
+   "masa": "2026-12-27T07:48:14Z",
+   "ringkasan": "KUALA LUMPUR, 27 Disember – Persiapan ibu bapa di sekitar Kuala Lumpur kian rancak menjelang sesi persekolahan 2027.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "7e484d2872e4"
+  },
+  {
    "id": "2fa3d6948a73",
    "tajuk": "'Janji pulang beli baju sekolah adik-adik, tapi kami sambut jenazah abang'",
    "url": "https://www.hmetro.com.my/utama/2026/12/1453533/janji-pulang-beli-baju-sekolah-adik-adik-tapi-kami-sambut-jenazah-abang",
@@ -857,6 +938,23 @@
    "kumpulan": "2fa3d6948a73"
   },
   {
+   "id": "222a4b2b6ba2",
+   "tajuk": "'Abang janji nak balik beli kelengkapan sekolah kami, tak sangka jenazahnya yang pulang'",
+   "url": "https://www.sinarharian.com.my/article/810167/edisi/kelantan/abang-janji-nak-balik-beli-kelengkapan-sekolah-kami-tak-sangka-jenazahnya-yang-pulang",
+   "sumber": "sinar",
+   "masa": "2026-12-27T07:19:00Z",
+   "ringkasan": "KOTA BHARU - Hasrat anggota tentera, Allahyarham Prebet Muammar Thaqif Mohd Zawawi, 19, untuk pulang ke kampung Rabu ini bagi membeli kelengkapan sekolah adik-adiknya tidak kesampaian apabila dia ditemukan meninggal…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "2fa3d6948a73"
+  },
+  {
    "id": "7dfb5a1d6f28",
    "tajuk": "Hasrat beli kelengkapan sekolah adik tidak kesampaian",
    "url": "https://www.utusan.com.my/nasional/2026/12/hasrat-beli-kelengkapan-sekolah-adik-tidak-kesampaian/",
@@ -872,6 +970,22 @@
    "isi_sokong": false,
    "lokasi": "my",
    "kumpulan": "2fa3d6948a73"
+  },
+  {
+   "id": "5fd1eb8d29c1",
+   "tajuk": "‘Abang janji guna gaji bulan kedua beli peralatan sekolah’",
+   "url": "https://www.kosmo.com.my/2026/12/27/abang-janji-guna-gaji-bulan-kedua-beli-peralatan-sekolah/",
+   "sumber": "kosmo",
+   "masa": "2026-12-27T06:02:14Z",
+   "ringkasan": "KOTA BHARU – Hasrat anggota tentera yang ditemui lemas selepas terjatuh ke Sungai Sedili di Kota Tinggi pada Jumaat lalu untuk membelikan persiapan sekolah untuk empat adiknya menggunakan wang gaji bulan kedua tidak…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
   },
   {
    "id": "c2b60728f3cc",
@@ -1317,7 +1431,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "7e484d2872e4"
   },
   {
    "id": "29fbe922fad8",
@@ -1853,9 +1968,9 @@
    "jenis": "berita"
   },
   {
-   "id": "e631c438be90",
+   "id": "de8edf32d0d1",
    "tajuk": "Transformasi, Keselamatan Dan Integriti Corak Landskap Pendidikan Negara 2026",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VLXlNT25lZ0RhUnJQNVppbW10aWJaRzRGVUJFTllGVzdyS3VRRzV0SV82ZDhReTJfZUhiOF9LWXpVcFZraUdmQkpsYVFsWjZGVm5pbGdONHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MTkhMMU5FNWtRbmd1R19QNVpSSHJvU0JKV0pmZm1yVTM2ZFNTWjR5UW8wWkhxWUg2WFRlSlZBNnFack95SlEwaWIxVk15dmJrMXZOcg?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-25T02:19:00Z",
    "ringkasan": "",
@@ -8962,15 +9077,6 @@
    "masa": "2026-12-27T06:32:00Z",
    "ringkasan": "",
    "sebab": "tragedi atau jenayah tanpa kaitan pendidikan",
-   "hiburan": false
-  },
-  {
-   "tajuk": "‘Abang janji guna gaji bulan kedua beli peralatan sekolah’",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbGg0WEdJb3J4UWZlcUFrdlp2YUdXTGZPbHhNbzVQdXZaYk1IRWpxeGNvU2VZc0xEcHZ0YUFpUDMyUjFZM1FqUk5sLWpMRW41RG1faGIydkp3Z3Jwd3V5MU1wUklib19XQjJWdkpUVkZpZEp1eW8ySnhlMC1CSUdwak9uaXAxbzVScWdQa2gwUnhxTDgyTUlaLQ?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-27T06:02:00Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan",
    "hiburan": false
   },
   {
