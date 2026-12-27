@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-27T00:41:28Z",
+ "dikemaskini": "2026-12-27T01:41:21Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 328
+   "bil": 329
   },
   {
    "bulan": "2026-11",
@@ -838,6 +838,21 @@
   }
  ],
  "berita": [
+  {
+   "id": "59d8a0640a72",
+   "tajuk": "Tujuh maut, 60 cedera sekolah dibedil",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX05PazE4dF9BYU5mcFQwM0JVcTJoeGwtMWE4OWFoLXgwOC1md0Zva2RCa1RRcVNmOVYwbWVjbW9PTjFZdU9jR2R4bXhuS3p0dW5YUm9iVVlPNGk3UjdOVFdkWTVpaThlenY3RUNhOWpyMEFjMTFYc0dfN1BpWFYtbXNnTHZXbVV6RmlV?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-27T01:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian"
+  },
   {
    "id": "367ff1c661ec",
    "tajuk": "Autistic pupils at age six",
@@ -8788,6 +8803,15 @@
  ],
  "ditolak": [
   {
+   "tajuk": "Rombongan tadika bertukar tragedi, kanak-kanak tiga tahun maut",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLTBiejFicENKdjE4ZlE2azBmeU5qSGEzNUtiVm51Wi1GSkJNY1FhdUpWdmNSdlFjd0s5T05OdGNDQWZzQXVHR0Y0X1ZULTgtenBmVHJ1YVhQakgxb0pUUGtOelFJMXRobGZwekZHbno4dDhrck90anIxTXBzMVdnNHFOckZIX0pvc1QyUmZIR2J5eFd5QkN1X1RBQnFjakY0UUZYUmcxQTdpc0JMTWFSNjhpdy3SAVxBVV95cUxPdThLRjFjWW5hRzB3U3dlUnBQYWVZTVZlVmwyWXZROUtyNGZDdWpYWUZqSEo2Q3djZ1VaZC1tMmdPZWNOM0pjYTAzUS01SXRJVFhTY0R1SzRDMFFNaA?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-27T00:38:00Z",
+   "ringkasan": "",
+   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan",
+   "hiburan": false
+  },
+  {
    "tajuk": "Five jailed over school bus fire that killed 23",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTzVuZ0J2S29hU05ra0ZnUm9JWVcxcWRPaURvdHhEWG1YVEtvRnBFb0NjZjN1eDhkUkNjOXRGNGw2OTEya29HWmRwTHhMekFrZzZwNVh1N2x1Q2cyZjduQ2ZLdl8xd29EYnYxQVRKOVRiZFlnM2lNZ0JxeG1KYm9sTDY2NnRRRWVSUEdUaUMzX2kzd0NhRmp6bnFzWGwxb3RfRnRaMVE0RkNFSDZwa3ZR?oc=5",
    "sumber": "thestar",
@@ -8836,6 +8860,18 @@
    "sebab": "dibuang oleh pengurus",
    "luar": "bahagian",
    "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "luar"
+  },
+  {
+   "tajuk": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’",
+   "url": "https://www.kosmo.com.my/2026/12/26/sk-hynix-completes-development-and-begins-mass-production-of-hbm4e/",
+   "sumber": "kosmo",
+   "masa": "2026-12-26T15:31:00Z",
+   "ringkasan": "SEOUL, South Korea , Dec. 27, 2026 /PRNewswire/ — SK hynix Inc. (or \"the company\", www.skhynix.com ) announced today that it has completed the development of ‘HBM4E,’ its next-generation, ultra-high-performance DRAM for…",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "disemak": true,
+   "hiburan": false,
    "isi_sokong": false,
    "lokasi": "luar"
   },
