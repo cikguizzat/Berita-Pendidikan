@@ -2,12 +2,44 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "c2b60728f3cc",
+   "tajuk": "Penuntut universiti dicekup khalwat di hotel",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453503/penuntut-universiti-dicekup-khalwat-di-hotel",
+   "sumber": "hmetro",
+   "masa": "2026-12-27T05:57:13Z",
+   "ringkasan": "Johor Bahru: Seorang penuntut universiti dan teman lelakinya masing-masing berusia 21 tahun dicekup penguat kuasa Jabatan Agama Islam Negeri Johor (JAINJ) selepas disyaki berkhalwat di hotel di bandar raya ini, awal…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
    "id": "7ada2ad9bb2d",
    "tajuk": "Malaysia perkukuh kedudukan hab pendidikan tinggi antarabangsa",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1777732/malaysia-perkukuh-kedudukan-hab-pendidikan-tinggi-antarabangsa",
    "sumber": "bharian",
    "masa": "2026-12-27T05:39:38Z",
    "ringkasan": "TAHUN 2026 menyaksikan landskap global semakin kompleks akibat pergolakan geopolitik, ketidaktentuan ekonomi dan ancaman keselamatan serantau, termasuk kesannya terhadap agenda pengantarabangsaan pendidikan tinggi.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "30b3da9e345d",
+   "tajuk": "Mahasiswa UPM gerakkan kempen penghijauan Lembah Klang",
+   "url": "https://www.sinarharian.com.my/article/810154/edisi/selangor-kl/mahasiswa-upm-gerakkan-kempen-penghijauan-lembah-klang",
+   "sumber": "sinar",
+   "masa": "2026-12-27T03:47:00Z",
+   "ringkasan": "SHAH ALAM – Usaha memupuk kesedaran terhadap kepentingan pemeliharaan alam sekitar terus digerakkan golongan mahasiswa menerusi kempen penanaman pokok di sekitar Lembah Klang.",
    "bahasa": "ms",
    "kategori": [
     "ipt"
@@ -265,12 +297,12 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "6c06ee0093ef"
+   "kumpulan": "a7e03271276b"
   },
   {
-   "id": "6c06ee0093ef",
-   "tajuk": "PROGRAM JOM KE SEKOLAH 2027 RINGANKAN BEBAN 500 KELUARGA ASNAF",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RelE1RGlFdi1oMTlrSkRSTElwdW83S3NNOGZfWDNNX3AxQjdPa3F0NG8tSTAwY2pFN1N0M2pLYU51blI0UlJweVNadEZqN1FRUUUyMHM3TFlydlFpZHc?oc=5",
+   "id": "a7e03271276b",
+   "tajuk": "Program Jom Ke Sekolah 2027 Ringankan Beban 500 Keluarga Asnaf",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zZU9CSzZWVDNfUHpkVno0aEJXam9WLWdOX2J4UzFQUE8tdkU1WGdiOWNNYXUyWVJvZktSLS1raHRLOEhhRjNnZFZTdTVWeVZCZUczUHBNSkxRUQ?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-26T10:43:00Z",
    "ringkasan": "",
@@ -280,7 +312,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "6c06ee0093ef"
+   "kumpulan": "a7e03271276b"
   },
   {
    "id": "ec90ce20c963",
@@ -747,9 +779,9 @@
    "jenis": "berita"
   },
   {
-   "id": "8a9292969458",
+   "id": "223d53f330db",
    "tajuk": "MITRA Diminta Kekalkan Kaedah Agihan Subsidi Tadika",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43b2JnZTJaOUlFa0RPdW5PWEVwUnk3WWQzLVpLWXFZV1A5RE5veERnOEUta2o2ZkxrUXhYWThWSXRDOEVtbHRFdVgtZVkyM1R2REduSkFhejg0R1h1OHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5haGtZZ2t0anJVaHk2blVIengzOG5RdjZRLWxQaUtsYW1naEFmb1FqMmYtNnRILU9fd1MybElCcFFaamsyN0hoNE5rMVZSRF9raGN5dkdKdmw2Zw?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-25T11:50:00Z",
    "ringkasan": "",
@@ -2622,6 +2654,19 @@
    "jenis": "berita"
   },
   {
+   "id": "7425e8cb5194",
+   "tajuk": "11 Projek Infrastruktur Pendidikan Bernilai Lebih RM20.75 Juta Dilaksanakan Di Johor Bahru",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pMXY1UTNxaHM1X0hIM1I5Yy1ybHNLRDBkNzdJV21WRzZjLVRjbmE2dHl5VDExRTRrd0FKTXI2Nk8wRnhCSW9vVzkyQXcyN2ZSaWlzcjRFNWViQQ?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-22T05:59:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "58c9e5eb5362",
    "tajuk": "Kerajaan sasar 70 peratus mahasiswa dapat kemudahan penginapan menjelang 2035",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbC1rZzl6WnhPdFYxVXlrXzF2aU1tSWdldTNWOGJ3LWtnVW1SZXVhNTg3WHZpMjV1TzlrMnhndnpXdkJBWWVZTUVoQTRMUWJCNkcyVXpDNmZzS2lKbkN3dnNYdTBITFZYcFc5MlZXcWtMa2NTaDYwZHJLV2x6OWZ3MGV0R2hwVkItT0V4WmNVOW9tZks0TjNuR19iUXZCVHhpdXN5SkVWOXI4Y2tXMnNVd3o3TU90ZG5FNEI5RU1uZEJ2d3Y3SG5vRUFzRl9YSG5NZDZhTG1n0gFcQVVfeXFMTUtYQ291TFlrNjFNV2JrdDNzU3c1dDFOZVFqUjlfeksydndNcUxnSGM4MENRSGtIRThDZ0M5ZHZvYmlfNzBWdXJ4VFZqOGNvcWppSGZjbElXMHJPM2U?oc=5",
@@ -2717,7 +2762,7 @@
     "sekolah"
    ],
    "jenis": "berita",
-   "kumpulan": "c9c85b2b2e7e"
+   "kumpulan": "61df8ebef79c"
   },
   {
    "id": "e6a51bd38408",
@@ -3273,9 +3318,9 @@
    "kumpulan": "78bf3686d18f"
   },
   {
-   "id": "c9c85b2b2e7e",
+   "id": "61df8ebef79c",
    "tajuk": "Remaja 17 tahun berhenti sekolah demi jaga adik-adik selepas bapa sakit",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdDBGNHFGWEh1LVAwWGUwMG80NUpDS2ZoNlctdG9fa083Y2dBUndnT2FGZXlKWkFXQndRY3BabWN6eVNwd2tTaVdUWnlTNUcxVFRUWkpBLWFrS3hiOTNDV3p5RDExaVBFR3VwVnl0WjcyTmc0RGgxay1BVjNrMTVqaGRfbC1fd0lfQkpvLUdtRXFPZlVWLWVVSWJ6UlQ2dzI4V0V2SGs1ZFNENWdHRnBHb1JYWWstYlVJMlEzWWl3emZBd2stVGJZMy1DZHBZWXF6T1HSAcQBQVVfeXFMTlZxQldQMTc1TmlpUmVBclFyZjF6SHB1S1BnWGFMWEVlamU2bEF1bnA1Vy1sU3B3WVU4QnJOYnZPU2UtN0R4YnJXUnY2N0lGU3pEQU9GS21tSFVfUmdXcjB5NDhIS3JzVFY1NUw0RWxnTWhQbnkydGNHNXhzNm1rZlFzRXBkWjQ3RG9JZmRROXpNR00ybk9peTlfX211OGhsX241ai1kYm13VVZGdFhPalZNcFlKZ3BuV3hGUlV1S1VPTkMtNQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdDBGNHFGWEh1LVAwWGUwMG80NUpDS2ZoNlctdG9fa083Y2dBUndnT2FGZXlKWkFXQndRY3BabWN6eVNwd2tTaVdUWnlTNUcxVFRUWkpBLWFrS3hiOTNDV3p5RDExaVBFR3VwVnl0WjcyTmc0RGgxay1BVjNrMTVqaGRfbC1fd0lfQkpvLUdtRXFPZlVWLWVVSWJ6UlQ2dzI4V0V2SGs1ZFNENWdHRnBHb1JYWWstYlVJMlEzWWl3emZBd2stVGJZMy1DZHBZWXF6T1E?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-21T04:30:01Z",
    "ringkasan": "",
@@ -3285,7 +3330,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "c9c85b2b2e7e"
+   "kumpulan": "61df8ebef79c"
   },
   {
    "id": "411929df357c",
@@ -3299,7 +3344,7 @@
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "c9c85b2b2e7e"
+   "kumpulan": "61df8ebef79c"
   },
   {
    "id": "e2aa0aff7ea0",
