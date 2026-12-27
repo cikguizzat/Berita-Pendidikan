@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-27T06:41:19Z",
+ "dikemaskini": "2026-12-27T07:41:20Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -107,7 +107,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 334
+   "bil": 335
   },
   {
    "bulan": "2026-11",
@@ -838,6 +838,41 @@
   }
  ],
  "berita": [
+  {
+   "id": "2fa3d6948a73",
+   "tajuk": "'Janji pulang beli baju sekolah adik-adik, tapi kami sambut jenazah abang'",
+   "url": "https://www.hmetro.com.my/utama/2026/12/1453533/janji-pulang-beli-baju-sekolah-adik-adik-tapi-kami-sambut-jenazah-abang",
+   "sumber": "hmetro",
+   "masa": "2026-12-27T07:23:42Z",
+   "ringkasan": "Kota Bharu: “Abang sepatutnya pulang pada 30 Disember ini untuk beli kelengkapan sekolah adik-adik, namun hasrat itu tidak kesampaian apabila dia ditemukan lemas ketika bertugas,” kata Nur Faqihah Irdina Mohd Zawawi, 17.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "2fa3d6948a73"
+  },
+  {
+   "id": "7dfb5a1d6f28",
+   "tajuk": "Hasrat beli kelengkapan sekolah adik tidak kesampaian",
+   "url": "https://www.utusan.com.my/nasional/2026/12/hasrat-beli-kelengkapan-sekolah-adik-tidak-kesampaian/",
+   "sumber": "utusan",
+   "masa": "2026-12-27T06:58:06Z",
+   "ringkasan": "KOTA BHARU: Adik kepada Allahyarham Prebet Muammar Thaqif Mohd Zawawi, 19 yang ditemui lemas di Sungai Sedili di Tanjung Sedili, Kota Tinggi, Johor pada pukul 10.15 pagi semalam, mendedahkan arwah sepatutnya balik…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "2fa3d6948a73"
+  },
   {
    "id": "c2b60728f3cc",
    "tajuk": "Penuntut universiti dicekup khalwat di hotel",
@@ -4198,9 +4233,9 @@
    "jenis": "berita"
   },
   {
-   "id": "462501bc6eb2",
+   "id": "26ede20d5e24",
    "tajuk": "Lupakan SPM demi adik-adik",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONDJoblJES3Y5UVo0MjdkcjNnbjFCelJHMGFSaEsxS1VpZjVFTmlTeGRuUWxfakZUdkFhQ3h0TWk5TGwyRjJwR2J6dzdvZTBpdmtjd0lkcjZId3ZFV3NWdVVfVFFfcVlpZDU4alhKYllQcS11Q1BIbjZTQkpZQkxNTFFFUG5RYk41VFRUemhPdTlqMWZPSlp6c2o2NWRYYVXSAZIBQVVfeXFMT0RTSkpfeUxOTVNHeGRRYkY3dUxiS002dGZCX2ZqX2NvNXFlMFJTMjEwOE5MUmZjc1NaaFMtMXdBaUlxMllvUW1XNVRMZWtjLUdpeldCSGpLQVNNbWdnTWYtVHpWel90WU1WbWJZMGtmR2xDRjlrWTctbnZYbHE5ZWZvOU9XbW5adGpQWmtkM1h3WHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2xCQVJ2M2tKcFlEeWV0SlE1cnB3UnB0VlRDRGpRck9PQzRYVERLSXVSOU9laGhuYzFUN0xfNnJDamdKYXByQ1FWa0FBaTBYVGNVODM3ajA4aDRtWV91dnBQU29FVkItNW96NldxOVAwUlQxZDJNeFdsZHFCTldKNmFYdk9ZRjBmdUVMWNIBkgFBVV95cUxPRFNKSl95TE5NU0d4ZFFiRjd1TGJLTTZ0ZkJfZmpfY281cWUwUlMyMTA4TkxSZmNzU1poUy0xd0FpSXEyWW9RbVc1VExla2MtR2l6V0JIaktBU01tZ2dNZi1UelZ6X3RZTVZtYlkwa2ZHbENGOWtZNy1udlhscTllZm85T1dtblp0alBaa2QzWHdYdw?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-21T01:57:59Z",
    "ringkasan": "",
@@ -8893,6 +8928,33 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Soldier who drowned had planned school shopping trip for siblings",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1607200/soldier-who-drowned-had-planned-school-shopping-trip-siblings",
+   "sumber": "nst",
+   "masa": "2026-12-27T07:20:02Z",
+   "ringkasan": "news@nst.com.my",
+   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "14-year-old student killed in motorcycle-car collision in Kuala Langat",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1607190/14-year-old-student-killed-motorcycle-car-collision-kuala-langat",
+   "sumber": "nst",
+   "masa": "2026-12-27T06:45:35Z",
+   "ringkasan": "SHAH ALAM: A 14-year-old student was killed when the motorcycle he was riding collided with a car at KM31 of Jalan Klang-Banting-Port Dickson in Kuala Langat shortly after midnight today.",
+   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Hasrat Prebet Muammar Thaqif Beli Persiapan Sekolah Adik-adiknya Tidak Kesampaian",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15V3lLNXg3OTJCMmhxTllxSzBFU2xuSlJWMVQ3NTZIZjdCLVZ5Vmd6NzlVdVIwZUt5S2R0RG11dnd5YzAyX25MajN6Um1UUldISExQanhrQUIzd0x4amc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-27T06:39:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "Pelajar Lelaki 14 Tahun Maut Kemalangan",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBQUJhVFlpUWRmcGNmLUpRcEZncUJJS2VjLW5TRXVhNUkzdFpZQW10QVEwSEdGRHozbWpYLXM5VlNVOEFNNnpVcV8xYlc4b3dWbllxelBRRk5lZHd3OXFROXRLT1luUEJsbEUyTWxsWDM?oc=5",
