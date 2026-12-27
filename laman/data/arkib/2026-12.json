@@ -2,6 +2,22 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "7ada2ad9bb2d",
+   "tajuk": "Malaysia perkukuh kedudukan hab pendidikan tinggi antarabangsa",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1777732/malaysia-perkukuh-kedudukan-hab-pendidikan-tinggi-antarabangsa",
+   "sumber": "bharian",
+   "masa": "2026-12-27T05:39:38Z",
+   "ringkasan": "TAHUN 2026 menyaksikan landskap global semakin kompleks akibat pergolakan geopolitik, ketidaktentuan ekonomi dan ancaman keselamatan serantau, termasuk kesannya terhadap agenda pengantarabangsaan pendidikan tinggi.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
    "id": "8608db9eb925",
    "tajuk": "Tujuh maut, 60 cedera sekolah dibedil",
    "url": "https://www.utusan.com.my/luar-negara/2026/12/tujuh-maut-60-cedera-sekolah-dibedil/",
@@ -249,12 +265,12 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "a7e03271276b"
+   "kumpulan": "6c06ee0093ef"
   },
   {
-   "id": "a7e03271276b",
-   "tajuk": "Program Jom Ke Sekolah 2027 Ringankan Beban 500 Keluarga Asnaf",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zZU9CSzZWVDNfUHpkVno0aEJXam9WLWdOX2J4UzFQUE8tdkU1WGdiOWNNYXUyWVJvZktSLS1raHRLOEhhRjNnZFZTdTVWeVZCZUczUHBNSkxRUQ?oc=5",
+   "id": "6c06ee0093ef",
+   "tajuk": "PROGRAM JOM KE SEKOLAH 2027 RINGANKAN BEBAN 500 KELUARGA ASNAF",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RelE1RGlFdi1oMTlrSkRSTElwdW83S3NNOGZfWDNNX3AxQjdPa3F0NG8tSTAwY2pFN1N0M2pLYU51blI0UlJweVNadEZqN1FRUUUyMHM3TFlydlFpZHc?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-26T10:43:00Z",
    "ringkasan": "",
@@ -264,7 +280,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "a7e03271276b"
+   "kumpulan": "6c06ee0093ef"
   },
   {
    "id": "ec90ce20c963",
@@ -731,9 +747,9 @@
    "jenis": "berita"
   },
   {
-   "id": "223d53f330db",
+   "id": "8a9292969458",
    "tajuk": "MITRA Diminta Kekalkan Kaedah Agihan Subsidi Tadika",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5haGtZZ2t0anJVaHk2blVIengzOG5RdjZRLWxQaUtsYW1naEFmb1FqMmYtNnRILU9fd1MybElCcFFaamsyN0hoNE5rMVZSRF9raGN5dkdKdmw2Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43b2JnZTJaOUlFa0RPdW5PWEVwUnk3WWQzLVpLWXFZV1A5RE5veERnOEUta2o2ZkxrUXhYWThWSXRDOEVtbHRFdVgtZVkyM1R2REduSkFhejg0R1h1OHc?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-25T11:50:00Z",
    "ringkasan": "",
@@ -1231,9 +1247,9 @@
    "lokasi": "my"
   },
   {
-   "id": "a9503d90cfb6",
+   "id": "997099528ac9",
    "tajuk": "50 Murid Ceria Terima Bantuan Persekolahan",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Y2ZGZ09MUUo1NFNBcEQtNmlDNmZCbDBFb1ZscDc0X3JfZ21NQkpwYU5LR1RZakxva3hWWVAwcHk4Qy1ZZXVuaGRpY1kzTXBPNXlHaVA1c1J6VER3aDhB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HODdKX2JpbkNlY3Z0dS0zTUJDcV8wLWhFNm1rT1R2X3FLUF9lamtBWVM2VWV0TU5oSVNNQkpfU09QeTlsS3h4YXphazBsUW1pc0c2QUVzYjdlVGhYSVE?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-24T06:00:00Z",
    "ringkasan": "",
@@ -1245,7 +1261,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "a9503d90cfb6"
+   "kumpulan": "997099528ac9"
   },
   {
    "id": "8c318329eb74",
@@ -1291,7 +1307,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "a9503d90cfb6"
+   "kumpulan": "997099528ac9"
   },
   {
    "id": "41b28f1bbc8b",
@@ -2540,6 +2556,20 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTGNIY1JJd3M4RHRWbHRXcFgwUnNRanZseHVXb29fQVZfNVdVT1haSGtFYXU1RThVQ0hRYWUxX1BrU3UyUU9hMEpsM1Q0aWN2cFZkYVBjV3JOVGFFTUJNMWRBMXJoaDFpSjJCeGNVMjNEMmtSakZUMVV1djZvWGNZSXFNSTJVV0NLZWZVR1otUE91azRiYklNLXE1NG9YU0R1T3dzQ2lfX2pFTF9sZGpBeXZCclNkZ9IBuwFBVV95cUxNbFZqUHpPaEZlZHZpbTF3M0ZjT1Z1QlhybkR2Q0JCYURKdUNhQkwtbmFzMkp6bmo1cmMzN1hlSk81UGg0ZFNkdmNSOFpxLTVWbkV6Qm8tMlE3UFZLbHUtZnZIblEyQVdseWY0cHFsSEYtVGtILWRMV0pmTUJCTkVtcGhQaTB2RnhKd2hqcDJ2RnNjSUJDUXZOVEpqNmRxdGQ2TzhUX1Z0bXpJaFUxaHdDQ3c4X1dhS3d2bENN?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-22T08:17:14Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "381227d82324"
+  },
+  {
+   "id": "d76ed93a3612",
+   "tajuk": "PTPTN, MAIM sedia tabungan pendidikan anak asnaf menerusi UmmiCare",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPS0JZNnVnWERkaWxmVEstcVV2dlZNOU40LUtsTTFuclh1R1RSR0tpVXJPWUpkMWprRU1wRS0yMEdWMlNPU1ZmaWxtRDZJMm4zZWM4SGctQ1BhdjNfdm80UnBuQW9mUURlODlaWUVlMDMtSWpVUE9UcEpoakpsMWN2cUE2YzBZYkJEM0owYkM2WXhoQlRVV2FpZW40WDg5LWRkTkc3ZEZGbTMwYi1wc19HejNXSHZIcEVVOUx6anptWnc5SXZ4YU9Yc0ttSzl0cmJfR3d1aNIBxwFBVV95cUxOdktVaURuNF9LWDVObXlnczdCRHV3Z0ZPTTJqTUlTc1NyRVpjWkhpV21pQ3J1QS0wNzVobXJBU2VZRDlCTWtqbTZ2ZlFmS0dTMzNjRUcyZW1yX3VMOUlKNWhVNDRDcmd1TDNBWV96alFDa3NXem9odEl0R3ZmcXJqNHNaYndFUnRPTnlVT0hxaDY1ekd0d2s4Mzk3Ql9TTVdIU1JmM2t6bjlZNVFBdEpmZFFpbnNVMzdmSlJ5UGpncDlHWHpqLW9J?oc=5",
+   "sumber": "bharian",
+   "masa": "2026-12-22T07:23:12Z",
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
