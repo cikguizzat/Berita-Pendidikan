@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-27T14:41:17Z",
+ "dikemaskini": "2026-12-27T15:41:19Z",
  "suapan": {
   "berjaya": 71,
   "gagal": []
@@ -839,6 +839,24 @@
  ],
  "berita": [
   {
+   "id": "c31d4f545440",
+   "tajuk": "MITRA buka permohonan Subsidi Pendidikan Awal Celik MADANI Januari ini",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453668/mitra-buka-permohonan-subsidi-pendidikan-awal-celik-madani-januari-ini",
+   "sumber": "hmetro",
+   "masa": "2026-12-27T14:56:11Z",
+   "ringkasan": "Putrajaya: Permohonan Program Bantuan Subsidi Pendidikan Awal Celik MADANI 2027 kendalian Unit Transformasi Masyarakat India Malaysia (MITRA) dijadual dibuka dalam talian pada Januari ini dengan bantuan disalurkan terus…",
+   "bahasa": "ms",
+   "kategori": [
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "c31d4f545440"
+  },
+  {
    "id": "7cb0001663cd",
    "tajuk": "TULAR DAKWAAN PEMERIKSA SPM MENANDA SKRIP JAWAPAN DI TEMPAT AWAM",
    "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/tular-dakwaan-pemeriksa-spm-menanda-skrip-jawapan-di-tempat-awam/",
@@ -865,7 +883,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "c31d4f545440"
   },
   {
    "id": "6886523356a1",
@@ -1211,12 +1230,12 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "a7e03271276b"
+   "kumpulan": "6c06ee0093ef"
   },
   {
-   "id": "a7e03271276b",
-   "tajuk": "Program Jom Ke Sekolah 2027 Ringankan Beban 500 Keluarga Asnaf",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zZU9CSzZWVDNfUHpkVno0aEJXam9WLWdOX2J4UzFQUE8tdkU1WGdiOWNNYXUyWVJvZktSLS1raHRLOEhhRjNnZFZTdTVWeVZCZUczUHBNSkxRUQ?oc=5",
+   "id": "6c06ee0093ef",
+   "tajuk": "PROGRAM JOM KE SEKOLAH 2027 RINGANKAN BEBAN 500 KELUARGA ASNAF",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RelE1RGlFdi1oMTlrSkRSTElwdW83S3NNOGZfWDNNX3AxQjdPa3F0NG8tSTAwY2pFN1N0M2pLYU51blI0UlJweVNadEZqN1FRUUUyMHM3TFlydlFpZHc?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-26T10:43:00Z",
    "ringkasan": "",
@@ -1226,7 +1245,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "a7e03271276b"
+   "kumpulan": "6c06ee0093ef"
   },
   {
    "id": "ec90ce20c963",
