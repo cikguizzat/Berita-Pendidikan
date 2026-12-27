@@ -2,19 +2,22 @@
  "bulan": "2026-12",
  "berita": [
   {
-   "id": "59d8a0640a72",
+   "id": "8608db9eb925",
    "tajuk": "Tujuh maut, 60 cedera sekolah dibedil",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX05PazE4dF9BYU5mcFQwM0JVcTJoeGwtMWE4OWFoLXgwOC1md0Zva2RCa1RRcVNmOVYwbWVjbW9PTjFZdU9jR2R4bXhuS3p0dW5YUm9iVVlPNGk3UjdOVFdkWTVpaThlenY3RUNhOWpyMEFjMTFYc0dfN1BpWFYtbXNnTHZXbVV6RmlV?oc=5",
+   "url": "https://www.utusan.com.my/luar-negara/2026/12/tujuh-maut-60-cedera-sekolah-dibedil/",
    "sumber": "utusan",
-   "masa": "2026-12-27T01:00:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-27T01:00:18Z",
+   "ringkasan": "SANAA: Sekurang-kurangnya tujuh orang terbunuh manakala 60 lagi cedera dalam serangan ke atas sebuah sekolah yang dijadikan tempat perlindungan keluarga kehilangan tempat tinggal di bandar Taiz, barat daya Yemen, pada…",
    "bahasa": "ms",
    "kategori": [
     "sekolah",
     "keselamatan"
    ],
    "jenis": "berita",
-   "luar": "bahagian"
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "luar"
   },
   {
    "id": "367ff1c661ec",
@@ -56,6 +59,19 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true
+  },
+  {
+   "id": "a704f6d8d468",
+   "tajuk": "Lessons in giving could start from kindergarten",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaFo3ODdBTHdObjlXSzhJVVdrNnJQTHBGVEI1blU2Vm9xZ2FIQ3RHcWpvdEhQdndCLVkwZ0pObV8wal9mbjhfX0FoQzZyZ0dyWndkOGZZM20zM3RjUF9BcVR4QXg3U05HQ2FQc1pQYU9LWE85dFRPY2stLUZqQmh4ODBwZ1FUb0dLY2FOV0s4R2g0MG5hN0NEMmFxclg?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-26T23:53:49Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "9d41899118ff",
