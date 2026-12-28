@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-28T02:41:20Z",
+ "dikemaskini": "2026-12-28T03:41:20Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 345
+   "bil": 348
   },
   {
    "bulan": "2026-11",
@@ -860,6 +860,57 @@
   }
  ],
  "berita": [
+  {
+   "id": "178d09d9d6dc",
+   "tajuk": "Kenapa anak senang dengar kata cikgu dari ibu bapa?",
+   "url": "https://berita.rtm.gov.my/fokus/perspektif/senarai-berita-fokus/perspektif/senarai-artikel/kenapa-anak-senang-dengar-kata-cikgu-dari-ibu-bapa/",
+   "sumber": "rtm",
+   "masa": "2026-12-28T02:59:06Z",
+   "ringkasan": "“Kalau cikgu suruh, sekali cakap terus buat. Kalau mak yang suruh, berkali-kali pun belum tentu jalan!” Situasi seperti ini mungkin tidak asing bagi sesetengah ibu bapa. Di sekolah…",
+   "bahasa": "ms",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "rencana",
+   "luar": "isi",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "luar",
+   "seksyen_rencana": "bahagian rencana"
+  },
+  {
+   "id": "fe1897b9c277",
+   "tajuk": "Tajaan YTN ringankan beban pelajar, bentuk pemimpin masa depan",
+   "url": "https://www.bharian.com.my/berita/pendidikan/2026/12/1778871/tajaan-ytn-ringankan-beban-pelajar-bentuk-pemimpin-masa-depan",
+   "sumber": "bharian",
+   "masa": "2026-12-28T02:46:47Z",
+   "ringkasan": "PUTRAJAYA: Bagi anak muda daripada keluarga sederhana, Muhammad Nuralif Aqasha, 18, langkah menyambung pengajian tinggi sebelum ini sering dibayangi kerisauan mengenai kos sara hidup serta yuran pengajian.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "7a9bec682557",
+   "tajuk": "MySP AI diperluas kepada hampir 400 sekolah",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1778865/mysp-ai-diperluas-kepada-hampir-400-sekolah",
+   "sumber": "bharian",
+   "masa": "2026-12-28T02:41:35Z",
+   "ringkasan": "KUALA LUMPUR: Bagi meningkatkan pemantauan terhadap tahap emosi dan mental murid yang hadir ke sekolah, sistem pengurusan murid berasaskan kecerdasan buatan (AI), MySP AI, menyasarkan untuk memperluaskan penggunaannya…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
   {
    "id": "05a15d2bcd9f",
    "tajuk": "Kontroversi dana politik, Menteri Pendidikan Jepun letak jawatan",
