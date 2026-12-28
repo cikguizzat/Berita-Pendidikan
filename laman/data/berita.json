@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-28T12:41:28Z",
+ "dikemaskini": "2026-12-28T13:41:20Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 367
+   "bil": 366
   },
   {
    "bulan": "2026-11",
@@ -910,6 +910,25 @@
  ],
  "berita": [
   {
+   "id": "a7bf76198241",
+   "tajuk": "Kelantan floods disrupt back-to-school preparations for children",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/28/kelantan-floods-disrupt-back-to-school-preparations-for-children/248722",
+   "sumber": "malaymail",
+   "masa": "2026-12-28T13:00:00Z",
+   "ringkasan": "KUALA KRAI, Dec 28 — The excitement of preparing for the new school year has been dashed for children whose families are now contending with floods that have upended their back-to-school shopping.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "a7bf76198241"
+  },
+  {
    "id": "1469e5c2f15e",
    "tajuk": "400 pelajar DUN Batu Maung terima kelengkapan sekolah",
    "url": "https://www.bharian.com.my/berita/wilayah/2026/12/1779758/400-pelajar-dun-batu-maung-terima-kelengkapan-sekolah",
@@ -1299,7 +1318,8 @@
     "sekolah",
     "keselamatan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "a7bf76198241"
   },
   {
    "id": "e10e379c6834",
@@ -1469,7 +1489,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "a7bf76198241"
   },
   {
    "id": "1b65a9fdc24e",
@@ -9848,6 +9869,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Imbasan 2026: Tahun reformasi pendidikan, kebajikan rakyat terus diperkukuh",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOE5OdzlvR0Qtd3o4NXRKRkVPajdoSFI1VEhpeGZpN3lWRXRmcXlMMmFZTXlYN1pwTG1kWEhqNTZKOWh3TVNkNkZRUXZoN3dNM29ndzgtWm1GS3MySzlLOHQ3dXR5ZWtOWG1KVkYwbE5JWEJEcmxCeGlLeC1PbzFOX0QwNmFxWl91clBiaHhVdmJkOEpSZlc3eTBXUGFLcGdLRHFCX1pzdjVJZw?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-28T12:38:47Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "Pendidikan jalan keluar daripada kesukaran, jangan mudah mengalah",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYVhmd0RmbWx2aklMTElqVll2b0RRS2MxZXZ1RExNMXNQSE9Ub0VlMVpLZTB6MTVEaFJWbDZrNVc0M0lqckVhTkRCVHRXY3V3YmRNOEpRb19DU0xtOVJJUUNSS2NDNl9wZEFZQ0xqNWg2NHpnWEVkQlFXd2QyQkpxeUNWUjMzYXBTUnJzaEhXeXpHalhVYWpEWnJWUkg0dw?oc=5",

@@ -2,6 +2,25 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "a7bf76198241",
+   "tajuk": "Kelantan floods disrupt back-to-school preparations for children",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/28/kelantan-floods-disrupt-back-to-school-preparations-for-children/248722",
+   "sumber": "malaymail",
+   "masa": "2026-12-28T13:00:00Z",
+   "ringkasan": "KUALA KRAI, Dec 28 — The excitement of preparing for the new school year has been dashed for children whose families are now contending with floods that have upended their back-to-school shopping.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "a7bf76198241"
+  },
+  {
    "id": "1469e5c2f15e",
    "tajuk": "400 pelajar DUN Batu Maung terima kelengkapan sekolah",
    "url": "https://www.bharian.com.my/berita/wilayah/2026/12/1779758/400-pelajar-dun-batu-maung-terima-kelengkapan-sekolah",
@@ -391,7 +410,8 @@
     "sekolah",
     "keselamatan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "a7bf76198241"
   },
   {
    "id": "e10e379c6834",
@@ -561,7 +581,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "a7bf76198241"
   },
   {
    "id": "1b65a9fdc24e",
