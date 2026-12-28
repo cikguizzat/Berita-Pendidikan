@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-28T05:41:18Z",
+ "dikemaskini": "2026-12-28T06:41:18Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 355
+   "bil": 356
   },
   {
    "bulan": "2026-11",
@@ -889,6 +889,39 @@
  ],
  "berita": [
   {
+   "id": "e10e379c6834",
+   "tajuk": "Yayasan IOIPG salur RM1.07 juta perkasa pendidikan, santuni komuniti",
+   "url": "https://www.sinarharian.com.my/article/810261/bisnes/yayasan-ioipg-salur-rm107-juta-perkasa-pendidikan-santuni-komuniti",
+   "sumber": "sinar",
+   "masa": "2026-12-28T06:26:00Z",
+   "ringkasan": "PUTRAJAYA – IOI Properties Group Berhad (IOIPG) menerusi Yayasan IOIPG menyalurkan sumbangan berjumlah RM1.07 juta dalam tempoh sebulan bagi menjayakan program pendidikan dan inisiatif Wish Tree sempena sambutan…",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "eb20c8fd46aa",
+   "tajuk": "KPM bina 17 bilik darjah tambahan di Perak menjelang sesi persekolahan 2027",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1779124/kpm-bina-17-bilik-darjah-tambahan-di-perak-menjelang-sesi",
+   "sumber": "bharian",
+   "masa": "2026-12-28T05:47:19Z",
+   "ringkasan": "IPOH: Kementerian Pendidikan (KPM) melaksanakan 25 projek pembangunan bernilai RM24.93 juta di Perak termasuk pembinaan 17 bilik darjah tambahan bagi menampung pertambahan murid menjelang sesi persekolahan 2027.",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "eb20c8fd46aa"
+  },
+  {
    "id": "28dd7311a7e5",
    "tajuk": "1,100 murid, pelajar di Permatang Pauh terima bantuan kelengkapan sekolah 2027",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453853/1100-murid-pelajar-di-permatang-pauh-terima-bantuan-kelengkapan-sekolah",
@@ -1051,7 +1084,26 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "6e19f02503cf"
+  },
+  {
+   "id": "66f667a935b0",
+   "tajuk": "1,000 mahasiswa anak Pahang serta simposium Bakti Negeri",
+   "url": "https://www.utusan.com.my/nasional/2026/12/1000-mahasiswa-anak-pahang-serta-simposium-bakti-negeri/",
+   "sumber": "utusan",
+   "masa": "2026-12-28T03:27:38Z",
+   "ringkasan": "SHAH ALAM: Kira-kira 1,000 mahasiswa anak Pahang daripada 24 cawangan Universiti Teknologi MARA (UiTM) seluruh Malaysia menghadiri Simposium Bakti Negeri Siswa Anak Pahang UiTM Se-Malaysia bagi memperkukuh hubungan…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "6e19f02503cf"
   },
   {
    "id": "178d09d9d6dc",
@@ -1340,7 +1392,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "eb20c8fd46aa"
   },
   {
    "id": "3cb4cb82afe9",
@@ -9380,6 +9433,24 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Emma Watson earns her master's in creative writing from Oxford University",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWTI1VTg0UlVCYnZhU0F6QlZ2SG1ZRGN0aTd6WFFTb0pFU3NRR1BtSjhEVGxlMkJiMkd4WXRfTUQwSVdCNW5VdEZZekVUcW0xcFlSQ1JZcG9iNTQ3YW9qbXFWMnJxU3hycjh5eUlzQlFFdWFJcllqbTdUWjhwaXN4Z09DWlBxRFJQYkVnQTBuQkhIWk9hUnBfMXJfUzh3U1FYdXRMUFU4UkxtbWNQUXFjSnZjRTFBVl9HSC03SUdyM1JIOUdwcVE1c1c0SzlwN1FPVXY2YWxlQW01S2tneDJHUlNMendKZkk?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-28T06:00:00Z",
+   "ringkasan": "",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "‘Bas sekolah’ di lereng tebing",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLVZ4V2dWTWltQ09qTkU5U2pkVHFmRXFpUVZhWDAtcnJWcnZCaHYzWFp5WW9PX3VCaDVDdTZ1MDhNSWE3VmVWVUFKcmM0VmppR2dkOVRwYmk2V0Z5UU8xZ204SUFJdTJfU3ZWNE9RdUxEVkdVNEx1Y2dlZlptUFNxdEswNElycjltcVVxdGE2WVMta3pWaXpvV1l6TkdhZW5xTFFzVi1rNUE2eUFtNGtkUWdRNmY0RE1XYUI4Y0hURDRRR1NP0gFcQVVfeXFMTnVkLW9QTTRWRnZJU3pFUXphekIxVXVWV3J1VDRUY2sxaTBUcDY2WDR4aGMteUctYXhtOVJnQnhXdFpqZ2ZaeWtxdXF0UGV4eUYyUlkxMkc3SWNkeDg?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-28T05:45:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "Bajet cuti sekolah: Kreativiti dan madrasah kerohanian",
    "url": "https://berita.rtm.gov.my/fokus/perspektif/senarai-berita-fokus/perspektif/senarai-artikel/bajet-cuti-sekolah-kreativiti-dan-madrasah-kerohanian/",
