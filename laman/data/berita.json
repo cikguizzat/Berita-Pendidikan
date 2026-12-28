@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-28T00:56:28Z",
+ "dikemaskini": "2026-12-28T01:41:17Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 341
+   "bil": 343
   },
   {
    "bulan": "2026-11",
@@ -861,15 +861,49 @@
  ],
  "berita": [
   {
-   "id": "7d8edf19177b",
-   "tajuk": "Seni memperkaya pendidikan STEM",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1M3S3hKX3BnU3hlQks2Tkh1dzJNTjQ4bzZ3LWZDeFA1c3dISHVIX25qazNwUmhlWEZ2eGZkaXpFWDJ5WDJLQUNiUnRiQlRhbi14NEwzUm9XNGYxWTlkVkF0N2RiMHBsUjlTUHVTNVBrQ19CenNCOV84WXVINHNVU2wtUmVxam8?oc=5",
+   "id": "6581ad90d0ec",
+   "tajuk": "60 pelajar DUN Kayang terima sumbangan keperluan persekolahan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/60-pelajar-dun-kayang-terima-sumbangan-keperluan-persekolahan/",
+   "sumber": "rtm",
+   "masa": "2026-12-28T01:23:38Z",
+   "ringkasan": "KANGAR, 28 Disember – Menjelang sesi persekolahan 2027 yang akan bermula minggu hadapan, pelbagai pihak tampil menghulurkan sumbangan sebagai tanda keprihatinan, khususnya kepada keluarga kurang berkemampuan.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "630aff571183",
+   "tajuk": "Integriti asas penulisan sejarah mahasiswa",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRUZqNjZfUDBEcEVzWmJRQUlXMktNNi1TWTdjSXBzWnpja0l5Uzk3VGRhakhWeXlaOTZ0TzM0em9VWWxRNFZmb3J0YzBHR2RjQVJVVVVsOEk2QzRZVnZkWkhnSTR3dEwwa0kwcVVobHV5SHJsSENCLXZGZGxRaEd6SGN1R0E3ZVFLdjlWX3c0dFN2OHJFMHc?oc=5",
    "sumber": "utusan",
-   "masa": "2026-12-28T00:00:00Z",
+   "masa": "2026-12-28T01:00:00Z",
    "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "rencana",
+   "seksyen_rencana": "bahagian rencana"
+  },
+  {
+   "id": "f812d4332dc6",
+   "tajuk": "Seni memperkaya pendidikan STEM",
+   "url": "https://www.utusan.com.my/rencana/forum/2026/12/seni-memperkaya-pendidikan-stem/",
+   "sumber": "utusan",
+   "masa": "2026-12-28T00:00:33Z",
+   "ringkasan": "Penglibatan guru pendidikan seni visual dan reka bentuk dalam projek STEM boleh dipertimbangkan bagi memperkaya proses penghasilan inovasi.",
    "bahasa": "ms",
    "kategori": [],
    "jenis": "rencana",
+   "disemak": true,
+   "isi_sokong": true,
    "seksyen_rencana": "bahagian rencana"
   },
   {
@@ -4192,9 +4226,9 @@
    "kumpulan": "7263562749a9"
   },
   {
-   "id": "ca636d33dffc",
+   "id": "62f0ee70015b",
    "tajuk": "Kuantan Tamil school pupils to return to makeshift classrooms on Jan 4",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVZDVmRLbnFRQUF2YndlM1IyZ2wyeWtsdFlyMXJnVzNhMFQzcEVWMjMtR3NYeldiVkhKaW1pejZBcjQtLVJONHAyRFBPdnJia21jQ043a0tPNTY4SUptSVBUbUNYd0xObGkyUlFRRXpCUTcwa0lIVmpwWG1GWlVaUlNKQ0JGSUU1Yy11QjZGdTlpdlVBMmhic0JsYnZEY3Y5SE92eWQ4X0l0S0JWVG00Z3k0NDXSAboBQVVfeXFMTmFqazF1SzlIRW12TG9xMjgyRVE1RGdTc2RIZEJGVjhJTlRacnZQUVlhYkFrT0xDYm1Ham5yRk9OWU5yY3dDUTFiR013NDlxRFl1MWxXTUFhemZYa0lBYmhRMVZmZ2FLeVR4RVlfdTRMTnhoUmRDSGFUd2VaOXpVY1pmNDNXWDZMTFFzRmRnMF9oMlFPWEItR2QyX0Foc0xFbU13N3BNb3U2WHFaVVhSZk9kWGFhUjZ3RTRB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR0xmM2ZtTE1zTk9FSHRFQ0FPQlB4NDJ3ajFxRFpWeGZJUGhKMjZaV0xRMlFYbWhLUm9TbGpFcjQ2MVpXSHMwMWFuNnpJMGMtZE9GUDBEc3hzaXkzdXdtc3F6UHZBbXo5T2JJQ3ZpZ3IxeEtGX0hPMnlfbkNOZ0l1T2wxeVdXNktiMXlOald4UllTemVNampxTWM5LXN1VDl6VXMwcFRhMkpxQXVQcVZzdUw1NnJIbFU4TURQcFVmUFRjNkwya3FF0gG6AUFVX3lxTE5hamsxdUs5SEVtdkxvcTI4MkVRNURnU3NkSGRCRlY4SU5UWnJ2UFFZYWJBa09MQ2JtR2puckZPTllOcmN3Q1ExYkdNdzQ5cURZdTFsV01BYXpmWGtJQWJoUTFWZmdhS3lUeEVZX3U0TE54aFJkQ0hhVHdlWjl6VWNaZjQzV1g2TExRc0ZkZzBfaDJRT1hCLUdkMl9BaHNMRW1NdzdwTW91NlhxWlVYUmZPZFhhYVI2d0U0QQ?oc=5",
    "sumber": "nst",
    "masa": "2026-12-21T07:41:20Z",
    "ringkasan": "",
@@ -9035,6 +9069,15 @@
  ],
  "ditolak": [
   {
+   "tajuk": "Air di tujuh sekolah dicemari arsenik",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGpqazJySDdHd3hwSkRXVzNrcjB5VlRYcGVSbDJkLUJMMzN5QkNmTFlzLUlzSDZmMnA1VEhMMG5xSmtKd3VmNmUxRlg1SG04TktwalRZcVpLU2N4WDlvUERnd21ETUJRc19GOFpCNzAyd2FvQjVrNFVVRkNJR2RKLXJOM1ViMGk0UC11Vw?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-28T01:30:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
    "tajuk": "PM Anwar vows to keep channelling national revenue to the people, fix long-neglected schools and clinics",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/28/pm-anwar-vows-to-keep-channelling-national-revenue-to-the-people-fix-long-neglected-schools-and-clinics/248680",
    "sumber": "malaymail",
@@ -9599,6 +9642,15 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "luar"
+  },
+  {
+   "tajuk": "Terminal Feri Pasir Gudang 'Sesak' Warga Malaysia Pilih Batam Destinasi Cuti Sekolah, Krismas",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02Z3U3dTBrS1VpY2w4VnAtVWNvRlk5emlweF8zVzhCdm1TR0l0RENGbnpvNTFUaXBpeVhJM2RuVTRxMm1GZ3U1YkRGVEg0cERBYVNCMi1Nc2tuQ09kYU9ZY3hkMlA?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-24T07:39:00Z",
+   "ringkasan": "",
+   "sebab": "hanya menyebut cuti sekolah",
+   "hiburan": false
   },
   {
    "tajuk": "Godam sistem, ubah markah pelajar, ponteng kerja",
