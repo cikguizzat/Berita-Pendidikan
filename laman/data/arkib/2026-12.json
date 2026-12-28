@@ -2,6 +2,69 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "c57b4c48d0c1",
+   "tajuk": "Bank Rakyat bantu 100 murid daripada golongan memerlukan sempena program NURI ZooFest",
+   "url": "https://www.bharian.com.my/bisnes/korporat/2026/12/1779517/bank-rakyat-bantu-100-murid-daripada-golongan-memerlukan-sempena",
+   "sumber": "bharian",
+   "masa": "2026-12-28T09:36:34Z",
+   "ringkasan": "MELAKA: Seramai 100 murid daripada golongan memerlukan menerima bantuan persekolahan berjumlah RM10,000 yang disalurkan Yayasan Bank Rakyat sempena program NURI ZooFest di Zoo Melaka di sini, hari ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "c57b4c48d0c1"
+  },
+  {
+   "id": "1edc6057d608",
+   "tajuk": "50 pelajar terima pakaian seragam, alat tulis daripada PEMASIK",
+   "url": "https://www.sinarharian.com.my/article/810299/edisi/utara/50-pelajar-terima-pakaian-seragam-alat-tulis-daripada-pemasik",
+   "sumber": "sinar",
+   "masa": "2026-12-28T09:22:00Z",
+   "ringkasan": "SIK - Seramai 50 pelajar menerima sumbangan daripada Pertubuhan Muafakat Anak Sik (PEMASIK) menerusi Program Kembali ke Sekolah 2027 di Zon Ria, Pekan Sik, pagi ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "962eb17ad01a",
+   "tajuk": "Al-Quran sebagai asas epistemologi pendidikan",
+   "url": "https://www.sinarharian.com.my/article/810297/sinar-islam/islam-sejagat/al-quran-sebagai-asas-epistemologi-pendidikan",
+   "sumber": "sinar",
+   "masa": "2026-12-28T09:18:00Z",
+   "ringkasan": "MUTAKHIR ini kecenderungan ibu bapa memilih sekolah yang menawarkan program tahfiz sebagai sebahagian daripada kurikulum persekolahan, semakin mendapat...",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true
+  },
+  {
+   "id": "b10233e3830a",
+   "tajuk": "Calon SPM Terjejas Banjir Tetap Bersemangat Ulang Kaji Di PPS",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SWXFLb3RTeE1yZ0c3MmV0ODlNMWtBYjd3djBscDJ1NVdTNm8zV3JYazZRYUhHWkp6djl0ZHl5bjFJY3RqSEN0UThWVFF6NFVQQjdmUnQxRk1rdw?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-28T09:03:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "0a2521df1cbf"
+  },
+  {
    "id": "0a2521df1cbf",
    "tajuk": "Banjir tak halang calon SPM ulang kaji di PPS",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/banjir-tak-halang-calon-spm-ulang-kaji-di-pps/",
@@ -17,7 +80,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "0a2521df1cbf"
   },
   {
    "id": "4f30a502034a",
@@ -119,7 +184,8 @@
     "keselamatan",
     "peperiksaan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "0a2521df1cbf"
   },
   {
    "id": "701dd41d01ff",
@@ -238,7 +304,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "c57b4c48d0c1"
   },
   {
    "id": "3262444bb63c",
@@ -7879,9 +7946,9 @@
    "jenis": "berita"
   },
   {
-   "id": "f7f3d586c244",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlluN3VZdkRCT21vZUZTa25mWGJucUhpb0NPai15LWdLZ3AyV1M0cDVSN3pwMEo5dGRGU3ljQk9TWVlHQ2w1S0tDUTc2VkliYXZjdWV1aDkwcDV1T0ZpZG1paWx3dUxkV1p4YldDYXMySl9ieThVNVNkbzNBWV8yNFNmMWxuZGlOLUxkNWZOdnVaTTdQX0pPX1pFUkhXUHR5S2RZXzJ5cmdmbGN1TW1pUG1xNWJpRGs3MHE1SElRb0nSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
