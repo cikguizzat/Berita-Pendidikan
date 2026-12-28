@@ -18,7 +18,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "495ba0d22f91"
+   "kumpulan": "f80621c5ad3b"
   },
   {
    "id": "a7bf76198241",
@@ -417,7 +417,8 @@
     "sekolah",
     "keselamatan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "495ba0d22f91"
   },
   {
    "id": "e10e379c6834",
@@ -1613,7 +1614,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "ec8ab41fc0ff"
+   "utama": true,
+   "kumpulan": "3587d497b4df"
   },
   {
    "id": "fb050f42c404",
@@ -1673,7 +1675,7 @@
    "bahasa": "ms",
    "kategori": [],
    "jenis": "berita",
-   "kumpulan": "ec8ab41fc0ff"
+   "kumpulan": "3587d497b4df"
   },
   {
    "id": "d470c47451fa",

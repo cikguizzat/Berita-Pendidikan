@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-28T23:44:04Z",
+ "dikemaskini": "2026-12-28T23:45:51Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -861,22 +861,7 @@
    "rencana": []
   }
  ],
- "gabungan_ragu": [
-  [
-   [
-    "ec8ab41fc0ff",
-    "4c0fc32066f7",
-    "c6e90198551d",
-    "6d6d90d2b962",
-    "fb050f42c404",
-    "5c49782794fc"
-   ],
-   [
-    "3587d497b4df",
-    "e12b7164115c"
-   ]
-  ]
- ],
+ "gabungan_ragu": [],
  "cadangan_tarikh": [
   {
    "tajuk": "Bantuan awal persekolahan mula diagihkan 4 Januari 2027",
@@ -932,7 +917,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "495ba0d22f91"
+   "kumpulan": "f80621c5ad3b"
   },
   {
    "id": "a7bf76198241",
@@ -1331,7 +1316,8 @@
     "sekolah",
     "keselamatan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "495ba0d22f91"
   },
   {
    "id": "e10e379c6834",
@@ -2527,7 +2513,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "ec8ab41fc0ff"
+   "utama": true,
+   "kumpulan": "3587d497b4df"
   },
   {
    "id": "fb050f42c404",
@@ -2587,7 +2574,7 @@
    "bahasa": "ms",
    "kategori": [],
    "jenis": "berita",
-   "kumpulan": "ec8ab41fc0ff"
+   "kumpulan": "3587d497b4df"
   },
   {
    "id": "d470c47451fa",
