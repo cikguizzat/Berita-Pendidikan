@@ -2,6 +2,77 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "dae3dfe29ba7",
+   "tajuk": "Amid flood woes, Maryani prepares for SPM resit at relief centre",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1607763/amid-flood-woes-maryani-prepares-spm-resit-relief-centre",
+   "sumber": "nst",
+   "masa": "2026-12-28T07:56:46Z",
+   "ringkasan": "KUALA BERANG: A Sijil Pelajaran Malaysia (SPM) candidate preparing to resit four examination papers on Jan 11 is facing difficulties with her revision after being forced to continue studying in cramped conditions at a…",
+   "bahasa": "en",
+   "kategori": [
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "04d75134a83d"
+  },
+  {
+   "id": "04d75134a83d",
+   "tajuk": "Meskipun tak selesa dan bising, calon SPM tetap gigih ulang kaji di PPS demi peperiksaan ulangan",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1779324/meskipun-tak-selesa-dan-bising-calon-spm-tetap-gigih-ulang-kaji-di",
+   "sumber": "bharian",
+   "masa": "2026-12-28T07:53:12Z",
+   "ringkasan": "KUALA BERANG: Persiapan seorang calon Sijil Pelajaran Malaysia (SPM) untuk menduduki semula empat kertas peperiksaan bermula 11 Januari depan sedikit terganggu, apabila terpaksa meneruskan ulang kaji dalam keadaan serba…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "04d75134a83d"
+  },
+  {
+   "id": "2096e2f22cb7",
+   "tajuk": "Banjir uji semangat Maryani ulang kaji SPM",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453922/banjir-uji-semangat-maryani-ulang-kaji-spm",
+   "sumber": "hmetro",
+   "masa": "2026-12-28T07:50:55Z",
+   "ringkasan": "Kuala Berang: Persiapan seorang calon Sijil Pelajaran Malaysia (SPM) untuk menduduki semula empat kertas peperiksaan pada 11 Januari depan sedikit terganggu apabila dia terpaksa meneruskan ulang kaji dalam keadaan serba…",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "04d75134a83d"
+  },
+  {
+   "id": "9f1207ecbfb9",
+   "tajuk": "1,100 Pelajar Di Permatang Pauh Terima Bantuan Persekolahan",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yZ0FiekNZT1pucTdtUE9IS2xBU3p4TF9XNmJtbGZpUDB2NEo4d3ZKMmM3bkxsNEpjdllQd2psbXBrUldnaThiMVNEbzl1blh2R2J3VW9HZ3pUd0d0ZWc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-28T07:48:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "2c219d6ddfda"
+  },
+  {
    "id": "8b3cb7ee30ce",
    "tajuk": "Calon SPM tetap ulang kaji pelajaran walau banjir",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFltQzlEWU8yV2dMNWhaM1pVNE83Smo3MERTZDFFSk1BZktkOXV6cG1RbVl4eUNiakZCa0pxalcxbmpfQjlqaURYNk1WV1ZkdExsWC1jYUg3Rm9MRXVOekljTS1YNmdXN0FsX2xDMXR0ekdUOXNyQmkxOEVqbnE4N1k0eUJ1THpWUVQ4SW5yMzBNMWRDRnBseVpiT1JGOUhGc21vUdIBXEFVX3lxTE52aElOVTI3NlVkY1lpZ1pCLVpBQ3pCcl8yQlhtQVJadURfUEhUQnpycFd2YTZNclpuaVZFc2llRkV2RE50TkdjczE3MlZpVGFaWUtlRmVwZnFWOFJS?oc=5",
@@ -13,6 +84,20 @@
     "murid",
     "keselamatan",
     "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "701dd41d01ff",
+   "tajuk": "Floods Derail Children's Back-to-school Preparations",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05Qlh3cTh5bzlOc2FHZ1hzNTRLNVptWjk0aHlzVDdIUHJpSm9HY19wMzk4Q0praEg3QVpyUExIWjBpTkpZV0YtUkZYajdLVnc2aFYxUXdyZFQyZw?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-28T06:32:56Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
    ],
    "jenis": "berita"
   },
@@ -66,8 +151,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "28dd7311a7e5"
+   "kumpulan": "2c219d6ddfda"
   },
   {
    "id": "2c219d6ddfda",
@@ -86,7 +170,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "28dd7311a7e5"
+   "utama": true,
+   "kumpulan": "2c219d6ddfda"
   },
   {
    "id": "b3f4ef45191e",
@@ -103,7 +188,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "28dd7311a7e5"
+   "kumpulan": "2c219d6ddfda"
   },
   {
    "id": "1dd8d6f94b94",
