@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-27T23:41:19Z",
+ "dikemaskini": "2026-12-28T00:41:23Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 340
+   "bil": 341
   },
   {
    "bulan": "2026-11",
@@ -860,6 +860,18 @@
   }
  ],
  "berita": [
+  {
+   "id": "7d8edf19177b",
+   "tajuk": "Seni memperkaya pendidikan STEM",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1M3S3hKX3BnU3hlQks2Tkh1dzJNTjQ4bzZ3LWZDeFA1c3dISHVIX25qazNwUmhlWEZ2eGZkaXpFWDJ5WDJLQUNiUnRiQlRhbi14NEwzUm9XNGYxWTlkVkF0N2RiMHBsUjlTUHVTNVBrQ19CenNCOV84WXVINHNVU2wtUmVxam8?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-28T00:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "rencana",
+   "seksyen_rencana": "bahagian rencana"
+  },
   {
    "id": "9d2998971fbe",
    "tajuk": "Over 3,700 pupils aged six to begin Year One classes",
@@ -9022,6 +9034,24 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Lebih 2,000 pelajar bantah usaha pecat ketua hakim Korea Selatan",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMzRMeGc4T29JdkJ6SHQyOEFyX01DYXNaTWdRTVZNMDAwenVjOVRHV05oWlRUcHBlVzRKYzBHQ0lpRWZ3YkFjVFRkaHJRRTlqeHFGdjRqZERkNjNTalM5WDhNTlpOaFFWSno5ckd2aVFLZEZ4UHdES3lUSlhjRE5CT3Z1Mm50ajBWSlRqMmZIZlAxay1IczFCendmUGM?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-27T23:46:42Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Lebih 2,000 pelajar sekolah menengah Korea Selatan berarak bantah pemecatan Ketua Hakim Negara",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU29Hc1pHczAya1RRT3BqRkJMUEdLYnlxTm9yYktGNXFzZXZZS2g5c3RpN3REMFdETjNrQ25acV9YM2FyZ2xPMzNidDZlaFRJVlBrOV9FZ1BSUnhWQTlrSDhzQm4zdzBUTUtzWU9udXQ5Ri1FZUtreHd4VWJCNEMtcVVNMDlfUTZVNko2ckU2N1RremcwUXNDU1E2M0VnUW1zQ24ycUVUaXJtT2MxMEhsWmM2dU1maEFfazdubWE0OWZoajZhNzBfQlB6eDBuQQ?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-27T23:45:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "Universiti Belgium terjejas, persiapan peperiksaan terganggu",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjFkN0E1SGNOeU5zeWtLR2hpcTNEZndtVmFua3F3eDAyOTVwN3ZyVmdWSnZwSjhlSUllb1JnQ2dpdFdLay1BOXhiVW54bmtQaE8xejMwVzZNYnJMYUQ3XzVtVlNCZkV5by1IMVpYOG5UY1pLMWJTTFFORUlva2tPd2s4OTBUSU5KaVhhcWprRFRUQUh3S0lGbFo3cldQWjlp?oc=5",
