@@ -2,6 +2,40 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "0a2521df1cbf",
+   "tajuk": "Banjir tak halang calon SPM ulang kaji di PPS",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/banjir-tak-halang-calon-spm-ulang-kaji-di-pps/",
+   "sumber": "rtm",
+   "masa": "2026-12-28T08:33:38Z",
+   "ringkasan": "DUNGUN, 28 Disember – Situasi banjir yang melanda Terengganu tidak mematahkan semangat calon Sijil Pelajaran Malaysia (SPM) untuk meneruskan persediaan peperiksaan meskipun terpaksa berlindung di pusat pemindahan…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "4f30a502034a",
+   "tajuk": "Pengajar, pelajar sekolah memandu masih dirawat di hospital",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453930/pengajar-pelajar-sekolah-memandu-masih-dirawat-di-hospital",
+   "sumber": "hmetro",
+   "masa": "2026-12-28T08:16:14Z",
+   "ringkasan": "Kuala Selangor: Dua individu yang terbabit dalam kemalangan kereta sekolah memandu dan lori di Sunsuria Ixora Eco Park, di sini, kelmarin, masih dirawat di Hospital Universiti Teknologi MARA (UiTM) Puncak Alam.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "dae3dfe29ba7",
    "tajuk": "Amid flood woes, Maryani prepares for SPM resit at relief centre",
    "url": "https://www.nst.com.my/news/regional/2026/12/1607763/amid-flood-woes-maryani-prepares-spm-resit-relief-centre",
@@ -7845,9 +7879,9 @@
    "jenis": "berita"
   },
   {
-   "id": "bc088d0532c8",
+   "id": "f7f3d586c244",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlluN3VZdkRCT21vZUZTa25mWGJucUhpb0NPai15LWdLZ3AyV1M0cDVSN3pwMEo5dGRGU3ljQk9TWVlHQ2w1S0tDUTc2VkliYXZjdWV1aDkwcDV1T0ZpZG1paWx3dUxkV1p4YldDYXMySl9ieThVNVNkbzNBWV8yNFNmMWxuZGlOLUxkNWZOdnVaTTdQX0pPX1pFUkhXUHR5S2RZXzJ5cmdmbGN1TW1pUG1xNWJpRGs3MHE1SElRb0nSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
