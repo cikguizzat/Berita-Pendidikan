@@ -2,6 +2,25 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "c5f39deb0aa7",
+   "tajuk": "Floods disrupt student's SPM preparations",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1608181/floods-disrupt-students-spm-preparations",
+   "sumber": "nst",
+   "masa": "2026-12-28T22:50:10Z",
+   "ringkasan": "A SIJIL Pelajaran Malaysia (SPM) candidate preparing to resit four examination papers is struggling to revise at a flood relief centre.",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "a7bf76198241"
+  },
+  {
    "id": "a7bf76198241",
    "tajuk": "Kelantan floods disrupt back-to-school preparations for children",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/28/kelantan-floods-disrupt-back-to-school-preparations-for-children/248722",
@@ -398,8 +417,7 @@
     "sekolah",
     "keselamatan"
    ],
-   "jenis": "berita",
-   "kumpulan": "a7bf76198241"
+   "jenis": "berita"
   },
   {
    "id": "e10e379c6834",
@@ -2215,9 +2233,9 @@
    "lokasi": "my"
   },
   {
-   "id": "997099528ac9",
+   "id": "a9503d90cfb6",
    "tajuk": "50 Murid Ceria Terima Bantuan Persekolahan",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HODdKX2JpbkNlY3Z0dS0zTUJDcV8wLWhFNm1rT1R2X3FLUF9lamtBWVM2VWV0TU5oSVNNQkpfU09QeTlsS3h4YXphazBsUW1pc0c2QUVzYjdlVGhYSVE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Y2ZGZ09MUUo1NFNBcEQtNmlDNmZCbDBFb1ZscDc0X3JfZ21NQkpwYU5LR1RZakxva3hWWVAwcHk4Qy1ZZXVuaGRpY1kzTXBPNXlHaVA1c1J6VER3aDhB?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-24T06:00:00Z",
    "ringkasan": "",
@@ -2229,7 +2247,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "997099528ac9"
+   "kumpulan": "a9503d90cfb6"
   },
   {
    "id": "8c318329eb74",
@@ -2275,7 +2293,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "997099528ac9"
+   "kumpulan": "a9503d90cfb6"
   },
   {
    "id": "41b28f1bbc8b",

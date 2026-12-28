@@ -1,9 +1,11 @@
 {
- "dikemaskini": "2026-12-28T22:41:29Z",
+ "dikemaskini": "2026-12-28T23:41:18Z",
  "suapan": {
-  "berjaya": 70,
+  "berjaya": 68,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News Bernama 3",
+   "Google News Astro Awani 3"
   ]
  },
  "sumber": [
@@ -109,7 +111,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 364
+   "bil": 365
   },
   {
    "bulan": "2026-11",
@@ -910,6 +912,25 @@
  ],
  "berita": [
   {
+   "id": "c5f39deb0aa7",
+   "tajuk": "Floods disrupt student's SPM preparations",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1608181/floods-disrupt-students-spm-preparations",
+   "sumber": "nst",
+   "masa": "2026-12-28T22:50:10Z",
+   "ringkasan": "A SIJIL Pelajaran Malaysia (SPM) candidate preparing to resit four examination papers is struggling to revise at a flood relief centre.",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "a7bf76198241"
+  },
+  {
    "id": "a7bf76198241",
    "tajuk": "Kelantan floods disrupt back-to-school preparations for children",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/28/kelantan-floods-disrupt-back-to-school-preparations-for-children/248722",
@@ -1306,8 +1327,7 @@
     "sekolah",
     "keselamatan"
    ],
-   "jenis": "berita",
-   "kumpulan": "a7bf76198241"
+   "jenis": "berita"
   },
   {
    "id": "e10e379c6834",
@@ -3123,9 +3143,9 @@
    "lokasi": "my"
   },
   {
-   "id": "997099528ac9",
+   "id": "a9503d90cfb6",
    "tajuk": "50 Murid Ceria Terima Bantuan Persekolahan",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HODdKX2JpbkNlY3Z0dS0zTUJDcV8wLWhFNm1rT1R2X3FLUF9lamtBWVM2VWV0TU5oSVNNQkpfU09QeTlsS3h4YXphazBsUW1pc0c2QUVzYjdlVGhYSVE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Y2ZGZ09MUUo1NFNBcEQtNmlDNmZCbDBFb1ZscDc0X3JfZ21NQkpwYU5LR1RZakxva3hWWVAwcHk4Qy1ZZXVuaGRpY1kzTXBPNXlHaVA1c1J6VER3aDhB?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-24T06:00:00Z",
    "ringkasan": "",
@@ -3137,7 +3157,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "997099528ac9"
+   "kumpulan": "a9503d90cfb6"
   },
   {
    "id": "8c318329eb74",
@@ -3183,7 +3203,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "997099528ac9"
+   "kumpulan": "a9503d90cfb6"
   },
   {
    "id": "41b28f1bbc8b",
@@ -9858,6 +9878,15 @@
  ],
  "ditolak": [
   {
+   "tajuk": "School badges from yesteryear up for grabs",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVTg5OVV5QktFZzNGUVVab3lQSVZieDBkNXhVaXdUOEV0WUR1blZlTFlma1AySmxSamxYckkyclU3elJhZ0JnVnIwS3FQUHA1QThKUFZHeU5xcm5MX1hlbUp0eS1JQkFLTENXWGhuOW9GUGVfTkxHOUlEM09iUW5VWjlCRXo5MkNUZGNlZDR5TGY1TFcxZnpr?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-28T23:20:45Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
    "tajuk": "Imbasan 2026: Tahun reformasi pendidikan, kebajikan rakyat terus diperkukuh",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOE5OdzlvR0Qtd3o4NXRKRkVPajdoSFI1VEhpeGZpN3lWRXRmcXlMMmFZTXlYN1pwTG1kWEhqNTZKOWh3TVNkNkZRUXZoN3dNM29ndzgtWm1GS3MySzlLOHQ3dXR5ZWtOWG1KVkYwbE5JWEJEcmxCeGlLeC1PbzFOX0QwNmFxWl91clBiaHhVdmJkOEpSZlc3eTBXUGFLcGdLRHFCX1pzdjVJZw?oc=5",
    "sumber": "awani",
@@ -10867,6 +10896,15 @@
   {
    "tajuk": "MoHE - Search - Results from #840",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLOWxOZkZOYjRzRW41NnFjYTJWNkUyQVoxa1V0NjhXRXBCUVoyZVlrdHEta3lHRFRHNEViR0ZLbEN1NFJyMTN5X2l1ZnpxdmNnY2MzTXhpaVdyQ21T?oc=5",
+   "sumber": "kpt",
+   "masa": "2026-12-23T03:32:59Z",
+   "ringkasan": "",
+   "sebab": "halaman hasil carian, bukan berita",
+   "hiburan": false
+  },
+  {
+   "tajuk": "MoHE - Search - Results from #960",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlOEZCTXpIREtlQWtSME51QndfbFFDRmMwVXRUNVhCcGczVWVYaXNkSFJlT285eHB3OHpMTmdDb1hnMGs4ZHhrQmp1UzJ2UmU0N29PLVRpdFlfT1Fo?oc=5",
    "sumber": "kpt",
    "masa": "2026-12-23T03:32:59Z",
    "ringkasan": "",
