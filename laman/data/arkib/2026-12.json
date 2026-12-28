@@ -2,6 +2,69 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "05a15d2bcd9f",
+   "tajuk": "Kontroversi dana politik, Menteri Pendidikan Jepun letak jawatan",
+   "url": "https://www.hmetro.com.my/global/asia/2026/12/1453766/kontroversi-dana-politik-menteri-pendidikan-jepun-letak-jawatan",
+   "sumber": "hmetro",
+   "masa": "2026-12-28T02:27:24Z",
+   "ringkasan": "Tokyo: Menteri Pendidikan Jepun, Yoshihiro Seki yang berdepan kritikan selama beberapa bulan berhubung isu kutipan dana politik, meletakkan jawatan hari ini, sekali gus menjadi menteri kedua meninggalkan Kabinet Perdana…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false,
+   "utama": true,
+   "kumpulan": "05a15d2bcd9f"
+  },
+  {
+   "id": "b9ed12a4c521",
+   "tajuk": "Harga barang sekolah naik 10 peratus",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFhJa01KVjdaUzgyeGJyRGp0TFgwWlVYcHZzSTJ1SEdldnQ1V2tacmxxMTBzXzl6MWRfc3JNSmxoYUhMLXBEZWk3VzBCVWNZbDUta0VHT1JhRUhQSTV1c0VDNVRURS1mdUxNX0F4UWJlVEFLRVc1dUYtZkp4NWNES0dGV0o?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-28T02:16:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "5b0f2d05dac5",
+   "tajuk": "Menteri Pendidikan Jepun letak jawatan susulan skandal dana politik",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOXJma1VjTE9ZUDN2RllkalVpR2VTbXpDMkV6ZmhEbkVVNEdOcVo1U1dyalVoS3lTZ0I3ZkN4TGczdi1vcnFQNVVWZWF0enE1RmpPMDJ5OFFDenoyWWhpTHVaNFN3ZzljdmlxOW9NTXBRVjJOa3ZRY0lIZzhFaEIwbEctaWx1b0dmZUJ1bElGa2VLOEwzWTFLb19yaVMtRWdkd3oxSlhxdVVSV0E?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-28T02:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "kumpulan": "05a15d2bcd9f"
+  },
+  {
+   "id": "840c9e9af783",
+   "tajuk": "Mitra to pay early education subsidy straight to B40 Indian parents from 2027, not kindergartens",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/28/mitra-to-pay-early-education-subsidy-straight-to-b40-indian-parents-from-2027-not-kindergartens/248697",
+   "sumber": "malaymail",
+   "masa": "2026-12-28T01:37:00Z",
+   "ringkasan": "PUTRAJAYA, Dec 27 — Applications for the 2027 Celik Madani Early Education Subsidy Assistance Programme managed by the Malaysian Indian Community Transformation Unit (Mitra) are scheduled to open online in January next…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "5d5d9ada4205"
+  },
+  {
    "id": "6581ad90d0ec",
    "tajuk": "60 pelajar DUN Kayang terima sumbangan keperluan persekolahan",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/60-pelajar-dun-kayang-terima-sumbangan-keperluan-persekolahan/",
@@ -20,17 +83,20 @@
    "lokasi": "my"
   },
   {
-   "id": "630aff571183",
+   "id": "f8a1e73d31c6",
    "tajuk": "Integriti asas penulisan sejarah mahasiswa",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRUZqNjZfUDBEcEVzWmJRQUlXMktNNi1TWTdjSXBzWnpja0l5Uzk3VGRhakhWeXlaOTZ0TzM0em9VWWxRNFZmb3J0YzBHR2RjQVJVVVVsOEk2QzRZVnZkWkhnSTR3dEwwa0kwcVVobHV5SHJsSENCLXZGZGxRaEd6SGN1R0E3ZVFLdjlWX3c0dFN2OHJFMHc?oc=5",
+   "url": "https://www.utusan.com.my/rencana/forum/2026/12/integriti-asas-penulisan-sejarah-mahasiswa/",
    "sumber": "utusan",
-   "masa": "2026-12-28T01:00:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-28T01:00:43Z",
+   "ringkasan": "Kebergantungan kepada bahan internet yang tidak disahkan, selain amalan plagiarisme, boleh mencemarkan kredibiliti penulis serta institusi pengajian tinggi.",
    "bahasa": "ms",
    "kategori": [
     "ipt"
    ],
    "jenis": "rencana",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
    "seksyen_rencana": "bahagian rencana"
   },
   {
@@ -75,8 +141,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "c31d4f545440"
+   "kumpulan": "5d5d9ada4205"
   },
   {
    "id": "7cb0001663cd",
@@ -106,7 +171,8 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "c31d4f545440"
+   "utama": true,
+   "kumpulan": "5d5d9ada4205"
   },
   {
    "id": "6886523356a1",
