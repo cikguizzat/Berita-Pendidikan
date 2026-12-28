@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-28T10:41:29Z",
+ "dikemaskini": "2026-12-28T11:41:23Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 364
+   "bil": 366
   },
   {
    "bulan": "2026-11",
@@ -910,6 +910,40 @@
  ],
  "berita": [
   {
+   "id": "eedce4898dcd",
+   "tajuk": "Mahasiswa yakin AI tak ancam keselamatan kerja, hanya jadi alat bantuan",
+   "url": "https://www.hmetro.com.my/akademia/2026/12/1454008/mahasiswa-yakin-ai-tak-ancam-keselamatan-kerja-hanya-jadi-alat-bantuan",
+   "sumber": "hmetro",
+   "masa": "2026-12-28T11:34:32Z",
+   "ringkasan": "Kuala Lumpur: Kepesatan kecerdasan buatan (AI) menuntut mahasiswa menyesuaikan diri serta memperkukuh kemahiran supaya bidang pengajian yang diceburi kekal relevan, meskipun teknologi itu tidak mampu menggantikan…",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "ipt",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "29d2aae7838b",
+   "tajuk": "100 Murid Terima Bantuan Persekolahan Menerusi NURI ZooFest - Bank Rakyat",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90SkNZZGd5QjloWHFEaDlNenhzLUJIeklsZ09FTnJZMzBZU3AwTENCZHh2ano0dTlQTGlYUF9YSEZEb3ZfZmZ5bXVUcmk2M2RwWFdHSHYzdVBXT0tZelE?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-28T10:54:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "1dd8d6f94b94"
+  },
+  {
    "id": "901eb2477d5a",
    "tajuk": "1,100 pelajar Permatang Pauh terima bantuan Program Kembali ke Sekolah",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/1100-pelajar-permatang-pauh-terima-bantuan-program-kembali-ke-sekolah/",
@@ -1039,8 +1073,22 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "c57b4c48d0c1"
+   "kumpulan": "1dd8d6f94b94"
+  },
+  {
+   "id": "b16e9fdcdbe7",
+   "tajuk": "Flood-hit SPM Candidates Stay Focused At Relief Centre",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uRWJmRUljSk1XdVl3UkstYkJJWjZPNXExNUplSk1DaWVySl85RnhOZ1B6ZnRIbTRYUElSbWdLTkw0Z2QyQS11TjktMlUxN2FTQlhObmMtTXhVR0dCU2F2THQ1UHg?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-28T09:29:48Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "1edc6057d608",
@@ -1322,7 +1370,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c57b4c48d0c1"
+   "utama": true,
+   "kumpulan": "1dd8d6f94b94"
   },
   {
    "id": "3262444bb63c",
@@ -8963,9 +9012,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -9751,6 +9800,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Pendidikan jalan keluar daripada kesukaran, jangan mudah mengalah",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYVhmd0RmbWx2aklMTElqVll2b0RRS2MxZXZ1RExNMXNQSE9Ub0VlMVpLZTB6MTVEaFJWbDZrNVc0M0lqckVhTkRCVHRXY3V3YmRNOEpRb19DU0xtOVJJUUNSS2NDNl9wZEFZQ0xqNWg2NHpnWEVkQlFXd2QyQkpxeUNWUjMzYXBTUnJzaEhXeXpHalhVYWpEWnJWUkg0dw?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-28T11:05:18Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "Impian bersatu semula tercapai - Maman Teacher's Pet",
    "url": "https://www.hmetro.com.my/rap/rapextra/2026/12/1453948/impian-bersatu-semula-tercapai-maman-teachers-pet",
