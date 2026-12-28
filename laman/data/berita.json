@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-28T16:22:44Z",
+ "dikemaskini": "2026-12-28T16:24:02Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 365
+   "bil": 364
   },
   {
    "bulan": "2026-11",
@@ -1208,22 +1208,6 @@
    "isi_sokong": false,
    "lokasi": "my",
    "kumpulan": "f80621c5ad3b"
-  },
-  {
-   "id": "4f30a502034a",
-   "tajuk": "Pengajar, pelajar sekolah memandu masih dirawat di hospital",
-   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453930/pengajar-pelajar-sekolah-memandu-masih-dirawat-di-hospital",
-   "sumber": "hmetro",
-   "masa": "2026-12-28T08:16:14Z",
-   "ringkasan": "Kuala Selangor: Dua individu yang terbabit dalam kemalangan kereta sekolah memandu dan lori di Sunsuria Ixora Eco Park, di sini, kelmarin, masih dirawat di Hospital Universiti Teknologi MARA (UiTM) Puncak Alam.",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "my"
   },
   {
    "id": "dae3dfe29ba7",
@@ -9085,9 +9069,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -9908,6 +9892,17 @@
    "ringkasan": "KUALA SELANGOR: Dua mangsa yang cedera dalam kemalangan membabitkan sebuah kereta sekolah memandu dan lori di Sunsuria Ixora Eco Park di sini, kelmarin, masih dirawat di Hospital Universiti Teknologi MARA (UiTM) Puncak…",
    "sebab": "tragedi atau jenayah tanpa kaitan pendidikan",
    "hiburan": false
+  },
+  {
+   "tajuk": "Pengajar, pelajar sekolah memandu masih dirawat di hospital",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1453930/pengajar-pelajar-sekolah-memandu-masih-dirawat-di-hospital",
+   "sumber": "hmetro",
+   "masa": "2026-12-28T08:16:14Z",
+   "ringkasan": "Kuala Selangor: Dua individu yang terbabit dalam kemalangan kereta sekolah memandu dan lori di Sunsuria Ixora Eco Park, di sini, kelmarin, masih dirawat di Hospital Universiti Teknologi MARA (UiTM) Puncak Alam.",
+   "sebab": "dibuang oleh pengurus",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
   },
   {
    "tajuk": "Emma Watson earns her master's in creative writing from Oxford University",
