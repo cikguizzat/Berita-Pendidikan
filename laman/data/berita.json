@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-28T06:41:18Z",
+ "dikemaskini": "2026-12-28T07:41:21Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 356
+   "bil": 357
   },
   {
    "bulan": "2026-11",
@@ -888,6 +888,21 @@
   }
  ],
  "berita": [
+  {
+   "id": "8b3cb7ee30ce",
+   "tajuk": "Calon SPM tetap ulang kaji pelajaran walau banjir",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFltQzlEWU8yV2dMNWhaM1pVNE83Smo3MERTZDFFSk1BZktkOXV6cG1RbVl4eUNiakZCa0pxalcxbmpfQjlqaURYNk1WV1ZkdExsWC1jYUg3Rm9MRXVOekljTS1YNmdXN0FsX2xDMXR0ekdUOXNyQmkxOEVqbnE4N1k0eUJ1THpWUVQ4SW5yMzBNMWRDRnBseVpiT1JGOUhGc21vUdIBXEFVX3lxTE52aElOVTI3NlVkY1lpZ1pCLVpBQ3pCcl8yQlhtQVJadURfUEhUQnpycFd2YTZNclpuaVZFc2llRkV2RE50TkdjczE3MlZpVGFaWUtlRmVwZnFWOFJS?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-28T07:10:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "e10e379c6834",
    "tajuk": "Yayasan IOIPG salur RM1.07 juta perkasa pendidikan, santuni komuniti",
