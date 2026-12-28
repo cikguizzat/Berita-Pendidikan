@@ -1,11 +1,9 @@
 {
- "dikemaskini": "2026-12-28T23:41:18Z",
+ "dikemaskini": "2026-12-28T23:44:04Z",
  "suapan": {
-  "berjaya": 68,
+  "berjaya": 70,
   "gagal": [
-   "Laman KPM",
-   "Google News Bernama 3",
-   "Google News Astro Awani 3"
+   "Laman KPM"
   ]
  },
  "sumber": [
@@ -111,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 365
+   "bil": 363
   },
   {
    "bulan": "2026-11",
@@ -147,6 +145,12 @@
          "url": "https://www.bharian.com.my/berita/nasional/2026/12/1779324/meskipun-tak-selesa-dan-bising-calon-spm-tetap-gigih-ulang-kaji-di",
          "sumber": "bharian",
          "bahasa": "ms"
+        },
+        {
+         "tajuk": "Amid flood woes, Maryani prepares for SPM resit at relief centre",
+         "url": "https://www.nst.com.my/news/regional/2026/12/1607763/amid-flood-woes-maryani-prepares-spm-resit-relief-centre",
+         "sumber": "nst",
+         "bahasa": "en"
         }
        ]
       },
@@ -158,7 +162,7 @@
        "lain": []
       }
      ],
-     "lagi": 1
+     "lagi": 0
     },
     {
      "tarikh": "2026-12-26",
@@ -928,7 +932,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "a7bf76198241"
+   "kumpulan": "495ba0d22f91"
   },
   {
    "id": "a7bf76198241",
@@ -946,8 +950,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "a7bf76198241"
+   "kumpulan": "495ba0d22f91"
   },
   {
    "id": "1469e5c2f15e",
@@ -1245,7 +1248,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "f80621c5ad3b"
   },
   {
    "id": "04d75134a83d",
@@ -1498,7 +1502,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "a7bf76198241"
+   "kumpulan": "495ba0d22f91"
   },
   {
    "id": "1b65a9fdc24e",
@@ -1525,7 +1529,9 @@
     "sekolah",
     "keselamatan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "495ba0d22f91"
   },
   {
    "id": "6e19f02503cf",
