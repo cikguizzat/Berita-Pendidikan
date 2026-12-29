@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-29T01:41:18Z",
+ "dikemaskini": "2026-12-29T02:19:02Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 364
+   "bil": 368
   },
   {
    "bulan": "2026-11",
@@ -900,6 +900,90 @@
   }
  ],
  "berita": [
+  {
+   "id": "67b146d45d33",
+   "tajuk": "Rombakan kecil Kabinet: Zambry digugurkan, Lukanisman dilantik Menteri Pendidikan Tinggi",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780279/rombakan-kecil-kabinet-zambry-digugurkan-lukanisman-dilantik-menteri",
+   "sumber": "bharian",
+   "masa": "2026-12-29T02:16:55Z",
+   "ringkasan": "KUALA LUMPUR: Datuk Lukanisman Awang Sauni dilantik sebagai Menteri Pendidikan Tinggi yang baharu.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "67b146d45d33"
+  },
+  {
+   "id": "c740c75f9a83",
+   "tajuk": "Lukanisman appointed Higher Education Minister, Zambry dropped",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1608267/lukanisman-appointed-higher-education-minister-zambry-dropped",
+   "sumber": "nst",
+   "masa": "2026-12-29T02:16:26Z",
+   "ringkasan": "KUALA LUMPUR: Datuk Lukanisman Awang Sauni has been appointed Higher Education Minister, replacing Datuk Seri Dr Zambry Abdul Kadir, who has been dropped from the cabinet.",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "67b146d45d33"
+  },
+  {
+   "id": "f2767e00a78d",
+   "tajuk": "Education for a world in transition",
+   "url": "https://www.nst.com.my/lifestyle/bots/2026/12/1608263/education-world-transition",
+   "sumber": "nst",
+   "masa": "2026-12-29T02:02:19Z",
+   "ringkasan": "WHEN we celebrated more than 9,000 graduates at Universiti Sains Malaysia's (USM) 64th convocation, I was reminded of the considerable trust society places in a university.",
+   "bahasa": "en",
+   "kategori": [],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "697f77b0b529",
+   "tajuk": "Three secondary school students among six held over mosque donation box thefts",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1608258/three-secondary-school-students-among-six-held-over-mosque-donation",
+   "sumber": "nst",
+   "masa": "2026-12-29T02:00:01Z",
+   "ringkasan": "JERANTUT: Police have arrested six teenagers, aged between 13 and 16, on suspicion of stealing money from donation boxes at two mosques here.",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "25d39432e51a",
+   "tajuk": "Padang Besar: 500 pelajar terima sumbangan persekolahan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/padang-besar-500-pelajar-terima-sumbangan-persekolahan/",
+   "sumber": "rtm",
+   "masa": "2026-12-29T01:53:26Z",
+   "ringkasan": "PADANG BESAR, 29 Disember – Seramai 500 pelajar daripada keluarga kurang berkemampuan di sekitar Parlimen Padang Besar menerima sumbangan barangan keperluan persekolahan menerusi Program Ceria Ke Sekolah 2027.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
   {
    "id": "736814334042",
    "tajuk": "Stricter checks needed to safeguard SPM marking integrity",
@@ -9095,9 +9179,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
