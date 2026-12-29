@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-29T08:41:17Z",
+ "dikemaskini": "2026-12-29T09:41:20Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 388
+   "bil": 392
   },
   {
    "bulan": "2026-11",
@@ -121,7 +121,7 @@
   "f4516ec85b65",
   "2c219d6ddfda",
   "83d7f06da45e",
-  "db9125f17e72"
+  "52a35798fe5e"
  ],
  "jejak": [
   {
@@ -521,7 +521,7 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 27,
+   "laporan": 28,
    "portal": 10,
    "hari": [
     {
@@ -548,21 +548,21 @@
        ]
       },
       {
-       "tajuk": "Lebih 3,000 murid enam tahun daftar tahun satu di Negeri Sembilan",
-       "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lebih-3000-murid-enam-tahun-daftar-tahun-satu-di-negeri-sembilan/",
-       "sumber": "rtm",
+       "tajuk": "20,344 murid daftar tahun satu, 3,404 kohort enam tahun di N.Sembilan",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0syMHBXcVduNmNKaWhKS2tlRlhRUklIOEF1MnhQZlEwUHVWd1JfaWI1blVuYUJneGExa2pNRklQN2RWY2hUcDNKRGlUVzRMVU01cTJYOVJHRkhkeXJBR2hndkdOQkpIRldHRXU3ckJhME1zMk9hcnRQMWstUjliZ1hKbnJOZng4Y3hNT1FaLVE4WFlwcndqWmFSczZfTkhZUTVEa2tNWjdQWk4w?oc=5",
+       "sumber": "awani",
        "bahasa": "ms",
        "lain": [
         {
-         "tajuk": "20,344 murid daftar tahun satu, 3,404 kohort enam tahun di N.Sembilan",
-         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0syMHBXcVduNmNKaWhKS2tlRlhRUklIOEF1MnhQZlEwUHVWd1JfaWI1blVuYUJneGExa2pNRklQN2RWY2hUcDNKRGlUVzRMVU01cTJYOVJHRkhkeXJBR2hndkdOQkpIRldHRXU3ckJhME1zMk9hcnRQMWstUjliZ1hKbnJOZng4Y3hNT1FaLVE4WFlwcndqWmFSczZfTkhZUTVEa2tNWjdQWk4w?oc=5",
-         "sumber": "awani",
-         "bahasa": "ms"
+         "tajuk": "20,344 pupils registered for Year One, 3,404 six-year cohort in Negri",
+         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVVFaczR5dDVYSTdfQzBIQ2d5WkphVXpCcTFwNXdNekhFZ1FTV1M1M2RKQ1E0QkZrOXlyZzdyUFhzMjhQSjl5QXRnTFhkM1Z3dXhpdDVpTmg2Vkw1OW11a0V0ejAyMmJ0dkFZY0JYZm14N3FrYzZVVTN4NXJldjlEV1FTVzBLbXdvWmE3M3JqRXJrUW1ZMDd3LTRFeTN6NC1FUmw4S3JDdGxlTnBhSzNDUjd1bHNvQmM?oc=5",
+         "sumber": "thestar",
+         "bahasa": "en"
         }
        ]
       }
      ],
-     "lagi": 2
+     "lagi": 3
     },
     {
      "tarikh": "2026-12-28",
@@ -938,6 +938,7 @@
  "gabungan_ragu": [
   [
    [
+    "52a35798fe5e",
     "0df6935b0eaf"
    ],
    [
@@ -1028,6 +1029,53 @@
  ],
  "berita": [
   {
+   "id": "52a35798fe5e",
+   "tajuk": "Lukanisman teliti pelan KPT, dengar suara warga pendidikan tinggi",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454397/lukanisman-teliti-pelan-kpt-dengar-suara-warga-pendidikan-tinggi",
+   "sumber": "hmetro",
+   "masa": "2026-12-29T09:16:02Z",
+   "ringkasan": "Kuala Lumpur: Menteri Pendidikan Tinggi yang baharu, Datuk Lukanisman Awang Sauni akan meneliti pelan sedia ada kementerian selain mendengar secara langsung pandangan mahasiswa, pensyarah serta komuniti pendidikan…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "52a35798fe5e"
+  },
+  {
+   "id": "bd99ad6f1a2c",
+   "tajuk": "Fadhlina santuni calon SPM di PPS Terengganu",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXVhbWdtWGtVQXMwVFBRdlJQZWVpLUFNaU5FMFVIX0NPbXBZNzNZMGx0NHBBTDQtSGl4LTMwdkgyU0NTb0ludTlDTWpjZXliTXZiS3J6UmdJamdJN25ZVnkwQVhtYm9sNEZlMlFaQlFKY284S2NrMS1ZZTFJMldwQmlzOTlZWk1x?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-29T08:56:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "1dde746bb359",
+   "tajuk": "20,344 pupils registered for Year One, 3,404 six-year cohort in Negri",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVVFaczR5dDVYSTdfQzBIQ2d5WkphVXpCcTFwNXdNekhFZ1FTV1M1M2RKQ1E0QkZrOXlyZzdyUFhzMjhQSjl5QXRnTFhkM1Z3dXhpdDVpTmg2Vkw1OW11a0V0ejAyMmJ0dkFZY0JYZm14N3FrYzZVVTN4NXJldjlEV1FTVzBLbXdvWmE3M3JqRXJrUW1ZMDd3LTRFeTN6NC1FUmw4S3JDdGxlTnBhSzNDUjd1bHNvQmM?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-29T08:45:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "kumpulan": "45ff0076a502"
+  },
+  {
    "id": "9d8c0061e0be",
    "tajuk": "Calon SPM terjejas banjir akan dipindah ke asrama",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454373/calon-spm-terjejas-banjir-akan-dipindah-ke-asrama",
@@ -1061,8 +1109,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "0df6935b0eaf"
+   "kumpulan": "52a35798fe5e"
   },
   {
    "id": "e98603c9296b",
@@ -1105,6 +1152,24 @@
    "kumpulan": "db9125f17e72"
   },
   {
+   "id": "b92cba975f31",
+   "tajuk": "JPNT pastikan kebajikan calon SPM terjaga sepanjang MTL",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/jpnt-pastikan-kebajikan-calon-spm-terjaga-sepanjang-mtl/",
+   "sumber": "rtm",
+   "masa": "2026-12-29T07:40:33Z",
+   "ringkasan": "KEMAMAN, 29 Disember – Jabatan Pendidikan Negeri Terengganu (JPNT) memberi jaminan kebajikan dan kelangsungan pendidikan murid, khususnya calon Sijil Pelajaran Malaysia SPM akan terus diberi perhatian sepanjang tempoh…",
+   "bahasa": "ms",
+   "kategori": [
+    "jpn",
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "6db70f415764",
    "tajuk": "Lebih 3,000 murid enam tahun daftar tahun satu di Negeri Sembilan",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lebih-3000-murid-enam-tahun-daftar-tahun-satu-di-negeri-sembilan/",
@@ -1118,9 +1183,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my",
-   "utama": true,
-   "kumpulan": "6db70f415764"
+   "lokasi": "my"
   },
   {
    "id": "7031e9427338",
@@ -1170,7 +1233,8 @@
     "murid"
    ],
    "jenis": "berita",
-   "kumpulan": "6db70f415764"
+   "utama": true,
+   "kumpulan": "45ff0076a502"
   },
   {
    "id": "eff5e8ccf87b",
@@ -1471,7 +1535,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "0df6935b0eaf"
+   "kumpulan": "52a35798fe5e"
   },
   {
    "id": "a52817c0f59b",
@@ -4056,9 +4120,9 @@
    "lokasi": "my"
   },
   {
-   "id": "a9503d90cfb6",
+   "id": "997099528ac9",
    "tajuk": "50 Murid Ceria Terima Bantuan Persekolahan",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Y2ZGZ09MUUo1NFNBcEQtNmlDNmZCbDBFb1ZscDc0X3JfZ21NQkpwYU5LR1RZakxva3hWWVAwcHk4Qy1ZZXVuaGRpY1kzTXBPNXlHaVA1c1J6VER3aDhB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HODdKX2JpbkNlY3Z0dS0zTUJDcV8wLWhFNm1rT1R2X3FLUF9lamtBWVM2VWV0TU5oSVNNQkpfU09QeTlsS3h4YXphazBsUW1pc0c2QUVzYjdlVGhYSVE?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-24T06:00:00Z",
    "ringkasan": "",
@@ -4070,7 +4134,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "a9503d90cfb6"
+   "kumpulan": "997099528ac9"
   },
   {
    "id": "8c318329eb74",
@@ -4116,7 +4180,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "a9503d90cfb6"
+   "kumpulan": "997099528ac9"
   },
   {
    "id": "41b28f1bbc8b",
@@ -10087,6 +10151,19 @@
    "bahasa": "ms",
    "kategori": [
     "murid"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "0bf1785a5197",
+   "tajuk": "Dua beradik dibantu kembali ke sekolah",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS211dXpQQ2RZRVo0MDJvUVVzMmRLT0dpckpiaFVZVzMzTi1JQTRhNTZkSm1oWDloM1d3WEtoOWRfYVp2UHNWOW8tZWFPUWpSbm1pVzdmelhLeHpKeWNqTGxGWjdtc3RlRjlFdFBKUTRpVEVZRWRlb3RuQTFfVnA0SGZwaWNZY0E?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-01T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
    ],
    "jenis": "berita"
   },
