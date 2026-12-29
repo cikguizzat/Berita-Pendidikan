@@ -1,9 +1,10 @@
 {
- "dikemaskini": "2026-12-29T17:10:44Z",
+ "dikemaskini": "2026-12-29T17:14:52Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Tanda luar nst.com.my/world"
   ]
  },
  "sumber": [
@@ -109,11 +110,11 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 391
+   "bil": 392
   },
   {
    "bulan": "2026-11",
-   "bil": 5
+   "bil": 6
   }
  ],
  "isu": [
@@ -1991,6 +1992,17 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my"
+  },
+  {
+   "id": "2d459604045d",
+   "tajuk": "Pendidikan jalan keluar daripada kesukaran, jangan mudah mengalah",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYVhmd0RmbWx2aklMTElqVll2b0RRS2MxZXZ1RExNMXNQSE9Ub0VlMVpLZTB6MTVEaFJWbDZrNVc0M0lqckVhTkRCVHRXY3V3YmRNOEpRb19DU0xtOVJJUUNSS2NDNl9wZEFZQ0xqNWg2NHpnWEVkQlFXd2QyQkpxeUNWUjMzYXBTUnJzaEhXeXpHalhVYWpEWnJWUkg0dw?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-28T11:05:18Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "berita"
   },
   {
    "id": "29d2aae7838b",
@@ -10193,6 +10205,21 @@
    "tanpa_jam": true
   },
   {
+   "id": "a25d3aed4993",
+   "tajuk": "Fadhlina bidas dakwaan Haim Hilman, nafi dua pelajar di Jitra dibuang sekolah akibat kemiskinan",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcUhiU0hYWThBc1VyWlZNX0ZrQW9xOXJvaExidTFmamRYRWZ3SnRhdm50RVRNUkRuSHdISHFmSHR3eE82Q3dMY09XSzlKeHZYYVktWGx0YTFIbjJ1WlpqbEhDTzNHWmxMVjdXcVlGNUhFZnRhbUtOeDFzMzllX191OVZBdUUzYk0?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-11-30T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "4b7031675c47",
    "tajuk": "We know ‘slay’ but not ‘seutas’? — Muhammad Noor Abdul Aziz and Mohd Isha Awang",
    "url": "https://www.malaymail.com/news/what-you-think/2026/11/25/we-know-slay-but-not-seutas-muhammad-noor-abdul-aziz-and-mohd-isha-awang/244770",
@@ -10971,15 +10998,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOE5OdzlvR0Qtd3o4NXRKRkVPajdoSFI1VEhpeGZpN3lWRXRmcXlMMmFZTXlYN1pwTG1kWEhqNTZKOWh3TVNkNkZRUXZoN3dNM29ndzgtWm1GS3MySzlLOHQ3dXR5ZWtOWG1KVkYwbE5JWEJEcmxCeGlLeC1PbzFOX0QwNmFxWl91clBiaHhVdmJkOEpSZlc3eTBXUGFLcGdLRHFCX1pzdjVJZw?oc=5",
    "sumber": "awani",
    "masa": "2026-12-28T12:38:47Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan",
-   "hiburan": false
-  },
-  {
-   "tajuk": "Pendidikan jalan keluar daripada kesukaran, jangan mudah mengalah",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYVhmd0RmbWx2aklMTElqVll2b0RRS2MxZXZ1RExNMXNQSE9Ub0VlMVpLZTB6MTVEaFJWbDZrNVc0M0lqckVhTkRCVHRXY3V3YmRNOEpRb19DU0xtOVJJUUNSS2NDNl9wZEFZQ0xqNWg2NHpnWEVkQlFXd2QyQkpxeUNWUjMzYXBTUnJzaEhXeXpHalhVYWpEWnJWUkg0dw?oc=5",
-   "sumber": "awani",
-   "masa": "2026-12-28T11:05:18Z",
    "ringkasan": "",
    "sebab": "tiada kata sokongan",
    "hiburan": false
