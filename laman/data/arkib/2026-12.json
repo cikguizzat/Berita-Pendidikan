@@ -2,6 +2,37 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "75587b454a27",
+   "tajuk": "Terengganu schools to open Jan 4 despite floods",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1608579/terengganu-schools-open-jan-4-despite-floods",
+   "sumber": "nst",
+   "masa": "2026-12-29T09:50:43Z",
+   "ringkasan": "CHUKAI: More than 200,000 students across Terengganu are expected to begin the school session as usual on Jan 4 next year despite the current floods.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "db9125f17e72"
+  },
+  {
+   "id": "70c2b1334a08",
+   "tajuk": "Sesi Baharu Persekolahan Di Terengganu Bermula Seperti Biasa Minggu Depan",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlTGl3UU05SGUwX0JjUUU5NFh0ZzM0YnUxeXdCV0hGLWQ5ektqcDRHTDIzZmRkVmJONGRUMG1oM2t5ZTdPS2FMTzR3bG0xRXZGbTEwY2dHSUNSN1JseUE?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-29T09:44:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "52a35798fe5e",
    "tajuk": "Lukanisman teliti pelan KPT, dengar suara warga pendidikan tinggi",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454397/lukanisman-teliti-pelan-kpt-dengar-suara-warga-pendidikan-tinggi",

@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-29T09:47:09Z",
+ "dikemaskini": "2026-12-29T10:41:21Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 392
+   "bil": 393
   },
   {
    "bulan": "2026-11",
@@ -121,7 +121,7 @@
   "f4516ec85b65",
   "2c219d6ddfda",
   "83d7f06da45e",
-  "52a35798fe5e"
+  "db9125f17e72"
  ],
  "jejak": [
   {
@@ -938,6 +938,16 @@
  "gabungan_ragu": [
   [
    [
+    "db9125f17e72",
+    "9d8c0061e0be",
+    "e98603c9296b"
+   ],
+   [
+    "75587b454a27"
+   ]
+  ],
+  [
+   [
     "52a35798fe5e",
     "0df6935b0eaf"
    ],
@@ -1028,6 +1038,37 @@
   }
  ],
  "berita": [
+  {
+   "id": "75587b454a27",
+   "tajuk": "Terengganu schools to open Jan 4 despite floods",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1608579/terengganu-schools-open-jan-4-despite-floods",
+   "sumber": "nst",
+   "masa": "2026-12-29T09:50:43Z",
+   "ringkasan": "CHUKAI: More than 200,000 students across Terengganu are expected to begin the school session as usual on Jan 4 next year despite the current floods.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "db9125f17e72"
+  },
+  {
+   "id": "70c2b1334a08",
+   "tajuk": "Sesi Baharu Persekolahan Di Terengganu Bermula Seperti Biasa Minggu Depan",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlTGl3UU05SGUwX0JjUUU5NFh0ZzM0YnUxeXdCV0hGLWQ5ektqcDRHTDIzZmRkVmJONGRUMG1oM2t5ZTdPS2FMTzR3bG0xRXZGbTEwY2dHSUNSN1JseUE?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-29T09:44:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "52a35798fe5e",
    "tajuk": "Lukanisman teliti pelan KPT, dengar suara warga pendidikan tinggi",
