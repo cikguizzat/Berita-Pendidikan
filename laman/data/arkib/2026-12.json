@@ -2,6 +2,83 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "9d8c0061e0be",
+   "tajuk": "Calon SPM terjejas banjir akan dipindah ke asrama",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454373/calon-spm-terjejas-banjir-akan-dipindah-ke-asrama",
+   "sumber": "hmetro",
+   "masa": "2026-12-29T08:35:44Z",
+   "ringkasan": "Kemaman: Calon Sijil Pelajaran Malaysia (SPM) di Terengganu yang kediamannya terjejas akibat banjir akan dipindahkan ke asrama sekolah harian atau asrama lain bagi memastikan mereka dapat menduduki peperiksaan kertas…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "db9125f17e72"
+  },
+  {
+   "id": "0df6935b0eaf",
+   "tajuk": "Lukanisman teliti pelan KPT, sedia dengar suara warga pendidikan tinggi",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780819/lukanisman-teliti-pelan-kpt-sedia-dengar-suara-warga-pendidikan",
+   "sumber": "bharian",
+   "masa": "2026-12-29T08:35:17Z",
+   "ringkasan": "KUALA LUMPUR: Menteri Pendidikan Tinggi, Datuk Lukanisman Awang Sauni, akan meneliti pelan sedia ada kementerian selain mendengar secara langsung pandangan mahasiswa, pensyarah serta komuniti pendidikan tinggi dalam…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "0df6935b0eaf"
+  },
+  {
+   "id": "e98603c9296b",
+   "tajuk": "Flood-hit SPM candidates to be moved to hostels for repeat papers",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1608516/flood-hit-spm-candidates-be-moved-hostels-repeat-papers",
+   "sumber": "nst",
+   "masa": "2026-12-29T08:29:55Z",
+   "ringkasan": "KEMAMAN: Sijil Pelajaran Malaysia (SPM) candidates in Terengganu whose homes have been affected by floods will be moved to school hostels or other accommodation to ensure they can sit their repeat papers without…",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "db9125f17e72"
+  },
+  {
+   "id": "db9125f17e72",
+   "tajuk": "Calon SPM terjejas banjir di Terengganu akan dipindahkan ke asrama - JPN",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780773/calon-spm-terjejas-banjir-di-terengganu-akan-dipindahkan-ke-asrama",
+   "sumber": "bharian",
+   "masa": "2026-12-29T08:21:54Z",
+   "ringkasan": "KEMAMAN: Calon Sijil Pelajaran Malaysia (SPM) di Terengganu yang kediamannya terjejas akibat banjir akan dipindahkan ke asrama sekolah harian atau asrama lain bagi memastikan mereka dapat menduduki peperiksaan kertas…",
+   "bahasa": "ms",
+   "kategori": [
+    "jpn",
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "db9125f17e72"
+  },
+  {
    "id": "6db70f415764",
    "tajuk": "Lebih 3,000 murid enam tahun daftar tahun satu di Negeri Sembilan",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lebih-3000-murid-enam-tahun-daftar-tahun-satu-di-negeri-sembilan/",
@@ -15,7 +92,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "6db70f415764"
   },
   {
    "id": "7031e9427338",
@@ -52,6 +131,20 @@
    ],
    "jenis": "berita",
    "kumpulan": "7031e9427338"
+  },
+  {
+   "id": "45ff0076a502",
+   "tajuk": "20,344 murid daftar tahun satu, 3,404 kohort enam tahun di N.Sembilan",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0syMHBXcVduNmNKaWhKS2tlRlhRUklIOEF1MnhQZlEwUHVWd1JfaWI1blVuYUJneGExa2pNRklQN2RWY2hUcDNKRGlUVzRMVU01cTJYOVJHRkhkeXJBR2hndkdOQkpIRldHRXU3ckJhME1zMk9hcnRQMWstUjliZ1hKbnJOZng4Y3hNT1FaLVE4WFlwcndqWmFSczZfTkhZUTVEa2tNWjdQWk4w?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-29T06:45:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "kumpulan": "6db70f415764"
   },
   {
    "id": "eff5e8ccf87b",
@@ -351,7 +444,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "0df6935b0eaf"
   },
   {
    "id": "a52817c0f59b",
