@@ -2,6 +2,183 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "49bccbe398b5",
+   "tajuk": "5.19 juta murid terima BAP RM200 mulai 10 Januari depan",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYnNWMENPUjV1XzN5OUxoZ1JiY0JSakU3aHhfYV9mb3pxRF9DRkhzXy1tMFprRC1NYWlBU2xhUzBvc09tNGhDblVwTFZidUFXT2h2ekEwLXktbzBILTBBRWh4MjZxNi1DZjRBY2xTN2VPM2VpOTRFOFhvaTBLZVpsZ1NWbnQtajU4MjcxNWVRci13dkxyRFNF?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-29T05:33:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "ca07d4b71af7"
+  },
+  {
+   "id": "ced87f8d2474",
+   "tajuk": "Sekolah tentukan tarikh agihan bantuan awal persekolahan 2027",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sekolah-tentukan-tarikh-agihan-bantuan-awal-persekolahan-2027/",
+   "sumber": "rtm",
+   "masa": "2026-12-29T05:24:29Z",
+   "ringkasan": "PUTRAJAYA, 29 Disember – Pihak sekolah diberi kelonggaran menentukan tarikh pengagihan Bantuan Awal Persekolahan (BAP) 2027 kepada ibu bapa, menerusi perbincangan bersama Persatuan Ibu Bapa dan Guru (PIBG).",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "ced87f8d2474"
+  },
+  {
+   "id": "692bea72209a",
+   "tajuk": "Sekolah diingat jangan potong duit BAP murid",
+   "url": "https://www.utusan.com.my/nasional/2026/12/sekolah-diingat-jangan-potong-duit-bap-murid/",
+   "sumber": "utusan",
+   "masa": "2026-12-29T05:22:21Z",
+   "ringkasan": "PUTRAJAYA: Kementerian Pendidikan (KPM) menegaskan Bantuan Awal Persekolahan (BAP) sebanyak RM200 bagi setiap murid pada 2027 tidak boleh dipotong bagi tujuan pembayaran lain di sekolah termasuk yuran Persatuan Ibu Bapa…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "ca07d4b71af7"
+  },
+  {
+   "id": "3fc686efa8ba",
+   "tajuk": "Sebulan untuk murid Tahun 1 sesuaikan diri di sekolah",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sebulan-untuk-murid-tahun-1-sesuaikan-diri-di-sekolah/",
+   "sumber": "rtm",
+   "masa": "2026-12-29T05:21:47Z",
+   "ringkasan": "PUTRAJAYA, 29 Disember – Tempoh pelaksanaan Program Transisi Tahun Satu (PTTS) ditambah daripada dua minggu kepada empat minggu bagi memberi ruang lebih luas kepada murid menyesuaikan diri dengan persekitaran sekolah…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "41c9a8d15a3a",
+   "tajuk": "Tarikh agihan BAP 2027 ditentukan pihak sekolah bersama PIBG",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tarikh-agihan-bap-2027-ditentukan-pihak-sekolah-bersama-pibg/",
+   "sumber": "rtm",
+   "masa": "2026-12-29T05:11:22Z",
+   "ringkasan": "PUTRAJAYA , 29 Disember – Tarikh sebenar pengagihan Bantuan Awal Persekolahan (BAP) 2027 kepada ibu bapa ditentukan pihak sekolah masing-masing menerusi perbincangan bersama Persatuan Ibu Bapa dan Guru (PIBG).",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "ced87f8d2474"
+  },
+  {
+   "id": "ca07d4b71af7",
+   "tajuk": "5.19 juta murid terima BAP RM200 mula 10 Januari depan",
+   "url": "https://www.utusan.com.my/nasional/2026/12/5-19-juta-murid-terima-bap-rm200-mula-10-januari-depan/",
+   "sumber": "utusan",
+   "masa": "2026-12-29T05:05:44Z",
+   "ringkasan": "PUTRAJAYA: Seramai 5.19 juta murid sekolah di seluruh negara bakal menerima Bantuan Awal Persekolahan (BAP) sebanyak RM200 seorang bermula 10 Januari depan dengan melibatkan peruntukan sejumlah RM1.039 bilion.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "ca07d4b71af7"
+  },
+  {
+   "id": "f644140a905a",
+   "tajuk": "Minor cabinet reshuffle: Lukanisman to review higher education plans, listen to stakeholders",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1608394/minor-cabinet-reshuffle-lukanisman-review-higher-education-plans-listen",
+   "sumber": "nst",
+   "masa": "2026-12-29T04:58:22Z",
+   "ringkasan": "KUALA LUMPUR: Newly appointed Higher Education Minister Datuk Lukanisman Awang Sauni said he would first assess the ministry's existing plans and engage with stakeholders in the higher education sector.",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "a52817c0f59b",
+   "tajuk": "Elaun sara hidup pelajar Tingkatan 6 diagih mulai 25 Januari",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780410/elaun-sara-hidup-pelajar-tingkatan-6-diagih-mulai-25-januari",
+   "sumber": "bharian",
+   "masa": "2026-12-29T04:52:17Z",
+   "ringkasan": "PUTRAJAYA: Elaun sara hidup akan diagihkan kepada 108,195 pelajar Tingkatan Enam di seluruh negara, mulai 25 Januari tahun depan.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "a52817c0f59b"
+  },
+  {
+   "id": "467e11fec25a",
+   "tajuk": "[UPDATED] Govt to distribute cost-of-living payments to Form Six students from Jan 25",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1608386/updated-govt-distribute-cost-living-payments-form-six-students-jan-25",
+   "sumber": "nst",
+   "masa": "2026-12-29T04:48:49Z",
+   "ringkasan": "PUTRAJAYA: The government will begin distributing a cost-of-living allowance to Form Six students on Jan 25 next year, benefiting 108,195 students nationwide.",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "a52817c0f59b"
+  },
+  {
+   "id": "32db1ff548d0",
+   "tajuk": "Elaun sara hidup pelajar Tingkatan Enam diagih 25 Januari",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454270/elaun-sara-hidup-pelajar-tingkatan-enam-diagih-25-januari",
+   "sumber": "hmetro",
+   "masa": "2026-12-29T04:46:19Z",
+   "ringkasan": "Putrajaya: Kerajaan akan mula mengagihkan elaun sara hidup kepada pelajar Tingkatan Enam mulai 25 Januari tahun depan, membabitkan seramai 108,195 pelajar di seluruh negara.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "a52817c0f59b"
+  },
+  {
    "id": "1c5d1cdf0c39",
    "tajuk": "Zambry digugurkan, Lukanisman Menteri KPT baharu - PM",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS0JxSFltMVVvLVA1Y3hWeFZQR2ZtR0xpREdnN3pwSjRuYmd3cGxnT3UzT3BmZ3VMY01NdE5qTkF4SW5QY2NmWDBWV1dkYmhFOHNwemhCUjZBX3BJSG5Ha2t0bTc2T0g0RWpNb1RVX2xyb0NlQjBYUjZ3bm95RWNBVlROSEh0S0ozVndr?oc=5",
@@ -14,6 +191,19 @@
    ],
    "jenis": "berita",
    "kumpulan": "67b146d45d33"
+  },
+  {
+   "id": "91d91644e8c6",
+   "tajuk": "PJRM Kembali Ke Sekolah Ringankan Beban Ibu Bapa Sedia Kelengkapan Sekolah",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqcTlhalE3OUtPT085UmYwaS1PbFNvZjRDSE10bm1obThtTjVUNm42MVdfU2pQWDVZM3I1TW5zb09pQXU4V2F2TlNYY1hQQTZmTkpIWUFkMDY?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-29T04:14:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "81fb74c707f7",
@@ -99,9 +289,9 @@
    "kumpulan": "67b146d45d33"
   },
   {
-   "id": "e0197460f495",
+   "id": "a898ab948dc7",
    "tajuk": "Zambry digugurkan, Lukanisman ambil alih Menteri KPT",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUtXa2VVaTR6UGZIWW1WOW4yd1JFdXVvTEY1azdDWnJDdkVKanRCTjdyWFMwZFlqS0VWZnlxSEFydTlFQzltQUpHNzZqN2lYeldRcGJTaFJ3b2czazZnekg5NkZRU1ctaGNUdUMwblpDbXJJdmx0bFBoQ29mX0hCQzl4cExWSE9TdzBoU0h4MzlhTk4tcExSRHRpR0FRUE02MlpPcWZFNHNGRzM2aW9XZmxralIwQnN5RDl1cl9WZU9tQWx60gFcQVVfeXFMT2lULTYtUUlSWE43cFlYT0pUOFpLMFNnMkRRSXNkc3lmVEpvYnVrT25JckNtVkFVZ1Z5OVVMMFlldG5NSkdxNXJBTXJ2MTBCT2RxdHloWHo4c1dLYTM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3kwT0ZwUkVnQmZLMjRVVEdzRkVkV3RNQ0lkMXhRb1B6M1cwcE80Z0tKb2I3WDV1cGhuSjYtX3pWSDlfWlRobHVFQkpNOURNWTIyQ214bHFNSExwZHJOcmtYNFNQVHo1Sk5TTlVLUEFZQVhna0ZidExuWThOM0hQbzFSdnVVdTlfOHdjdldmbUc3WldQWmgzaXFScW1tUklGYXB1ZTZ5YlUzRUxNcW5aR0d2Y9IBXEFVX3lxTE9pVC02LVFJUlhON3BZWE9KVDhaSzBTZzJEUUlzZHN5ZlRKb2J1a09uSXJDbVZBVWdWeTlVTDBZZXRuTUpHcTVyQU1ydjEwQk9kcXR5aFh6OHNXS2Ez?oc=5",
    "sumber": "sinar",
    "masa": "2026-12-29T02:34:00Z",
    "ringkasan": "",
@@ -7641,7 +7831,6 @@
     "sekolah"
    ],
    "jenis": "berita",
-   "rasmi": "c0d41bc72b51",
    "kumpulan": "ef906c08acbe"
   },
   {
