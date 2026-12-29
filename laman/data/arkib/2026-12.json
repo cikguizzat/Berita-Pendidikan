@@ -779,7 +779,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "f4516ec85b65"
   },
   {
    "id": "67b146d45d33",
