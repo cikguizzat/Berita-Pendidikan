@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-29T12:41:24Z",
+ "dikemaskini": "2026-12-29T13:41:36Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 394
+   "bil": 396
   },
   {
    "bulan": "2026-11",
@@ -1038,6 +1038,37 @@
   }
  ],
  "berita": [
+  {
+   "id": "ebe4e6803d74",
+   "tajuk": "Tinggal di PPS bukan alasan tidak ulang kaji untuk SPM",
+   "url": "https://www.bharian.com.my/berita/pendidikan/2026/12/1781197/tinggal-di-pps-bukan-alasan-tidak-ulang-kaji-untuk-spm",
+   "sumber": "bharian",
+   "masa": "2026-12-29T13:39:18Z",
+   "ringkasan": "KEMAMAN: Biarpun rumah ditenggelami banjir paras pinggang hingga terpaksa berlindung di pusat pemindahan sementara (PPS), semangat seorang calon SPM tidak pernah luntur untuk terus mengulang kaji pelajaran.",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "aca5ea85df85",
+   "tajuk": "Banjir: Dugaan berganda calon SPM",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QZXpNU005Y3hBUEdHX0FlQTc4S1M0QUt4YXNCRFNId2N3MEV0NzZxMkVyRVJiQ0RrQXNRazR6OUhiSEZxUGNwaWJuY0wxV3BlMUlkRUlCc2RaYUhvNWRUSlh0bV9CRlQ3cVhtTDlxNTVKS00?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-29T12:31:30Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "58be1d78bf09",
    "tajuk": "Program 'Back to School' tawar harga kelengkapan lebih rendah",
