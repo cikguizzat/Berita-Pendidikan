@@ -1,9 +1,12 @@
 {
- "dikemaskini": "2026-12-29T18:41:19Z",
+ "dikemaskini": "2026-12-29T19:41:18Z",
  "suapan": {
-  "berjaya": 71,
+  "berjaya": 68,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News Berita Harian 2",
+   "Tanda luar utusan.com.my/luar-negara",
+   "Google News penulis site:malaymail.com"
   ]
  },
  "sumber": [
@@ -109,7 +112,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 393
+   "bil": 394
   },
   {
    "bulan": "2026-11",
@@ -1805,6 +1808,19 @@
    "isi_sokong": false,
    "lokasi": "my",
    "kumpulan": "f4516ec85b65"
+  },
+  {
+   "id": "62769f2ce074",
+   "tajuk": "Anwar unveils latest Cabinet line-up, Lukanisman Awang appointed Higher Education Minister",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMEZJTmJNVlNzcXFQbElsenVVSzllR2hxMVhCS2syOERaS1MwWHRtRXVBQ1ZKb2VYYTNoMXE2dkRvNXdvdzlXdTdwUlZyZm9aZHA4NTRRS09jZzhLSlh3bHpLLU5JTk5tRkdkaWt5TjZYUUN0ZGZqdUhoMUUxZDIxSkV0T1B6andNb0ZndWRxdnB3QTA3eDhDWXcteDk3ZlM4anhGVjB4cExtM2dqNUZfb3cxZ3NhQ3kxQkVSNmlQU1VkSF9VYm5HQ2tUM2FjQWpfZlY4cFVB?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-29T02:19:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "67b146d45d33",
