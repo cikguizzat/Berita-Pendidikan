@@ -1,10 +1,10 @@
 {
- "dikemaskini": "2026-12-29T17:14:52Z",
+ "dikemaskini": "2026-12-29T17:35:43Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
    "Laman KPM",
-   "Tanda luar nst.com.my/world"
+   "Google News Sinar Harian 3"
   ]
  },
  "sumber": [
@@ -110,7 +110,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 392
+   "bil": 393
   },
   {
    "bulan": "2026-11",
@@ -1225,6 +1225,22 @@
    "lokasi": "my",
    "utama": true,
    "kumpulan": "db9125f17e72"
+  },
+  {
+   "id": "d666e0e122d7",
+   "tajuk": "When Psychology Runs in the Family: Three HELP University Graduates, Three Career Paths",
+   "url": "https://www.utusan.com.my/pr-newswire-en/2026/12/when-psychology-runs-in-the-family-three-help-university-graduates-three-career-paths/",
+   "sumber": "utusan",
+   "masa": "2026-12-29T08:00:00Z",
+   "ringkasan": "KUALA LUMPUR, Malaysia , Dec. 30, 2026 /PRNewswire/ — As HELP University marks four decades of education and prepares for the January 2027 intake of its Bachelor of Psychology (Honours) programme, the university is…",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
   },
   {
    "id": "b92cba975f31",
