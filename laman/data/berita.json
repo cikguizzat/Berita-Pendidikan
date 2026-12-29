@@ -1,9 +1,10 @@
 {
- "dikemaskini": "2026-12-29T22:51:38Z",
+ "dikemaskini": "2026-12-29T23:41:18Z",
  "suapan": {
-  "berjaya": 71,
+  "berjaya": 70,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News Sinar Harian 2"
   ]
  },
  "sumber": [
@@ -120,8 +121,8 @@
   "f4516ec85b65",
   "f80621c5ad3b",
   "2c219d6ddfda",
-  "32db1ff548d0",
-  "db9125f17e72"
+  "db9125f17e72",
+  "32db1ff548d0"
  ],
  "jejak": [
   {
@@ -762,7 +763,7 @@
    "id": "bantuan-awal-persekolahan",
    "tajuk": "Bantuan Awal Persekolahan 2027",
    "terang": "Kadar baharu RM200 seorang murid dan tarikh penyaluran.",
-   "laporan": 22,
+   "laporan": 23,
    "portal": 11,
    "hari": [
     {
@@ -938,6 +939,13 @@
  "gabungan_ragu": [],
  "cadangan_tarikh": [
   {
+   "tajuk": "Sekolah di Terengganu dibuka 4 Januari walaupun banjir",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNW9DV3ZWTGlkRTVocU01c292Q2NkS2NTYnEtQ0l6dFFzSFRmWm5Oc0FVMERjWGlyX2JPQlQxcTI4VjRTMFo3d2pscDNOMEJmZTBvYmFmMGd0TXZNa09vdWFMODRiUjV1MkI2bXVtUzY5TXpkSndWeUowb3VZc2REUlhhSWRJTVp6cXhLbDJ1NkE?oc=5",
+   "sumber": "awani",
+   "bahasa": "ms",
+   "tarikh": "2027-01-04"
+  },
+  {
    "tajuk": "Bantuan awal persekolahan mula diagihkan 4 Januari 2027",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVBQbWp2WUlkMWRQNEF1TE5SaXM4VHlFQldCUkh5TXhXX3B6Q196anREZmhhVWtyWkw1bkRYTmUxQ18tejRBLVotaUtOQXpWWUtSb0x4ZGFzdFN0NEUwOU1CQ21PdTZLcDBZdnY3SFkxM0tLLWlSVFNEYnNIejRyVWQySGF3WTRNYXlfUmdyRkFWUQ?oc=5",
    "sumber": "awani",
@@ -952,9 +960,9 @@
    "tarikh": "2027-01-10"
   },
   {
-   "tajuk": "5.19 juta murid terima BAP RM200 mulai 10 Januari depan",
-   "url": "https://www.kosmo.com.my/2026/12/29/5-19-juta-murid-terima-bap-rm200-mulai-10-januari-depan/",
-   "sumber": "kosmo",
+   "tajuk": "Bantuan Awal Persekolahan diagih mulai 10 Januari",
+   "url": "https://www.utusan.com.my/berita/2026/12/5-19-juta-murid-terima-bantuan-awal-persekolahan-mulai-10-januari/",
+   "sumber": "utusan",
    "bahasa": "ms",
    "tarikh": "2027-01-10"
   },
@@ -1001,6 +1009,13 @@
    "tarikh": "2027-02-28"
   },
   {
+   "tajuk": "Bantuan Awal Persekolahan diagih mulai 10 Januari",
+   "url": "https://www.utusan.com.my/berita/2026/12/5-19-juta-murid-terima-bantuan-awal-persekolahan-mulai-10-januari/",
+   "sumber": "utusan",
+   "bahasa": "ms",
+   "tarikh": "2027-02-28"
+  },
+  {
    "tajuk": "PTPTN tawar penangguhan bayaran balik, ansuran minimum RM50 sebulan",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452704/ptptn-tawar-penangguhan-bayaran-balik-ansuran-minimum-rm50-sebulan",
    "sumber": "hmetro",
@@ -1009,6 +1024,39 @@
   }
  ],
  "berita": [
+  {
+   "id": "b9156ec13589",
+   "tajuk": "Sekolah di Terengganu dibuka 4 Januari walaupun banjir",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNW9DV3ZWTGlkRTVocU01c292Q2NkS2NTYnEtQ0l6dFFzSFRmWm5Oc0FVMERjWGlyX2JPQlQxcTI4VjRTMFo3d2pscDNOMEJmZTBvYmFmMGd0TXZNa09vdWFMODRiUjV1MkI2bXVtUzY5TXpkSndWeUowb3VZc2REUlhhSWRJTVp6cXhLbDJ1NkE?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-29T23:12:25Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "db9125f17e72"
+  },
+  {
+   "id": "6457657cf6c8",
+   "tajuk": "Bantuan Awal Persekolahan diagih mulai 10 Januari",
+   "url": "https://www.utusan.com.my/berita/2026/12/5-19-juta-murid-terima-bantuan-awal-persekolahan-mulai-10-januari/",
+   "sumber": "utusan",
+   "masa": "2026-12-29T23:02:19Z",
+   "ringkasan": "PUTRAJAYA: Bantuan Awal Persekolahan (BAP) seba­nyak RM200 seorang kepada seramai 5.19 juta murid sekolah di seluruh negara akan diagihkan bermula 10 Janua­ri hingga 28 Februari ini melibatkan peruntukan kese­luruhan…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "c09a57677d12"
+  },
   {
    "id": "ebe4e6803d74",
    "tajuk": "Tinggal di PPS bukan alasan tidak ulang kaji untuk SPM",
@@ -10957,6 +11005,15 @@
    "hiburan": false,
    "isi_sokong": false,
    "lokasi": "my"
+  },
+  {
+   "tajuk": "Kenyataan Media Pelancaran Inisiatif Experiential Learning and Competency-Based Education Landscape (EXCEL)",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSWJlSC0xa2puMUtrdzBvSUxQWmNCbE1kcE9ORzZOam0wTGUxclRhQ0Y3RnI1amVCM0wyRlV0ang5MWx6WDRJclVlZFhkS3BKZ2d3M2tGazFCSnE3UDZFd3NHWnY1WmlPWjFSMm5TZk1UcXctVl80aXhLOTc0NUtrNDNFcGQxdjQ3OGMtT053a2E3aHVtc3lNNEowOUJXX3NwSkcxRW9yQlp3Wk5QckpEaUpMT3VWbW5vMHF0Tkg5MDY1eHcwckVsc1Jmd2doTl9UM3gtb2pHQ3JSdDJ3UV9qOTVYZmdNLUVXYXJTa2tDZnc?oc=5",
+   "sumber": "kpt",
+   "masa": "2026-12-29T12:03:30Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
   },
   {
    "tajuk": "[VIDEO] Lelaki ceroboh sekolah agama di Johor diburu",

@@ -2,6 +2,39 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "b9156ec13589",
+   "tajuk": "Sekolah di Terengganu dibuka 4 Januari walaupun banjir",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNW9DV3ZWTGlkRTVocU01c292Q2NkS2NTYnEtQ0l6dFFzSFRmWm5Oc0FVMERjWGlyX2JPQlQxcTI4VjRTMFo3d2pscDNOMEJmZTBvYmFmMGd0TXZNa09vdWFMODRiUjV1MkI2bXVtUzY5TXpkSndWeUowb3VZc2REUlhhSWRJTVp6cXhLbDJ1NkE?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-29T23:12:25Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "db9125f17e72"
+  },
+  {
+   "id": "6457657cf6c8",
+   "tajuk": "Bantuan Awal Persekolahan diagih mulai 10 Januari",
+   "url": "https://www.utusan.com.my/berita/2026/12/5-19-juta-murid-terima-bantuan-awal-persekolahan-mulai-10-januari/",
+   "sumber": "utusan",
+   "masa": "2026-12-29T23:02:19Z",
+   "ringkasan": "PUTRAJAYA: Bantuan Awal Persekolahan (BAP) seba­nyak RM200 seorang kepada seramai 5.19 juta murid sekolah di seluruh negara akan diagihkan bermula 10 Janua­ri hingga 28 Februari ini melibatkan peruntukan kese­luruhan…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "c09a57677d12"
+  },
+  {
    "id": "ebe4e6803d74",
    "tajuk": "Tinggal di PPS bukan alasan tidak ulang kaji untuk SPM",
    "url": "https://www.bharian.com.my/berita/pendidikan/2026/12/1781197/tinggal-di-pps-bukan-alasan-tidak-ulang-kaji-untuk-spm",
