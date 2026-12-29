@@ -1,10 +1,9 @@
 {
- "dikemaskini": "2026-12-29T02:41:19Z",
+ "dikemaskini": "2026-12-29T03:41:19Z",
  "suapan": {
-  "berjaya": 69,
+  "berjaya": 70,
   "gagal": [
-   "Laman KPM",
-   "Google News Berita Harian 3"
+   "Laman KPM"
   ]
  },
  "sumber": [
@@ -110,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 369
+   "bil": 371
   },
   {
    "bulan": "2026-11",
@@ -119,10 +118,10 @@
  ],
  "isu": [
   "f80621c5ad3b",
+  "67b146d45d33",
   "2c219d6ddfda",
   "83d7f06da45e",
-  "ec8ab41fc0ff",
-  "67b146d45d33"
+  "30581b89dcfe"
  ],
  "jejak": [
   {
@@ -901,6 +900,72 @@
   }
  ],
  "berita": [
+  {
+   "id": "81fb74c707f7",
+   "tajuk": "PEMASIK bantu 50 pelajar buat persiapan sekolah",
+   "url": "https://www.bharian.com.my/berita/wilayah/2026/12/1780331/pemasik-bantu-50-pelajar-buat-persiapan-sekolah",
+   "sumber": "bharian",
+   "masa": "2026-12-29T03:25:19Z",
+   "ringkasan": "SIK: Seramai 50 pelajar menerima sumbangan pakaian seragam dan alat tulis menerusi Program Kembali ke Sekolah 2027 anjuran Pertubuhan Muafakat Anak Sik (PEMASIK).",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "bdcb447798a8"
+  },
+  {
+   "id": "98e200a25755",
+   "tajuk": "Cabinet reshuffle: Zahid offered PM’s Department post, Lukanisman named Higher Education Minister",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/29/cabinet-reshuffle-zahid-offered-pms-department-post-lukanisman-named-higher-education-minister/248824",
+   "sumber": "malaymail",
+   "masa": "2026-12-29T03:19:00Z",
+   "ringkasan": "GEORGE TOWN, Dec 29 — Former Deputy Prime Minister Datuk Seri Ahmad Zahid Hamidi, who resigned from his post recently, has been offered the post of Minister in the Prime Minister’s Department in the minor Cabinet…",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "f4516ec85b65",
+   "tajuk": "Datuk Lukanisman dilantik sebagai Menteri Pendidikan Tinggi, Zambry digugurkan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/datuk-lukanisman-dilantik-sebagai-menteri-pendidikan-tinggi-zambry-digugurkan/",
+   "sumber": "rtm",
+   "masa": "2026-12-29T03:02:26Z",
+   "ringkasan": "IPOH, 29 Disember – Datuk Lukanisman Awang Sauni dilantik sebagai Menteri Pendidikan Tinggi yang baharu menggantikan Datuk Seri Dr Zambry Abdul Kadir dalam rombakan kecil Kabinet yang diumumkan hari ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "67b146d45d33"
+  },
+  {
+   "id": "f055c5edd321",
+   "tajuk": "Ketua Hak Asasi Manusia PBB kecam serangan As ke atas Cuba",
+   "url": "https://www.hmetro.com.my/global/eropah/2026/12/1454201/ketua-hak-asasi-manusia-pbb-kecam-serangan-ke-atas-cuba",
+   "sumber": "hmetro",
+   "masa": "2026-12-29T02:45:09Z",
+   "ringkasan": "London: Pesuruhjaya Tinggi Pertubuhan Bangsa-Bangsa Bersatu (PBB) bagi Hak Asasi Manusia Volker Turk pada Isnin mengecam serangan Amerika Syarikat (AS) ke atas Cuba, menyifatkannya sebagai “pelanggaran undang-undang…",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "luar"
+  },
   {
    "id": "e359f01db75a",
    "tajuk": "Rombakan kecil Kabinet: Zambry gugur, Lukanisman dilantik Menteri Pendidikan Tinggi",
@@ -8428,6 +8493,7 @@
     "sekolah"
    ],
    "jenis": "berita",
+   "rasmi": "c0d41bc72b51",
    "kumpulan": "ef906c08acbe"
   },
   {
