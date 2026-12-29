@@ -2,6 +2,19 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "58be1d78bf09",
+   "tajuk": "Program 'Back to School' tawar harga kelengkapan lebih rendah",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjh1NmUtNUpTTXJyQjJ6cTlpRzFBNEhIVnpFU2Q5ZUQ5RGowYmd3cE10VUJVUXYwSGtuN01wS3dUMm9JbHg4bU5iRHhNWXBtV2lHRTNwaTZjOG5OV09SQ2M4RkFpeEx0NEcxNHJKVUt1NzN2aGZSWUhDcnRJSkxRcklIR2RXQktvQWdhQUs0MkJCanc?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-29T11:27:44Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "75587b454a27",
    "tajuk": "Terengganu schools to open Jan 4 despite floods",
    "url": "https://www.nst.com.my/news/regional/2026/12/1608579/terengganu-schools-open-jan-4-despite-floods",
@@ -18,6 +31,21 @@
    "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "db9125f17e72"
+  },
+  {
+   "id": "d27fedf33e49",
+   "tajuk": "Elaun Sara Hidup Pelajar Tingkatan Enam",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yOW4xcE03RHVCNkdJSDhkaGUwM1ZnV3RYUHN6eHFlQ09oeW9HbVo4RkkyREJIWEV1OWpXNUVEMDdVMzlETHVuT2NLc3pob0VTeDJTLVBobU9TT0VFTldYTEJ3aTVlVm1zYnc3MnBoU1o3LThEU3ZmaVRyUjk?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-29T09:47:58Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "32db1ff548d0"
   },
   {
    "id": "70c2b1334a08",
@@ -51,19 +79,22 @@
    "kumpulan": "52a35798fe5e"
   },
   {
-   "id": "bd99ad6f1a2c",
+   "id": "9032ac27be32",
    "tajuk": "Fadhlina santuni calon SPM di PPS Terengganu",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXVhbWdtWGtVQXMwVFBRdlJQZWVpLUFNaU5FMFVIX0NPbXBZNzNZMGx0NHBBTDQtSGl4LTMwdkgyU0NTb0ludTlDTWpjZXliTXZiS3J6UmdJamdJN25ZVnkwQVhtYm9sNEZlMlFaQlFKY284S2NrMS1ZZTFJMldwQmlzOTlZWk1x?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/29/fadhlina-santuni-calon-spm-di-pps-terengganu/",
    "sumber": "kosmo",
-   "masa": "2026-12-29T08:56:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-29T08:56:47Z",
+   "ringkasan": "KEMAMAN – Keresahan mangsa banjir di daerah Kemaman dan Dungun sedikit terubat apabila mendapat perhatian Menteri Pendidikan, Fadhlina Sidek yang turun padang menyantuni mereka, hari ini.",
    "bahasa": "ms",
    "kategori": [
     "kementerian",
     "murid",
     "peperiksaan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
   },
   {
    "id": "1dde746bb359",
@@ -557,8 +588,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "a52817c0f59b"
+   "kumpulan": "32db1ff548d0"
   },
   {
    "id": "467e11fec25a",
@@ -575,7 +605,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "a52817c0f59b"
+   "kumpulan": "32db1ff548d0"
   },
   {
    "id": "32db1ff548d0",
@@ -593,7 +623,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "a52817c0f59b"
+   "utama": true,
+   "kumpulan": "32db1ff548d0"
   },
   {
    "id": "1c5d1cdf0c39",
