@@ -1,9 +1,10 @@
 {
- "dikemaskini": "2026-12-29T02:19:02Z",
+ "dikemaskini": "2026-12-29T02:41:19Z",
  "suapan": {
-  "berjaya": 70,
+  "berjaya": 69,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News Berita Harian 3"
   ]
  },
  "sumber": [
@@ -109,7 +110,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 368
+   "bil": 369
   },
   {
    "bulan": "2026-11",
@@ -118,10 +119,10 @@
  ],
  "isu": [
   "f80621c5ad3b",
-  "ec8ab41fc0ff",
   "2c219d6ddfda",
   "83d7f06da45e",
-  "30581b89dcfe"
+  "ec8ab41fc0ff",
+  "67b146d45d33"
  ],
  "jejak": [
   {
@@ -901,6 +902,37 @@
  ],
  "berita": [
   {
+   "id": "e359f01db75a",
+   "tajuk": "Rombakan kecil Kabinet: Zambry gugur, Lukanisman dilantik Menteri Pendidikan Tinggi",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHlVTE03REhaQkJRZmdHT3NCTnJmcHgtWmNMY3dYUnd1dGRmMHBTUlhYbWNVSFZ4YVJDMFlCOFVzU3lVc1RpRGh4M3dUYnhWNTdrQVRDN3Q2RHlaRjlkSTdXXzV3MDUyRFVXN1J2T0R6R05GbHEzb3RyZlozTDVRR0lDcTdFbjBNeXV2VWFGeDI5bXRzQ2xfWGFmY1FQa2J4bzNhZnE4aHRpLVM3YUNQX0VaOU94Tm1lSlE?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-29T02:37:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "kumpulan": "67b146d45d33"
+  },
+  {
+   "id": "f108042ad912",
+   "tajuk": "Lukanisman Awang Sauni dilantik sebagai Menteri Pendidikan Tinggi",
+   "url": "https://www.hmetro.com.my/utama/2026/12/1454187/lukanisman-awang-sauni-dilantik-sebagai-menteri-pendidikan-tinggi",
+   "sumber": "hmetro",
+   "masa": "2026-12-29T02:21:12Z",
+   "ringkasan": "Kuala Lumpur: Datuk Lukanisman Awang Sauni dilantik sebagai Menteri Pendidikan Tinggi.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "67b146d45d33"
+  },
+  {
    "id": "67b146d45d33",
    "tajuk": "Rombakan kecil Kabinet: Zambry digugurkan, Lukanisman dilantik Menteri Pendidikan Tinggi",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780279/rombakan-kecil-kabinet-zambry-digugurkan-lukanisman-dilantik-menteri",
@@ -965,6 +997,19 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my"
+  },
+  {
+   "id": "16f48c7c142f",
+   "tajuk": "Empat Lokasi Dipilih Bagi Projek Perintis Sekolah Vertikal",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GengxQUZQRl9QVDJ6cjBEdDJOc2VHM2U3dEJCbVdsQWNYZTRzLXVlVVZaVmUxUVJIRDZ4aGxfUU5VVU9qangxNGs4aTBFaVpKMTBPMlVZUUQ?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-29T01:56:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "25d39432e51a",
@@ -9179,9 +9224,9 @@
    "jenis": "berita"
   },
   {
-   "id": "bc088d0532c8",
+   "id": "9d0663ae7395",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
