@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-29T17:41:17Z",
+ "dikemaskini": "2026-12-29T18:41:19Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -10218,6 +10218,20 @@
    ],
    "jenis": "kpm",
    "tanpa_jam": true
+  },
+  {
+   "id": "11ae828ced01",
+   "tajuk": "500 murid di Kelantan bakal terima kasut sekolah menerusi Selangkah Berkat",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc2FCSVhaMXZhSWNacDl2MTNrdzE3UTBjUHU3Sl96YXUyRW9wNkxxV2tBQkVmSHRfeTVLUGZHajF6STdDaUlHVExkbzRmbUs2WVBNSEFGRHFmbjM2aklmc2t4c3U0TGtIeUFkMjd2ZmE3V185R0RsbHRxRWhHc0FGV0NuUGRvVEk?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-11-30T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "a25d3aed4993",
