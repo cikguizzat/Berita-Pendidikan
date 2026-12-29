@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-29T05:41:20Z",
+ "dikemaskini": "2026-12-29T06:41:18Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 378
+   "bil": 382
   },
   {
    "bulan": "2026-11",
@@ -118,10 +118,10 @@
  ],
  "isu": [
   "f80621c5ad3b",
-  "67b146d45d33",
+  "f4516ec85b65",
   "2c219d6ddfda",
   "83d7f06da45e",
-  "a52817c0f59b"
+  "1629fb98e389"
  ],
  "jejak": [
   {
@@ -521,17 +521,37 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 21,
+   "laporan": 25,
    "portal": 10,
    "hari": [
     {
      "tarikh": "2026-12-29",
      "peristiwa": [
       {
-       "tajuk": "Sebulan untuk murid Tahun 1 sesuaikan diri di sekolah",
-       "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sebulan-untuk-murid-tahun-1-sesuaikan-diri-di-sekolah/",
-       "sumber": "rtm",
+       "tajuk": "Sebulan tempoh murid enam, tujuh tahun sesuaikan diri dalam Tahun Satu",
+       "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780494/sebulan-tempoh-murid-enam-tujuh-tahun-sesuaikan-diri-dalam-tahun",
+       "sumber": "bharian",
        "bahasa": "ms",
+       "lain": [
+        {
+         "tajuk": "Sebulan untuk murid Tahun 1 sesuaikan diri di sekolah",
+         "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sebulan-untuk-murid-tahun-1-sesuaikan-diri-di-sekolah/",
+         "sumber": "rtm",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "KPM peruntuk 4 minggu Program Transisi Tahun Satu bantu murid enam, tujuh tahun",
+         "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454311/kpm-peruntuk-4-minggu-program-transisi-tahun-satu-bantu-murid-enam-tujuh",
+         "sumber": "hmetro",
+         "bahasa": "ms"
+        }
+       ]
+      },
+      {
+       "tajuk": "Year One pupils to undergo 4-week transition programme from 2027",
+       "url": "https://www.nst.com.my/news/nation/2026/12/1608424/year-one-pupils-undergo-4-week-transition-programme-2027",
+       "sumber": "nst",
+       "bahasa": "en",
        "lain": []
       }
      ],
@@ -735,8 +755,8 @@
    "id": "bantuan-awal-persekolahan",
    "tajuk": "Bantuan Awal Persekolahan 2027",
    "terang": "Kadar baharu RM200 seorang murid dan tarikh penyaluran.",
-   "laporan": 17,
-   "portal": 10,
+   "laporan": 21,
+   "portal": 11,
    "hari": [
     {
      "tarikh": "2026-12-29",
@@ -756,14 +776,21 @@
        ]
       },
       {
-       "tajuk": "Sekolah tentukan tarikh agihan bantuan awal persekolahan 2027",
-       "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sekolah-tentukan-tarikh-agihan-bantuan-awal-persekolahan-2027/",
-       "sumber": "rtm",
+       "tajuk": "Sekolah diberi fleksibiliti tetapkan tarikh agih BAP 2027 hingga 28 Februari - KPM",
+       "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780549/sekolah-diberi-fleksibiliti-tetapkan-tarikh-agih-bap-2027-hingga-28",
+       "sumber": "bharian",
        "bahasa": "ms",
-       "lain": []
+       "lain": [
+        {
+         "tajuk": "Sekolah boleh tetapkan tarikh agihan BAP hingga 28 Februari",
+         "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454302/sekolah-boleh-tetapkan-tarikh-agihan-bap-hingga-28-februari",
+         "sumber": "hmetro",
+         "bahasa": "ms"
+        }
+       ]
       }
      ],
-     "lagi": 0
+     "lagi": 4
     },
     {
      "tarikh": "2026-12-25",
@@ -904,6 +931,15 @@
  "gabungan_ragu": [
   [
    [
+    "ced87f8d2474",
+    "41c9a8d15a3a"
+   ],
+   [
+    "2fbfe2ac45e9"
+   ]
+  ],
+  [
+   [
     "ca07d4b71af7",
     "49bccbe398b5"
    ],
@@ -919,6 +955,13 @@
    "sumber": "awani",
    "bahasa": "ms",
    "tarikh": "2027-01-04"
+  },
+  {
+   "tajuk": "Agihan Bantuan Awal Persekolahan 2027 bermula 10 Januari depan",
+   "url": "https://www.sinarharian.com.my/article/810398/berita/nasional/agihan-bantuan-awal-persekolahan-2027-bermula-10-januari-depan",
+   "sumber": "sinar",
+   "bahasa": "ms",
+   "tarikh": "2027-01-10"
   },
   {
    "tajuk": "5.19 juta murid terima BAP RM200 mulai 10 Januari depan",
@@ -956,6 +999,20 @@
    "tarikh": "2027-01-25"
   },
   {
+   "tajuk": "Agihan Bantuan Awal Persekolahan 2027 bermula 10 Januari depan",
+   "url": "https://www.sinarharian.com.my/article/810398/berita/nasional/agihan-bantuan-awal-persekolahan-2027-bermula-10-januari-depan",
+   "sumber": "sinar",
+   "bahasa": "ms",
+   "tarikh": "2027-02-28"
+  },
+  {
+   "tajuk": "Sekolah diberi fleksibiliti tetapkan tarikh agih BAP 2027 hingga 28 Februari - KPM",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780549/sekolah-diberi-fleksibiliti-tetapkan-tarikh-agih-bap-2027-hingga-28",
+   "sumber": "bharian",
+   "bahasa": "ms",
+   "tarikh": "2027-02-28"
+  },
+  {
    "tajuk": "PTPTN tawar penangguhan bayaran balik, ansuran minimum RM50 sebulan",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1452704/ptptn-tawar-penangguhan-bayaran-balik-ansuran-minimum-rm50-sebulan",
    "sumber": "hmetro",
@@ -964,6 +1021,164 @@
   }
  ],
  "berita": [
+  {
+   "id": "2fbfe2ac45e9",
+   "tajuk": "Sekolah tidak dibenarkan memotong wang BAP",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sekolah-tidak-dibenarkan-memotong-wang-bap/",
+   "sumber": "rtm",
+   "masa": "2026-12-29T06:13:12Z",
+   "ringkasan": "PUTRAJAYA, 29 Disember – Pihak sekolah tidak dibenarkan membuat sebarang potongan daripada Bantuan Awal Persekolahan (BAP) sebanyak RM200 yang disalurkan kepada setiap murid, termasuk bagi tujuan pembayaran yuran…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "ced87f8d2474"
+  },
+  {
+   "id": "8538159d0242",
+   "tajuk": "Sekolah diberi fleksibiliti tetapkan tarikh agih BAP 2027 hingga 28 Februari - KPM",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780549/sekolah-diberi-fleksibiliti-tetapkan-tarikh-agih-bap-2027-hingga-28",
+   "sumber": "bharian",
+   "masa": "2026-12-29T06:06:00Z",
+   "ringkasan": "PUTRAJAYA: Pihak pengurusan sekolah diberi fleksibiliti untuk menentukan tarikh pengagihan Bantuan Awal Persekolahan (BAP) 2027 kepada ibu bapa dalam tempoh hingga 28 Februari depan yang ditetapkan Kementerian…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "8538159d0242"
+  },
+  {
+   "id": "924b74f2e80a",
+   "tajuk": "Year One pupils to undergo 4-week transition programme from 2027",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1608424/year-one-pupils-undergo-4-week-transition-programme-2027",
+   "sumber": "nst",
+   "masa": "2026-12-29T06:03:53Z",
+   "ringkasan": "PUTRAJAYA: The Education Ministry has enhanced the Year One Transition Programme (PTTS) by setting a four-week implementation period from the 2027 school session to help 6- and 7-year-old pupils adjust to the school…",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "924b74f2e80a"
+  },
+  {
+   "id": "5a45d1985148",
+   "tajuk": "Year One pupils to undergo four-week transition programme from 2027",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOemV2aEQzOHN3MUNoVDYzeFVpVUlnV240V3hhcVh3RGlfUkFhYWEyRGtSSTJtUFJJZ2d2QUhWYzRNZVBxZzdiS3dXVXBKMk1Fb3FsY25YeUNhZjRDVEkyR2dIdVQ4b1Z3LU1TQnNNRURmSWkwNXJWc0tsMlhSZDlUYkxSamZtVXZJZDJpRnRHTHU3MG1Ldkp1dDFwWVotbUdwRnl3NTBWQXJfcWU5VjJF0gG0AUFVX3lxTE45aHBvNWpBeEFBZnRvWjNfZ051ZEpNbTJkRVpvNGZrdmZLWkhfRVljbDJLWDYtV0pMY0ZxV1B0UFZZTWdIcGdtVHVJbFhNelRtMzdSR2RoVHdBcElKR3lZcG9GMmtacXhTRzlNYXR3X2ZjSXN6dUpFQmVfSDROMkpMU2dZWEx3enoxN1R4Zm9MOEtRbWFFOVFJREdfOE9vc2RQc0FITThyd2FsX0wtc1pjVWx6VA?oc=5",
+   "sumber": "nst",
+   "masa": "2026-12-29T06:03:53Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "kumpulan": "924b74f2e80a"
+  },
+  {
+   "id": "e3dacde9c473",
+   "tajuk": "Sesi persekolahan 2027: Mengapa ibu bapa perlu cakna?",
+   "url": "https://berita.rtm.gov.my/fokus/perspektif/senarai-berita-fokus/perspektif/senarai-artikel/sesi-persekolahan-2027-mengapa-ibu-bapa-perlu-cakna/",
+   "sumber": "rtm",
+   "masa": "2026-12-29T06:02:55Z",
+   "ringkasan": "Menjelang pembukaan Sesi Persekolahan 2027, debaran kembali ke bilik darjah kian memuncak di seluruh negara. Bagi kebanyakan keluarga, musim ini membawa keterujaan…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "seksyen_rencana": "bahagian rencana"
+  },
+  {
+   "id": "087dfe57154c",
+   "tajuk": "KPM peruntuk 4 minggu Program Transisi Tahun Satu bantu murid enam, tujuh tahun",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454311/kpm-peruntuk-4-minggu-program-transisi-tahun-satu-bantu-murid-enam-tujuh",
+   "sumber": "hmetro",
+   "masa": "2026-12-29T05:59:42Z",
+   "ringkasan": "Putrajaya: Kementerian Pendidikan (KPM) menambah baik Program Transisi Tahun Satu (PTTS) dengan menetapkan tempoh pelaksanaan empat minggu mulai sesi persekolahan 2027 bagi membantu murid berusia enam dan tujuh tahun…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "1629fb98e389"
+  },
+  {
+   "id": "16d40d1e12fe",
+   "tajuk": "Agihan Bantuan Awal Persekolahan 2027 bermula 10 Januari depan",
+   "url": "https://www.sinarharian.com.my/article/810398/berita/nasional/agihan-bantuan-awal-persekolahan-2027-bermula-10-januari-depan",
+   "sumber": "sinar",
+   "masa": "2026-12-29T05:54:00Z",
+   "ringkasan": "PUTRAJAYA - Kerajaan akan mengagihkan Bantuan Awal Persekolahan 2027 (BAP 2027) bermula 10 Januari sehingga 28 Februari depan.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "1629fb98e389",
+   "tajuk": "Sebulan tempoh murid enam, tujuh tahun sesuaikan diri dalam Tahun Satu",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780494/sebulan-tempoh-murid-enam-tujuh-tahun-sesuaikan-diri-dalam-tahun",
+   "sumber": "bharian",
+   "masa": "2026-12-29T05:50:55Z",
+   "ringkasan": "PUTRAJAYA: Kementerian Pendidikan (KPM) menambah baik Program Transisi Tahun Satu (PTTS) dengan menetapkan tempoh pelaksanaan empat minggu mulai sesi persekolahan 2027 bagi membantu murid berusia enam dan tujuh tahun…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "1629fb98e389"
+  },
+  {
+   "id": "515deaeadaba",
+   "tajuk": "Sekolah boleh tetapkan tarikh agihan BAP hingga 28 Februari",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454302/sekolah-boleh-tetapkan-tarikh-agihan-bap-hingga-28-februari",
+   "sumber": "hmetro",
+   "masa": "2026-12-29T05:43:20Z",
+   "ringkasan": "Putrajaya: Pengurusan sekolah diberi fleksibiliti untuk menetapkan tarikh pengagihan Bantuan Awal Persekolahan (BAP) 2027 kepada ibu bapa dalam tempoh ditetapkan Kementerian Pendidikan (KPM), iaitu sehingga 28 Februari…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "8538159d0242"
+  },
   {
    "id": "49bccbe398b5",
    "tajuk": "5.19 juta murid terima BAP RM200 mulai 10 Januari depan",
@@ -1032,7 +1247,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "1629fb98e389"
   },
   {
    "id": "41c9a8d15a3a",
@@ -1153,7 +1369,7 @@
     "ipt"
    ],
    "jenis": "berita",
-   "kumpulan": "67b146d45d33"
+   "kumpulan": "f4516ec85b65"
   },
   {
    "id": "91d91644e8c6",
@@ -1217,7 +1433,22 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "67b146d45d33"
+   "utama": true,
+   "kumpulan": "f4516ec85b65"
+  },
+  {
+   "id": "7fa9feca0fb2",
+   "tajuk": "[TERKINI] Zambry digugurkan, Lukanisman dilantik Menteri KPT baharu - PM",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWWk0YXJGXy1KSEdGVllEcVhzWmtFNGJKYkhOWk9PQVlHSk5XX3hpenJyRHNkSXFFT1pRYTV1Q2RENXY1LUk5UXRYeWMwWmc1N0wzeVAyUFhpbXhRdlF4d3NiUXZNN3VUUXJYVEpNbzRxaVE5TnotZmtZY0JMX1NMZWpabmNBOXNnR0dLdHZRYTUyYXRJcnJ2WTZPRGpwcmtYY0IwVEI0S1lab3VLZ1E?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-29T03:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "kumpulan": "f4516ec85b65"
   },
   {
    "id": "f055c5edd321",
@@ -1249,7 +1480,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "67b146d45d33"
+   "kumpulan": "f4516ec85b65"
   },
   {
    "id": "a898ab948dc7",
@@ -1263,7 +1494,7 @@
     "ipt"
    ],
    "jenis": "berita",
-   "kumpulan": "67b146d45d33"
+   "kumpulan": "f4516ec85b65"
   },
   {
    "id": "f108042ad912",
@@ -1296,8 +1527,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "67b146d45d33"
+   "kumpulan": "f4516ec85b65"
   },
   {
    "id": "c740c75f9a83",
@@ -1314,7 +1544,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "67b146d45d33"
+   "kumpulan": "f4516ec85b65"
   },
   {
    "id": "633ebc1b9fd3",
@@ -1331,7 +1561,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "67b146d45d33"
+   "kumpulan": "f4516ec85b65"
   },
   {
    "id": "f2767e00a78d",
@@ -10378,6 +10608,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Sekolah tidak dibenarkan potong BAP",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXVReTlXNGlCb1o4U1d0XzVuUWQxQ3o5Ny1HanczWkVQN2VuWXNuUmZRV0FxenFWMVFEZkpWdXNMZmFjSG11b3lud0Z4TGJja1ZRN0EtVFFKSUtaODlLdmZLS1VTd0tpRGxVX2ViZHZCYXlPV0s5UDR6WXJCVDZGU05DNnVTYmNNdEhvYzI1amZrLXFmWlZDMXhVc094eEhSYzdsVW84WHhON3Uwd2FwMg?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-29T06:13:12Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "South Korean students spoke out on politics... The internet turned them into idols",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUDY5S1VJcENsZHQxNmFXUGR0THdfRTU0U3czM3JNVk1EbW41dEsyZnJyMG91cWhpOTRWYnhSTU5WNWU3SnV1UXpUaVgySWZzdy15ME56R01lMUdfdk9wZE4xdDNhcS1iV3ZPLTNRekszRUQ4S3pXdnhweDkwV3hWZ3FtaGhsV3hzNTl5VVNhdS02SlBfd3pZdm0xYk5XQmRjWTRZcjFwaFhXazhvclg5MzF6eEczTk5NZEZrVnNJTVN4RnhZSzh0SmdabjN1bmhMTktMbDFBRkdVZw?oc=5",
