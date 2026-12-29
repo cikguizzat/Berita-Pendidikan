@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-29T17:09:17Z",
+ "dikemaskini": "2026-12-29T17:10:44Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 392
+   "bil": 391
   },
   {
    "bulan": "2026-11",
@@ -2618,24 +2618,6 @@
    "lokasi": "my"
   },
   {
-   "id": "05a15d2bcd9f",
-   "tajuk": "Kontroversi dana politik, Menteri Pendidikan Jepun letak jawatan",
-   "url": "https://www.hmetro.com.my/global/asia/2026/12/1453766/kontroversi-dana-politik-menteri-pendidikan-jepun-letak-jawatan",
-   "sumber": "hmetro",
-   "masa": "2026-12-28T02:27:24Z",
-   "ringkasan": "Tokyo: Menteri Pendidikan Jepun, Yoshihiro Seki yang berdepan kritikan selama beberapa bulan berhubung isu kutipan dana politik, meletakkan jawatan hari ini, sekali gus menjadi menteri kedua meninggalkan Kabinet Perdana…",
-   "bahasa": "ms",
-   "kategori": [
-    "kementerian"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "disemak": true,
-   "isi_sokong": false,
-   "utama": true,
-   "kumpulan": "05a15d2bcd9f"
-  },
-  {
    "id": "9ac786608f87",
    "tajuk": "Harga barang sekolah naik 10 peratus",
    "url": "https://www.utusan.com.my/berita/2026/12/harga-barang-sekolah-naik-10-peratus/",
@@ -2650,21 +2632,6 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my"
-  },
-  {
-   "id": "5b0f2d05dac5",
-   "tajuk": "Menteri Pendidikan Jepun letak jawatan susulan skandal dana politik",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOXJma1VjTE9ZUDN2RllkalVpR2VTbXpDMkV6ZmhEbkVVNEdOcVo1U1dyalVoS3lTZ0I3ZkN4TGczdi1vcnFQNVVWZWF0enE1RmpPMDJ5OFFDenoyWWhpTHVaNFN3ZzljdmlxOW9NTXBRVjJOa3ZRY0lIZzhFaEIwbEctaWx1b0dmZUJ1bElGa2VLOEwzWTFLb19yaVMtRWdkd3oxSlhxdVVSV0E?oc=5",
-   "sumber": "awani",
-   "masa": "2026-12-28T02:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "kementerian"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "kumpulan": "05a15d2bcd9f"
   },
   {
    "id": "840c9e9af783",
@@ -11085,6 +11052,26 @@
    "hiburan": false,
    "isi_sokong": false,
    "lokasi": "luar"
+  },
+  {
+   "tajuk": "Kontroversi dana politik, Menteri Pendidikan Jepun letak jawatan",
+   "url": "https://www.hmetro.com.my/global/asia/2026/12/1453766/kontroversi-dana-politik-menteri-pendidikan-jepun-letak-jawatan",
+   "sumber": "hmetro",
+   "masa": "2026-12-28T02:27:24Z",
+   "ringkasan": "Tokyo: Menteri Pendidikan Jepun, Yoshihiro Seki yang berdepan kritikan selama beberapa bulan berhubung isu kutipan dana politik, meletakkan jawatan hari ini, sekali gus menjadi menteri kedua meninggalkan Kabinet Perdana…",
+   "sebab": "dibuang oleh pengurus",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false
+  },
+  {
+   "tajuk": "Menteri Pendidikan Jepun letak jawatan susulan skandal dana politik",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOXJma1VjTE9ZUDN2RllkalVpR2VTbXpDMkV6ZmhEbkVVNEdOcVo1U1dyalVoS3lTZ0I3ZkN4TGczdi1vcnFQNVVWZWF0enE1RmpPMDJ5OFFDenoyWWhpTHVaNFN3ZzljdmlxOW9NTXBRVjJOa3ZRY0lIZzhFaEIwbEctaWx1b0dmZUJ1bElGa2VLOEwzWTFLb19yaVMtRWdkd3oxSlhxdVVSV0E?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-28T02:00:00Z",
+   "ringkasan": "",
+   "sebab": "dibuang oleh pengurus",
+   "hiburan": false
   },
   {
    "tajuk": "Air di tujuh sekolah dicemari arsenik",
