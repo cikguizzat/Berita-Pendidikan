@@ -2,6 +2,74 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "6db70f415764",
+   "tajuk": "Lebih 3,000 murid enam tahun daftar tahun satu di Negeri Sembilan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lebih-3000-murid-enam-tahun-daftar-tahun-satu-di-negeri-sembilan/",
+   "sumber": "rtm",
+   "masa": "2026-12-29T07:19:46Z",
+   "ringkasan": "SEREMBAN, 29 Disember – Seramai 3,404 murid Kohort Enam Tahun telah berdaftar untuk memasuki Tahun Satu bagi Kalendar Akademik 2027 di Negeri Sembilan.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "7031e9427338",
+   "tajuk": "Fadhlina lawat sekolah terjejas banjir di Terengganu",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/fadhlina-lawat-sekolah-terjejas-banjir-di-terengganu/",
+   "sumber": "rtm",
+   "masa": "2026-12-29T06:59:41Z",
+   "ringkasan": "DUNGUN, 29 Disember – Tiga sekolah di Terengganu, masing-masing dua di daerah Dungun dan satu di Kemaman, terjejas akibat banjir susulan hujan berterusan sejak beberapa hari lalu.",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "7031e9427338"
+  },
+  {
+   "id": "8977744f3786",
+   "tajuk": "Fadhlina lawat dua sekolah terjejas banjir di Dungun",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS015ODJlSm5sZXFIaXV1cjBOYVl0bkhQSFpVLXAtOUYyYVEzVVQ5bWUwUzJpYXgtV3JTU0xlT2MxaU1UMmZIbHk5cGI3c1l0ZDBGbTRGYl80dkl5MDlId0NkZUE0YXRwYjRLN3lqOGdiRXQ2Y2pJcFJBNFduN3l5Y1JDNVhqeVhKSUFtN040VFlPNE9mT0p4b0JWY3dpZXdlbTd4YzR5cnVUTElPbzZBU0VBOGNOOU02QTNyeU10c29idVJ1RjM4?oc=5",
+   "sumber": "rtm",
+   "masa": "2026-12-29T06:59:41Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "7031e9427338"
+  },
+  {
+   "id": "eff5e8ccf87b",
+   "tajuk": "Tarikh Agihan BAP 2027 Ditetapkan Pihak Sekolah Masing-masing - KPM",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vZ0laN1dSdzY2anQzTG15QzdVWU9qb0FKY1RRbnlicVY5cXJja3BKTTEybVI0dHR1ZnY1UTFuUkd4Q1ZubGlHUlZzRkJ0NnVFQk5XLWdXejU?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-29T06:37:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "ced87f8d2474"
+  },
+  {
    "id": "2fbfe2ac45e9",
    "tajuk": "Sekolah tidak dibenarkan memotong wang BAP",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sekolah-tidak-dibenarkan-memotong-wang-bap/",
@@ -16,8 +84,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "ced87f8d2474"
+   "lokasi": "my"
   },
   {
    "id": "8538159d0242",
@@ -160,19 +227,23 @@
    "kumpulan": "8538159d0242"
   },
   {
-   "id": "49bccbe398b5",
+   "id": "c09a57677d12",
    "tajuk": "5.19 juta murid terima BAP RM200 mulai 10 Januari depan",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYnNWMENPUjV1XzN5OUxoZ1JiY0JSakU3aHhfYV9mb3pxRF9DRkhzXy1tMFprRC1NYWlBU2xhUzBvc09tNGhDblVwTFZidUFXT2h2ekEwLXktbzBILTBBRWh4MjZxNi1DZjRBY2xTN2VPM2VpOTRFOFhvaTBLZVpsZ1NWbnQtajU4MjcxNWVRci13dkxyRFNF?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/29/5-19-juta-murid-terima-bap-rm200-mulai-10-januari-depan/",
    "sumber": "kosmo",
-   "masa": "2026-12-29T05:33:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-29T05:33:46Z",
+   "ringkasan": "PUTRAJAYA – Seramai 5.19 juta murid sekolah di seluruh negara bakal menerima Bantuan Awal Persekolahan (BAP) sebanyak RM200 seorang, meningkat RM50 berbanding inisiatif sebelum ini bermula 10 Januari depan dengan…",
    "bahasa": "ms",
    "kategori": [
     "murid",
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "ca07d4b71af7"
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "c09a57677d12"
   },
   {
    "id": "ced87f8d2474",
@@ -210,7 +281,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "ca07d4b71af7"
+   "kumpulan": "c09a57677d12"
   },
   {
    "id": "3fc686efa8ba",
@@ -264,8 +335,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "ca07d4b71af7"
+   "kumpulan": "c09a57677d12"
   },
   {
    "id": "f644140a905a",
@@ -1005,6 +1075,19 @@
    ],
    "jenis": "berita",
    "kumpulan": "2c219d6ddfda"
+  },
+  {
+   "id": "904fb8a5aee7",
+   "tajuk": "MetaOptics Jalin Kerjasama dengan The University of Texas at Austin untuk Memajukan Metalensa Berasaskan Kaca bagi Optik Pakej Bersama",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYWtMdDUzLUlKTUE1cFBuSWcwcXROcVpUYUFyQlNRRFRaZzV0ZUF3cWI4MHNFdnFuNnNtLXBuLUFtbFRnTmRrWUJwT3RyTUxZNlZ1aFpzNFU1dExZNTFCdG9lT05kUEpSU2prVndYS0ZrMnNKRlBKdktBX3pBRzF5RGYxdFpBWTNqQXRycTRERkgyOWlIRV9NcjNlUUdyYzhTbWk2bmF5Y2FQMVh5NHdHWDFnVlJQZ3pKWWptS0o4ZkJsVGtncFN6RUY3MndGM2ViR0J1OVBBMjIwLVF0MDhsSnRrU3UxUTlQY0dQWkNYN2JtZzBSNVc4X19PRnR2LW5r?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-28T07:26:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "8b3cb7ee30ce",
@@ -2056,8 +2139,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "30581b89dcfe"
+   "lokasi": "my"
   },
   {
    "id": "4c0fc32066f7",
