@@ -369,6 +369,9 @@ def senarai_suapan(konfig):
     semua = " OR ".join("site:" + d for s in konfig["sumber"] if s.get("google") is not False for d in s["domain"])
     for c, tapak, bhs in konfig.get("carian_penulis", ()):
         yield f"Google News penulis {tapak}", google(c, tapak, f"{SIMPAN_HARI}d", bhs), None
+    # Berita pilihan pengurus yang tidak mengandungi kata kunci biasa: cari dengan tajuknya.
+    for tajuk, tapak, bhs in konfig.get("carian_tajuk", ()):
+        yield f"Google News tajuk {tapak}", google(f'intitle:"{tajuk}"', tapak, f"{SIMPAN_HARI}d", bhs), None
     for i, c in enumerate(konfig["carian_khas"], 1):
         yield f"Google News khas {i}", google(c, semua, f"{SIMPAN_HARI}d", "ms"), None
 

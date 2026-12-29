@@ -40,7 +40,8 @@
     "32 projek infrastruktur sekolah di Pulau Pinang siap awal",
     "Rural school bags several technology awards",
     "More than 11,000 English teachers in Vietnam fail to meet standards",
-    "Pelajar perlu kuasai bahasa Melayu dan Inggeris, Mandarin jadi nilai tambah - Johari Ghani"
+    "Pelajar perlu kuasai bahasa Melayu dan Inggeris, Mandarin jadi nilai tambah - Johari Ghani",
+    "Pendidikan jalan keluar daripada kesukaran, jangan mudah mengalah"
   ],
   "tapis_luar": true,
   "buang_manual": [
@@ -135,6 +136,9 @@
     ["\"Anuar Ahmad\"", "site:bharian.com.my OR site:hmetro.com.my OR site:nst.com.my", "ms"],
     ["\"Nor Nazrina\"", "site:berita.rtm.gov.my OR site:bernama.com OR site:utusan.com.my", "ms"],
     ["\"Muhammad Noor Abdul Aziz\"", "site:malaymail.com", "en"]
+  ],
+  "carian_tajuk": [
+    ["Pendidikan jalan keluar daripada kesukaran, jangan mudah mengalah", "site:astroawani.com", "ms"]
   ],
   "carian_khas": [
     "\"Jabatan Pendidikan Negeri\" OR \"Pengarah Pendidikan\" OR JPN sekolah",

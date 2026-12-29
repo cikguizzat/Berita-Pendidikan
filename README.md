@@ -16,6 +16,7 @@ Workflow berjadual hanya berjalan daripada branch utama (default branch).
 - Peraturan tapisan dan kategori: `skrip/tapisan.py`
 - Berita yang ditolak kerana "tiada kata sokongan" diterima semula jika isi artikelnya menyebut sekurang-kurangnya dua kata pendidikan (`KATA_ISI`)
 - Berita yang salah ditapis keluar (buka alamat laman dengan `#semakan` di hujungnya): salin tajuknya ke `terima_manual` dalam `skrip/sumber.json`
+- Berita yang langsung tidak dijumpai oleh carian biasa: tambah `[tajuk, "site:domain", bahasa]` ke `carian_tajuk`, dan tajuknya ke `terima_manual` jika tiada kata kunci pendidikan
 - Berita yang bukan tentang pendidikan tetapi terlepas masuk: salin tajuknya ke `buang_manual` dalam `skrip/sumber.json`
 - Berita dalam bahagian hiburan portal ditolak (`HIBURAN_URL` dalam `skrip/tapisan.py`). Jika `tapis_luar` dalam `skrip/sumber.json` ialah `true`, berita luar negara diterima hanya apabila tajuknya menyebut isu pendidikan (`ISU_LUAR`)
 - Laporan berita yang sama tetapi tidak bergabung sendiri: salin tajuk-tajuknya sebagai satu kumpulan ke `gabung_manual` dalam `skrip/sumber.json`. Tajuk pertama menjadi tajuk utama kad

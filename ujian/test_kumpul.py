@@ -401,6 +401,15 @@ class Kumpul(unittest.TestCase):
         self.assertNotEqual(sebab("Pelajar maut dalam kes buli di sekolah Jakarta"), perang)
         self.assertNotEqual(sebab("Murid dedah ancaman bom sekolah dibom", luar=False), perang)
 
+    def test_carian_tajuk(self):
+        from kumpul import senarai_suapan
+        konfig = {"sumber": [], "carian": {}, "tempoh": "7d", "carian_luar": [], "carian_rencana": [], "carian_khas": [],
+                  "carian_tajuk": [["Jangan mudah mengalah", "site:a.com", "ms"]]}
+        (_, url, tetap), = senarai_suapan(konfig)
+        self.assertIn("intitle%3A%22Jangan+mudah+mengalah%22", url)
+        self.assertIn("site%3Aa.com", url)
+        self.assertIsNone(tetap)
+
     def test_tempat_malaysia_di_awal_berita(self):
         from kumpul import asal_luar
         from lokasi import lokasi_isi
