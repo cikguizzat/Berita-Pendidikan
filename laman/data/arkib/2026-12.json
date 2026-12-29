@@ -2,6 +2,20 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "1c5d1cdf0c39",
+   "tajuk": "Zambry digugurkan, Lukanisman Menteri KPT baharu - PM",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS0JxSFltMVVvLVA1Y3hWeFZQR2ZtR0xpREdnN3pwSjRuYmd3cGxnT3UzT3BmZ3VMY01NdE5qTkF4SW5QY2NmWDBWV1dkYmhFOHNwemhCUjZBX3BJSG5Ha2t0bTc2T0g0RWpNb1RVX2xyb0NlQjBYUjZ3bm95RWNBVlROSEh0S0ozVndr?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-29T04:37:10Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "kumpulan": "67b146d45d33"
+  },
+  {
    "id": "81fb74c707f7",
    "tajuk": "PEMASIK bantu 50 pelajar buat persiapan sekolah",
    "url": "https://www.bharian.com.my/berita/wilayah/2026/12/1780331/pemasik-bantu-50-pelajar-buat-persiapan-sekolah",
@@ -68,11 +82,28 @@
    "lokasi": "luar"
   },
   {
-   "id": "e359f01db75a",
+   "id": "ab1570a689db",
    "tajuk": "Rombakan kecil Kabinet: Zambry gugur, Lukanisman dilantik Menteri Pendidikan Tinggi",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHlVTE03REhaQkJRZmdHT3NCTnJmcHgtWmNMY3dYUnd1dGRmMHBTUlhYbWNVSFZ4YVJDMFlCOFVzU3lVc1RpRGh4M3dUYnhWNTdrQVRDN3Q2RHlaRjlkSTdXXzV3MDUyRFVXN1J2T0R6R05GbHEzb3RyZlozTDVRR0lDcTdFbjBNeXV2VWFGeDI5bXRzQ2xfWGFmY1FQa2J4bzNhZnE4aHRpLVM3YUNQX0VaOU94Tm1lSlE?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/29/rombakan-kecil-kabinet-zambry-gugur-lukanisman-dilantik-menteri-pendidikan-tinggi/",
    "sumber": "kosmo",
-   "masa": "2026-12-29T02:37:00Z",
+   "masa": "2026-12-29T02:37:35Z",
+   "ringkasan": "PETALING JAYA – Perdana Menteri, Datuk Seri Anwar Ibrahim mengumumkan Datuk Lukanisman Awang Sauni dilantik sebagai Menteri Pendidikan Tinggi yang baharu.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "67b146d45d33"
+  },
+  {
+   "id": "e0197460f495",
+   "tajuk": "Zambry digugurkan, Lukanisman ambil alih Menteri KPT",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUtXa2VVaTR6UGZIWW1WOW4yd1JFdXVvTEY1azdDWnJDdkVKanRCTjdyWFMwZFlqS0VWZnlxSEFydTlFQzltQUpHNzZqN2lYeldRcGJTaFJ3b2czazZnekg5NkZRU1ctaGNUdUMwblpDbXJJdmx0bFBoQ29mX0hCQzl4cExWSE9TdzBoU0h4MzlhTk4tcExSRHRpR0FRUE02MlpPcWZFNHNGRzM2aW9XZmxralIwQnN5RDl1cl9WZU9tQWx60gFcQVVfeXFMT2lULTYtUUlSWE43cFlYT0pUOFpLMFNnMkRRSXNkc3lmVEpvYnVrT25JckNtVkFVZ1Z5OVVMMFlldG5NSkdxNXJBTXJ2MTBCT2RxdHloWHo4c1dLYTM?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-29T02:34:00Z",
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
@@ -95,8 +126,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my",
-   "kumpulan": "67b146d45d33"
+   "lokasi": "my"
   },
   {
    "id": "67b146d45d33",
@@ -123,6 +153,23 @@
    "sumber": "nst",
    "masa": "2026-12-29T02:16:26Z",
    "ringkasan": "KUALA LUMPUR: Datuk Lukanisman Awang Sauni has been appointed Higher Education Minister, replacing Datuk Seri Dr Zambry Abdul Kadir, who has been dropped from the cabinet.",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "67b146d45d33"
+  },
+  {
+   "id": "633ebc1b9fd3",
+   "tajuk": "[UPDATED] Zambry dropped, replaced by Lukanisman as higher education minister [WATCH]",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1608267/updated-zambry-dropped-replaced-lukanisman-higher-education-minister",
+   "sumber": "nst",
+   "masa": "2026-12-29T02:16:26Z",
+   "ringkasan": "KUALA LUMPUR: Barisan Nasional secretary-general Datuk Seri Dr Zambry Abdul Kadir has been dropped as higher education minister in a minor cabinet reshuffle announced by Prime Minister Datuk Seri Anwar Ibrahim.",
    "bahasa": "en",
    "kategori": [
     "ipt"
