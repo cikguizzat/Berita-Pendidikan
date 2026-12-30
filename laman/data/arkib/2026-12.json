@@ -2,6 +2,53 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "d3cb2d5bd747",
+   "tajuk": "Keluar masjid paling akhir, pastikan sejadah dilipat elok – Sebaknya warkah terakhir Prebet Muammar, tak sempat belikan baju sekolah 4 adik | SinarPlus",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNcXdxYnljMzIzektsR1VBNFMySFoxMExLaUhMb2t3Mjdnb3lmYklkZDJVb2xDT1dEOE4xYmZ2QmN5MXpnRklwRk1VT1pOcjdOVXJPWG9PYXkzcmNYa05lcFZzU3lfa19LeXFYVWtOcXFZVjRqNXNyRnVHWElZZjFIQl92Snl5UnNoY254WnZqWDJhcXFMckl4Y1p3OTZUdWx6QlgzZmd0YUlsSXpNbmY0RXlmWGJjZjJSamQzRTd6TXVxMkduVHV6Tm80YW9MWkw2YnZBejlSN1RHVno4VzhXUnppdDYzVDJhUEFYajlXblZBaEZ6U0owSmVwckVHcm43eWl2aENnZjRucUsxOHFLYTNGRllvSVhZOXRkbUlYNjZCQjk5Z19ZMG9KUmJCTkZKOFdPSmtsSDlId9IBZEFVX3lxTE42T2hwNy1lU3p2RGNkZUVDR0c1R21GUHExQy1penhLZjRYYzJ0ajZlTXIxekU0M0gzcWhUek14TlNYcjQwMDVNdFU3bnVoX2JHZEJLVkU3MU5JdzI1ZkI0djAwWks?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-30T13:14:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "20956f65e133",
+   "tajuk": "School’s almost in, and Perak parents are on the hunt for Rahmah bargains",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/30/schools-almost-in-and-perak-parents-are-on-the-hunt-for-rahmah-bargains/248935",
+   "sumber": "malaymail",
+   "masa": "2026-12-30T13:00:00Z",
+   "ringkasan": "GOPENG, Dec 30 — Ahead of the new school term on January 4, the Madani Rahmah Sales Programme (PJRM) Back-to-School initiative is among the preferred options for parents seeking reasonably priced school essentials for…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "20956f65e133"
+  },
+  {
+   "id": "66e6c67c017d",
+   "tajuk": "Yes, just RM2! Bahau shop offers school uniforms at bargain prices ahead of new term",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/30/yes-just-rm2-bahau-shop-offers-school-uniforms-at-bargain-prices-ahead-of-new-term/248936",
+   "sumber": "malaymail",
+   "masa": "2026-12-30T13:00:00Z",
+   "ringkasan": "JEMPOL, Dec 30 — A clothing and textile shop here has caught the attention of parents ahead of the 2027 school session, offering selected school uniforms at just RM2 and RM5 apiece.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "1ccd1c4d4aeb",
    "tajuk": "Banjir: Penduduk Rantau Panjang buat persiapan persekolahan lebih awal",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/banjir-penduduk-rantau-panjang-buat-persiapan-persekolahan-lebih-awal/",
@@ -19,18 +66,22 @@
    "lokasi": "my"
   },
   {
-   "id": "1066bf7f6b0e",
+   "id": "f61dd2365960",
    "tajuk": "Pertama kali ulang kaji SPM di PPS",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PcWpUTUNLMi14T3hyV3R1R1RrMFJRNnJVb3RTYnN1R3h0aEp4Mi14MGJVcGZRRDNjZ09wbmtZVWh6LXZTMjBvVWtSLUJmRXAyZU1qYldWdHpQT1JheDBKd2xmN3pGazJUVWIyX2NUYmNlbXh0TThmSkF4NA?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/30/pertama-kali-ulang-kaji-spm-di-pps/",
    "sumber": "kosmo",
    "masa": "2026-12-30T11:45:00Z",
-   "ringkasan": "",
+   "ringkasan": "Dua calon SPM SMK Tan Sri Jaafar Albar melalui pengalaman berbeza apabila terpaksa mengulang kaji pelajaran di PPS Balairaya ­Kampung Perpat",
    "bahasa": "ms",
    "kategori": [
     "peperiksaan"
    ],
    "jenis": "berita",
-   "kumpulan": "ebe4e6803d74"
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "f61dd2365960"
   },
   {
    "id": "ea13967abadb",
@@ -103,6 +154,19 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my"
+  },
+  {
+   "id": "6eafc81b2703",
+   "tajuk": "AI semakin pintar, guru jangan hilang jiwa pendidik",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ0RUcjRHZ21sNlFoazVEVGNZQUN0T2w2VjFuUENZT1llVHYyR2FpUmpRcW0tRGVyZnE1RHVtcGo4SldZSHRyTC12NThhQWxNVlhPME9mSE1FNWt1Y0tFREZxbWg2RjdaQXpTTUNnZnJSTm9Ja096UEQ0MmpjMWloYlFnSFUzU2pvWUZXeDUxZHFwOUsyQ2Y4NUhZVTQ5ZXh4TTczNHJHeHV6V3dScUhTX3I5MFg0czRhX3k00gFoQVVfeXFMUHNKaHJJalNZYTAtem4yR3l4S0poMTFNcGQ4Vkl5aW95RHdXVm1uQjktczZjdGJyZEIwa0ZObG9CR0RSWUJMLXh0S3RBbU1uVnhSUUM5ZGJmc2ktU01jQzRVbjRQREhlUWc?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-30T09:07:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "3a1c41c974d2",
@@ -307,7 +371,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "20956f65e133"
   },
   {
    "id": "076d03957a95",
@@ -819,8 +884,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "ebe4e6803d74"
+   "kumpulan": "f61dd2365960"
   },
   {
    "id": "aca5ea85df85",
