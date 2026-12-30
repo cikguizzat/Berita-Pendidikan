@@ -1,10 +1,9 @@
 {
- "dikemaskini": "2026-12-30T23:41:19Z",
+ "dikemaskini": "2026-12-30T23:53:08Z",
  "suapan": {
-  "berjaya": 70,
+  "berjaya": 71,
   "gagal": [
-   "Laman KPM",
-   "Google News Bernama 2"
+   "Laman KPM"
   ]
  },
  "sumber": [
@@ -4075,21 +4074,6 @@
    "kumpulan": "3b3e50868687"
   },
   {
-   "id": "6c06ee0093ef",
-   "tajuk": "PROGRAM JOM KE SEKOLAH 2027 RINGANKAN BEBAN 500 KELUARGA ASNAF",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RelE1RGlFdi1oMTlrSkRSTElwdW83S3NNOGZfWDNNX3AxQjdPa3F0NG8tSTAwY2pFN1N0M2pLYU51blI0UlJweVNadEZqN1FRUUUyMHM3TFlydlFpZHc?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-26T10:43:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "utama": true,
-   "kumpulan": "6c06ee0093ef"
-  },
-  {
    "id": "d8e391349d24",
    "tajuk": "Jom Ke Sekolah 2027 School Aid Eases Financial Burden For Asnaf Families",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNM3dSS19Ld0k2R1hhNUhOZENHdjRwY2xnM0MxWVlFRFRYaDJNVURaWTVDdlVGbHhFYnhWTVRST2RBY196Y1hjTEEyd09ycHAtbFBVaw?oc=5",
@@ -4102,6 +4086,21 @@
     "bantuan"
    ],
    "jenis": "berita",
+   "kumpulan": "6c06ee0093ef"
+  },
+  {
+   "id": "6c06ee0093ef",
+   "tajuk": "PROGRAM JOM KE SEKOLAH 2027 RINGANKAN BEBAN 500 KELUARGA ASNAF",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RelE1RGlFdi1oMTlrSkRSTElwdW83S3NNOGZfWDNNX3AxQjdPa3F0NG8tSTAwY2pFN1N0M2pLYU51blI0UlJweVNadEZqN1FRUUUyMHM3TFlydlFpZHc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T10:43:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "utama": true,
    "kumpulan": "6c06ee0093ef"
   },
   {
