@@ -2,6 +2,52 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "b3795688a62a",
+   "tajuk": "Lukanisman teliti pelan KPT, perkasa kerjasama industri",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnB2OWQ5Uml6aEo0am5xVlFmU3o3eWVySHN6cFRGVXFkQi1pSUZIbllGQ19zTTBONlI2d0lmQl9IdUlwekI5VDZucDRpbjZnd0J3UUpfc1JSMENQQnJoRXV2eFMyZnhYcjNrMFBhdW1ad0ZXU1JqOU9YZll3WG0wRkh6eThrMmN1TFo4cEJVSEM?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-30T07:20:51Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "kumpulan": "52a35798fe5e"
+  },
+  {
+   "id": "fbe1b5272871",
+   "tajuk": "Dua calon SPM terus ulang kaji di PPS meskipun kediaman dinaiki air",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454663/dua-calon-spm-terus-ulang-kaji-di-pps-meskipun-kediaman-dinaiki-air",
+   "sumber": "hmetro",
+   "masa": "2026-12-30T06:46:31Z",
+   "ringkasan": "Kota Tinggi: Persiapan beberapa calon Sijil Pelajaran Malaysia (SPM) di Johor untuk menduduki peperiksaan ulangan terjejas apabila kediaman mereka dilanda banjir, sekali gus menambah tekanan yang sedia ditanggung…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "1b92a2cd7f05",
+   "tajuk": "SEKOLAH TIDAK DIBENARKAN MEMOTONG WANG BANTUAN AWAL PERSEKOLAHAN (BAP).",
+   "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/sekolah-tidak-dibenarkan-memotong-wang-bantuan-awal-persekolahan-bap/",
+   "sumber": "rtm",
+   "masa": "2026-12-30T06:39:40Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "2fbfe2ac45e9"
+  },
+  {
    "id": "1d612bc90463",
    "tajuk": "Rahmah sales help parents save on school essentials",
    "url": "https://www.nst.com.my/news/regional/2026/12/1609052/rahmah-sales-help-parents-save-school-essentials",
@@ -471,6 +517,19 @@
    "kumpulan": "c09a57677d12"
   },
   {
+   "id": "a0796c74ce88",
+   "tajuk": "MoHE takes part in Alibaba's Global E-Commerce Talent programme",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRGI4b1Z6MllEVVFaNmlPMHMzOHJhLUpxRTlSczdlUUd1Zk11X2JlcXd6VXQ2YmVxNTlRNGVRbTFBS0NGbWNNd01vTXlkZXFBeWV3TWxCdS00cVVZZkhKcnJTV1A3TXcxZ3lMMms1M1hOWVdud2c2ZDlCTFhlWk9sdVdWekR2M0g1QjJvbHREcm1UMGozRXhoOXBGSDRTY1pwdVYtWnl5M1oyeDI2dUV0LU9Ha004SU8zZlBlbmIwbUxjTGUwaTFuTml0UDFuSkRidG4xekZPcEJZRW9Ld1ZTRXlSQXptNGRVWlHSAbMBQVVfeXFMTmtQWnpHNEdPaFZmdnk1Tk9YTC1tcGtjOGhCSXUxTElCb3dKZXZTYU1NYmdjdnhZdHluc1RHbm9KRGZqTndVLWtDVnVWaS1GQ0lHRGFZZk4zRWZnYW8tMklkcU50Q1BQRU03WDRMLUc0QVJUWFk0T1BHdU1jeWJOQV9GZXE1Z1VtX0pCd3hXLVFKeGpfeWJMdVBUY3p4ZVQyNzZyT1hieWR0bGdPN1d2SlFJQ2M?oc=5",
+   "sumber": "nst",
+   "masa": "2026-12-29T20:14:21Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "de6dc482ff7f",
    "tajuk": "Kerajaan cari mekanisme khusus bantu sekolah pondok, tahfiz terjejas banjir",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeVJnYTcwUXVhNDJibUR1bXNFNDA4VGZkSGlCMnZGeEdXeU5ZNWE1SjEtbWd5TlZENnB3QWlzRVdCX3ZZNUpWcEVFVHdjTTdwUlRpRDQ2LUZTVWdlU3oyR2g1RXM0dmVQM1Y3R2NrSDZZYXJDOElCcWU2dDFPZkJKYkx3RW1CMFU?oc=5",
@@ -831,7 +890,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "2fbfe2ac45e9"
   },
   {
    "id": "8538159d0242",
