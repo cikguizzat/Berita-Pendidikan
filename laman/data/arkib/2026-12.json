@@ -2,6 +2,65 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "9bad98a154a9",
+   "tajuk": "Calon SPM bimbang terputus hubungan jika banjir berlarutan",
+   "url": "https://www.bharian.com.my/berita/pendidikan/2026/12/1782230/calon-spm-bimbang-terputus-hubungan-jika-banjir-berlarutan",
+   "sumber": "bharian",
+   "masa": "2026-12-30T08:12:00Z",
+   "ringkasan": "KOTA TINGGI: Persiapan beberapa calon Sijil Pelajaran Malaysia (SPM) untuk menduduki peperiksaan ulangan terjejas apabila kediaman mereka dilanda banjir.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "9bad98a154a9"
+  },
+  {
+   "id": "47f193f30874",
+   "tajuk": "Mahkamah Tinggi tolak rayuan bekas anggota polis kes persetubuhan luar tabii, cabul 2 pelajar kolej",
+   "url": "https://www.bharian.com.my/berita/kes/2026/12/1782226/mahkamah-tinggi-tolak-rayuan-bekas-anggota-polis-kes-persetubuhan-luar",
+   "sumber": "bharian",
+   "masa": "2026-12-30T08:11:31Z",
+   "ringkasan": "KUALA LUMPUR: Mahkamah Tinggi Taiping mengekalkan hukuman penjara tujuh tahun dan dua sebatan terhadap seorang bekas anggota polis peronda atas kesalahan melakukan persetubuhan luar tabiii serta mencabul dua pelajar…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "47f193f30874"
+  },
+  {
+   "id": "8169a468b831",
+   "tajuk": "Court rejects ex-policeman's appeal over sexual assault of 2 college students",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1609141/court-rejects-ex-policemans-appeal-over-sexual-assault-2-college",
+   "sumber": "nst",
+   "masa": "2026-12-30T08:09:25Z",
+   "ringkasan": "KUALA LUMPUR: The Taiping High Court has upheld a seven-year jail sentence and two strokes of the rotan imposed on a former patrol policeman for committing an unnatural sexual act and molesting two college students 6…",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "47f193f30874"
+  },
+  {
    "id": "cb8993c52548",
    "tajuk": "Baju, kasut sekolah dijual pada harga RM2 hingga RM5",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454685/baju-kasut-sekolah-dijual-pada-harga-rm2-hingga-rm5",
@@ -46,7 +105,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "9bad98a154a9"
   },
   {
    "id": "1b92a2cd7f05",
@@ -233,6 +293,21 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
+   "kumpulan": "2f75442041ae"
+  },
+  {
+   "id": "92c9b9b18a41",
+   "tajuk": "Pendaftaran 73,500 murid 6 tahun masuk Tahun Satu jadi panduan persediaan KPM",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2s5WTJZeTBmZlozZnNldF9aTEFHTklFeHFvb1UxMG14bExsd3l4SDM2VWM2T3NmX1B4d2ZfLUpxZHNfdDUwaHNPZkVyY25LWjB2Y3ljQkNKc1BZU1V5bml2RWVBU25LSWdSdXhlMjFwZ1FYTUJRbHk0SmE4c3VEUTRBY2lZRlV2TGNzXy1Mdk9WMFpYbFE1WjhnOUpqTDVZdHNoRk90V1RzRlp5cnR6ZjE4V3ZweHdmSDNoZQ?oc=5",
+   "sumber": "bharian",
+   "masa": "2026-12-30T03:32:08Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
    "kumpulan": "2f75442041ae"
   },
   {
@@ -683,7 +758,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "db9125f17e72"
   },
   {
    "id": "1dde746bb359",
@@ -876,9 +952,9 @@
    "kumpulan": "88f9b5f047a4"
   },
   {
-   "id": "eff5e8ccf87b",
+   "id": "03998efe33f6",
    "tajuk": "Tarikh Agihan BAP 2027 Ditetapkan Pihak Sekolah Masing-masing - KPM",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vZ0laN1dSdzY2anQzTG15QzdVWU9qb0FKY1RRbnlicVY5cXJja3BKTTEybVI0dHR1ZnY1UTFuUkd4Q1ZubGlHUlZzRkJ0NnVFQk5XLWdXejU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrRDlEeEoyUURMTllKOEVzWWRuUlFaZ0xkOGdhS0NTY3NqVXB4ZjF4ZXVKYTlleGZsOXU5TU0zM3BIMDN2aFI3N3RMNEZEaG1IMmU3NGtWQUh4WWFPNEE?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-29T06:37:00Z",
    "ringkasan": "",
@@ -889,7 +965,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "ced87f8d2474"
+   "kumpulan": "c09a57677d12"
   },
   {
    "id": "2fbfe2ac45e9",
@@ -1084,8 +1160,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "ced87f8d2474"
+   "kumpulan": "c09a57677d12"
   },
   {
    "id": "692bea72209a",
@@ -1140,7 +1215,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "ced87f8d2474"
+   "kumpulan": "c09a57677d12"
   },
   {
    "id": "ca07d4b71af7",

@@ -1,10 +1,9 @@
 {
- "dikemaskini": "2026-12-30T08:00:10Z",
+ "dikemaskini": "2026-12-30T08:41:19Z",
  "suapan": {
-  "berjaya": 70,
+  "berjaya": 71,
   "gagal": [
-   "Laman KPM",
-   "Tanda luar thestar.com.my/aseanplus"
+   "Laman KPM"
   ]
  },
  "sumber": [
@@ -110,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 416
+   "bil": 415
   },
   {
    "bulan": "2026-11",
@@ -121,8 +120,8 @@
   "2f75442041ae",
   "f4516ec85b65",
   "f80621c5ad3b",
-  "2c219d6ddfda",
-  "52a35798fe5e"
+  "db9125f17e72",
+  "2c219d6ddfda"
  ],
  "jejak": [
   {
@@ -522,7 +521,7 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 38,
+   "laporan": 39,
    "portal": 10,
    "hari": [
     {
@@ -844,29 +843,35 @@
          "bahasa": "ms"
         },
         {
-         "tajuk": "Sekolah tidak dibenarkan memotong wang BAP",
-         "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sekolah-tidak-dibenarkan-memotong-wang-bap/",
+         "tajuk": "Tarikh agihan BAP 2027 ditentukan pihak sekolah bersama PIBG",
+         "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tarikh-agihan-bap-2027-ditentukan-pihak-sekolah-bersama-pibg/",
          "sumber": "rtm",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "Tarikh Agihan BAP 2027 Ditetapkan Pihak Sekolah Masing-masing - KPM",
+         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrRDlEeEoyUURMTllKOEVzWWRuUlFaZ0xkOGdhS0NTY3NqVXB4ZjF4ZXVKYTlleGZsOXU5TU0zM3BIMDN2aFI3N3RMNEZEaG1IMmU3NGtWQUh4WWFPNEE?oc=5",
+         "sumber": "bernama",
          "bahasa": "ms"
         }
        ]
       },
       {
-       "tajuk": "Sekolah tentukan tarikh agihan bantuan awal persekolahan 2027",
-       "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sekolah-tentukan-tarikh-agihan-bantuan-awal-persekolahan-2027/",
-       "sumber": "rtm",
+       "tajuk": "Sekolah diberi fleksibiliti tetapkan tarikh agih BAP 2027 hingga 28 Februari - KPM",
+       "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780549/sekolah-diberi-fleksibiliti-tetapkan-tarikh-agih-bap-2027-hingga-28",
+       "sumber": "bharian",
        "bahasa": "ms",
        "lain": [
         {
-         "tajuk": "Tarikh Agihan BAP 2027 Ditetapkan Pihak Sekolah Masing-masing - KPM",
-         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vZ0laN1dSdzY2anQzTG15QzdVWU9qb0FKY1RRbnlicVY5cXJja3BKTTEybVI0dHR1ZnY1UTFuUkd4Q1ZubGlHUlZzRkJ0NnVFQk5XLWdXejU?oc=5",
-         "sumber": "bernama",
+         "tajuk": "Sekolah boleh tetapkan tarikh agihan BAP hingga 28 Februari",
+         "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454302/sekolah-boleh-tetapkan-tarikh-agihan-bap-hingga-28-februari",
+         "sumber": "hmetro",
          "bahasa": "ms"
         }
        ]
       }
      ],
-     "lagi": 3
+     "lagi": 1
     },
     {
      "tarikh": "2026-12-25",
@@ -1004,7 +1009,31 @@
    "rencana": []
   }
  ],
- "gabungan_ragu": [],
+ "gabungan_ragu": [
+  [
+   [
+    "47f193f30874"
+   ],
+   [
+    "8169a468b831"
+   ]
+  ],
+  [
+   [
+    "c09a57677d12",
+    "6457657cf6c8",
+    "2fbfe2ac45e9",
+    "692bea72209a",
+    "ca07d4b71af7",
+    "1b92a2cd7f05"
+   ],
+   [
+    "03998efe33f6",
+    "ced87f8d2474",
+    "41c9a8d15a3a"
+   ]
+  ]
+ ],
  "cadangan_tarikh": [
   {
    "tajuk": "Sekolah di Terengganu dibuka 4 Januari walaupun banjir",
@@ -1093,6 +1122,65 @@
  ],
  "berita": [
   {
+   "id": "9bad98a154a9",
+   "tajuk": "Calon SPM bimbang terputus hubungan jika banjir berlarutan",
+   "url": "https://www.bharian.com.my/berita/pendidikan/2026/12/1782230/calon-spm-bimbang-terputus-hubungan-jika-banjir-berlarutan",
+   "sumber": "bharian",
+   "masa": "2026-12-30T08:12:00Z",
+   "ringkasan": "KOTA TINGGI: Persiapan beberapa calon Sijil Pelajaran Malaysia (SPM) untuk menduduki peperiksaan ulangan terjejas apabila kediaman mereka dilanda banjir.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "9bad98a154a9"
+  },
+  {
+   "id": "47f193f30874",
+   "tajuk": "Mahkamah Tinggi tolak rayuan bekas anggota polis kes persetubuhan luar tabii, cabul 2 pelajar kolej",
+   "url": "https://www.bharian.com.my/berita/kes/2026/12/1782226/mahkamah-tinggi-tolak-rayuan-bekas-anggota-polis-kes-persetubuhan-luar",
+   "sumber": "bharian",
+   "masa": "2026-12-30T08:11:31Z",
+   "ringkasan": "KUALA LUMPUR: Mahkamah Tinggi Taiping mengekalkan hukuman penjara tujuh tahun dan dua sebatan terhadap seorang bekas anggota polis peronda atas kesalahan melakukan persetubuhan luar tabiii serta mencabul dua pelajar…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "47f193f30874"
+  },
+  {
+   "id": "8169a468b831",
+   "tajuk": "Court rejects ex-policeman's appeal over sexual assault of 2 college students",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1609141/court-rejects-ex-policemans-appeal-over-sexual-assault-2-college",
+   "sumber": "nst",
+   "masa": "2026-12-30T08:09:25Z",
+   "ringkasan": "KUALA LUMPUR: The Taiping High Court has upheld a seven-year jail sentence and two strokes of the rotan imposed on a former patrol policeman for committing an unnatural sexual act and molesting two college students 6…",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "47f193f30874"
+  },
+  {
    "id": "cb8993c52548",
    "tajuk": "Baju, kasut sekolah dijual pada harga RM2 hingga RM5",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454685/baju-kasut-sekolah-dijual-pada-harga-rm2-hingga-rm5",
@@ -1137,7 +1225,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "9bad98a154a9"
   },
   {
    "id": "1b92a2cd7f05",
@@ -1324,6 +1413,21 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
+   "kumpulan": "2f75442041ae"
+  },
+  {
+   "id": "92c9b9b18a41",
+   "tajuk": "Pendaftaran 73,500 murid 6 tahun masuk Tahun Satu jadi panduan persediaan KPM",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2s5WTJZeTBmZlozZnNldF9aTEFHTklFeHFvb1UxMG14bExsd3l4SDM2VWM2T3NmX1B4d2ZfLUpxZHNfdDUwaHNPZkVyY25LWjB2Y3ljQkNKc1BZU1V5bml2RWVBU25LSWdSdXhlMjFwZ1FYTUJRbHk0SmE4c3VEUTRBY2lZRlV2TGNzXy1Mdk9WMFpYbFE1WjhnOUpqTDVZdHNoRk90V1RzRlp5cnR6ZjE4V3ZweHdmSDNoZQ?oc=5",
+   "sumber": "bharian",
+   "masa": "2026-12-30T03:32:08Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
    "kumpulan": "2f75442041ae"
   },
   {
@@ -1774,7 +1878,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "db9125f17e72"
   },
   {
    "id": "1dde746bb359",
@@ -1967,9 +2072,9 @@
    "kumpulan": "88f9b5f047a4"
   },
   {
-   "id": "eff5e8ccf87b",
+   "id": "03998efe33f6",
    "tajuk": "Tarikh Agihan BAP 2027 Ditetapkan Pihak Sekolah Masing-masing - KPM",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vZ0laN1dSdzY2anQzTG15QzdVWU9qb0FKY1RRbnlicVY5cXJja3BKTTEybVI0dHR1ZnY1UTFuUkd4Q1ZubGlHUlZzRkJ0NnVFQk5XLWdXejU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrRDlEeEoyUURMTllKOEVzWWRuUlFaZ0xkOGdhS0NTY3NqVXB4ZjF4ZXVKYTlleGZsOXU5TU0zM3BIMDN2aFI3N3RMNEZEaG1IMmU3NGtWQUh4WWFPNEE?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-29T06:37:00Z",
    "ringkasan": "",
@@ -1980,7 +2085,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "ced87f8d2474"
+   "kumpulan": "c09a57677d12"
   },
   {
    "id": "2fbfe2ac45e9",
@@ -2175,8 +2280,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "ced87f8d2474"
+   "kumpulan": "c09a57677d12"
   },
   {
    "id": "692bea72209a",
@@ -2231,7 +2335,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "ced87f8d2474"
+   "kumpulan": "c09a57677d12"
   },
   {
    "id": "ca07d4b71af7",
@@ -11586,6 +11690,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "PERSEDIAAN SEKOLAH 2027: RANCANG PERBELANJAAN, ELAK PEMBAZIRAN!",
+   "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/persediaan-sekolah-2027-rancang-perbelanjaan-elak-pembaziran/",
+   "sumber": "rtm",
+   "masa": "2026-12-30T08:34:14Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "Rayuan ditolak: Bekas anggota polis peronda kekal dipenjara tujuh tahun, cabul dua pelajar di Taiping",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454681/rayuan-ditolak-bekas-anggota-polis-peronda-kekal-dipenjara-tujuh-tahun",
