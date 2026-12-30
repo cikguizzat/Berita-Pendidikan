@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-30T03:27:10Z",
+ "dikemaskini": "2026-12-30T03:41:20Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 405
+   "bil": 406
   },
   {
    "bulan": "2026-11",
@@ -521,9 +521,29 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 29,
+   "laporan": 31,
    "portal": 10,
    "hari": [
+    {
+     "tarikh": "2026-12-30",
+     "peristiwa": [
+      {
+       "tajuk": "Pendaftaran 73,500 murid 6 tahun masuk Tahun Satu asas persediaan KPM laksana kemasukan wajib 2029",
+       "url": "https://www.bharian.com.my/berita/nasional/2026/12/1781767/pendaftaran-73500-murid-6-tahun-masuk-tahun-satu-asas-persediaan-kpm",
+       "sumber": "bharian",
+       "bahasa": "ms",
+       "lain": [
+        {
+         "tajuk": "Pendaftaran 73,500 murid enam tahun bantu KPM rancang kemasukan wajib 2029",
+         "url": "https://www.sinarharian.com.my/article/810497/berita/nasional/pendaftaran-73500-murid-enam-tahun-bantu-kpm-rancang-kemasukan-wajib-2029",
+         "sumber": "sinar",
+         "bahasa": "ms"
+        }
+       ]
+      }
+     ],
+     "lagi": 0
+    },
     {
      "tarikh": "2026-12-29",
      "peristiwa": [
@@ -977,7 +997,7 @@
    "tarikh": "2027-01-10"
   },
   {
-   "tajuk": "Bantuan Awal Persekolahan diagih mulai 10 Januari",
+   "tajuk": "5.19 juta murid terima Bantuan Awal Persekolahan mulai 10 Januari",
    "url": "https://www.utusan.com.my/berita/2026/12/5-19-juta-murid-terima-bantuan-awal-persekolahan-mulai-10-januari/",
    "sumber": "utusan",
    "bahasa": "ms",
@@ -1019,7 +1039,7 @@
    "tarikh": "2027-02-28"
   },
   {
-   "tajuk": "Bantuan Awal Persekolahan diagih mulai 10 Januari",
+   "tajuk": "5.19 juta murid terima Bantuan Awal Persekolahan mulai 10 Januari",
    "url": "https://www.utusan.com.my/berita/2026/12/5-19-juta-murid-terima-bantuan-awal-persekolahan-mulai-10-januari/",
    "sumber": "utusan",
    "bahasa": "ms",
@@ -1041,6 +1061,61 @@
   }
  ],
  "berita": [
+  {
+   "id": "c5163d242371",
+   "tajuk": "Pendaftaran 73,500 murid 6 tahun masuk Tahun Satu asas persediaan KPM laksana kemasukan wajib 2029",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1781767/pendaftaran-73500-murid-6-tahun-masuk-tahun-satu-asas-persediaan-kpm",
+   "sumber": "bharian",
+   "masa": "2026-12-30T03:32:08Z",
+   "ringkasan": "PUTRAJAYA: Pendaftaran kira-kira 73,500 kanak-kanak berusia enam tahun ke Tahun Satu bagi sesi persekolahan 2027, menjadi asas kepada Kementerian Pendidikan (KPM) dalam membuat persediaan ke arah pelaksanaan kemasukan…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "c5163d242371"
+  },
+  {
+   "id": "5a824461830b",
+   "tajuk": "Tiga tahun teraju KPT, Zambry mohon maaf atas kekurangan",
+   "url": "https://www.kosmo.com.my/2026/12/30/tiga-tahun-teraju-kpt-zambry-mohon-maaf-atas-kekurangan/",
+   "sumber": "kosmo",
+   "masa": "2026-12-30T03:23:18Z",
+   "ringkasan": "KUALA LUMPUR – Bekas Menteri Pendidikan Tinggi, Datuk Seri Dr. Zambry Abd Kadir merakamkan penghargaan kepada Perdana Menteri Datuk Seri Anwar Ibrahim atas kepercayaan yang diberikan kepadanya untuk berkhidmat dalam…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "5a824461830b"
+  },
+  {
+   "id": "2f75442041ae",
+   "tajuk": "Pendaftaran 73,500 murid enam tahun bantu KPM rancang kemasukan wajib 2029",
+   "url": "https://www.sinarharian.com.my/article/810497/berita/nasional/pendaftaran-73500-murid-enam-tahun-bantu-kpm-rancang-kemasukan-wajib-2029",
+   "sumber": "sinar",
+   "masa": "2026-12-30T03:23:00Z",
+   "ringkasan": "PUTRAJAYA - Pendaftaran kira-kira 73,500 kanak-kanak berusia enam tahun ke tahun satu bagi sesi persekolahan 2027 asas kepada Kementerian Pendidikan (KPM) dalam membuat persediaan ke arah pelaksanaan kemasukan wajib…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "c5163d242371"
+  },
   {
    "id": "126608d978b3",
    "tajuk": "Philippine Police press hazing charges after death of university student",
@@ -1111,7 +1186,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "5a824461830b"
   },
   {
    "id": "20f39a447052",
@@ -1237,13 +1313,14 @@
   },
   {
    "id": "6457657cf6c8",
-   "tajuk": "Bantuan Awal Persekolahan diagih mulai 10 Januari",
+   "tajuk": "5.19 juta murid terima Bantuan Awal Persekolahan mulai 10 Januari",
    "url": "https://www.utusan.com.my/berita/2026/12/5-19-juta-murid-terima-bantuan-awal-persekolahan-mulai-10-januari/",
    "sumber": "utusan",
-   "masa": "2026-12-29T23:02:19Z",
+   "masa": "2026-12-29T23:02:00Z",
    "ringkasan": "PUTRAJAYA: Bantuan Awal Persekolahan (BAP) seba­nyak RM200 seorang kepada seramai 5.19 juta murid sekolah di seluruh negara akan diagihkan bermula 10 Janua­ri hingga 28 Februari ini melibatkan peruntukan kese­luruhan…",
    "bahasa": "ms",
    "kategori": [
+    "murid",
     "sekolah",
     "bantuan"
    ],
