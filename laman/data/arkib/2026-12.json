@@ -2,6 +2,77 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "076d03957a95",
+   "tajuk": "Pendaftaran 73,500 murid enam tahun bantu KPM rancang kemasukan 2029",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/pendaftaran-73500-murid-enam-tahun-bantu-kpm-rancang-kemasukan-2029/",
+   "sumber": "rtm",
+   "masa": "2026-12-30T05:20:09Z",
+   "ringkasan": "PUTRAJAYA, 30 Disember – Pendaftaran kira-kira 73,500 kanak-kanak berusia enam tahun ke Tahun Satu bagi sesi persekolahan 2027 menjadi asas kepada Kementerian Pendidikan (KPM) dalam membuat persediaan menjelang…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "2f75442041ae"
+  },
+  {
+   "id": "2ec6d6d124c5",
+   "tajuk": "Back to School 2027: 51 warga RTM terima bantuan persekolahan anak",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/back-to-school-2027-51-warga-rtm-terima-bantuan-persekolahan-anak/",
+   "sumber": "rtm",
+   "masa": "2026-12-30T04:56:18Z",
+   "ringkasan": "KUALA LUMPUR, 30 Disember – Seramai 51 kakitangan Radio Televisyen Malaysia (RTM) menerima bantuan menerusi Program Back to School 2027 bagi meringankan beban kewangan mereka dalam membuat persiapan persekolahan…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "6a91724129fe",
+   "tajuk": "Pendaftaran 73,500 kanak-kanak enam tahun ke Tahun Satu asas persediaan KPM",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454627/pendaftaran-73500-kanak-kanak-enam-tahun-ke-tahun-satu-asas-persediaan-kpm",
+   "sumber": "hmetro",
+   "masa": "2026-12-30T04:50:31Z",
+   "ringkasan": "Putrajaya: Pendaftaran kira-kira 73,500 kanak-kanak berusia enam tahun ke Tahun Satu bagi sesi persekolahan 2027 asas kepada Kementerian Pendidikan (KPM) dalam membuat persediaan ke arah pelaksanaan kemasukan wajib usia…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "2f75442041ae"
+  },
+  {
+   "id": "be09137ae5dd",
+   "tajuk": "Program Jom Ke Sekolah sasar 24,000 pelajar asnaf di 49 Parlimen",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454623/program-jom-ke-sekolah-sasar-24000-pelajar-asnaf-di-49-parlimen",
+   "sumber": "hmetro",
+   "masa": "2026-12-30T04:44:41Z",
+   "ringkasan": "Kuala Lumpur: Program Jom Ke Sekolah (JKS) 2027 anjuran Yayasan Taqwa-MAIWP menyasarkan seramai 24,000 pelajar asnaf di 49 Parlimen untuk menerima kelengkapan persekolahan menjelang sesi baharu nanti.",
+   "bahasa": "ms",
+   "kategori": [
+    "akta",
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "ed5e42e6c92f",
    "tajuk": "MOE prepares for mandatory 6-year-olds Year One entry in 2029",
    "url": "https://www.nst.com.my/news/nation/2026/12/1609012/moe-prepares-mandatory-6-year-olds-year-one-entry-2029",
@@ -119,6 +190,19 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false
+  },
+  {
+   "id": "ef7e2cf3802c",
+   "tajuk": "Jualan Rahmah Kembali Ke Sekolah (BTS) Legakan Ibu Bapa",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLcW4zR0JKQU9DeVM5X0JWM3BpYkVvb0FRc2RmM2szUVVwaDFRNHQxVTZkM3R0THZPbFAwWmFYUlNXYkMtT05YR0E1V3Z1aFhUX2pUdkJJdDA5UQ?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-30T03:07:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "126608d978b3",
@@ -714,7 +798,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "ced87f8d2474"
+   "utama": true,
+   "kumpulan": "8538159d0242"
   },
   {
    "id": "924b74f2e80a",
@@ -834,7 +919,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "ced87f8d2474"
+   "kumpulan": "8538159d0242"
   },
   {
    "id": "c09a57677d12",
