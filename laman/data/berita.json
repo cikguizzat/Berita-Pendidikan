@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-30T15:06:32Z",
+ "dikemaskini": "2026-12-30T15:09:02Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 423
+   "bil": 424
   },
   {
    "bulan": "2026-11",
@@ -838,21 +838,21 @@
      "tarikh": "2026-12-29",
      "peristiwa": [
       {
-       "tajuk": "5.19 juta murid terima BAP RM200 mulai 10 Januari depan",
-       "url": "https://www.kosmo.com.my/2026/12/29/5-19-juta-murid-terima-bap-rm200-mulai-10-januari-depan/",
-       "sumber": "kosmo",
+       "tajuk": "Sekolah diberi fleksibiliti tetapkan tarikh agih BAP 2027 hingga 28 Februari - KPM",
+       "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780549/sekolah-diberi-fleksibiliti-tetapkan-tarikh-agih-bap-2027-hingga-28",
+       "sumber": "bharian",
        "bahasa": "ms",
        "lain": [
-        {
-         "tajuk": "5.19 juta murid terima BAP RM200 mula 10 Januari depan",
-         "url": "https://www.utusan.com.my/nasional/2026/12/5-19-juta-murid-terima-bap-rm200-mula-10-januari-depan/",
-         "sumber": "utusan",
-         "bahasa": "ms"
-        },
         {
          "tajuk": "Tarikh agihan BAP 2027 ditentukan pihak sekolah bersama PIBG",
          "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tarikh-agihan-bap-2027-ditentukan-pihak-sekolah-bersama-pibg/",
          "sumber": "rtm",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "Sekolah boleh tetapkan tarikh agihan BAP hingga 28 Februari",
+         "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454302/sekolah-boleh-tetapkan-tarikh-agihan-bap-hingga-28-februari",
+         "sumber": "hmetro",
          "bahasa": "ms"
         },
         {
@@ -864,21 +864,21 @@
        ]
       },
       {
-       "tajuk": "Sekolah diberi fleksibiliti tetapkan tarikh agih BAP 2027 hingga 28 Februari - KPM",
-       "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780549/sekolah-diberi-fleksibiliti-tetapkan-tarikh-agih-bap-2027-hingga-28",
-       "sumber": "bharian",
+       "tajuk": "5.19 juta murid terima BAP RM200 mulai 10 Januari depan",
+       "url": "https://www.kosmo.com.my/2026/12/29/5-19-juta-murid-terima-bap-rm200-mulai-10-januari-depan/",
+       "sumber": "kosmo",
        "bahasa": "ms",
        "lain": [
         {
-         "tajuk": "Sekolah boleh tetapkan tarikh agihan BAP hingga 28 Februari",
-         "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454302/sekolah-boleh-tetapkan-tarikh-agihan-bap-hingga-28-februari",
-         "sumber": "hmetro",
+         "tajuk": "5.19 juta murid terima BAP RM200 mula 10 Januari depan",
+         "url": "https://www.utusan.com.my/nasional/2026/12/5-19-juta-murid-terima-bap-rm200-mula-10-januari-depan/",
+         "sumber": "utusan",
          "bahasa": "ms"
         }
        ]
       }
      ],
-     "lagi": 1
+     "lagi": 4
     },
     {
      "tarikh": "2026-12-25",
@@ -1016,23 +1016,7 @@
    "rencana": []
   }
  ],
- "gabungan_ragu": [
-  [
-   [
-    "c09a57677d12",
-    "6457657cf6c8",
-    "2fbfe2ac45e9",
-    "692bea72209a",
-    "ca07d4b71af7",
-    "1b92a2cd7f05"
-   ],
-   [
-    "03998efe33f6",
-    "ced87f8d2474",
-    "41c9a8d15a3a"
-   ]
-  ]
- ],
+ "gabungan_ragu": [],
  "cadangan_tarikh": [
   {
    "tajuk": "Sekolah di Terengganu dibuka 4 Januari walaupun banjir",
@@ -1375,7 +1359,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "c09a57677d12"
+   "kumpulan": "2fbfe2ac45e9"
   },
   {
    "id": "1d612bc90463",
@@ -2204,7 +2188,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "c09a57677d12"
+   "kumpulan": "8538159d0242"
   },
   {
    "id": "2fbfe2ac45e9",
@@ -2222,7 +2206,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c09a57677d12"
+   "utama": true,
+   "kumpulan": "2fbfe2ac45e9"
   },
   {
    "id": "8538159d0242",
@@ -2399,7 +2384,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c09a57677d12"
+   "kumpulan": "8538159d0242"
   },
   {
    "id": "692bea72209a",
@@ -2418,7 +2403,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c09a57677d12"
+   "kumpulan": "2fbfe2ac45e9"
   },
   {
    "id": "3fc686efa8ba",
@@ -2454,7 +2439,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c09a57677d12"
+   "kumpulan": "8538159d0242"
   },
   {
    "id": "ca07d4b71af7",

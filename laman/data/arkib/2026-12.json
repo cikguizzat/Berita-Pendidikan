@@ -256,7 +256,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "c09a57677d12"
+   "kumpulan": "2fbfe2ac45e9"
   },
   {
    "id": "1d612bc90463",
@@ -1085,7 +1085,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "c09a57677d12"
+   "kumpulan": "8538159d0242"
   },
   {
    "id": "2fbfe2ac45e9",
@@ -1103,7 +1103,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c09a57677d12"
+   "utama": true,
+   "kumpulan": "2fbfe2ac45e9"
   },
   {
    "id": "8538159d0242",
@@ -1280,7 +1281,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c09a57677d12"
+   "kumpulan": "8538159d0242"
   },
   {
    "id": "692bea72209a",
@@ -1299,7 +1300,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c09a57677d12"
+   "kumpulan": "2fbfe2ac45e9"
   },
   {
    "id": "3fc686efa8ba",
@@ -1335,7 +1336,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c09a57677d12"
+   "kumpulan": "8538159d0242"
   },
   {
    "id": "ca07d4b71af7",
