@@ -1,9 +1,10 @@
 {
- "dikemaskini": "2026-12-30T22:41:20Z",
+ "dikemaskini": "2026-12-30T23:41:19Z",
  "suapan": {
-  "berjaya": 71,
+  "berjaya": 70,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News Bernama 2"
   ]
  },
  "sumber": [
@@ -109,7 +110,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 426
+   "bil": 429
   },
   {
    "bulan": "2026-11",
@@ -1097,6 +1098,52 @@
  ],
  "berita": [
   {
+   "id": "c8cc05e3299a",
+   "tajuk": "Healthy eating starts in the school canteen",
+   "url": "https://www.nst.com.my/news/nst-special/2026/12/1609465/healthy-eating-starts-school-canteen",
+   "sumber": "nst",
+   "masa": "2026-12-30T23:30:17Z",
+   "ringkasan": "KUALA LUMPUR: School canteens could become interactive nutrition education hubs under a new Health Ministry initiative slated for pilot implementation next year as the country steps up efforts to address childhood…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "4327b184425e",
+   "tajuk": "Tujuh teras KPM, bantuan pendidikan diperluas",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjJobVM2amtrUDk1b1ZaZjdCTVJBMmpMTC1NUTlETTNrT1J0Z3dxWVJIWUl2eW1pdGY2NzY2RFFNdkZXVGZRTXVWMmFYSVZZZVA5ZjFxc2c2M1BuLTBiSWpsRkxSekhfRTREWEZMaFBNQ1ZySXZNWGZCRVRMOEFTUkprdw?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-30T23:26:19Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "69250332979d",
+   "tajuk": "900,000 murid ikuti Program Pembentukan Karakter",
+   "url": "https://www.utusan.com.my/nasional/2026/12/900000-murid-ikuti-program-pembentukan-karakter/",
+   "sumber": "utusan",
+   "masa": "2026-12-30T23:00:52Z",
+   "ringkasan": "PUTRAJAYA: Kira-kira 905,768 murid tahun satu dan tingkatan satu bakal mengikuti Program Pembentukan Karakter yang diperkenalkan menerusi Ku­rikulum Persekolahan 2027 (KP2027), mulai Januari.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "20956f65e133",
    "tajuk": "School’s almost in, and Perak parents are on the hunt for Rahmah bargains",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/30/schools-almost-in-and-perak-parents-are-on-the-hunt-for-rahmah-bargains/248935",
@@ -1691,9 +1738,9 @@
    "jenis": "berita"
   },
   {
-   "id": "d128b47412c8",
+   "id": "062474e344b1",
    "tajuk": "Throwback gelagat pelajar SMK Bandar Baru Ampang",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORzJYV3R3ODFyc0VSZzJNN2JYYU9LWHJpZEpJN0ktMEVUWmtkWk13M1JOcjlCUUNYT3FVaGxIUVZhdF9xR1JwMmlSc2NRcWJrM3h0SG1HaTlhTmU0dGxkbjVnYzQySVg0R1BsRnFuRnhuZ3B3NEh3XzM5Q0ZfanBGcUpRQnlyU1M0WXI4TlBLaWFZazhvZmFQMHRYRndYOVVmS2tUTnpzQlRSSmxKaEFwRWtreElKQWVK0gFoQVVfeXFMUDVPTVk1X3N2R2x0NUdTNzZ5WWEtb2dzTkpLLU92WVRXV0Y1dWVfT0FVaWxhQmZKd1o2X01Hd3NZSjU0SGZqU254Zy1keTBOcm55NW9JZXlRSTN0eDA5SEFIVVh2MkI1bkI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORzJYV3R3ODFyc0VSZzJNN2JYYU9LWHJpZEpJN0ktMEVUWmtkWk13M1JOcjlCUUNYT3FVaGxIUVZhdF9xR1JwMmlSc2NRcWJrM3h0SG1HaTlhTmU0dGxkbjVnYzQySVg0R1BsRnFuRnhuZ3B3NEh3XzM5Q0ZfanBGcUpRQnlyU1M0WXI4TlBLaWFZazhvZmFQMHRYRndYOVVmS2tUTnpzQlRSSmxKaEFwRWtreElKQWVK?oc=5",
    "sumber": "sinar",
    "masa": "2026-12-30T02:32:30Z",
    "ringkasan": "",
@@ -4028,21 +4075,6 @@
    "kumpulan": "3b3e50868687"
   },
   {
-   "id": "d8e391349d24",
-   "tajuk": "Jom Ke Sekolah 2027 School Aid Eases Financial Burden For Asnaf Families",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNM3dSS19Ld0k2R1hhNUhOZENHdjRwY2xnM0MxWVlFRFRYaDJNVURaWTVDdlVGbHhFYnhWTVRST2RBY196Y1hjTEEyd09ycHAtbFBVaw?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-26T10:43:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah",
-    "bantuan"
-   ],
-   "jenis": "berita",
-   "kumpulan": "6c06ee0093ef"
-  },
-  {
    "id": "6c06ee0093ef",
    "tajuk": "PROGRAM JOM KE SEKOLAH 2027 RINGANKAN BEBAN 500 KELUARGA ASNAF",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RelE1RGlFdi1oMTlrSkRSTElwdW83S3NNOGZfWDNNX3AxQjdPa3F0NG8tSTAwY2pFN1N0M2pLYU51blI0UlJweVNadEZqN1FRUUUyMHM3TFlydlFpZHc?oc=5",
@@ -4055,6 +4087,21 @@
    ],
    "jenis": "berita",
    "utama": true,
+   "kumpulan": "6c06ee0093ef"
+  },
+  {
+   "id": "d8e391349d24",
+   "tajuk": "Jom Ke Sekolah 2027 School Aid Eases Financial Burden For Asnaf Families",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNM3dSS19Ld0k2R1hhNUhOZENHdjRwY2xnM0MxWVlFRFRYaDJNVURaWTVDdlVGbHhFYnhWTVRST2RBY196Y1hjTEEyd09ycHAtbFBVaw?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T10:43:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
    "kumpulan": "6c06ee0093ef"
   },
   {
@@ -11838,6 +11885,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "73,500 early school entry registrations",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDJlSUFuUnJmN0tTaTFEYzc5U0pfTllQZEJBTkdCWUdEb21TeDM4SVdDMGxGZXNYXzl5ZDBGc1VMYjVOaTFkNW5tbUVsakVwM3pPUjgwWXVuV0pmMFBleWJtbktCVFZPSTF6M2VsNjFrejJkcVpFY3lVVmxOcVlEekJDY29xLWF3SWwxMFdaalI?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-30T23:34:47Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "Vinhomes Green Paradise plans 104 schools and rail link to central Ho Chi Minh City under integrated, life-cycle development model",
    "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/12/30/vinhomes-green-paradise-plans-104-schools-and-rail-link-to-central-ho-chi-minh-city-under-integrated-life-cycle-development-model/510295",
