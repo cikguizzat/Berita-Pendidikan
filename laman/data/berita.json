@@ -1,10 +1,9 @@
 {
- "dikemaskini": "2026-12-30T14:41:18Z",
+ "dikemaskini": "2026-12-30T15:06:32Z",
  "suapan": {
-  "berjaya": 70,
+  "berjaya": 71,
   "gagal": [
-   "Laman KPM",
-   "Google News Berita RTM 1"
+   "Laman KPM"
   ]
  },
  "sumber": [
@@ -110,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 428
+   "bil": 423
   },
   {
    "bulan": "2026-11",
@@ -1020,15 +1019,6 @@
  "gabungan_ragu": [
   [
    [
-    "47f193f30874",
-    "c55325f0400d"
-   ],
-   [
-    "8169a468b831"
-   ]
-  ],
-  [
-   [
     "c09a57677d12",
     "6457657cf6c8",
     "2fbfe2ac45e9",
@@ -1130,19 +1120,6 @@
   }
  ],
  "berita": [
-  {
-   "id": "d3cb2d5bd747",
-   "tajuk": "Keluar masjid paling akhir, pastikan sejadah dilipat elok – Sebaknya warkah terakhir Prebet Muammar, tak sempat belikan baju sekolah 4 adik | SinarPlus",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNcXdxYnljMzIzektsR1VBNFMySFoxMExLaUhMb2t3Mjdnb3lmYklkZDJVb2xDT1dEOE4xYmZ2QmN5MXpnRklwRk1VT1pOcjdOVXJPWG9PYXkzcmNYa05lcFZzU3lfa19LeXFYVWtOcXFZVjRqNXNyRnVHWElZZjFIQl92Snl5UnNoY254WnZqWDJhcXFMckl4Y1p3OTZUdWx6QlgzZmd0YUlsSXpNbmY0RXlmWGJjZjJSamQzRTd6TXVxMkduVHV6Tm80YW9MWkw2YnZBejlSN1RHVno4VzhXUnppdDYzVDJhUEFYajlXblZBaEZ6U0owSmVwckVHcm43eWl2aENnZjRucUsxOHFLYTNGRllvSVhZOXRkbUlYNjZCQjk5Z19ZMG9KUmJCTkZKOFdPSmtsSDlId9IBZEFVX3lxTE42T2hwNy1lU3p2RGNkZUVDR0c1R21GUHExQy1penhLZjRYYzJ0ajZlTXIxekU0M0gzcWhUek14TlNYcjQwMDVNdFU3bnVoX2JHZEJLVkU3MU5JdzI1ZkI0djAwWks?oc=5",
-   "sumber": "sinar",
-   "masa": "2026-12-30T13:14:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita"
-  },
   {
    "id": "20956f65e133",
    "tajuk": "School’s almost in, and Perak parents are on the hunt for Rahmah bargains",
@@ -1254,21 +1231,6 @@
    "jenis": "berita"
   },
   {
-   "id": "35c7db468af1",
-   "tajuk": "Court upholds jail and caning for ex-cop who sexually assaulted college students",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzA4Y2hqTTdNOVFaU090YXk1QmozYlE0NTdPX1BqbGgyRTZVUkx3czNYbHNwcm1kaVV5TlNnSEJVU3lCNXQ1Q0J6Y3lFSjNMTU9VSGgzbkd6dFlDUXNfcjZNcEFoT3N6UWZ6YTE1VFBxNVluOWlta0F5WXI4cElISkhuLXIzd1hMRTlZSlRwcW5mTjVMeVE5bmpOcU5oLTFfUndrSnBsZDFaRTNQaGdsVktHRVNRZ3U5LURBUmcyc0VJZXBHVFB2b25R?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-30T09:33:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid",
-    "keselamatan",
-    "ipt"
-   ],
-   "jenis": "berita"
-  },
-  {
    "id": "cc014374c990",
    "tajuk": "Two Malaysian students win top Nippon Paint design awards",
    "url": "https://www.nst.com.my/news/nation/2026/12/1609187/two-malaysian-students-win-top-nippon-paint-design-awards",
@@ -1332,24 +1294,6 @@
    "kumpulan": "405a93388095"
   },
   {
-   "id": "c55325f0400d",
-   "tajuk": "Hukuman jel bekas anggota peronda polis lakukan persetubuhan luar tabii, cabul pelajar kekal",
-   "url": "https://www.sinarharian.com.my/article/810542/berita/semasa/hukuman-jel-bekas-anggota-peronda-polis-lakukan-persetubuhan-luar-tabii-cabul-pelajar-kekal",
-   "sumber": "sinar",
-   "masa": "2026-12-30T08:54:00Z",
-   "ringkasan": "KUALA LUMPUR - Mahkamah Tinggi Taiping mengekalkan hukuman penjara tujuh tahun dan dua sebatan terhadap bekas anggota peronda polis kerana melakukan persetubuhan luar tabii dan mencabul dua pelajar kolej komuniti di…",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "keselamatan"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "47f193f30874"
-  },
-  {
    "id": "9bad98a154a9",
    "tajuk": "Calon SPM bimbang terputus hubungan jika banjir berlarutan",
    "url": "https://www.bharian.com.my/berita/pendidikan/2026/12/1782230/calon-spm-bimbang-terputus-hubungan-jika-banjir-berlarutan",
@@ -1368,45 +1312,6 @@
    "lokasi": "my",
    "utama": true,
    "kumpulan": "9bad98a154a9"
-  },
-  {
-   "id": "47f193f30874",
-   "tajuk": "Mahkamah Tinggi tolak rayuan bekas anggota polis kes persetubuhan luar tabii, cabul 2 pelajar kolej",
-   "url": "https://www.bharian.com.my/berita/kes/2026/12/1782226/mahkamah-tinggi-tolak-rayuan-bekas-anggota-polis-kes-persetubuhan-luar",
-   "sumber": "bharian",
-   "masa": "2026-12-30T08:11:31Z",
-   "ringkasan": "KUALA LUMPUR: Mahkamah Tinggi Taiping mengekalkan hukuman penjara tujuh tahun dan dua sebatan terhadap seorang bekas anggota polis peronda atas kesalahan melakukan persetubuhan luar tabiii serta mencabul dua pelajar…",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "keselamatan",
-    "ipt"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "my",
-   "utama": true,
-   "kumpulan": "47f193f30874"
-  },
-  {
-   "id": "8169a468b831",
-   "tajuk": "Court rejects ex-policeman's appeal over sexual assault of 2 college students",
-   "url": "https://www.nst.com.my/news/nation/2026/12/1609141/court-rejects-ex-policemans-appeal-over-sexual-assault-2-college",
-   "sumber": "nst",
-   "masa": "2026-12-30T08:09:25Z",
-   "ringkasan": "KUALA LUMPUR: The Taiping High Court has upheld a seven-year jail sentence and two strokes of the rotan imposed on a former patrol policeman for committing an unnatural sexual act and molesting two college students 6…",
-   "bahasa": "en",
-   "kategori": [
-    "murid",
-    "keselamatan",
-    "ipt"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "my",
-   "kumpulan": "47f193f30874"
   },
   {
    "id": "cb8993c52548",
@@ -1471,20 +1376,6 @@
    ],
    "jenis": "berita",
    "kumpulan": "c09a57677d12"
-  },
-  {
-   "id": "64e5341c2afa",
-   "tajuk": "Selamat bersara, Cikgu Ismaliza",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeHBzaTVUQ3dRRFY0WjhKS21hU21EZ0xwTV9qT0QwemlfNU9LeGlMeEpmU0pZYlB3UFBrMkMwc3k4TFR6LVZuQmxENWRYTVVJbU80RHhwQ1BTcnRBaEcxUi1qZGxlT0VjZ2FpOV96S3M3T3p6V2NhalNmaXVNQVR1MHY5ZExJV3NpWG9LMEI4anJHMmRhOGYyUFlKV0VKNE1I0gFoQVVfeXFMUDUxSWVqTlBJNzUtZVZoOXlKY2RfVHo0V1hQcXNrRGhIakp5LTJOU281ZHhpbm5GYkVEeWR3ZFcwbDJ6bWthclV6bWd5UUhvMjZxYW1HYktocFM2R3JaSEo3amFVeERuSlU?oc=5",
-   "sumber": "sinar",
-   "masa": "2026-12-30T06:05:46Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "guru",
-    "keselamatan"
-   ],
-   "jenis": "berita"
   },
   {
    "id": "1d612bc90463",
@@ -1756,22 +1647,6 @@
     "sekolah"
    ],
    "jenis": "berita"
-  },
-  {
-   "id": "126608d978b3",
-   "tajuk": "Philippine Police press hazing charges after death of university student",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMWhSa2ZpZVZsN1pneF9jeS1kZWdfMW1YcWo2bDd2UnN6ZTRVellDSE1ERVBMQnRiMElwaHFPMnBlSjF6UjZYRVRJU2ZEZVBUdXdGMEdSWVAxRmVUa0VnUXZINzZ1YjJoZl9fMHhfY3NkMUtPR1E1ZEY3Vld1RlJPZWg3SUhYRDEzbkV3bXFOMTljMFZOZzZObEFpVkZ1VkgwTlBiTnN3LWNJeW1YMmVkZU1SYTRGUHlKX0h4ZmRyUktrYmxyQ1ZJdnBXWl9oazNR?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-30T02:56:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid",
-    "keselamatan",
-    "ipt"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian"
   },
   {
    "id": "c99a54e27ba9",
@@ -11957,6 +11832,15 @@
    "hiburan": false
   },
   {
+   "tajuk": "Keluar masjid paling akhir, pastikan sejadah dilipat elok – Sebaknya warkah terakhir Prebet Muammar, tak sempat belikan baju sekolah 4 adik | SinarPlus",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNcXdxYnljMzIzektsR1VBNFMySFoxMExLaUhMb2t3Mjdnb3lmYklkZDJVb2xDT1dEOE4xYmZ2QmN5MXpnRklwRk1VT1pOcjdOVXJPWG9PYXkzcmNYa05lcFZzU3lfa19LeXFYVWtOcXFZVjRqNXNyRnVHWElZZjFIQl92Snl5UnNoY254WnZqWDJhcXFMckl4Y1p3OTZUdWx6QlgzZmd0YUlsSXpNbmY0RXlmWGJjZjJSamQzRTd6TXVxMkduVHV6Tm80YW9MWkw2YnZBejlSN1RHVno4VzhXUnppdDYzVDJhUEFYajlXblZBaEZ6U0owSmVwckVHcm43eWl2aENnZjRucUsxOHFLYTNGRllvSVhZOXRkbUlYNjZCQjk5Z19ZMG9KUmJCTkZKOFdPSmtsSDlId9IBZEFVX3lxTE42T2hwNy1lU3p2RGNkZUVDR0c1R21GUHExQy1penhLZjRYYzJ0ajZlTXIxekU0M0gzcWhUek14TlNYcjQwMDVNdFU3bnVoX2JHZEJLVkU3MU5JdzI1ZkI0djAwWks?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-30T13:14:00Z",
+   "ringkasan": "",
+   "sebab": "dibuang oleh pengurus",
+   "hiburan": false
+  },
+  {
    "tajuk": "‘Saya rindu kawan-kawan di sekolah’",
    "url": "https://www.kosmo.com.my/2026/12/30/saya-rindu-kawan-kawan-di-sekolah/",
    "sumber": "kosmo",
@@ -11969,6 +11853,26 @@
    "lokasi": "my"
   },
   {
+   "tajuk": "Court upholds jail and caning for ex-cop who sexually assaulted college students",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzA4Y2hqTTdNOVFaU090YXk1QmozYlE0NTdPX1BqbGgyRTZVUkx3czNYbHNwcm1kaVV5TlNnSEJVU3lCNXQ1Q0J6Y3lFSjNMTU9VSGgzbkd6dFlDUXNfcjZNcEFoT3N6UWZ6YTE1VFBxNVluOWlta0F5WXI4cElISkhuLXIzd1hMRTlZSlRwcW5mTjVMeVE5bmpOcU5oLTFfUndrSnBsZDFaRTNQaGdsVktHRVNRZ3U5LURBUmcyc0VJZXBHVFB2b25R?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-30T09:33:00Z",
+   "ringkasan": "",
+   "sebab": "dibuang oleh pengurus",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Hukuman jel bekas anggota peronda polis lakukan persetubuhan luar tabii, cabul pelajar kekal",
+   "url": "https://www.sinarharian.com.my/article/810542/berita/semasa/hukuman-jel-bekas-anggota-peronda-polis-lakukan-persetubuhan-luar-tabii-cabul-pelajar-kekal",
+   "sumber": "sinar",
+   "masa": "2026-12-30T08:54:00Z",
+   "ringkasan": "KUALA LUMPUR - Mahkamah Tinggi Taiping mengekalkan hukuman penjara tujuh tahun dan dua sebatan terhadap bekas anggota peronda polis kerana melakukan persetubuhan luar tabii dan mencabul dua pelajar kolej komuniti di…",
+   "sebab": "dibuang oleh pengurus",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "tajuk": "PERSEDIAAN SEKOLAH 2027: RANCANG PERBELANJAAN, ELAK PEMBAZIRAN!",
    "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/persediaan-sekolah-2027-rancang-perbelanjaan-elak-pembaziran/",
    "sumber": "rtm",
@@ -11976,6 +11880,28 @@
    "ringkasan": "",
    "sebab": "tiada kata sokongan",
    "hiburan": false
+  },
+  {
+   "tajuk": "Mahkamah Tinggi tolak rayuan bekas anggota polis kes persetubuhan luar tabii, cabul 2 pelajar kolej",
+   "url": "https://www.bharian.com.my/berita/kes/2026/12/1782226/mahkamah-tinggi-tolak-rayuan-bekas-anggota-polis-kes-persetubuhan-luar",
+   "sumber": "bharian",
+   "masa": "2026-12-30T08:11:31Z",
+   "ringkasan": "KUALA LUMPUR: Mahkamah Tinggi Taiping mengekalkan hukuman penjara tujuh tahun dan dua sebatan terhadap seorang bekas anggota polis peronda atas kesalahan melakukan persetubuhan luar tabiii serta mencabul dua pelajar…",
+   "sebab": "dibuang oleh pengurus",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "tajuk": "Court rejects ex-policeman's appeal over sexual assault of 2 college students",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1609141/court-rejects-ex-policemans-appeal-over-sexual-assault-2-college",
+   "sumber": "nst",
+   "masa": "2026-12-30T08:09:25Z",
+   "ringkasan": "KUALA LUMPUR: The Taiping High Court has upheld a seven-year jail sentence and two strokes of the rotan imposed on a former patrol policeman for committing an unnatural sexual act and molesting two college students 6…",
+   "sebab": "dibuang oleh pengurus",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
   },
   {
    "tajuk": "Harapan Pengarah Pendidikan di Cemara Seni 2.0",
@@ -11999,6 +11925,15 @@
    "lokasi": "my"
   },
   {
+   "tajuk": "Selamat bersara, Cikgu Ismaliza",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeHBzaTVUQ3dRRFY0WjhKS21hU21EZ0xwTV9qT0QwemlfNU9LeGlMeEpmU0pZYlB3UFBrMkMwc3k4TFR6LVZuQmxENWRYTVVJbU80RHhwQ1BTcnRBaEcxUi1qZGxlT0VjZ2FpOV96S3M3T3p6V2NhalNmaXVNQVR1MHY5ZExJV3NpWG9LMEI4anJHMmRhOGYyUFlKV0VKNE1I0gFoQVVfeXFMUDUxSWVqTlBJNzUtZVZoOXlKY2RfVHo0V1hQcXNrRGhIakp5LTJOU281ZHhpbm5GYkVEeWR3ZFcwbDJ6bWthclV6bWd5UUhvMjZxYW1HYktocFM2R3JaSEo3amFVeERuSlU?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-30T06:05:46Z",
+   "ringkasan": "",
+   "sebab": "dibuang oleh pengurus",
+   "hiburan": false
+  },
+  {
    "tajuk": "200 pelajar terima manfaat gunting rambut percuma",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXI4WDlSbG80RDBsdVkyaHVqSkotR3B0eVlNZTNnWnQ0cEFNa3U1ZENhQXFyMmE3RGQwbWhoZTJWbWU1SkpzR1k1ZEhwdWx3d2phTWNhUkpRUWZUMUtfTXM2cVBFVG5kN3ZmSzZjbGtTTjh4QmNCSVI0dDhwaFN3a1Y1YV9WZ2FCNDQtS1F5MzlGcHcxU3YwZ3ZJc1E4ekFOZExmV2lVYlNFbXhXazcxenV30gFoQVVfeXFMT0d0ZFBfZzB4RjBMSHZuNTBiNDZqLUxKeVNsdlpjeWsxelNRWng4Vi00RWlqWGR0ZXNKaHI3dVJJdXgyZngybENyTlk3QjllTG90ZHEzM1JKMHdkZmJPbld2LWxqanBCanQ?oc=5",
    "sumber": "sinar",
@@ -12014,6 +11949,15 @@
    "masa": "2026-12-30T03:07:00Z",
    "ringkasan": "",
    "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Philippine Police press hazing charges after death of university student",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMWhSa2ZpZVZsN1pneF9jeS1kZWdfMW1YcWo2bDd2UnN6ZTRVellDSE1ERVBMQnRiMElwaHFPMnBlSjF6UjZYRVRJU2ZEZVBUdXdGMEdSWVAxRmVUa0VnUXZINzZ1YjJoZl9fMHhfY3NkMUtPR1E1ZEY3Vld1RlJPZWg3SUhYRDEzbkV3bXFOMTljMFZOZzZObEFpVkZ1VkgwTlBiTnN3LWNJeW1YMmVkZU1SYTRGUHlKX0h4ZmRyUktrYmxyQ1ZJdnBXWl9oazNR?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-30T02:56:00Z",
+   "ringkasan": "",
+   "sebab": "dibuang oleh pengurus",
    "hiburan": false
   },
   {
@@ -12139,6 +12083,24 @@
    "masa": "2026-12-29T06:13:12Z",
    "ringkasan": "",
    "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "MoHE - Search - Results from #400",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45UGRWb1VRR3AwWDhaeVV1NlFUMlZYanFvN1BkUkphWWRONGxVSUxKZFlQX19kY3hrdG8zYldhcnc4bG1yR20ybS12Wk5ISTBKbE5qMzJCNHdTMW1wbE1B?oc=5",
+   "sumber": "kpt",
+   "masa": "2026-12-29T04:59:03Z",
+   "ringkasan": "",
+   "sebab": "halaman hasil carian, bukan berita",
+   "hiburan": false
+  },
+  {
+   "tajuk": "MoHE - Search - Results from #180",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aZ0R4N3RHVkdJNzluNTl1M1NhUzI5WmppTGw5VTJaTjVKOTNqdzZxcnJwaDRLYlE1Ykx5MEQ0TjNXMzFWRExwdGc2M1RWenpxU3pQcHk2Vi1NQWZ1cWMzOC1lNkdnWENaNjZJ?oc=5",
+   "sumber": "kpt",
+   "masa": "2026-12-29T04:43:53Z",
+   "ringkasan": "",
+   "sebab": "halaman hasil carian, bukan berita",
    "hiburan": false
   },
   {

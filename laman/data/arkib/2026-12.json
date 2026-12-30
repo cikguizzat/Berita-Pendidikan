@@ -2,19 +2,6 @@
  "bulan": "2026-12",
  "berita": [
   {
-   "id": "d3cb2d5bd747",
-   "tajuk": "Keluar masjid paling akhir, pastikan sejadah dilipat elok – Sebaknya warkah terakhir Prebet Muammar, tak sempat belikan baju sekolah 4 adik | SinarPlus",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNcXdxYnljMzIzektsR1VBNFMySFoxMExLaUhMb2t3Mjdnb3lmYklkZDJVb2xDT1dEOE4xYmZ2QmN5MXpnRklwRk1VT1pOcjdOVXJPWG9PYXkzcmNYa05lcFZzU3lfa19LeXFYVWtOcXFZVjRqNXNyRnVHWElZZjFIQl92Snl5UnNoY254WnZqWDJhcXFMckl4Y1p3OTZUdWx6QlgzZmd0YUlsSXpNbmY0RXlmWGJjZjJSamQzRTd6TXVxMkduVHV6Tm80YW9MWkw2YnZBejlSN1RHVno4VzhXUnppdDYzVDJhUEFYajlXblZBaEZ6U0owSmVwckVHcm43eWl2aENnZjRucUsxOHFLYTNGRllvSVhZOXRkbUlYNjZCQjk5Z19ZMG9KUmJCTkZKOFdPSmtsSDlId9IBZEFVX3lxTE42T2hwNy1lU3p2RGNkZUVDR0c1R21GUHExQy1penhLZjRYYzJ0ajZlTXIxekU0M0gzcWhUek14TlNYcjQwMDVNdFU3bnVoX2JHZEJLVkU3MU5JdzI1ZkI0djAwWks?oc=5",
-   "sumber": "sinar",
-   "masa": "2026-12-30T13:14:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita"
-  },
-  {
    "id": "20956f65e133",
    "tajuk": "School’s almost in, and Perak parents are on the hunt for Rahmah bargains",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/30/schools-almost-in-and-perak-parents-are-on-the-hunt-for-rahmah-bargains/248935",
@@ -125,21 +112,6 @@
    "jenis": "berita"
   },
   {
-   "id": "35c7db468af1",
-   "tajuk": "Court upholds jail and caning for ex-cop who sexually assaulted college students",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzA4Y2hqTTdNOVFaU090YXk1QmozYlE0NTdPX1BqbGgyRTZVUkx3czNYbHNwcm1kaVV5TlNnSEJVU3lCNXQ1Q0J6Y3lFSjNMTU9VSGgzbkd6dFlDUXNfcjZNcEFoT3N6UWZ6YTE1VFBxNVluOWlta0F5WXI4cElISkhuLXIzd1hMRTlZSlRwcW5mTjVMeVE5bmpOcU5oLTFfUndrSnBsZDFaRTNQaGdsVktHRVNRZ3U5LURBUmcyc0VJZXBHVFB2b25R?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-30T09:33:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid",
-    "keselamatan",
-    "ipt"
-   ],
-   "jenis": "berita"
-  },
-  {
    "id": "cc014374c990",
    "tajuk": "Two Malaysian students win top Nippon Paint design awards",
    "url": "https://www.nst.com.my/news/nation/2026/12/1609187/two-malaysian-students-win-top-nippon-paint-design-awards",
@@ -203,24 +175,6 @@
    "kumpulan": "405a93388095"
   },
   {
-   "id": "c55325f0400d",
-   "tajuk": "Hukuman jel bekas anggota peronda polis lakukan persetubuhan luar tabii, cabul pelajar kekal",
-   "url": "https://www.sinarharian.com.my/article/810542/berita/semasa/hukuman-jel-bekas-anggota-peronda-polis-lakukan-persetubuhan-luar-tabii-cabul-pelajar-kekal",
-   "sumber": "sinar",
-   "masa": "2026-12-30T08:54:00Z",
-   "ringkasan": "KUALA LUMPUR - Mahkamah Tinggi Taiping mengekalkan hukuman penjara tujuh tahun dan dua sebatan terhadap bekas anggota peronda polis kerana melakukan persetubuhan luar tabii dan mencabul dua pelajar kolej komuniti di…",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "keselamatan"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "47f193f30874"
-  },
-  {
    "id": "9bad98a154a9",
    "tajuk": "Calon SPM bimbang terputus hubungan jika banjir berlarutan",
    "url": "https://www.bharian.com.my/berita/pendidikan/2026/12/1782230/calon-spm-bimbang-terputus-hubungan-jika-banjir-berlarutan",
@@ -239,45 +193,6 @@
    "lokasi": "my",
    "utama": true,
    "kumpulan": "9bad98a154a9"
-  },
-  {
-   "id": "47f193f30874",
-   "tajuk": "Mahkamah Tinggi tolak rayuan bekas anggota polis kes persetubuhan luar tabii, cabul 2 pelajar kolej",
-   "url": "https://www.bharian.com.my/berita/kes/2026/12/1782226/mahkamah-tinggi-tolak-rayuan-bekas-anggota-polis-kes-persetubuhan-luar",
-   "sumber": "bharian",
-   "masa": "2026-12-30T08:11:31Z",
-   "ringkasan": "KUALA LUMPUR: Mahkamah Tinggi Taiping mengekalkan hukuman penjara tujuh tahun dan dua sebatan terhadap seorang bekas anggota polis peronda atas kesalahan melakukan persetubuhan luar tabiii serta mencabul dua pelajar…",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "keselamatan",
-    "ipt"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "my",
-   "utama": true,
-   "kumpulan": "47f193f30874"
-  },
-  {
-   "id": "8169a468b831",
-   "tajuk": "Court rejects ex-policeman's appeal over sexual assault of 2 college students",
-   "url": "https://www.nst.com.my/news/nation/2026/12/1609141/court-rejects-ex-policemans-appeal-over-sexual-assault-2-college",
-   "sumber": "nst",
-   "masa": "2026-12-30T08:09:25Z",
-   "ringkasan": "KUALA LUMPUR: The Taiping High Court has upheld a seven-year jail sentence and two strokes of the rotan imposed on a former patrol policeman for committing an unnatural sexual act and molesting two college students 6…",
-   "bahasa": "en",
-   "kategori": [
-    "murid",
-    "keselamatan",
-    "ipt"
-   ],
-   "jenis": "berita",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "my",
-   "kumpulan": "47f193f30874"
   },
   {
    "id": "cb8993c52548",
@@ -342,20 +257,6 @@
    ],
    "jenis": "berita",
    "kumpulan": "c09a57677d12"
-  },
-  {
-   "id": "64e5341c2afa",
-   "tajuk": "Selamat bersara, Cikgu Ismaliza",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeHBzaTVUQ3dRRFY0WjhKS21hU21EZ0xwTV9qT0QwemlfNU9LeGlMeEpmU0pZYlB3UFBrMkMwc3k4TFR6LVZuQmxENWRYTVVJbU80RHhwQ1BTcnRBaEcxUi1qZGxlT0VjZ2FpOV96S3M3T3p6V2NhalNmaXVNQVR1MHY5ZExJV3NpWG9LMEI4anJHMmRhOGYyUFlKV0VKNE1I0gFoQVVfeXFMUDUxSWVqTlBJNzUtZVZoOXlKY2RfVHo0V1hQcXNrRGhIakp5LTJOU281ZHhpbm5GYkVEeWR3ZFcwbDJ6bWthclV6bWd5UUhvMjZxYW1HYktocFM2R3JaSEo3amFVeERuSlU?oc=5",
-   "sumber": "sinar",
-   "masa": "2026-12-30T06:05:46Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "guru",
-    "keselamatan"
-   ],
-   "jenis": "berita"
   },
   {
    "id": "1d612bc90463",
@@ -627,22 +528,6 @@
     "sekolah"
    ],
    "jenis": "berita"
-  },
-  {
-   "id": "126608d978b3",
-   "tajuk": "Philippine Police press hazing charges after death of university student",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMWhSa2ZpZVZsN1pneF9jeS1kZWdfMW1YcWo2bDd2UnN6ZTRVellDSE1ERVBMQnRiMElwaHFPMnBlSjF6UjZYRVRJU2ZEZVBUdXdGMEdSWVAxRmVUa0VnUXZINzZ1YjJoZl9fMHhfY3NkMUtPR1E1ZEY3Vld1RlJPZWg3SUhYRDEzbkV3bXFOMTljMFZOZzZObEFpVkZ1VkgwTlBiTnN3LWNJeW1YMmVkZU1SYTRGUHlKX0h4ZmRyUktrYmxyQ1ZJdnBXWl9oazNR?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-30T02:56:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "murid",
-    "keselamatan",
-    "ipt"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian"
   },
   {
    "id": "c99a54e27ba9",
