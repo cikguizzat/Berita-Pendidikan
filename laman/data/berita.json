@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-30T15:11:07Z",
+ "dikemaskini": "2026-12-30T15:12:48Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 425
+   "bil": 424
   },
   {
    "bulan": "2026-11",
@@ -874,11 +874,17 @@
          "url": "https://www.utusan.com.my/nasional/2026/12/5-19-juta-murid-terima-bap-rm200-mula-10-januari-depan/",
          "sumber": "utusan",
          "bahasa": "ms"
+        },
+        {
+         "tajuk": "Agihan Bantuan Awal Persekolahan 2027 bermula 10 Januari depan",
+         "url": "https://www.sinarharian.com.my/article/810398/berita/nasional/agihan-bantuan-awal-persekolahan-2027-bermula-10-januari-depan",
+         "sumber": "sinar",
+         "bahasa": "ms"
         }
        ]
       }
      ],
-     "lagi": 4
+     "lagi": 3
     },
     {
      "tarikh": "2026-12-25",
@@ -1033,13 +1039,6 @@
    "tarikh": "2027-01-04"
   },
   {
-   "tajuk": "Agihan Bantuan Awal Persekolahan 2027 bermula 10 Januari depan",
-   "url": "https://www.sinarharian.com.my/article/810398/berita/nasional/agihan-bantuan-awal-persekolahan-2027-bermula-10-januari-depan",
-   "sumber": "sinar",
-   "bahasa": "ms",
-   "tarikh": "2027-01-10"
-  },
-  {
    "tajuk": "5.19 juta murid terima Bantuan Awal Persekolahan mulai 10 Januari",
    "url": "https://www.utusan.com.my/berita/2026/12/5-19-juta-murid-terima-bantuan-awal-persekolahan-mulai-10-januari/",
    "sumber": "utusan",
@@ -1073,13 +1072,6 @@
    "sumber": "bharian",
    "bahasa": "ms",
    "tarikh": "2027-01-25"
-  },
-  {
-   "tajuk": "Agihan Bantuan Awal Persekolahan 2027 bermula 10 Januari depan",
-   "url": "https://www.sinarharian.com.my/article/810398/berita/nasional/agihan-bantuan-awal-persekolahan-2027-bermula-10-januari-depan",
-   "sumber": "sinar",
-   "bahasa": "ms",
-   "tarikh": "2027-02-28"
   },
   {
    "tajuk": "Sekolah diberi fleksibiliti tetapkan tarikh agih BAP 2027 hingga 28 Februari - KPM",
@@ -2324,7 +2316,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "c09a57677d12"
   },
   {
    "id": "1629fb98e389",
