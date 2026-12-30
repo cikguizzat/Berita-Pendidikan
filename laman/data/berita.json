@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-30T16:41:21Z",
+ "dikemaskini": "2026-12-30T17:41:20Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 424
+   "bil": 425
   },
   {
    "bulan": "2026-11",
@@ -10846,6 +10846,20 @@
    "tanpa_jam": true
   },
   {
+   "id": "777c8330e430",
+   "tajuk": "PM minta hentikan polemik dua murid dibuang sekolah kerana miskin",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSlh2NUJzTTB1Q1lEUTVkc25VY0FUQmFGdjFoTWhEM1E2RzNSOHdZLUtIQmlJTEJMYTVWTVhkdnlOR01VVmo2bENxTXFiQXVpVjl1TS1mbzdyZUx5UU14SXhHc1BZMC1hazd6Y2g1NURYZ2NCZ3pLUHl3ZGtKbUYyYjN4QzhQY0E?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-10T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "6ea0142ac505",
    "tajuk": "SSM Perlis: Memacu Kecemerlangan Bakat Sukan Negara",
    "url": "https://www.moe.gov.my/ssm-perlis-memacu-kecemerlangan-bakat-sukan-negara",
@@ -13734,14 +13748,6 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGpWUE9fWHc1T1dMVEFtY0d0ZWZNUzk1SWVYb0dPSGMwMi1mcVFGdVpHaTFDNUJBUHBBaEtmOUxKRENMajJDdnY1WUNOQk16QVNKREpDSmZMZG9WYVdXMjFoRlJ0dDRLVEYzQmNiRFIwYklUZzhoUVZNRHRmVHFTSGZtVlhuSUQ2c2dCcTE3QUMtb2FYZEhDQnNSc0lyODB3NUktaHh4S2Z6NkhpcVI3Sw?oc=5",
    "sumber": "thestar",
    "masa": "2026-12-16T23:59:40Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan"
-  },
-  {
-   "tajuk": "Roundup: \"Ink Across Cultures\" exhibition connects Saudi students with Chinese art, enterprises",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeEJqZ1BhdVNhUHpaQURHMkxpRklaME5zMk04MXhGUUplSTNFVEt0NXJEVHlndjB3MjBoR2tOTl9uakdnRDRSdHpHeHQ0cjAzODBHbHNrOEdzcnJWSEhpNjlBLUVqSm0xQXJEMS1oQ2diS2U3MlVWN085ZXY5T0pOMW9fdmxESXVUTHRLaEtBMGlva1E2RmtJUzRkZHdvdnNZYldhTmlIeXZRYlNTVVlCWVBNMTNvYkhkcDJxR0FqQnJQNzFiYXBPRkVJek1QVHRuelBnb1NOQQ?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-16T17:19:00Z",
    "ringkasan": "",
    "sebab": "tiada kata sokongan"
   }
