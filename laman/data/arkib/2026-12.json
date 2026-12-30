@@ -2,6 +2,56 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "cc014374c990",
+   "tajuk": "Two Malaysian students win top Nippon Paint design awards",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1609187/two-malaysian-students-win-top-nippon-paint-design-awards",
+   "sumber": "nst",
+   "masa": "2026-12-30T09:07:46Z",
+   "ringkasan": "KUALA LUMPUR: Two Malaysian students have won gold awards at the 2026 Asia Young Designer Awards (AYDA), organised by Nippon Paint, for projects focused on restoring abandoned quarry landscapes and preserving Indigenous…",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "3a1c41c974d2",
+   "tajuk": "Persiapan awal, barangan kualiti jadi keutamaan ibu bapa untuk anak mereka kembali ke sekolah",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454709/persiapan-awal-barangan-kualiti-jadi-keutamaan-ibu-bapa-untuk-anak-mereka",
+   "sumber": "hmetro",
+   "masa": "2026-12-30T08:59:01Z",
+   "ringkasan": "Kuala Lumpur: Persiapan awal dan pemilihan barangan berkualiti menjadi keutamaan ibu bapa dalam membuat persediaan anak mereka kembali ke sekolah bagi sesi 2027.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "405a93388095",
+   "tajuk": "Jual baju sekolah RM2 hingga RM5, ringankan beban ibu bapa",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1782299/jual-baju-sekolah-rm2-hingga-rm5-ringankan-beban-ibu-bapa",
+   "sumber": "bharian",
+   "masa": "2026-12-30T08:55:51Z",
+   "ringkasan": "BAHAU: Selepas hampir dua dekad bergelut dalam perniagaan, peniaga pakaian dan kelengkapan sekolah kembali meraih sambutan menggalakkan apabila menawarkan pakaian sekolah pada harga serendah RM2 hingga RM5 di sini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "405a93388095"
+  },
+  {
    "id": "9bad98a154a9",
    "tajuk": "Calon SPM bimbang terputus hubungan jika banjir berlarutan",
    "url": "https://www.bharian.com.my/berita/pendidikan/2026/12/1782230/calon-spm-bimbang-terputus-hubungan-jika-banjir-berlarutan",
@@ -74,7 +124,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "405a93388095"
   },
   {
    "id": "b3795688a62a",
@@ -122,6 +173,20 @@
    ],
    "jenis": "berita",
    "kumpulan": "c09a57677d12"
+  },
+  {
+   "id": "64e5341c2afa",
+   "tajuk": "Selamat bersara, Cikgu Ismaliza",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeHBzaTVUQ3dRRFY0WjhKS21hU21EZ0xwTV9qT0QwemlfNU9LeGlMeEpmU0pZYlB3UFBrMkMwc3k4TFR6LVZuQmxENWRYTVVJbU80RHhwQ1BTcnRBaEcxUi1qZGxlT0VjZ2FpOV96S3M3T3p6V2NhalNmaXVNQVR1MHY5ZExJV3NpWG9LMEI4anJHMmRhOGYyUFlKV0VKNE1I0gFoQVVfeXFMUDUxSWVqTlBJNzUtZVZoOXlKY2RfVHo0V1hQcXNrRGhIakp5LTJOU281ZHhpbm5GYkVEeWR3ZFcwbDJ6bWthclV6bWd5UUhvMjZxYW1HYktocFM2R3JaSEo3amFVeERuSlU?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-30T06:05:46Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "guru",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "1d612bc90463",
@@ -1601,7 +1666,7 @@
    "disemak": true,
    "isi_sokong": false,
    "lokasi": "my",
-   "kumpulan": "495ba0d22f91"
+   "kumpulan": "4157fbd034f7"
   },
   {
    "id": "1469e5c2f15e",
@@ -2007,7 +2072,7 @@
     "keselamatan"
    ],
    "jenis": "berita",
-   "kumpulan": "495ba0d22f91"
+   "kumpulan": "4157fbd034f7"
   },
   {
    "id": "e10e379c6834",
@@ -2178,7 +2243,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "495ba0d22f91"
+   "kumpulan": "4157fbd034f7"
   },
   {
    "id": "1b65a9fdc24e",
@@ -2194,9 +2259,9 @@
    "jenis": "berita"
   },
   {
-   "id": "495ba0d22f91",
+   "id": "4157fbd034f7",
    "tajuk": "Banjir Jejas Persiapan Sekolah, Keluarga Utamakan Keselamatan",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4RjRNeEJyWUcwUE5Ud2lwODc3TngxOHZwZkt3U2JSU29mTzJacl9UQXRUUDVMUEtfVllQQ1QwT3dGMTRUU3NFb2FMeWlkUEhER00wN0dObk9KYnllMlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10NkZEWmJPd1VuXzFiZ0p5bnRtd1kwa1lWaUNaLTREYWR0WV91b1RKZFYxenFYRWo1cXlCQ21qTWpnNGUtS19YUEk1SV9UNGJvWXZjaG1jRktOdw?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-28T03:39:00Z",
    "ringkasan": "",
@@ -2207,7 +2272,7 @@
    ],
    "jenis": "berita",
    "utama": true,
-   "kumpulan": "495ba0d22f91"
+   "kumpulan": "4157fbd034f7"
   },
   {
    "id": "6e19f02503cf",
@@ -9794,6 +9859,19 @@
     "kementerian",
     "keselamatan",
     "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "aadb56900a31",
+   "tajuk": "Dulu ke sekolah bawa beg plastik beras, kini anak Orang Asli genggam ijazah kelas pertama",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWEZZV3JHZjZYR1B4aXNMNjlFV3lIcXp4eFJSTnF0NjBId2lBcW15TjlXTFFHUm5tR0FIaDBzMWdOUjlyZzBKTHFHc1dGTk9oUS1fLXNxdGdyQWxPa3lycnEySERoNXRtUmJ0ZE1SUUtHRXdMX2o3SV82MlBPY1gzSjNFUzVYY0k?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-03T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
    ],
    "jenis": "berita"
   },
