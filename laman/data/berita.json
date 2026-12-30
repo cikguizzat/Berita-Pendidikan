@@ -1,9 +1,11 @@
 {
- "dikemaskini": "2026-12-30T09:41:21Z",
+ "dikemaskini": "2026-12-30T10:41:19Z",
  "suapan": {
-  "berjaya": 71,
+  "berjaya": 69,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News KPT 3",
+   "Tanda rencana berita.rtm.gov.my/fokus/perspektif"
   ]
  },
  "sumber": [
@@ -109,7 +111,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 419
+   "bil": 421
   },
   {
    "bulan": "2026-11",
@@ -1012,7 +1014,8 @@
  "gabungan_ragu": [
   [
    [
-    "47f193f30874"
+    "47f193f30874",
+    "c55325f0400d"
    ],
    [
     "8169a468b831"
@@ -1122,6 +1125,35 @@
  ],
  "berita": [
   {
+   "id": "3536f5705236",
+   "tajuk": "Banjir: Sebahagian barangan persiapan sekolah hanyut",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTnlCMTcwc3Z2b19pWVpDZ3gtNVMzekNjT2ViM3lEVWtsM2M3MXBDSmVFOFFyT2JBOUtZY1I2X2oxNFJJb3duLVJqS0xDajlEVldGZGE0NnFKRDlLc2U1YzRsdzg5Z3dOMkJ3cXdmSHRuMUppVFBKaUowLXc4SjVmTmdlanZ5eXU4MF81dA?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-30T09:58:01Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "35c7db468af1",
+   "tajuk": "Court upholds jail and caning for ex-cop who sexually assaulted college students",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzA4Y2hqTTdNOVFaU090YXk1QmozYlE0NTdPX1BqbGgyRTZVUkx3czNYbHNwcm1kaVV5TlNnSEJVU3lCNXQ1Q0J6Y3lFSjNMTU9VSGgzbkd6dFlDUXNfcjZNcEFoT3N6UWZ6YTE1VFBxNVluOWlta0F5WXI4cElISkhuLXIzd1hMRTlZSlRwcW5mTjVMeVE5bmpOcU5oLTFfUndrSnBsZDFaRTNQaGdsVktHRVNRZ3U5LURBUmcyc0VJZXBHVFB2b25R?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-30T09:33:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "cc014374c990",
    "tajuk": "Two Malaysian students win top Nippon Paint design awards",
    "url": "https://www.nst.com.my/news/nation/2026/12/1609187/two-malaysian-students-win-top-nippon-paint-design-awards",
@@ -1170,6 +1202,24 @@
    "lokasi": "my",
    "utama": true,
    "kumpulan": "405a93388095"
+  },
+  {
+   "id": "c55325f0400d",
+   "tajuk": "Hukuman jel bekas anggota peronda polis lakukan persetubuhan luar tabii, cabul pelajar kekal",
+   "url": "https://www.sinarharian.com.my/article/810542/berita/semasa/hukuman-jel-bekas-anggota-peronda-polis-lakukan-persetubuhan-luar-tabii-cabul-pelajar-kekal",
+   "sumber": "sinar",
+   "masa": "2026-12-30T08:54:00Z",
+   "ringkasan": "KUALA LUMPUR - Mahkamah Tinggi Taiping mengekalkan hukuman penjara tujuh tahun dan dua sebatan terhadap bekas anggota peronda polis kerana melakukan persetubuhan luar tabii dan mencabul dua pelajar kolej komuniti di…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "47f193f30874"
   },
   {
    "id": "9bad98a154a9",
@@ -1481,9 +1531,9 @@
    "kumpulan": "2f75442041ae"
   },
   {
-   "id": "92c9b9b18a41",
+   "id": "1f7a9ab82c15",
    "tajuk": "Pendaftaran 73,500 murid 6 tahun masuk Tahun Satu jadi panduan persediaan KPM",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2s5WTJZeTBmZlozZnNldF9aTEFHTklFeHFvb1UxMG14bExsd3l4SDM2VWM2T3NmX1B4d2ZfLUpxZHNfdDUwaHNPZkVyY25LWjB2Y3ljQkNKc1BZU1V5bml2RWVBU25LSWdSdXhlMjFwZ1FYTUJRbHk0SmE4c3VEUTRBY2lZRlV2TGNzXy1Mdk9WMFpYbFE1WjhnOUpqTDVZdHNoRk90V1RzRlp5cnR6ZjE4V3ZweHdmSDNoZQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS2s5WTJZeTBmZlozZnNldF9aTEFHTklFeHFvb1UxMG14bExsd3l4SDM2VWM2T3NmX1B4d2ZfLUpxZHNfdDUwaHNPZkVyY25LWjB2Y3ljQkNKc1BZU1V5bml2RWVBU25LSWdSdXhlMjFwZ1FYTUJRbHk0SmE4c3VEUTRBY2lZRlV2TGNzXy1Mdk9WMFpYbFE1WjhnOUpqTDVZdHNoRk90V1RzRlp5cnR6ZjE4V3ZweHdmSDNoZdIBwgFBVV95cUxNUXhsWHI2QV9tbHVVM2M4aFVwaExmQUk5dzVWNXVlanBCUUdDeG1jX0UyZEFLWVdQbzRIWW9RY2Q3RHNSR1FmSUQ4MHJUVWRYT2FEY2RnSVFrTWk0UVJ0cjBaMXl5Z2xiNmVMOHlMYWFNNmVFVHl5TXZPSmpKSDV3eHRsbnIzUGJhWlR6ZFF2OGpVNzFTdndJZDNtQ01tcGFQX2xDclowX2VmMFhodmRqZC1BLVVmeFAxSDdTQnFpU1pGZw?oc=5",
    "sumber": "bharian",
    "masa": "2026-12-30T03:32:08Z",
    "ringkasan": "",
@@ -11769,6 +11819,15 @@
  ],
  "ditolak": [
   {
+   "tajuk": "‘Saya rindu kawan-kawan di sekolah’",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04OE5CVUhSSnVoOHA0cDhENUFQeUtiZEVhZUJtODdCTG92OTRQRHBMWnlYUnJvMDM5TGtFVTQxaDVINHpQa0JQUTNuRXRJV0xDS0dQNXdzVlNHSkdpcl9wZFVYOUNBcWpSazkzS1pGN3RGZnBNUGI3QmFB?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-30T10:23:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
    "tajuk": "PERSEDIAAN SEKOLAH 2027: RANCANG PERBELANJAAN, ELAK PEMBAZIRAN!",
    "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/persediaan-sekolah-2027-rancang-perbelanjaan-elak-pembaziran/",
    "sumber": "rtm",
@@ -13592,22 +13651,6 @@
    "masa": "2026-12-16T13:15:24Z",
    "ringkasan": "",
    "sebab": "siaran promosi atau buletin"
-  },
-  {
-   "tajuk": "Five-star Hoe Yean breaks 1,500m record at Asean University Games",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2hEclBsNEhubEhDR2tBZEJ6dGoydTlHRG92QVdOWFVIX3JrVTgxMVVuZEcycGRveG1yaGR6eUpzMnZYQmpNcHN2OXRNZUJqaVhmcTU1NmMwdUNrak5FczY0dFVtNnNHRDJqald6Qk1qX1RDNXU3ekpqMks3NHZhRnFnSHFQVUFhY0FKcWdhanN2Q1ZOdXIyRVBtZVA2SUVLWXN3ZVdWeW04WkZTUENyNXEwdWXSAboBQVVfeXFMTXpXOFBhOEF2S2wxM2hRNDI1MFhiWWtOVlMyRXV2YUwzS2U5bGVaSVJPMXA5SDdHZDY3VUVtWmRzV1BTNW5MZTIxenpXdE9peWpYT1ZpR3UtOV9jYzl5dUtGWW5IWUo3QmpzcVg5NG80MXNYWi1jaVNBRnBTQWtyMl9XcmpqU01jUmZQeUxXRldWYTJ6YVNLM1N6SXEyejJ5WVUzX1p0eG9mWTJYMXZiZjIydTV5ajVWZFB3?oc=5",
-   "sumber": "nst",
-   "masa": "2026-12-16T10:37:51Z",
-   "ringkasan": "",
-   "sebab": "sukan"
-  },
-  {
-   "tajuk": "PNM jadi tumpuan musim cuti sekolah, kurangkan masa skrin anak",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmhMbjBMR2hUUGlDNWZQMUVyd0hubGNDRFQ0TmVFVm0yeW5feWxHb2U4eXRRZGV4YlRucEVORFgzWGM2czd5VTRZVGxWSEtYRjVkY3JLeDhpOXJvYjhYbnVPZ3lpUjJ1UkVSSzdKTDdRdFlvaDZ3UUk2dW9OSnA3QXJENTBqSXFZVWEwbHZPX3VubDVrY3RCb0I3MjE2ZWROcDhUTm1rLVVjc0Zya0lNZWZB0gG3AUFVX3lxTFB4eXI5RnZ4VFVOMTJ4S3pFZjFTZTNMVHdfc0c1TkJiMU1yclZyUmNLeWtXR214NEhhVDJyQkJfRVhuaFdJelJsSkZkejJXRnlnWTlQYkxvd3laczl1X21qWTNQdklIM2V0SS1nTFcycmRNYkZVdUlWOUJrVmZhblJFRDlGMU8xMDR3dWN0blVQak4xMWg0Q3pSbzVXUW5RTVphYkpwVXdXemRWcFZjdmVmVkNKMGR1QQ?oc=5",
-   "sumber": "hmetro",
-   "masa": "2026-12-16T10:37:28Z",
-   "ringkasan": "",
-   "sebab": "hanya menyebut cuti sekolah"
   }
  ]
 }
