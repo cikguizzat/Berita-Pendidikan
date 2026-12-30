@@ -1,9 +1,11 @@
 {
- "dikemaskini": "2026-12-30T03:41:20Z",
+ "dikemaskini": "2026-12-30T04:41:17Z",
  "suapan": {
-  "berjaya": 71,
+  "berjaya": 69,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News KPT 2",
+   "Google News Utusan Malaysia 1"
   ]
  },
  "sumber": [
@@ -109,7 +111,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 406
+   "bil": 408
   },
   {
    "bulan": "2026-11",
@@ -119,9 +121,9 @@
  "isu": [
   "f4516ec85b65",
   "f80621c5ad3b",
+  "2f75442041ae",
   "2c219d6ddfda",
-  "db9125f17e72",
-  "32db1ff548d0"
+  "db9125f17e72"
  ],
  "jejak": [
   {
@@ -521,23 +523,41 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 31,
+   "laporan": 34,
    "portal": 10,
    "hari": [
     {
      "tarikh": "2026-12-30",
      "peristiwa": [
       {
-       "tajuk": "Pendaftaran 73,500 murid 6 tahun masuk Tahun Satu asas persediaan KPM laksana kemasukan wajib 2029",
-       "url": "https://www.bharian.com.my/berita/nasional/2026/12/1781767/pendaftaran-73500-murid-6-tahun-masuk-tahun-satu-asas-persediaan-kpm",
-       "sumber": "bharian",
+       "tajuk": "Pendaftaran 73,500 murid enam tahun bantu KPM rancang kemasukan wajib 2029",
+       "url": "https://www.sinarharian.com.my/article/810497/berita/nasional/pendaftaran-73500-murid-enam-tahun-bantu-kpm-rancang-kemasukan-wajib-2029",
+       "sumber": "sinar",
        "bahasa": "ms",
        "lain": [
         {
-         "tajuk": "Pendaftaran 73,500 murid enam tahun bantu KPM rancang kemasukan wajib 2029",
-         "url": "https://www.sinarharian.com.my/article/810497/berita/nasional/pendaftaran-73500-murid-enam-tahun-bantu-kpm-rancang-kemasukan-wajib-2029",
-         "sumber": "sinar",
+         "tajuk": "Pendaftaran 73,500 murid 6 tahun masuk Tahun Satu asas persediaan KPM laksana kemasukan wajib 2029",
+         "url": "https://www.bharian.com.my/berita/nasional/2026/12/1781767/pendaftaran-73500-murid-6-tahun-masuk-tahun-satu-asas-persediaan-kpm",
+         "sumber": "bharian",
          "bahasa": "ms"
+        },
+        {
+         "tajuk": "MOE prepares for mandatory six-year-olds Year One entry in 2029",
+         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHZxQTNGTHA4b0pFRjRaY3hwaFBMZEJmNjFyWC00dWwzZTFSUmtrRG9YZnlhR1J4SS0zX0Q2UUN3cUtyb2kzMmtXelFiRUZYZDN4XzI4NkxOS1VMOVk0bjd5QkZnNDNDUDBuRU5QekNNNHBWc3hhMUR1eFc0ZTIyTnpmX2Q1a0tZU0tud01wNmtjU0t5dmZ5WmdJcE9XNEstdnNfbUVnMDhsbkNVRy1pUjRLaw?oc=5",
+         "sumber": "thestar",
+         "bahasa": "en"
+        },
+        {
+         "tajuk": "Six-year-olds in Year One: Same syllabus as seven-year-olds, no separate classes, says education DG",
+         "url": "https://www.malaymail.com/news/malaysia/2026/12/30/six-year-olds-in-year-one-same-syllabus-as-seven-year-olds-no-separate-classes-says-education-dg/248930",
+         "sumber": "malaymail",
+         "bahasa": "en"
+        },
+        {
+         "tajuk": "MOE prepares for mandatory 6-year-olds Year One entry in 2029",
+         "url": "https://www.nst.com.my/news/nation/2026/12/1609012/moe-prepares-mandatory-6-year-olds-year-one-entry-2029",
+         "sumber": "nst",
+         "bahasa": "en"
         }
        ]
       }
@@ -1062,6 +1082,55 @@
  ],
  "berita": [
   {
+   "id": "ed5e42e6c92f",
+   "tajuk": "MOE prepares for mandatory 6-year-olds Year One entry in 2029",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1609012/moe-prepares-mandatory-6-year-olds-year-one-entry-2029",
+   "sumber": "nst",
+   "masa": "2026-12-30T04:29:12Z",
+   "ringkasan": "PUTRAJAYA: Some 73,500 children have registered for Year One in the 2027 academic session, providing the Education Ministry (MOE) with a basis to prepare for mandatory school enrolment in 2029.",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "2f75442041ae"
+  },
+  {
+   "id": "051580217bd7",
+   "tajuk": "Six-year-olds in Year One: Same syllabus as seven-year-olds, no separate classes, says education DG",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/30/six-year-olds-in-year-one-same-syllabus-as-seven-year-olds-no-separate-classes-says-education-dg/248930",
+   "sumber": "malaymail",
+   "masa": "2026-12-30T04:06:00Z",
+   "ringkasan": "PUTRAJAYA, Dec 30 — The registration of approximately 73,500 six-year-old children for Year One for the 2027 academic session serves as a basis for the Ministry of Education (MOE) to prepare for the implementation of…",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "2f75442041ae"
+  },
+  {
+   "id": "ef2c96e52092",
+   "tajuk": "MOE prepares for mandatory six-year-olds Year One entry in 2029",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHZxQTNGTHA4b0pFRjRaY3hwaFBMZEJmNjFyWC00dWwzZTFSUmtrRG9YZnlhR1J4SS0zX0Q2UUN3cUtyb2kzMmtXelFiRUZYZDN4XzI4NkxOS1VMOVk0bjd5QkZnNDNDUDBuRU5QekNNNHBWc3hhMUR1eFc0ZTIyTnpmX2Q1a0tZU0tud01wNmtjU0t5dmZ5WmdJcE9XNEstdnNfbUVnMDhsbkNVRy1pUjRLaw?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-30T04:05:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
+   "kumpulan": "2f75442041ae"
+  },
+  {
    "id": "c5163d242371",
    "tajuk": "Pendaftaran 73,500 murid 6 tahun masuk Tahun Satu asas persediaan KPM laksana kemasukan wajib 2029",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1781767/pendaftaran-73500-murid-6-tahun-masuk-tahun-satu-asas-persediaan-kpm",
@@ -1077,8 +1146,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "c5163d242371"
+   "kumpulan": "2f75442041ae"
   },
   {
    "id": "5a824461830b",
@@ -1114,7 +1182,23 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c5163d242371"
+   "utama": true,
+   "kumpulan": "2f75442041ae"
+  },
+  {
+   "id": "5def2d5f132a",
+   "tajuk": "Menteri KPT baharu didesak segera mansuhkan AUKU",
+   "url": "https://www.utusan.com.my/nasional/2026/12/menteri-kpt-baharu-didesak-segera-mansuhkan-auku/",
+   "sumber": "utusan",
+   "masa": "2026-12-30T03:14:07Z",
+   "ringkasan": "Datuk Lukanisman Awang Sauni supaya segera memansuhkan Akta Universiti dan Universiti Kolej 1971 (AUKU) yang dalam proses pindaan.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false
   },
   {
    "id": "126608d978b3",
@@ -1329,6 +1413,20 @@
    "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "c09a57677d12"
+  },
+  {
+   "id": "de6dc482ff7f",
+   "tajuk": "Kerajaan cari mekanisme khusus bantu sekolah pondok, tahfiz terjejas banjir",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeVJnYTcwUXVhNDJibUR1bXNFNDA4VGZkSGlCMnZGeEdXeU5ZNWE1SjEtbWd5TlZENnB3QWlzRVdCX3ZZNUpWcEVFVHdjTTdwUlRpRDQ2LUZTVWdlU3oyR2g1RXM0dmVQM1Y3R2NrSDZZYXJDOElCcWU2dDFPZkJKYkx3RW1CMFU?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-29T15:03:36Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "ebe4e6803d74",
