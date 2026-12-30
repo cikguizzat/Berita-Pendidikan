@@ -1,11 +1,10 @@
 {
- "dikemaskini": "2026-12-30T13:41:21Z",
+ "dikemaskini": "2026-12-30T14:41:18Z",
  "suapan": {
-  "berjaya": 69,
+  "berjaya": 70,
   "gagal": [
    "Laman KPM",
-   "Google News Utusan Malaysia 1",
-   "Google News Utusan Malaysia 2"
+   "Google News Berita RTM 1"
   ]
  },
  "sumber": [
@@ -11948,6 +11947,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Pelajar Tingkatan Satu maut rempuh SUV buat pusingan U",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454834/pelajar-tingkatan-satu-maut-rempuh-suv-buat-pusingan-u",
+   "sumber": "hmetro",
+   "masa": "2026-12-30T14:21:45Z",
+   "ringkasan": "Muar: Seorang pelajar lelaki Tingkatan Satu maut selepas motosikal ditunggangnya merempuh kenderaan utiliti sukan (SUV) yang membuat pusingan U di Jalan Muar-Yong Peng, Batu 18, Ayer Hitam, dekat sini, hari ini.",
+   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan",
+   "hiburan": false
+  },
   {
    "tajuk": "‘Saya rindu kawan-kawan di sekolah’",
    "url": "https://www.kosmo.com.my/2026/12/30/saya-rindu-kawan-kawan-di-sekolah/",
