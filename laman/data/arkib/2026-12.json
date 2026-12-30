@@ -2,6 +2,62 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "126608d978b3",
+   "tajuk": "Philippine Police press hazing charges after death of university student",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMWhSa2ZpZVZsN1pneF9jeS1kZWdfMW1YcWo2bDd2UnN6ZTRVellDSE1ERVBMQnRiMElwaHFPMnBlSjF6UjZYRVRJU2ZEZVBUdXdGMEdSWVAxRmVUa0VnUXZINzZ1YjJoZl9fMHhfY3NkMUtPR1E1ZEY3Vld1RlJPZWg3SUhYRDEzbkV3bXFOMTljMFZOZzZObEFpVkZ1VkgwTlBiTnN3LWNJeW1YMmVkZU1SYTRGUHlKX0h4ZmRyUktrYmxyQ1ZJdnBXWl9oazNR?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-30T02:56:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian"
+  },
+  {
+   "id": "c99a54e27ba9",
+   "tajuk": "Baju sekolah serendah RM2, RM5 tarik perhatian pembeli di Jempol",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeFhiVW5TdE9LQnU4Wk8wYzE4SnNXS3R1WnRVLUxnV19aUkdyb3pKOXhPdlNfTFZSNVVlcWxib1UwREZXY3F4YVBNaFJpaGdiSzI3aE9EcVE2VXlSYlVudHp4ak1lLWFUS3BGLTR5V3F6YVJlYlJYSlN6Yzl4RGk1UTFSNmJDeFU2NkdpWHJnTXdFeHNFbkR3Z3JTbEdBbHFJeWJzTVUxdVNDQQ?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-30T02:50:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "8aa738240099",
+   "tajuk": "Tip mudah persiapkan diri sebelum kembali ke sekolah",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd1JXcGZfMHZKNlRaM19WSWJVZUYwSmZuQm1kS21tZVptX2V5NTZMTHk4TGJnbXJWRFFITDFPc0ZUbXNGLTV4SVN1eG5xdC1XZS15Wm5aeEt5Zlh5SWpBM1hNcHRRNTRjWmZoVXdoYm1odERQQlFOeGMwU0ZVMXZqVlBSMHlLWENTQ0oyODFTXzJYUjA3WTNGcWMtNm8yalZCQXA5S3lHZTF6eGhIUlZDWlhRZWZXbXBPTE4tVTVB0gFoQVVfeXFMTTk0dVRETlg0TkV4Q215cTZSR3hHa2FGTFZxQTNhLV96elZMTXoweG1rNzJ0UmlyN0U4a200MDVzbEFPNWlJeTd4eXVZbzNyQmtnbUpQNGlWZUZwYVJvZlNzMHMwWkU3ZHI?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-30T02:37:38Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "d128b47412c8",
+   "tajuk": "Throwback gelagat pelajar SMK Bandar Baru Ampang",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORzJYV3R3ODFyc0VSZzJNN2JYYU9LWHJpZEpJN0ktMEVUWmtkWk13M1JOcjlCUUNYT3FVaGxIUVZhdF9xR1JwMmlSc2NRcWJrM3h0SG1HaTlhTmU0dGxkbjVnYzQySVg0R1BsRnFuRnhuZ3B3NEh3XzM5Q0ZfanBGcUpRQnlyU1M0WXI4TlBLaWFZazhvZmFQMHRYRndYOVVmS2tUTnpzQlRSSmxKaEFwRWtreElKQWVK0gFoQVVfeXFMUDVPTVk1X3N2R2x0NUdTNzZ5WWEtb2dzTkpLLU92WVRXV0Y1dWVfT0FVaWxhQmZKd1o2X01Hd3NZSjU0SGZqU254Zy1keTBOcm55NW9JZXlRSTN0eDA5SEFIVVh2MkI1bkI?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-30T02:32:30Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "e70ac60040a9",
    "tajuk": "Zambry bows out as higher education minister, wishes successor Lukanisman well",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/30/zambry-bows-out-as-higher-education-minister-wishes-successor-lukanisman-well/248918",
@@ -37,6 +93,20 @@
    "kumpulan": "20f39a447052"
   },
   {
+   "id": "0a14101b28c4",
+   "tajuk": "Yayasan MR D.I.Y. fokus pendidikan, kesihatan komuniti",
+   "url": "https://www.kosmo.com.my/2026/12/30/yayasan-mr-d-i-y-fokus-pendidikan-kesihatan-komuniti/",
+   "sumber": "kosmo",
+   "masa": "2026-12-30T02:00:22Z",
+   "ringkasan": "PETALING JAYA – Yayasan MR D.I.Y. menyumbang RM500,000 kepada lapan organisasi kesihatan bagi membiayai penjagaan pesakit, pendidikan dan penyelidikan berkaitan kanser dan penyakit jantung pada tahun ini.",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "382e99cf3511",
    "tajuk": "Kanser tulang tahap 4, impian Nur Fatihah duduki SPM tahun ini terkubur",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1781592/kanser-tulang-tahap-4-impian-nur-fatihah-duduki-spm-tahun-ini",
@@ -52,6 +122,21 @@
    "isi_sokong": false,
    "lokasi": "my",
    "kumpulan": "20f39a447052"
+  },
+  {
+   "id": "88f9b5f047a4",
+   "tajuk": "20,344 murid daftar Tahun Satu, 3,404 kohort enam tahun di Negeri Sembilan",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUNSVGpUMDVHU18wXzJySDRDeTY2Vm9idF9USVpramtqSHBNRkx0RXJnekhCWFRjT1JKTGZGYldRVnpBLV95OTNVSEU4aEY5T3ZnZFlqSnRuYUtna1BpNHBoRGY1Vk1XdGZoZ01vOHIyM0lsZzd0WFl5WDNWcjVKVkxKend4Nk9aWlc5WTlXRk9BNFJRWXROanc2NzRIM2tnVzRid0U2MXBKa0xQXzV4NnMyeGNad0JVSjNHRXIxWHdCLWR5VElXSkU3QW00RzTSAWhBVV95cUxQX3Qza2tVeUhsLTNhLUxwM2M4RG5nRmUwNFFCWDktSGhXYXlCNDAzUG1jR2hSQUtWam9hdFBPaFYxU2czQ1ZSdU5tS3V4b3NRYUFnYzVfUXZtVzF3TW1LUWhYSjItcFlTag?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-30T01:54:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "88f9b5f047a4"
   },
   {
    "id": "eefd000b9fb9",
@@ -265,8 +350,7 @@
    "kategori": [
     "murid"
    ],
-   "jenis": "berita",
-   "kumpulan": "45ff0076a502"
+   "jenis": "berita"
   },
   {
    "id": "9d8c0061e0be",
@@ -392,7 +476,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "88f9b5f047a4"
   },
   {
    "id": "7031e9427338",
@@ -442,8 +527,7 @@
     "murid"
    ],
    "jenis": "berita",
-   "utama": true,
-   "kumpulan": "45ff0076a502"
+   "kumpulan": "88f9b5f047a4"
   },
   {
    "id": "eff5e8ccf87b",
@@ -495,8 +579,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "8538159d0242"
+   "kumpulan": "ced87f8d2474"
   },
   {
    "id": "924b74f2e80a",
@@ -616,7 +699,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "8538159d0242"
+   "kumpulan": "ced87f8d2474"
   },
   {
    "id": "c09a57677d12",
@@ -878,6 +961,19 @@
    "kumpulan": "f4516ec85b65"
   },
   {
+   "id": "c90bc1382a69",
+   "tajuk": "Cabaran guru pendidikan khas cetus idea iREADY, kini raih pengiktirafan antarabangsa",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObmVtc0xrOVEtZzQwOUE2aUJwTXI3WS0xVzgyMDRfWW9XMldIZVVWajJ5QVNMenRVbEJTcEdBVE5saFhZZVJSYl9oMVRPWldVYzVNdVZtdGNXZ1NKemdkaUR4QTludWVWV243YWkzSUJWYXQycEpZVGpqVXRMbVpXUzVqd0ZJOHlXeFRscXdGQTRHOTh4SFRrcGprcmRjWExJMUVSMWJEbW5uRS04UFVuZl9pRGFuR1RTb0JKMFhEZ1g1OXAtUTlqV0c1YVUtdl9fX2tuRWhpQ1J3YjZhSnk5WENJdVpOWGvSAWhBVV95cUxPWE5jT25LSkFVejhlQXYzblcxQk83VUE3YzVjNFlyUXkyRHNFUnMtcFlaVUpIb25EVG1LaHNOaUJsZ0pVbHJuUmxaUHRkeEVKbWlpZndQcjNCUThRZ2RldlZBS3FTLXIyRQ?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-29T02:57:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "ab1570a689db",
    "tajuk": "Rombakan kecil Kabinet: Zambry gugur, Lukanisman dilantik Menteri Pendidikan Tinggi",
    "url": "https://www.kosmo.com.my/2026/12/29/rombakan-kecil-kabinet-zambry-gugur-lukanisman-dilantik-menteri-pendidikan-tinggi/",
@@ -895,9 +991,9 @@
    "kumpulan": "f4516ec85b65"
   },
   {
-   "id": "a898ab948dc7",
+   "id": "e0197460f495",
    "tajuk": "Zambry digugurkan, Lukanisman ambil alih Menteri KPT",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3kwT0ZwUkVnQmZLMjRVVEdzRkVkV3RNQ0lkMXhRb1B6M1cwcE80Z0tKb2I3WDV1cGhuSjYtX3pWSDlfWlRobHVFQkpNOURNWTIyQ214bHFNSExwZHJOcmtYNFNQVHo1Sk5TTlVLUEFZQVhna0ZidExuWThOM0hQbzFSdnVVdTlfOHdjdldmbUc3WldQWmgzaXFScW1tUklGYXB1ZTZ5YlUzRUxNcW5aR0d2Y9IBXEFVX3lxTE9pVC02LVFJUlhON3BZWE9KVDhaSzBTZzJEUUlzZHN5ZlRKb2J1a09uSXJDbVZBVWdWeTlVTDBZZXRuTUpHcTVyQU1ydjEwQk9kcXR5aFh6OHNXS2Ez?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUtXa2VVaTR6UGZIWW1WOW4yd1JFdXVvTEY1azdDWnJDdkVKanRCTjdyWFMwZFlqS0VWZnlxSEFydTlFQzltQUpHNzZqN2lYeldRcGJTaFJ3b2czazZnekg5NkZRU1ctaGNUdUMwblpDbXJJdmx0bFBoQ29mX0hCQzl4cExWSE9TdzBoU0h4MzlhTk4tcExSRHRpR0FRUE02MlpPcWZFNHNGRzM2aW9XZmxralIwQnN5RDl1cl9WZU9tQWx60gFcQVVfeXFMT2lULTYtUUlSWE43cFlYT0pUOFpLMFNnMkRRSXNkc3lmVEpvYnVrT25JckNtVkFVZ1Z5OVVMMFlldG5NSkdxNXJBTXJ2MTBCT2RxdHloWHo4c1dLYTM?oc=5",
    "sumber": "sinar",
    "masa": "2026-12-29T02:34:00Z",
    "ringkasan": "",
