@@ -2,6 +2,22 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "1d612bc90463",
+   "tajuk": "Rahmah sales help parents save on school essentials",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1609052/rahmah-sales-help-parents-save-school-essentials",
+   "sumber": "nst",
+   "masa": "2026-12-30T05:50:26Z",
+   "ringkasan": "GOPENG: Ahead of the new school term on Jan 4, the Madani Rahmah Sales Programme Back-to-School initiative is among the preferred options for parents seeking reasonably priced school essentials for their children.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "076d03957a95",
    "tajuk": "Pendaftaran 73,500 murid enam tahun bantu KPM rancang kemasukan 2029",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/pendaftaran-73500-murid-enam-tahun-bantu-kpm-rancang-kemasukan-2029/",
@@ -82,6 +98,24 @@
    "bahasa": "en",
    "kategori": [
     "kementerian"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "2f75442041ae"
+  },
+  {
+   "id": "3d5f9bf081f0",
+   "tajuk": "Pendaftaran 73,500 murid enam tahun jadi panduan KPM",
+   "url": "https://www.utusan.com.my/nasional/2026/12/pendaftaran-73500-murid-enam-tahun-bantu-kpm-rancang-kemasukan-wajib-2029/",
+   "sumber": "utusan",
+   "masa": "2026-12-30T04:24:37Z",
+   "ringkasan": "PUTRAJAYA: Pendaftaran kira-kira 73,500 kanak-kanak berusia enam tahun ke tahun satu bagi sesi persekolahan 2027 menjadi panduan kepada Kementerian Pendidikan (KPM) dalam membuat persediaan ke arah pelaksanaan kemasukan…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid"
    ],
    "jenis": "berita",
    "disemak": true,
@@ -174,6 +208,24 @@
    "isi_sokong": true,
    "lokasi": "my",
    "utama": true,
+   "kumpulan": "2f75442041ae"
+  },
+  {
+   "id": "da25b710a7b1",
+   "tajuk": "Pendaftaran 73,500 murid enam tahun jadi panduan kepada KPM",
+   "url": "https://www.sinarharian.com.my/article/810497/berita/nasional/pendaftaran-73500-murid-enam-tahun-jadi-panduan-kepada-kpm",
+   "sumber": "sinar",
+   "masa": "2026-12-30T03:23:00Z",
+   "ringkasan": "PUTRAJAYA - [ DIKEMAS KINI ] Pendaftaran kira-kira 73,500 kanak-kanak berusia enam tahun ke tahun satu bagi sesi persekolahan 2027 menjadi panduan kepada Kementerian Pendidikan (KPM) dalam membuat persediaan ke arah…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
    "kumpulan": "2f75442041ae"
   },
   {
