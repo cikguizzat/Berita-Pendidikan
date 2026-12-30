@@ -1,10 +1,10 @@
 {
- "dikemaskini": "2026-12-29T23:41:18Z",
+ "dikemaskini": "2026-12-30T00:41:20Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
    "Laman KPM",
-   "Google News Sinar Harian 2"
+   "Google News Harian Metro 1"
   ]
  },
  "sumber": [
@@ -110,7 +110,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 396
+   "bil": 397
   },
   {
    "bulan": "2026-11",
@@ -1024,6 +1024,19 @@
   }
  ],
  "berita": [
+  {
+   "id": "30094eab6960",
+   "tajuk": "Schools to set dates for aid",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeFp0TVE2MWd2d1ZBbFl0R055QWNnZWtpNExtOXpwNmp0RGZ3eTE2b0NFRURkY2NaVDd3cUpib21yVHdDelZWSlp6UVByNl9Ma1RNSjMxcThhT2lLRFVEZ2VhWGVhSTRvSm03VmlHQjM4SzdPMzVHOE9UTWpXeDVCUHVYUEI?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-30T00:21:16Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "b9156ec13589",
    "tajuk": "Sekolah di Terengganu dibuka 4 Januari walaupun banjir",
@@ -10994,6 +11007,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Badminton: Kejutan! Juara dunia tiga kali tewas di tangan pelajar sekolah ranking ke-235 dunia",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcVNJVEduTWlNRFd6TDVQMDJTWUg4NloxR18yZE5TcW5hT0ZXejN2V3dfT2xhQkN3U2YyWEcwS2VDLWVBUzBral92dDhJOUxSX0pZYkJsUVg4NjVZZDYyeW9pQXh3X045d0dSc3l6VHFGQ0ZoVndiNlE4cm50R1lnRUJROURjbjhJUHpObGFmYllwNm1jaFphZlA1ZHlZZ3RvY3otbUxHODFSNjNCWTZSUG5aQnpHc1RpejNDQWhxUDFSOEhycm9Ob004b05xeGZCd1NFOW9vOA?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-30T00:30:00Z",
+   "ringkasan": "",
+   "sebab": "sukan",
+   "hiburan": false
+  },
   {
    "tajuk": "Hektar REIT unitholders seek to replace manager over falling payouts, school lease suit",
    "url": "https://www.nst.com.my/business/corporate/2026/12/1608633/hektar-reit-unitholders-seek-replace-manager-over-falling",
