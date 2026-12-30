@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-30T15:09:02Z",
+ "dikemaskini": "2026-12-30T15:11:07Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 424
+   "bil": 425
   },
   {
    "bulan": "2026-11",
@@ -1276,6 +1276,19 @@
    "lokasi": "my",
    "utama": true,
    "kumpulan": "405a93388095"
+  },
+  {
+   "id": "56705848dc46",
+   "tajuk": "PERSEDIAAN SEKOLAH 2027: RANCANG PERBELANJAAN, ELAK PEMBAZIRAN!",
+   "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/persediaan-sekolah-2027-rancang-perbelanjaan-elak-pembaziran/",
+   "sumber": "rtm",
+   "masa": "2026-12-30T08:34:14Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "9bad98a154a9",
@@ -11808,6 +11821,15 @@
  ],
  "ditolak": [
   {
+   "tajuk": "Form One student killed after motorcycle crashes into SUV making U-turn",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1609362/form-one-student-killed-after-motorcycle-crashes-suv-making-u-turn",
+   "sumber": "nst",
+   "masa": "2026-12-30T15:09:36Z",
+   "ringkasan": "MUAR: A Form One student was killed after the motorcycle he was riding crashed into a sport utility vehicle (SUV) making a U-turn along Jalan Muar-Yong Peng near Ayer Hitam today.",
+   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan",
+   "hiburan": false
+  },
+  {
    "tajuk": "Pelajar Tingkatan Satu maut rempuh SUV buat pusingan U",
    "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454834/pelajar-tingkatan-satu-maut-rempuh-suv-buat-pusingan-u",
    "sumber": "hmetro",
@@ -11856,15 +11878,6 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my"
-  },
-  {
-   "tajuk": "PERSEDIAAN SEKOLAH 2027: RANCANG PERBELANJAAN, ELAK PEMBAZIRAN!",
-   "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/persediaan-sekolah-2027-rancang-perbelanjaan-elak-pembaziran/",
-   "sumber": "rtm",
-   "masa": "2026-12-30T08:34:14Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan",
-   "hiburan": false
   },
   {
    "tajuk": "Mahkamah Tinggi tolak rayuan bekas anggota polis kes persetubuhan luar tabii, cabul 2 pelajar kolej",
