@@ -2,6 +2,58 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "e70ac60040a9",
+   "tajuk": "Zambry bows out as higher education minister, wishes successor Lukanisman well",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/30/zambry-bows-out-as-higher-education-minister-wishes-successor-lukanisman-well/248918",
+   "sumber": "malaymail",
+   "masa": "2026-12-30T02:23:00Z",
+   "ringkasan": "KUALA LUMPUR, Dec 30 — Former Higher Education Minister Datuk Seri Zambry Abd Kadir has thanked Prime Minister Datuk Seri Anwar Ibrahim for the trust placed in him to serve in the Cabinet for almost four years.",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "20f39a447052",
+   "tajuk": "Nur Fatihah tangguh duduki SPM akibat kanser tulang, rindu kawan-kawan di sekolah",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454561/nur-fatihah-tangguh-duduki-spm-akibat-kanser-tulang-rindu-kawan-kawan-di",
+   "sumber": "hmetro",
+   "masa": "2026-12-30T02:21:58Z",
+   "ringkasan": "Kuala Kedah: “Saya rindu dengan kawan-kawan di sekolah kerana saya sepatutnya menduduki peperiksaan Sijil Pelajaran Malaysia (SPM) bersama mereka tahun ini, tetapi terpaksa ditangguhkan selepas disahkan menghidap kanser…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "20f39a447052"
+  },
+  {
+   "id": "382e99cf3511",
+   "tajuk": "Kanser tulang tahap 4, impian Nur Fatihah duduki SPM tahun ini terkubur",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1781592/kanser-tulang-tahap-4-impian-nur-fatihah-duduki-spm-tahun-ini",
+   "sumber": "bharian",
+   "masa": "2026-12-30T01:54:47Z",
+   "ringkasan": "KUALA KEDAH: \"Saya rindu dengan kawan-kawan di sekolah kerana saya sepatutnya menduduki peperiksaan Sijil Pelajaran Malaysia (SPM) bersama mereka tahun ini, tetapi terpaksa ditangguhkan selepas disahkan menghidap kanser…",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "20f39a447052"
+  },
+  {
    "id": "eefd000b9fb9",
    "tajuk": "80 mahasiswa rentas tasik tiga jam, santuni 130 anak Orang Asli di Royal Belum",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV2w2eUk0ZzJDSlV2OWdzVFNQeU1jblI4M0I5NlhkcVhmQ1FVMFNaQ3BlY3ZfNnEzZDRfYjRNejJSUVoyUkQwbWRaT1M4Qm4wa2xzZUZkaVRVWnh4TDVyTlZxTjR2Vkpfdm9kVzVYQVJlRGlYODMzTVNXMjFESGxoaEVlSF9YV0xTMlRUWGp0amxxTkFPZXBDVW1oS0dJMG9vT0Nlb0h4WHMzMVVzdUw3RFJIejh2U2FvLXhiVA?oc=5",
@@ -15,17 +67,19 @@
    "jenis": "berita"
   },
   {
-   "id": "d8ce22fd1e30",
+   "id": "b49408b8985c",
    "tajuk": "Persiapan sekolah bukan sekadar kelengkapan",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzlCZkJkOC1YaVlURzFodmxNU2ZTOXRueXIwMktYTjF6MEI4NTlpS3U4cGxsTzlpUEp3QUltTVJUY1BHTHZUWlZ0LXpjRFdjakc0dzFRTVNiakR3cjdRdGNiUDVXVllOdmtqT0Jaemx0eGtfS2tNc2VXRXcxTzZxenpRWXhYOFNQRUNBRnhjRFVYdWxJWTBn?oc=5",
+   "url": "https://www.utusan.com.my/rencana/forum/2026/12/persiapan-sekolah-bukan-sekadar-kelengkapan/",
    "sumber": "utusan",
-   "masa": "2026-12-30T01:00:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-30T01:00:24Z",
+   "ringkasan": "Bantuan Awal Persekolahan (BAP) yang disediakan kerajaan merupakan antara usaha membantu ibu bapa.",
    "bahasa": "ms",
    "kategori": [
     "sekolah"
    ],
    "jenis": "rencana",
+   "disemak": true,
+   "isi_sokong": true,
    "seksyen_rencana": "bahagian rencana"
   },
   {
@@ -2422,7 +2476,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "30581b89dcfe"
   },
   {
    "id": "4c0fc32066f7",
