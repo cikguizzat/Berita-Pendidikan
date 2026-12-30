@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-30T11:41:19Z",
+ "dikemaskini": "2026-12-30T12:41:20Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 423
+   "bil": 425
   },
   {
    "bulan": "2026-11",
@@ -120,8 +120,8 @@
   "2f75442041ae",
   "f4516ec85b65",
   "f80621c5ad3b",
-  "db9125f17e72",
-  "2c219d6ddfda"
+  "2c219d6ddfda",
+  "52a35798fe5e"
  ],
  "jejak": [
   {
@@ -1130,6 +1130,37 @@
  ],
  "berita": [
   {
+   "id": "1ccd1c4d4aeb",
+   "tajuk": "Banjir: Penduduk Rantau Panjang buat persiapan persekolahan lebih awal",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/banjir-penduduk-rantau-panjang-buat-persiapan-persekolahan-lebih-awal/",
+   "sumber": "rtm",
+   "masa": "2026-12-30T12:04:56Z",
+   "ringkasan": "PASIR MAS, 30 Disember – Pengalaman berdepan banjir hampir setiap tahun mendorong penduduk di sekitar Rantau Panjang membuat persiapan awal bagi memastikan kelengkapan persekolahan anak-anak tidak terjejas menjelang…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "1066bf7f6b0e",
+   "tajuk": "Pertama kali ulang kaji SPM di PPS",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PcWpUTUNLMi14T3hyV3R1R1RrMFJRNnJVb3RTYnN1R3h0aEp4Mi14MGJVcGZRRDNjZ09wbmtZVWh6LXZTMjBvVWtSLUJmRXAyZU1qYldWdHpQT1JheDBKd2xmN3pGazJUVWIyX2NUYmNlbXh0TThmSkF4NA?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-30T11:45:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "ebe4e6803d74"
+  },
+  {
    "id": "ea13967abadb",
    "tajuk": "AWANI Borneo [30/12/2026] – Pendaftaran 73,500 murid enam tahun bantu KPM rancang kemasukan wajib 2029 | DBKK lupus 16,313 tan sampah dari perairan Kota Kinabalu | Tuntutan Filipina ke atas Sabah hanya modal kempen politik",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQkxHMjM3QmVMOFpTSTZzRHR0eHlEdUx6NkZQUEhNRjIxbDZ4UDh5d3hFN0xNTW9WTFlMMWJqcDFRQVBIOGVPSTFJc2dzcy1oRkJUSWE2cGVvZmphU1lVNWdnQ3ZHcnpIYXhjdnFpMjYtUmdCQjR5UzZQbmhhdmE0ZGctRUtMX2J2WjVDcjJJWnpGRzcxLTdvWlR1NlNjeTVnT25ObHFUZy1VclhINm1jVDA0MExXc1dZMVdMY2V0WlVZaF81cmNpVmF5dnlkcFZoUUpoMjQ0NTlQTEdvRHhKRHJYMTBPTDQ?oc=5",
@@ -1915,7 +1946,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "ebe4e6803d74"
   },
   {
    "id": "aca5ea85df85",
@@ -2025,8 +2058,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my",
-   "kumpulan": "db9125f17e72"
+   "lokasi": "my"
   },
   {
    "id": "1dde746bb359",
