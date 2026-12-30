@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-30T11:07:09Z",
+ "dikemaskini": "2026-12-30T11:41:19Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 421
+   "bil": 423
   },
   {
    "bulan": "2026-11",
@@ -521,7 +521,7 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 39,
+   "laporan": 40,
    "portal": 10,
    "hari": [
     {
@@ -576,6 +576,13 @@
          "bahasa": "ms"
         }
        ]
+      },
+      {
+       "tajuk": "AWANI Borneo [30/12/2026] – Pendaftaran 73,500 murid enam tahun bantu KPM rancang kemasukan wajib 2029 | DBKK lupus 16,313 tan sampah dari perairan Kota Kinabalu | Tuntutan Filipina ke atas Sabah hanya modal kempen politik",
+       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQkxHMjM3QmVMOFpTSTZzRHR0eHlEdUx6NkZQUEhNRjIxbDZ4UDh5d3hFN0xNTW9WTFlMMWJqcDFRQVBIOGVPSTFJc2dzcy1oRkJUSWE2cGVvZmphU1lVNWdnQ3ZHcnpIYXhjdnFpMjYtUmdCQjR5UzZQbmhhdmE0ZGctRUtMX2J2WjVDcjJJWnpGRzcxLTdvWlR1NlNjeTVnT25ObHFUZy1VclhINm1jVDA0MExXc1dZMVdMY2V0WlVZaF81cmNpVmF5dnlkcFZoUUpoMjQ0NTlQTEdvRHhKRHJYMTBPTDQ?oc=5",
+       "sumber": "awani",
+       "bahasa": "ms",
+       "lain": []
       }
      ],
      "lagi": 0
@@ -1122,6 +1129,33 @@
   }
  ],
  "berita": [
+  {
+   "id": "ea13967abadb",
+   "tajuk": "AWANI Borneo [30/12/2026] – Pendaftaran 73,500 murid enam tahun bantu KPM rancang kemasukan wajib 2029 | DBKK lupus 16,313 tan sampah dari perairan Kota Kinabalu | Tuntutan Filipina ke atas Sabah hanya modal kempen politik",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQkxHMjM3QmVMOFpTSTZzRHR0eHlEdUx6NkZQUEhNRjIxbDZ4UDh5d3hFN0xNTW9WTFlMMWJqcDFRQVBIOGVPSTFJc2dzcy1oRkJUSWE2cGVvZmphU1lVNWdnQ3ZHcnpIYXhjdnFpMjYtUmdCQjR5UzZQbmhhdmE0ZGctRUtMX2J2WjVDcjJJWnpGRzcxLTdvWlR1NlNjeTVnT25ObHFUZy1VclhINm1jVDA0MExXc1dZMVdMY2V0WlVZaF81cmNpVmF5dnlkcFZoUUpoMjQ0NTlQTEdvRHhKRHJYMTBPTDQ?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-30T11:35:49Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "27cbd6623fe4",
+   "tajuk": "[KOLUMNIS] SPM 2.0: Pentaksiran berterusan sebagai jalan keluar",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNlc4cE13b1QwNWt1b2ZTZHN0Q2p5T0NXR21mcUIxMVdfbnRULWNqb1FPc1FnZnFPRXlJN2RoX1htRHlWLUxKRXYzdy1Vc3Y0ZDJybDY1WTRXNm85ZHBmOXJ4Yzh3emh3V09xTm4xYWUtNkJVRFZnanQ0ZnIzVDFTSzVNRnhfSFUwcFlJWHpOeHYwSnpzcXh0S2wzcXJPc29oNEY3TQ?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-30T10:50:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "rencana"
+  },
   {
    "id": "3536f5705236",
    "tajuk": "Banjir: Sebahagian barangan persiapan sekolah hanyut",
@@ -11818,12 +11852,15 @@
  "ditolak": [
   {
    "tajuk": "‘Saya rindu kawan-kawan di sekolah’",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04OE5CVUhSSnVoOHA0cDhENUFQeUtiZEVhZUJtODdCTG92OTRQRHBMWnlYUnJvMDM5TGtFVTQxaDVINHpQa0JQUTNuRXRJV0xDS0dQNXdzVlNHSkdpcl9wZFVYOUNBcWpSazkzS1pGN3RGZnBNUGI3QmFB?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/30/saya-rindu-kawan-kawan-di-sekolah/",
    "sumber": "kosmo",
-   "masa": "2026-12-30T10:23:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-30T10:23:16Z",
+   "ringkasan": "KUALA KEDAH – “Saya sepatutnya menduduki peperiksaan Sijil Pelajaran Malaysia (SPM) tahun ini, tetapi terpaksa ditangguhkan selepas disahkan menghidap kanser tulang tahap empat tahun lalu.”",
    "sebab": "tiada kata sokongan",
-   "hiburan": false
+   "disemak": true,
+   "hiburan": false,
+   "isi_sokong": false,
+   "lokasi": "my"
   },
   {
    "tajuk": "PERSEDIAAN SEKOLAH 2027: RANCANG PERBELANJAAN, ELAK PEMBAZIRAN!",
