@@ -2,6 +2,22 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "cb8993c52548",
+   "tajuk": "Baju, kasut sekolah dijual pada harga RM2 hingga RM5",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454685/baju-kasut-sekolah-dijual-pada-harga-rm2-hingga-rm5",
+   "sumber": "hmetro",
+   "masa": "2026-12-30T07:57:12Z",
+   "ringkasan": "Bahau: Seorang peniaga pakaian dan kelengkapan sekolah, di sini menarik perhatian ramai selepas menawarkan jualan baju dan kasut sekolah serta perkakasan lain pada harga serendah RM2 hingga RM5.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "b3795688a62a",
    "tajuk": "Lukanisman teliti pelan KPT, perkasa kerjasama industri",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdnB2OWQ5Uml6aEo0am5xVlFmU3o3eWVySHN6cFRGVXFkQi1pSUZIbllGQ19zTTBONlI2d0lmQl9IdUlwekI5VDZucDRpbjZnd0J3UUpfc1JSMENQQnJoRXV2eFMyZnhYcjNrMFBhdW1ad0ZXU1JqOU9YZll3WG0wRkh6eThrMmN1TFo4cEJVSEM?oc=5",
@@ -45,7 +61,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "kumpulan": "2fbfe2ac45e9"
+   "kumpulan": "c09a57677d12"
   },
   {
    "id": "1d612bc90463",
@@ -891,8 +907,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "2fbfe2ac45e9"
+   "kumpulan": "c09a57677d12"
   },
   {
    "id": "8538159d0242",
@@ -9591,6 +9606,20 @@
     "murid",
     "sekolah",
     "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "0d1ba127b124",
+   "tajuk": "Tunjuk isyarat lucah, conteng baju sekolah: Gelagat murid tahun enam cetus perdebatan",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMFpvbXYtSUFlNFg4RGtONUJKRXY5SmQ1SE1SZE9NbzJYR3QxeGFZY1dkTDkzSXR4YlIybUtqLVZMWmxUTXVKcUVoMmtlVXNZTkZuWUhpVndJUUdvSXJhNF85dWlGdllnanJuNjBjUmJoUHk1UU9wUWhHcURIbFd3LW1HVUJEazA?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-05T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
    ],
    "jenis": "berita"
   },
