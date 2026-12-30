@@ -2,6 +2,33 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "eefd000b9fb9",
+   "tajuk": "80 mahasiswa rentas tasik tiga jam, santuni 130 anak Orang Asli di Royal Belum",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV2w2eUk0ZzJDSlV2OWdzVFNQeU1jblI4M0I5NlhkcVhmQ1FVMFNaQ3BlY3ZfNnEzZDRfYjRNejJSUVoyUkQwbWRaT1M4Qm4wa2xzZUZkaVRVWnh4TDVyTlZxTjR2Vkpfdm9kVzVYQVJlRGlYODMzTVNXMjFESGxoaEVlSF9YV0xTMlRUWGp0amxxTkFPZXBDVW1oS0dJMG9vT0Nlb0h4WHMzMVVzdUw3RFJIejh2U2FvLXhiVA?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-30T01:30:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "d8ce22fd1e30",
+   "tajuk": "Persiapan sekolah bukan sekadar kelengkapan",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzlCZkJkOC1YaVlURzFodmxNU2ZTOXRueXIwMktYTjF6MEI4NTlpS3U4cGxsTzlpUEp3QUltTVJUY1BHTHZUWlZ0LXpjRFdjakc0dzFRTVNiakR3cjdRdGNiUDVXVllOdmtqT0Jaemx0eGtfS2tNc2VXRXcxTzZxenpRWXhYOFNQRUNBRnhjRFVYdWxJWTBn?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-30T01:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "rencana",
+   "seksyen_rencana": "bahagian rencana"
+  },
+  {
    "id": "30094eab6960",
    "tajuk": "Schools to set dates for aid",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeFp0TVE2MWd2d1ZBbFl0R055QWNnZWtpNExtOXpwNmp0RGZ3eTE2b0NFRURkY2NaVDd3cUpib21yVHdDelZWSlp6UVByNl9Ma1RNSjMxcThhT2lLRFVEZ2VhWGVhSTRvSm03VmlHQjM4SzdPMzVHOE9UTWpXeDVCUHVYUEI?oc=5",

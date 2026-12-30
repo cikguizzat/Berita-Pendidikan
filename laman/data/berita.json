@@ -1,10 +1,9 @@
 {
- "dikemaskini": "2026-12-30T00:41:20Z",
+ "dikemaskini": "2026-12-30T01:41:19Z",
  "suapan": {
-  "berjaya": 70,
+  "berjaya": 71,
   "gagal": [
-   "Laman KPM",
-   "Google News Harian Metro 1"
+   "Laman KPM"
   ]
  },
  "sumber": [
@@ -110,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 397
+   "bil": 399
   },
   {
    "bulan": "2026-11",
@@ -1024,6 +1023,33 @@
   }
  ],
  "berita": [
+  {
+   "id": "eefd000b9fb9",
+   "tajuk": "80 mahasiswa rentas tasik tiga jam, santuni 130 anak Orang Asli di Royal Belum",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV2w2eUk0ZzJDSlV2OWdzVFNQeU1jblI4M0I5NlhkcVhmQ1FVMFNaQ3BlY3ZfNnEzZDRfYjRNejJSUVoyUkQwbWRaT1M4Qm4wa2xzZUZkaVRVWnh4TDVyTlZxTjR2Vkpfdm9kVzVYQVJlRGlYODMzTVNXMjFESGxoaEVlSF9YV0xTMlRUWGp0amxxTkFPZXBDVW1oS0dJMG9vT0Nlb0h4WHMzMVVzdUw3RFJIejh2U2FvLXhiVA?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-30T01:30:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "d8ce22fd1e30",
+   "tajuk": "Persiapan sekolah bukan sekadar kelengkapan",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzlCZkJkOC1YaVlURzFodmxNU2ZTOXRueXIwMktYTjF6MEI4NTlpS3U4cGxsTzlpUEp3QUltTVJUY1BHTHZUWlZ0LXpjRFdjakc0dzFRTVNiakR3cjdRdGNiUDVXVllOdmtqT0Jaemx0eGtfS2tNc2VXRXcxTzZxenpRWXhYOFNQRUNBRnhjRFVYdWxJWTBn?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-30T01:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "rencana",
+   "seksyen_rencana": "bahagian rencana"
+  },
   {
    "id": "30094eab6960",
    "tajuk": "Schools to set dates for aid",
@@ -10324,20 +10350,6 @@
    "tanpa_jam": true
   },
   {
-   "id": "11ae828ced01",
-   "tajuk": "500 murid di Kelantan bakal terima kasut sekolah menerusi Selangkah Berkat",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc2FCSVhaMXZhSWNacDl2MTNrdzE3UTBjUHU3Sl96YXUyRW9wNkxxV2tBQkVmSHRfeTVLUGZHajF6STdDaUlHVExkbzRmbUs2WVBNSEFGRHFmbjM2aklmc2t4c3U0TGtIeUFkMjd2ZmE3V185R0RsbHRxRWhHc0FGV0NuUGRvVEk?oc=5",
-   "sumber": "hmetro",
-   "masa": "2026-11-30T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "sekolah"
-   ],
-   "jenis": "berita"
-  },
-  {
    "id": "a25d3aed4993",
    "tajuk": "Fadhlina bidas dakwaan Haim Hilman, nafi dua pelajar di Jitra dibuang sekolah akibat kemiskinan",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcUhiU0hYWThBc1VyWlZNX0ZrQW9xOXJvaExidTFmamRYRWZ3SnRhdm50RVRNUkRuSHdISHFmSHR3eE82Q3dMY09XSzlKeHZYYVktWGx0YTFIbjJ1WlpqbEhDTzNHWmxMVjdXcVlGNUhFZnRhbUtOeDFzMzllX191OVZBdUUzYk0?oc=5",
@@ -10347,6 +10359,20 @@
    "bahasa": "ms",
    "kategori": [
     "kementerian",
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "11ae828ced01",
+   "tajuk": "500 murid di Kelantan bakal terima kasut sekolah menerusi Selangkah Berkat",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc2FCSVhaMXZhSWNacDl2MTNrdzE3UTBjUHU3Sl96YXUyRW9wNkxxV2tBQkVmSHRfeTVLUGZHajF6STdDaUlHVExkbzRmbUs2WVBNSEFGRHFmbjM2aklmc2t4c3U0TGtIeUFkMjd2ZmE3V185R0RsbHRxRWhHc0FGV0NuUGRvVEk?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-11-30T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
     "murid",
     "sekolah"
    ],
@@ -11007,6 +11033,19 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Basikal rosak diusik rakan, murid Tahun Empat mengadu kepada polis",
+   "url": "https://www.sinarharian.com.my/article/810483/global/basikal-rosak-diusik-rakan-murid-tahun-empat-mengadu-kepada-polis",
+   "sumber": "sinar",
+   "masa": "2026-12-30T00:36:00Z",
+   "ringkasan": "LOP BURI – Tindakan seorang murid Tahun Empat mendapatkan bantuan polis bagi menyelesaikan masalah basikalnya yang rosak selepas diusik rakan sekolah mendapat perhatian pengguna media sosial di Thailand.",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "disemak": true,
+   "hiburan": false,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
   {
    "tajuk": "Badminton: Kejutan! Juara dunia tiga kali tewas di tangan pelajar sekolah ranking ke-235 dunia",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcVNJVEduTWlNRFd6TDVQMDJTWUg4NloxR18yZE5TcW5hT0ZXejN2V3dfT2xhQkN3U2YyWEcwS2VDLWVBUzBral92dDhJOUxSX0pZYkJsUVg4NjVZZDYyeW9pQXh3X045d0dSc3l6VHFGQ0ZoVndiNlE4cm50R1lnRUJROURjbjhJUHpObGFmYllwNm1jaFphZlA1ZHlZZ3RvY3otbUxHODFSNjNCWTZSUG5aQnpHc1RpejNDQWhxUDFSOEhycm9Ob004b05xeGZCd1NFOW9vOA?oc=5",
@@ -12154,8 +12193,8 @@
    "hiburan": false
   },
   {
-   "tajuk": "MoHE - Search - Results from #260",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCT29yRTlMbFNNMzExMnhYVHR5MGs4ZXRnc2Fia2pKQnNRN0xPczQ4VHFqcERzQXpraE5YOVlnZVgtN3FTVUZqbG5UZkhsVDlGT2xOWFNWanVMdl9JdWc?oc=5",
+   "tajuk": "MoHE - Search - Results from #840",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLOWxOZkZOYjRzRW41NnFjYTJWNkUyQVoxa1V0NjhXRXBCUVoyZVlrdHEta3lHRFRHNEViR0ZLbEN1NFJyMTN5X2l1ZnpxdmNnY2MzTXhpaVdyQ21T?oc=5",
    "sumber": "kpt",
    "masa": "2026-12-23T03:32:59Z",
    "ringkasan": "",
@@ -12163,8 +12202,8 @@
    "hiburan": false
   },
   {
-   "tajuk": "MoHE - Search - Results from #840",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLOWxOZkZOYjRzRW41NnFjYTJWNkUyQVoxa1V0NjhXRXBCUVoyZVlrdHEta3lHRFRHNEViR0ZLbEN1NFJyMTN5X2l1ZnpxdmNnY2MzTXhpaVdyQ21T?oc=5",
+   "tajuk": "MoHE - Search - Results from #260",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCT29yRTlMbFNNMzExMnhYVHR5MGs4ZXRnc2Fia2pKQnNRN0xPczQ4VHFqcERzQXpraE5YOVlnZVgtN3FTVUZqbG5UZkhsVDlGT2xOWFNWanVMdl9JdWc?oc=5",
    "sumber": "kpt",
    "masa": "2026-12-23T03:32:59Z",
    "ringkasan": "",
@@ -12768,15 +12807,6 @@
    "masa": "2026-12-16T10:37:28Z",
    "ringkasan": "",
    "sebab": "hanya menyebut cuti sekolah"
-  },
-  {
-   "tajuk": "Yayasan Hasanah terus perkasa komuniti, perluas akses pendidikan sepanjang 2026",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzgwanc1THNHY09RdlozYVU1cTZBZ2pHM2t3VEczbF92WUI5RGVodjNqMUg3akMxakdycXhPbXJZNlEzb1dIenZsN1Bid1UxV1UwZG5Rbmx1ZFFZUXdVRVRZM3pvMHE0Q0ZxYUJfYjRhUlV5QlpsLXM0Tm1XeEJtM2sxb3FKNEN4bzVKSnJSUm1PeE4zN3ZEVEVkYWZpaVFUYlFtb0JqdkdOdWtGVjRvbW9n?oc=5",
-   "sumber": "awani",
-   "masa": "2026-12-16T01:00:00Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan",
-   "hiburan": false
   }
  ]
 }
