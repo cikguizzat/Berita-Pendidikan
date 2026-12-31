@@ -2,6 +2,104 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "81b5e29390e6",
+   "tajuk": "199 Penang childcare, kindergarten centres take steps to legalise operations",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1609783/199-penang-childcare-kindergarten-centres-take-steps-legalise",
+   "sumber": "nst",
+   "masa": "2026-12-31T06:26:50Z",
+   "ringkasan": "GEORGE TOWN: More than 80 per cent of active childcare, kindergarten and care centres in Penang have come forward under the state government's legalisation initiative.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "eeecf2386b2c",
+   "tajuk": "3,404 kanak-kanak usia 6 tahun antara 20,344 murid daftar Tahun Satu di Negeri Sembilan",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783435/3404-kanak-kanak-usia-6-tahun-antara-20344-murid-daftar-tahun-satu",
+   "sumber": "bharian",
+   "masa": "2026-12-31T06:26:09Z",
+   "ringkasan": "SEREMBAN: Seramai 20,344 murid termasuk 3,404 kanak-kanak berusia enam tahun mendaftar untuk memasuki Tahun Satu bagi sesi persekolahan 2027 di Negeri Sembilan yang akan bermula 4 Januari ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "9e4b53b9896d"
+  },
+  {
+   "id": "9e4b53b9896d",
+   "tajuk": "Seramai 20,344 murid daftar Tahun Satu di Negeri Sembilan",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1455034/seramai-20344-murid-daftar-tahun-satu-di-negeri-sembilan",
+   "sumber": "hmetro",
+   "masa": "2026-12-31T06:20:07Z",
+   "ringkasan": "Seremban: Seramai 20,344 murid termasuk 3,404 kanak-kanak berusia enam tahun mendaftar untuk memasuki Tahun Satu bagi sesi persekolahan 2027 di Negeri Sembilan yang akan bermula 4 Januari ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "9e4b53b9896d"
+  },
+  {
+   "id": "5a57fadbd0f4",
+   "tajuk": "Johor terima 60,714 murid Tahun Satu sesi 2027",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/johor-terima-60714-murid-tahun-satu-sesi-2027/",
+   "sumber": "rtm",
+   "masa": "2026-12-31T06:16:41Z",
+   "ringkasan": "JOHOR BAHRU, 31 Disember – Seramai 60,714 murid Tahun Satu di Johor bakal memulakan sesi persekolahan 2027 pada 4 Januari ini, termasuk 9,197 murid kohort enam tahun.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "5a57fadbd0f4"
+  },
+  {
+   "id": "48a8c7ccd4e1",
+   "tajuk": "Johor kedua tertinggi di Malaysia catat pendaftaran murid 6 tahun",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOTJja3dYc0VNZEszbUhhWXpWTUxHZG5WbTBXanhXLWo5dkJlQkZxSnA1ajdpeFRSTXVEVDFRVnJiNWZvMGVmSU1sdUNxeEg3d1NDb1pOLWNUaHA2SjIxQUx5TlVNSlNfdHlvTkM2UXVsbW9WRlNpOEZUcWQxb1hxV24xOGhlNVVrbXE0RktwNzVNRnRkeU02bmxHR254WHlRVk15Uw?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-31T06:10:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "4dea995d8307",
+   "tajuk": "36 sekolah di Perlis terlibat projek naik taraf",
+   "url": "https://www.utusan.com.my/nasional/2026/12/36-sekolah-di-perlis-terlibat-projek-naik-taraf/",
+   "sumber": "utusan",
+   "masa": "2026-12-31T06:05:06Z",
+   "ringkasan": "KANGAR: Sebanyak 36 buah sekolah di negeri ini terlibat dalam projek ubah suai dan menaik taraf infrastruktur sebagai sebahagian daripada persediaan kemasukan seramai 3,919 murid Tahun Satu bagi sesi 2027.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "98aa038c58ec",
    "tajuk": "73,500 KANAK-KANAK BERUSIA ENAM TAHUN DIDAFTARKAN KE TAHUN SATU BAGI SESI PERSEKOLAHAN 2027.",
    "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/73500-kanak-kanak-berusia-enam-tahun-didaftarkan-ke-tahun-satu-bagi-sesi-persekolahan-2027/",
@@ -213,7 +311,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "5a57fadbd0f4"
   },
   {
    "id": "0694c3da16ba",
@@ -1127,8 +1226,7 @@
     "murid"
    ],
    "jenis": "berita",
-   "utama": true,
-   "kumpulan": "88f9b5f047a4"
+   "kumpulan": "9e4b53b9896d"
   },
   {
    "id": "eefd000b9fb9",
@@ -1499,7 +1597,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "88f9b5f047a4"
+   "kumpulan": "9e4b53b9896d"
   },
   {
    "id": "a25d3aed4993",
@@ -1564,7 +1662,7 @@
     "murid"
    ],
    "jenis": "berita",
-   "kumpulan": "88f9b5f047a4"
+   "kumpulan": "9e4b53b9896d"
   },
   {
    "id": "03998efe33f6",
@@ -3431,7 +3529,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "83d7f06da45e"
   },
   {
    "id": "0e452f5fcdd9",

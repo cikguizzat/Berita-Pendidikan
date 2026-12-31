@@ -1,20 +1,9 @@
 {
- "dikemaskini": "2026-12-31T06:01:34Z",
+ "dikemaskini": "2026-12-31T06:41:17Z",
  "suapan": {
-  "berjaya": 60,
+  "berjaya": 71,
   "gagal": [
-   "Laman KPM",
-   "Google News KPT 2",
-   "Google News Bernama 3",
-   "Google News Berita RTM 3",
-   "Google News Berita Harian 1",
-   "Google News Harian Metro 2",
-   "Google News Harian Metro 3",
-   "Google News Sinar Harian 3",
-   "Google News Utusan Malaysia 3",
-   "Google News New Straits Times 1",
-   "Google News New Straits Times 2",
-   "Tanda rencana sinarharian.com.my/suara-sinar"
+   "Laman KPM"
   ]
  },
  "sumber": [
@@ -120,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 448
+   "bil": 450
   },
   {
    "bulan": "2026-11",
@@ -131,8 +120,8 @@
   "2f75442041ae",
   "f4516ec85b65",
   "f80621c5ad3b",
-  "db9125f17e72",
-  "52a35798fe5e"
+  "9e4b53b9896d",
+  "db9125f17e72"
  ],
  "jejak": [
   {
@@ -532,12 +521,26 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 48,
-   "portal": 10,
+   "laporan": 52,
+   "portal": 11,
    "hari": [
     {
      "tarikh": "2026-12-31",
      "peristiwa": [
+      {
+       "tajuk": "Johor terima 60,714 murid Tahun Satu sesi 2027",
+       "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/johor-terima-60714-murid-tahun-satu-sesi-2027/",
+       "sumber": "rtm",
+       "bahasa": "ms",
+       "lain": [
+        {
+         "tajuk": "Johor kedua tertinggi terima murid tahun satu usia enam tahun",
+         "url": "https://www.utusan.com.my/nasional/2026/12/johor-kedua-tertinggi-terima-murid-tahun-satu-usia-enam-tahun/",
+         "sumber": "utusan",
+         "bahasa": "ms"
+        }
+       ]
+      },
       {
        "tajuk": "Persekolahan 2027: 30,233 murid masuk Tahun Satu di Kedah",
        "url": "https://www.sinarharian.com.my/article/810634/edisi/utara/persekolahan-2027-30233-murid-masuk-tahun-satu-di-kedah",
@@ -551,16 +554,9 @@
          "bahasa": "ms"
         }
        ]
-      },
-      {
-       "tajuk": "Johor kedua tertinggi terima murid tahun satu usia enam tahun",
-       "url": "https://www.utusan.com.my/nasional/2026/12/johor-kedua-tertinggi-terima-murid-tahun-satu-usia-enam-tahun/",
-       "sumber": "utusan",
-       "bahasa": "ms",
-       "lain": []
       }
      ],
-     "lagi": 4
+     "lagi": 5
     },
     {
      "tarikh": "2026-12-30",
@@ -629,6 +625,38 @@
      "tarikh": "2026-12-29",
      "peristiwa": [
       {
+       "tajuk": "Seramai 20,344 murid daftar Tahun Satu di Negeri Sembilan",
+       "url": "https://www.hmetro.com.my/mutakhir/2026/12/1455034/seramai-20344-murid-daftar-tahun-satu-di-negeri-sembilan",
+       "sumber": "hmetro",
+       "bahasa": "ms",
+       "lain": [
+        {
+         "tajuk": "20,344 murid daftar tahun satu, 3,404 kohort enam tahun di N.Sembilan",
+         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0syMHBXcVduNmNKaWhKS2tlRlhRUklIOEF1MnhQZlEwUHVWd1JfaWI1blVuYUJneGExa2pNRklQN2RWY2hUcDNKRGlUVzRMVU01cTJYOVJHRkhkeXJBR2hndkdOQkpIRldHRXU3ckJhME1zMk9hcnRQMWstUjliZ1hKbnJOZng4Y3hNT1FaLVE4WFlwcndqWmFSczZfTkhZUTVEa2tNWjdQWk4w?oc=5",
+         "sumber": "awani",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "Lebih 3,000 murid enam tahun daftar tahun satu di Negeri Sembilan",
+         "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lebih-3000-murid-enam-tahun-daftar-tahun-satu-di-negeri-sembilan/",
+         "sumber": "rtm",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "20,344 murid daftar Tahun Satu, 3,404 kohort enam tahun di Negeri Sembilan",
+         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUNSVGpUMDVHU18wXzJySDRDeTY2Vm9idF9USVpramtqSHBNRkx0RXJnekhCWFRjT1JKTGZGYldRVnpBLV95OTNVSEU4aEY5T3ZnZFlqSnRuYUtna1BpNHBoRGY1Vk1XdGZoZ01vOHIyM0lsZzd0WFl5WDNWcjVKVkxKend4Nk9aWlc5WTlXRk9BNFJRWXROanc2NzRIM2tnVzRid0U2MXBKa0xQXzV4NnMyeGNad0JVSjNHRXIxWHdCLWR5VElXSkU3QW00RzTSAWhBVV95cUxQX3Qza2tVeUhsLTNhLUxwM2M4RG5nRmUwNFFCWDktSGhXYXlCNDAzUG1jR2hSQUtWam9hdFBPaFYxU2czQ1ZSdU5tS3V4b3NRYUFnYzVfUXZtVzF3TW1LUWhYSjItcFlTag?oc=5",
+         "sumber": "sinar",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "3,404 kanak-kanak usia 6 tahun antara 20,344 murid daftar Tahun Satu di Negeri Sembilan",
+         "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783435/3404-kanak-kanak-usia-6-tahun-antara-20344-murid-daftar-tahun-satu",
+         "sumber": "bharian",
+         "bahasa": "ms"
+        }
+       ]
+      },
+      {
        "tajuk": "Sebulan tempoh murid enam, tujuh tahun sesuaikan diri dalam Tahun Satu",
        "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780494/sebulan-tempoh-murid-enam-tujuh-tahun-sesuaikan-diri-dalam-tahun",
        "sumber": "bharian",
@@ -644,26 +672,6 @@
          "tajuk": "KPM peruntuk 4 minggu Program Transisi Tahun Satu bantu murid enam, tujuh tahun",
          "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454311/kpm-peruntuk-4-minggu-program-transisi-tahun-satu-bantu-murid-enam-tujuh",
          "sumber": "hmetro",
-         "bahasa": "ms"
-        }
-       ]
-      },
-      {
-       "tajuk": "20,344 murid daftar Tahun Satu, 3,404 kohort enam tahun di Negeri Sembilan",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLUNSVGpUMDVHU18wXzJySDRDeTY2Vm9idF9USVpramtqSHBNRkx0RXJnekhCWFRjT1JKTGZGYldRVnpBLV95OTNVSEU4aEY5T3ZnZFlqSnRuYUtna1BpNHBoRGY1Vk1XdGZoZ01vOHIyM0lsZzd0WFl5WDNWcjVKVkxKend4Nk9aWlc5WTlXRk9BNFJRWXROanc2NzRIM2tnVzRid0U2MXBKa0xQXzV4NnMyeGNad0JVSjNHRXIxWHdCLWR5VElXSkU3QW00RzTSAWhBVV95cUxQX3Qza2tVeUhsLTNhLUxwM2M4RG5nRmUwNFFCWDktSGhXYXlCNDAzUG1jR2hSQUtWam9hdFBPaFYxU2czQ1ZSdU5tS3V4b3NRYUFnYzVfUXZtVzF3TW1LUWhYSjItcFlTag?oc=5",
-       "sumber": "sinar",
-       "bahasa": "ms",
-       "lain": [
-        {
-         "tajuk": "20,344 murid daftar tahun satu, 3,404 kohort enam tahun di N.Sembilan",
-         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0syMHBXcVduNmNKaWhKS2tlRlhRUklIOEF1MnhQZlEwUHVWd1JfaWI1blVuYUJneGExa2pNRklQN2RWY2hUcDNKRGlUVzRMVU01cTJYOVJHRkhkeXJBR2hndkdOQkpIRldHRXU3ckJhME1zMk9hcnRQMWstUjliZ1hKbnJOZng4Y3hNT1FaLVE4WFlwcndqWmFSczZfTkhZUTVEa2tNWjdQWk4w?oc=5",
-         "sumber": "awani",
-         "bahasa": "ms"
-        },
-        {
-         "tajuk": "Lebih 3,000 murid enam tahun daftar tahun satu di Negeri Sembilan",
-         "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lebih-3000-murid-enam-tahun-daftar-tahun-satu-di-negeri-sembilan/",
-         "sumber": "rtm",
          "bahasa": "ms"
         }
        ]
@@ -1060,8 +1068,35 @@
    "rencana": []
   }
  ],
- "gabungan_ragu": [],
+ "gabungan_ragu": [
+  [
+   [
+    "83d7f06da45e",
+    "511980533d99",
+    "0580b86254b2",
+    "c86339db7e14",
+    "22f3ccf13437"
+   ],
+   [
+    "ec90ce20c963"
+   ]
+  ]
+ ],
  "cadangan_tarikh": [
+  {
+   "tajuk": "Johor terima 60,714 murid Tahun Satu sesi 2027",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/johor-terima-60714-murid-tahun-satu-sesi-2027/",
+   "sumber": "rtm",
+   "bahasa": "ms",
+   "tarikh": "2027-01-04"
+  },
+  {
+   "tajuk": "3,404 kanak-kanak usia 6 tahun antara 20,344 murid daftar Tahun Satu di Negeri Sembilan",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783435/3404-kanak-kanak-usia-6-tahun-antara-20344-murid-daftar-tahun-satu",
+   "sumber": "bharian",
+   "bahasa": "ms",
+   "tarikh": "2027-01-04"
+  },
   {
    "tajuk": "Sekolah di Terengganu dibuka 4 Januari walaupun banjir",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNW9DV3ZWTGlkRTVocU01c292Q2NkS2NTYnEtQ0l6dFFzSFRmWm5Oc0FVMERjWGlyX2JPQlQxcTI4VjRTMFo3d2pscDNOMEJmZTBvYmFmMGd0TXZNa09vdWFMODRiUjV1MkI2bXVtUzY5TXpkSndWeUowb3VZc2REUlhhSWRJTVp6cXhLbDJ1NkE?oc=5",
@@ -1134,6 +1169,104 @@
   }
  ],
  "berita": [
+  {
+   "id": "81b5e29390e6",
+   "tajuk": "199 Penang childcare, kindergarten centres take steps to legalise operations",
+   "url": "https://www.nst.com.my/news/regional/2026/12/1609783/199-penang-childcare-kindergarten-centres-take-steps-legalise",
+   "sumber": "nst",
+   "masa": "2026-12-31T06:26:50Z",
+   "ringkasan": "GEORGE TOWN: More than 80 per cent of active childcare, kindergarten and care centres in Penang have come forward under the state government's legalisation initiative.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "eeecf2386b2c",
+   "tajuk": "3,404 kanak-kanak usia 6 tahun antara 20,344 murid daftar Tahun Satu di Negeri Sembilan",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783435/3404-kanak-kanak-usia-6-tahun-antara-20344-murid-daftar-tahun-satu",
+   "sumber": "bharian",
+   "masa": "2026-12-31T06:26:09Z",
+   "ringkasan": "SEREMBAN: Seramai 20,344 murid termasuk 3,404 kanak-kanak berusia enam tahun mendaftar untuk memasuki Tahun Satu bagi sesi persekolahan 2027 di Negeri Sembilan yang akan bermula 4 Januari ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "9e4b53b9896d"
+  },
+  {
+   "id": "9e4b53b9896d",
+   "tajuk": "Seramai 20,344 murid daftar Tahun Satu di Negeri Sembilan",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1455034/seramai-20344-murid-daftar-tahun-satu-di-negeri-sembilan",
+   "sumber": "hmetro",
+   "masa": "2026-12-31T06:20:07Z",
+   "ringkasan": "Seremban: Seramai 20,344 murid termasuk 3,404 kanak-kanak berusia enam tahun mendaftar untuk memasuki Tahun Satu bagi sesi persekolahan 2027 di Negeri Sembilan yang akan bermula 4 Januari ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "9e4b53b9896d"
+  },
+  {
+   "id": "5a57fadbd0f4",
+   "tajuk": "Johor terima 60,714 murid Tahun Satu sesi 2027",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/johor-terima-60714-murid-tahun-satu-sesi-2027/",
+   "sumber": "rtm",
+   "masa": "2026-12-31T06:16:41Z",
+   "ringkasan": "JOHOR BAHRU, 31 Disember – Seramai 60,714 murid Tahun Satu di Johor bakal memulakan sesi persekolahan 2027 pada 4 Januari ini, termasuk 9,197 murid kohort enam tahun.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "5a57fadbd0f4"
+  },
+  {
+   "id": "48a8c7ccd4e1",
+   "tajuk": "Johor kedua tertinggi di Malaysia catat pendaftaran murid 6 tahun",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOTJja3dYc0VNZEszbUhhWXpWTUxHZG5WbTBXanhXLWo5dkJlQkZxSnA1ajdpeFRSTXVEVDFRVnJiNWZvMGVmSU1sdUNxeEg3d1NDb1pOLWNUaHA2SjIxQUx5TlVNSlNfdHlvTkM2UXVsbW9WRlNpOEZUcWQxb1hxV24xOGhlNVVrbXE0RktwNzVNRnRkeU02bmxHR254WHlRVk15Uw?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-31T06:10:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "4dea995d8307",
+   "tajuk": "36 sekolah di Perlis terlibat projek naik taraf",
+   "url": "https://www.utusan.com.my/nasional/2026/12/36-sekolah-di-perlis-terlibat-projek-naik-taraf/",
+   "sumber": "utusan",
+   "masa": "2026-12-31T06:05:06Z",
+   "ringkasan": "KANGAR: Sebanyak 36 buah sekolah di negeri ini terlibat dalam projek ubah suai dan menaik taraf infrastruktur sebagai sebahagian daripada persediaan kemasukan seramai 3,919 murid Tahun Satu bagi sesi 2027.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
   {
    "id": "98aa038c58ec",
    "tajuk": "73,500 KANAK-KANAK BERUSIA ENAM TAHUN DIDAFTARKAN KE TAHUN SATU BAGI SESI PERSEKOLAHAN 2027.",
@@ -1346,7 +1479,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "5a57fadbd0f4"
   },
   {
    "id": "0694c3da16ba",
@@ -2260,8 +2394,7 @@
     "murid"
    ],
    "jenis": "berita",
-   "utama": true,
-   "kumpulan": "88f9b5f047a4"
+   "kumpulan": "9e4b53b9896d"
   },
   {
    "id": "eefd000b9fb9",
@@ -2632,7 +2765,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "88f9b5f047a4"
+   "kumpulan": "9e4b53b9896d"
   },
   {
    "id": "a25d3aed4993",
@@ -2697,7 +2830,7 @@
     "murid"
    ],
    "jenis": "berita",
-   "kumpulan": "88f9b5f047a4"
+   "kumpulan": "9e4b53b9896d"
   },
   {
    "id": "03998efe33f6",
@@ -4564,7 +4697,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "83d7f06da45e"
   },
   {
    "id": "0e452f5fcdd9",
@@ -12349,6 +12483,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Remy terbuka Tuah ikut jejak tetapi pendidikan tetap utama",
+   "url": "https://www.utusan.com.my/gaya/2026/12/remy-terbuka-tuah-ikut-jejak-tetapi-pendidikan-tetap-utama/",
+   "sumber": "utusan",
+   "masa": "2026-12-31T06:00:21Z",
+   "ringkasan": "KUALA LUMPUR: Pelakon, Remy Ishak tidak menghalang sekiranya anak lelakinya, Tuah Alam mahu mengikut jejak langkahnya dalam bidang seni, namun mahu putera tunggalnya itu mengutamakan pendidikan terlebih dahulu. Remy…",
+   "sebab": "bahagian hiburan",
+   "hiburan": true
+  },
   {
    "tajuk": "Safer schools, consumer protection and unity among Malaysians' hopes for 2027",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa2RrUVZ5REhScWVlSTJWVDBqYnA3OTNVZE10UFp0R21pUVk1eV9EMVc5RjVTem1QOEhwd0ZVQmxPWGJzLXdMbDlvQnFHcVZEazJtODRCQ3lXU0ZiYWJOQnpWbm5Xd2hMLU9Jempta3lCSlZrNnNNTzg0N0o5ZzV1TUN0aVlzNkpkR19oczlvaXN3TXV2WmljZmptSWI2blV4RFBta2U2NFJLZ2k0dkdRdFF2a3VPSWpnTFhDR0R4NUJ3ZXlMU2JZ?oc=5",
