@@ -2,9 +2,23 @@
  "bulan": "2026-12",
  "berita": [
   {
-   "id": "956b3003d2e9",
-   "tajuk": "LKIM Salur Bantuan Persekolahan Kepada 100 Anak Nelayan Hilir Perak",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CTjhlZFlPVDVtTzQwSVBVMVV0UnFMSjgzRUpEQi1sNXFNSE93ME5jbUVQdXpNX2ZEOXhTeUhIbHJWMktocHJZbWdGa2l6UWEwU3pJWTk5YWdhRXQ1VEE?oc=5",
+   "id": "5adb2178cf83",
+   "tajuk": "Chinese mum who funded daughters’ university degrees via sex work killed by client over US$15 fee",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcmVCbTV2N0NLcnU5RTRLU25WSnhNXzJTQWVwc1pYUm1sOElRc0xIV1h1TFVOTDFkTDFCSDlZTHJWTGszNGdwNGxBaFJCWDVydFhEdWg3Q0JyWHQ1RTVrY2ZEZEU1N3pVWFVydkVocm83QkZGODJKdTRHYmJ0UHBkUjRqVHdYT1RiOGZYbnN1WnAtX0toaTZjQmJ1anhTNTVzVTBTY0tlNVFkZTNrTUxUTktDWWFnbk10amJINWR0RFlzczBlUXI0ejV5bWJIQjF4Z3FBNi1VN3FQaE9PRXZCLVI2VTJmZEtaeFJudmZzQQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-31T11:38:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian"
+  },
+  {
+   "id": "ebf7f497fbfc",
+   "tajuk": "LKIM SALUR BANTUAN PERSEKOLAHAN KEPADA 100 ANAK NELAYAN HILIR PERAK",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13QkdYZTFWWkt5TksyOWtoZ2RSeUhKQ3FpUk5MZjY4WHdFYllmdk10WVlEZUNzQTZLLWhJVVF5VFU2NFlDejB2WjFYTnlGUV9ZZnY3clp1aVVBd2RLTXc?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-31T11:10:00Z",
    "ringkasan": "",
@@ -1130,6 +1144,19 @@
    "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "20956f65e133"
+  },
+  {
+   "id": "7ca6d065ac66",
+   "tajuk": "INSTEP Opens Doors To STEM Exploration For Pupils",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzdE9ZRFdsTEZtcF9WR0pQWUMweWt3eGtDcGhKS1VJelo3YUlFQ2thR2x4WEVkR1dSdXkwUWJNUFpDMEVSNVlETUY0b01aTXlFaXpYa21Sb0ZaWlN3WmxSUDhn?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-30T05:30:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "076d03957a95",
