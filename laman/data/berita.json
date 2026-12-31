@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-31T02:41:21Z",
+ "dikemaskini": "2026-12-31T03:41:17Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 435
+   "bil": 434
   },
   {
    "bulan": "2026-11",
@@ -120,8 +120,8 @@
   "2f75442041ae",
   "f4516ec85b65",
   "f80621c5ad3b",
-  "2c219d6ddfda",
-  "52a35798fe5e"
+  "db9125f17e72",
+  "2c219d6ddfda"
  ],
  "jejak": [
   {
@@ -1022,7 +1022,20 @@
    "rencana": []
   }
  ],
- "gabungan_ragu": [],
+ "gabungan_ragu": [
+  [
+   [
+    "83d7f06da45e",
+    "511980533d99",
+    "0580b86254b2",
+    "c86339db7e14",
+    "22f3ccf13437"
+   ],
+   [
+    "ec90ce20c963"
+   ]
+  ]
+ ],
  "cadangan_tarikh": [
   {
    "tajuk": "Sekolah di Terengganu dibuka 4 Januari walaupun banjir",
@@ -1096,6 +1109,22 @@
   }
  ],
  "berita": [
+  {
+   "id": "55f892199df2",
+   "tajuk": "Tiga siri latihan PLKN dipinda, ambil kira SPM, Ramadan dan Aidilfitri - JLKN",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783169/tiga-siri-latihan-plkn-dipinda-ambil-kira-spm-ramadan-dan-aidilfitri",
+   "sumber": "bharian",
+   "masa": "2026-12-31T03:34:39Z",
+   "ringkasan": "KUALA LUMPUR: Jabatan Latihan Khidmat Negara (JLKN) mengumumkan penyelarasan semula tarikh pelaksanaan Program Latihan Khidmat Negara (PLKN) 3.0 bagi tahun 2027 membabitkan pindaan tiga daripada empat siri latihan yang…",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
   {
    "id": "1ae4996a1c02",
    "tajuk": "Hasrat pesakit kanser tulang tahap 4 duduki SPM bakal terlaksana",
@@ -2173,7 +2202,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "db9125f17e72"
   },
   {
    "id": "1dde746bb359",
@@ -4230,7 +4260,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "83d7f06da45e"
   },
   {
    "id": "0e452f5fcdd9",
