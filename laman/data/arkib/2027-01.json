@@ -2,6 +2,23 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "9400e96d5810",
+   "tajuk": "AI, data analytics key to preventing student dropouts in Malaysia, experts say",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/01/ai-data-analytics-key-to-preventing-student-dropouts-in-malaysia-experts-say/249053",
+   "sumber": "malaymail",
+   "masa": "2026-12-31T23:00:00Z",
+   "ringkasan": "KUALA LUMPUR, Jan 1 — Although the number of students dropping out of the education system has declined, the issue warrants continued attention as leaving school prematurely can undermine their educational opportunities…",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "39e46384d194"
+  },
+  {
    "id": "46846421c2cf",
    "tajuk": "Intimidasi terhadap mahasiswa, tenaga akademik, pendekatan lapuk - Adam Adli",
    "url": "https://www.bharian.com.my/berita/nasional/2027/01/1784352/intimidasi-terhadap-mahasiswa-tenaga-akademik-pendekatan-lapuk-adam",
