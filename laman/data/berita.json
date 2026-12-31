@@ -1,9 +1,11 @@
 {
- "dikemaskini": "2026-12-31T09:41:18Z",
+ "dikemaskini": "2026-12-31T10:41:14Z",
  "suapan": {
-  "berjaya": 71,
+  "berjaya": 69,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News Bernama 1",
+   "Google News Sinar Harian 2"
   ]
  },
  "sumber": [
@@ -109,7 +111,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 455
+   "bil": 456
   },
   {
    "bulan": "2026-11",
@@ -1190,6 +1192,42 @@
  ],
  "berita": [
   {
+   "id": "8ffe1c11e613",
+   "tajuk": "Guru tebalkan muka cari penaja demi bakat sukan pelajar",
+   "url": "https://www.sinarharian.com.my/article/810676/berita/laporan-khas/guru-tebalkan-muka-cari-penaja-demi-bakat-sukan-pelajar",
+   "sumber": "sinar",
+   "masa": "2026-12-31T10:22:00Z",
+   "ringkasan": "KEKURANGAN dana dan peralatan sukan bukan sahaja menjejaskan kelancaran aktiviti sukan di sekolah, malah menyebabkan peluang pelajar mengembangkan bakat...",
+   "bahasa": "ms",
+   "kategori": [
+    "guru",
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true
+  },
+  {
+   "id": "be81e0707f1b",
+   "tajuk": "500 pelajar di P. Pinang terima bantuan persekolahan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/500-pelajar-di-p-pinang-terima-bantuan-persekolahan/",
+   "sumber": "rtm",
+   "masa": "2026-12-31T09:51:14Z",
+   "ringkasan": "PERMATANG PAUH, 31 Disember – Seramai 500 pelajar menerima bantuan kelengkapan persekolahan bernilai kira-kira RM200 seorang menerusi Majlis Penyampaian Sumbangan Program Jom ke Sekolah (JKS) 2027 Kawasan Permatang Pauh…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "be81e0707f1b"
+  },
+  {
    "id": "2a3834f2ba11",
    "tajuk": "AI, data analytics key to preventing student dropouts",
    "url": "https://www.nst.com.my/news/nation/2026/12/1609906/ai-data-analytics-key-preventing-student-dropouts",
@@ -1355,7 +1393,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "be81e0707f1b"
   },
   {
    "id": "a99f396facea",
@@ -12701,6 +12740,18 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Kolej UNITI perkukuh jaringan antarabangsa berkaitan industri halal dengan 4 universiti di Indonesia",
+   "url": "https://www.sinarharian.com.my/article/810674/sinar-islam/edisi-halal/kolej-uniti-perkukuh-jaringan-antarabangsa-berkaitan-industri-halal-dengan-4-universiti-di-indonesianbsp",
+   "sumber": "sinar",
+   "masa": "2026-12-31T10:10:00Z",
+   "ringkasan": "KOLEJ UNITI Port Dickson terus melebarkan sayapnya di peringkat antarabangsa menerusi pemeteraian persefahaman dan penerokaan peluang kerjasama strategik...",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "disemak": true,
+   "hiburan": false,
+   "isi_sokong": true,
+   "lokasi": "luar"
+  },
   {
    "tajuk": "Online sellers peddle fake exam papers for universities in Hong Kong for just RM935",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcWFWcWZZOUJuREw4dlphd1hPbTY0elo5cFBON0RWMlpoeHF2VzYyaVVzQUI2V1FlSWJ2Qm9TV2FZM1U1OHFCRy1FY0VaZk1ZSFZqQ1NybTNRNW5jbmRFdkoydmJERXVtekthamdFcUdEdG1KTU1oQVpldUZFUmoydkd1MjZjRTYyV1FLaGV5c0l3LTVvVWEwTjRzYXJtYWJsMzNlUmJmOE42XzBxOHd3aVM5TzdFLWFHLWVfdzhrN3BRb3RoUFNwVDVnbHVUU2JHSWJkdVJKSVh5QVhnNEJB?oc=5",
