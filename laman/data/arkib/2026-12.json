@@ -2,18 +2,23 @@
  "bulan": "2026-12",
  "berita": [
   {
-   "id": "77b54189f136",
+   "id": "3050f73232b6",
    "tajuk": "Tiada kelas lebih 50 murid di Kuala Lumpur",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQanJVZUdyX2NCUVdRaGRuLXM2RlVBQzQycjh5dXRHYmR5M2Fhd3R5MUF3Z3UzaWFuTUdYR05sVFVFNEg4eksyXzJodnI5V2luMEJ0dFQ0R0NaZkNGR25UcmJvRGJxaEtqZkpMNl9WZVRzRENkQlZ3LXJNUVRZaHc2Yi1DbnEtNndUMjF4bmhMNA?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/tiada-kelas-lebih-50-murid-di-kuala-lumpur/",
    "sumber": "utusan",
-   "masa": "2026-12-31T07:24:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-31T07:24:57Z",
+   "ringkasan": "KUALA LUMPUR: Jabatan Pendidikan Wilayah Persekutuan Kuala Lumpur (JPWPKL) berjaya mengurangkan hampir 50 peratus kelas padat di seluruh ibu negara menjelang sesi persekolahan 2027, selain memastikan tiada bilik darjah…",
    "bahasa": "ms",
    "kategori": [
     "murid",
     "sekolah"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "3050f73232b6"
   },
   {
    "id": "640adebe6454",
@@ -44,7 +49,9 @@
     "murid",
     "sekolah"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "656c06e6645a"
   },
   {
    "id": "35c1cf734c1b",
@@ -221,6 +228,21 @@
    "lokasi": "my"
   },
   {
+   "id": "c10b940f7992",
+   "tajuk": "Johor, Kedah, Perlis Adakan Sesi Suai Kenal Murid Tahun Satu Menjelang Persekolahan 2027",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBya2gtOTRkZFBzRy1KYTFsQWFjNS1JMXJLc25TRUF6UU41dkV4T3RhNEgxY2hjMVlIM3k0bHQ4aG9fSUNENk4xVTF6UUhLUkJVcFVDTjR1ZXB6MktheWc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-31T05:57:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "kumpulan": "656c06e6645a"
+  },
+  {
    "id": "98aa038c58ec",
    "tajuk": "73,500 KANAK-KANAK BERUSIA ENAM TAHUN DIDAFTARKAN KE TAHUN SATU BAGI SESI PERSEKOLAHAN 2027.",
    "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/73500-kanak-kanak-berusia-enam-tahun-didaftarkan-ke-tahun-satu-bagi-sesi-persekolahan-2027/",
@@ -350,7 +372,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "3050f73232b6"
   },
   {
    "id": "e9efd8356708",

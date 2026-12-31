@@ -1,14 +1,9 @@
 {
- "dikemaskini": "2026-12-31T07:41:20Z",
+ "dikemaskini": "2026-12-31T08:41:14Z",
  "suapan": {
-  "berjaya": 66,
+  "berjaya": 71,
   "gagal": [
-   "Laman KPM",
-   "Google News KPT 3",
-   "Google News Bernama 3",
-   "Google News Berita Harian 2",
-   "Google News Utusan Malaysia 1",
-   "Google News The Star 1"
+   "Laman KPM"
   ]
  },
  "sumber": [
@@ -114,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 453
+   "bil": 452
   },
   {
    "bulan": "2026-11",
@@ -124,9 +119,9 @@
  "isu": [
   "2f75442041ae",
   "f4516ec85b65",
-  "f80621c5ad3b",
   "9e4b53b9896d",
-  "db9125f17e72"
+  "db9125f17e72",
+  "f80621c5ad3b"
  ],
  "jejak": [
   {
@@ -526,8 +521,8 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 55,
-   "portal": 11,
+   "laporan": 56,
+   "portal": 12,
    "hari": [
     {
      "tarikh": "2026-12-31",
@@ -573,7 +568,7 @@
        ]
       }
      ],
-     "lagi": 6
+     "lagi": 7
     },
     {
      "tarikh": "2026-12-30",
@@ -1088,6 +1083,14 @@
  "gabungan_ragu": [
   [
    [
+    "3050f73232b6"
+   ],
+   [
+    "167c2c203322"
+   ]
+  ],
+  [
+   [
     "83d7f06da45e",
     "511980533d99",
     "0580b86254b2",
@@ -1187,18 +1190,23 @@
  ],
  "berita": [
   {
-   "id": "77b54189f136",
+   "id": "3050f73232b6",
    "tajuk": "Tiada kelas lebih 50 murid di Kuala Lumpur",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQanJVZUdyX2NCUVdRaGRuLXM2RlVBQzQycjh5dXRHYmR5M2Fhd3R5MUF3Z3UzaWFuTUdYR05sVFVFNEg4eksyXzJodnI5V2luMEJ0dFQ0R0NaZkNGR25UcmJvRGJxaEtqZkpMNl9WZVRzRENkQlZ3LXJNUVRZaHc2Yi1DbnEtNndUMjF4bmhMNA?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2026/12/tiada-kelas-lebih-50-murid-di-kuala-lumpur/",
    "sumber": "utusan",
-   "masa": "2026-12-31T07:24:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-31T07:24:57Z",
+   "ringkasan": "KUALA LUMPUR: Jabatan Pendidikan Wilayah Persekutuan Kuala Lumpur (JPWPKL) berjaya mengurangkan hampir 50 peratus kelas padat di seluruh ibu negara menjelang sesi persekolahan 2027, selain memastikan tiada bilik darjah…",
    "bahasa": "ms",
    "kategori": [
     "murid",
     "sekolah"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "3050f73232b6"
   },
   {
    "id": "640adebe6454",
@@ -1229,7 +1237,9 @@
     "murid",
     "sekolah"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "656c06e6645a"
   },
   {
    "id": "35c1cf734c1b",
@@ -1406,6 +1416,21 @@
    "lokasi": "my"
   },
   {
+   "id": "c10b940f7992",
+   "tajuk": "Johor, Kedah, Perlis Adakan Sesi Suai Kenal Murid Tahun Satu Menjelang Persekolahan 2027",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBya2gtOTRkZFBzRy1KYTFsQWFjNS1JMXJLc25TRUF6UU41dkV4T3RhNEgxY2hjMVlIM3k0bHQ4aG9fSUNENk4xVTF6UUhLUkJVcFVDTjR1ZXB6MktheWc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-31T05:57:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "kumpulan": "656c06e6645a"
+  },
+  {
    "id": "98aa038c58ec",
    "tajuk": "73,500 KANAK-KANAK BERUSIA ENAM TAHUN DIDAFTARKAN KE TAHUN SATU BAGI SESI PERSEKOLAHAN 2027.",
    "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/73500-kanak-kanak-berusia-enam-tahun-didaftarkan-ke-tahun-satu-bagi-sesi-persekolahan-2027/",
@@ -1535,7 +1560,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "3050f73232b6"
   },
   {
    "id": "e9efd8356708",
@@ -11942,34 +11968,6 @@
    "jenis": "berita"
   },
   {
-   "id": "0bf1785a5197",
-   "tajuk": "Dua beradik dibantu kembali ke sekolah",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS211dXpQQ2RZRVo0MDJvUVVzMmRLT0dpckpiaFVZVzMzTi1JQTRhNTZkSm1oWDloM1d3WEtoOWRfYVp2UHNWOW8tZWFPUWpSbm1pVzdmelhLeHpKeWNqTGxGWjdtc3RlRjlFdFBKUTRpVEVZRWRlb3RuQTFfVnA0SGZwaWNZY0E?oc=5",
-   "sumber": "hmetro",
-   "masa": "2026-12-01T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "feb46bfaa34b",
-   "tajuk": "PTPTN Perkasa Pendidikan Digital, Cungkil Potensi STEM Murid SK Desa Murni",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mRm00ME9QcUE2VWxMaVFVbDhjeERaZnV5RC1nalFmMlUwTk5tWjZhZHBLVXlEa0FOZ0RSWnNPNnNaYmc0ZWZwd3hvUldBa25YTFc3ZXRSTlptTGRYTFE?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-01T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "sekolah",
-    "bantuan"
-   ],
-   "jenis": "berita"
-  },
-  {
    "id": "4b7031675c47",
    "tajuk": "We know ‘slay’ but not ‘seutas’? — Muhammad Noor Abdul Aziz and Mohd Isha Awang",
    "url": "https://www.malaymail.com/news/what-you-think/2026/11/25/we-know-slay-but-not-seutas-muhammad-noor-abdul-aziz-and-mohd-isha-awang/244770",
@@ -14573,15 +14571,6 @@
    "masa": "2026-12-17T11:48:35Z",
    "ringkasan": "",
    "sebab": "sukan"
-  },
-  {
-   "tajuk": "HPUSM kesan 400 pelajar Kelantan alami masalah mata juling",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQVFkc19aN1phMHpKaUZfLXJTdTZJUGRhNkx5UU1USGUzbkM5RkFZcmNQSmhrVDJzOW5obkZORFgwOWM0QnpJRXM1MGFRRjhaOVR0WGRMc21sdWdpcDlyZ01XU0xOcFBpQXhEM21NTVVLVFprYXNZdVdWRjdmbk5zY1g3Y3AyVU9haE9qM01GVVc3X0tBakNRM2xjTGhnQVJfNjl2RFpwYXlwaTAzTEl3Z1FtQ1d0SGxx0gG-AUFVX3lxTE1vdE8wa054MmR2SHZYcWl6bVpSb3o5MnZUdkRCY3pKQ0FwOGNPWHhXX191WEFTU1p2YWtKS1ctVTFYeWUweDFMcXpScUNsaGhKSVZzWkJBQ0JlMy13YXczZ2x4N1VBLW1TMUkwSUhMalhLeG5FeVo5ZW1QWTFKMnNwRFZncW9UTHFyempxQmoxejFNMlV0b1JXaUZ1TDNISTQ5NnNRbDZkdUFpTE5JM25ReGpLNTlLYkZ6T2FsUHc?oc=5",
-   "sumber": "bharian",
-   "masa": "2026-12-17T08:00:00Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan",
-   "hiburan": false
   }
  ]
 }
