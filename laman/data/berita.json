@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-31T16:41:27Z",
+ "dikemaskini": "2026-12-31T16:44:08Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 463
+   "bil": 460
   },
   {
    "bulan": "2026-11",
@@ -1314,20 +1314,6 @@
    "kumpulan": "811e18fd711d"
   },
   {
-   "id": "5adb2178cf83",
-   "tajuk": "Chinese mum who funded daughters’ university degrees via sex work killed by client over US$15 fee",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcmVCbTV2N0NLcnU5RTRLU25WSnhNXzJTQWVwc1pYUm1sOElRc0xIV1h1TFVOTDFkTDFCSDlZTHJWTGszNGdwNGxBaFJCWDVydFhEdWg3Q0JyWHQ1RTVrY2ZEZEU1N3pVWFVydkVocm83QkZGODJKdTRHYmJ0UHBkUjRqVHdYT1RiOGZYbnN1WnAtX0toaTZjQmJ1anhTNTVzVTBTY0tlNVFkZTNrTUxUTktDWWFnbk10amJINWR0RFlzczBlUXI0ejV5bWJIQjF4Z3FBNi1VN3FQaE9PRXZCLVI2VTJmZEtaeFJudmZzQQ?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-31T11:38:00Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "ipt"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian"
-  },
-  {
    "id": "ebf7f497fbfc",
    "tajuk": "LKIM SALUR BANTUAN PERSEKOLAHAN KEPADA 100 ANAK NELAYAN HILIR PERAK",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13QkdYZTFWWkt5TksyOWtoZ2RSeUhKQ3FpUk5MZjY4WHdFYllmdk10WVlEZUNzQTZLLWhJVVF5VFU2NFlDejB2WjFYTnlGUV9ZZnY3clp1aVVBd2RLTXc?oc=5",
@@ -1522,25 +1508,6 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my"
-  },
-  {
-   "id": "12ba50ad4020",
-   "tajuk": "Korea Selatan beri 1 juta won kepada pengantin baharu, tanggung yuran pengajian di universiti",
-   "url": "https://www.hmetro.com.my/global/asia/2026/12/1455055/korea-selatan-beri-1-juta-won-kepada-pengantin-baharu-tanggung-yuran",
-   "sumber": "hmetro",
-   "masa": "2026-12-31T06:56:39Z",
-   "ringkasan": "Seoul: Kerajaan Korea Selatan akan memberikan bantuan tunai sebanyak 1 juta won (RM3,147) kepada setiap pasangan pengantin baharu mulai tahun depan selain menanggung sepenuhnya yuran pengajian di universiti awam di luar…",
-   "bahasa": "ms",
-   "kategori": [
-    "ipt"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "disemak": true,
-   "isi_sokong": false,
-   "lokasi": "luar",
-   "utama": true,
-   "kumpulan": "12ba50ad4020"
   },
   {
    "id": "34198d86d0d5",
@@ -1827,21 +1794,6 @@
    "kumpulan": "ee3f63926846"
   },
   {
-   "id": "be7a41341cc7",
-   "tajuk": "Korea Selatan beri 1 juta won kepada pengantin baharu, tanggung yuran pengajian di universiti awam luar Seoul",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRGlleGRISkJmWk1ORUhnWEhOckkxeHZlU1VZM0pkYlpfN0pFaGxfMEhFb2hLcmRnSzdaMDNQRGRpaFRWTlBEclZjWjg5d2FSeEViZmtVdWxfVWNrZl9qQVVhTWY0cTduSXJiVGU0WHJvS0dMekFheW1yUXJ1RlZzWFlIUFRkZkZ6ZmNZcDVMRnhlWG5hOFdtTHQxTGhJZzJ4ODlvLVJDRmQ3cENJMTRnOVFURmZyZ1dCY0g5ZmdmclNPZkY3MWJ2clJ4T3JGdk9yVXZ3?oc=5",
-   "sumber": "awani",
-   "masa": "2026-12-31T04:45:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "ipt"
-   ],
-   "jenis": "berita",
-   "luar": "bahagian",
-   "kumpulan": "12ba50ad4020"
-  },
-  {
    "id": "167c2c203322",
    "tajuk": "More than 50 pupils in a classroom? KL Education Dept chief dismisses viral claims, eyes cap of 40",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/31/more-than-50-pupils-in-a-classroom-kl-education-dept-chief-dismisses-viral-claims-eyes-cap-of-40/249058",
@@ -2045,20 +1997,6 @@
    "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "1ae4996a1c02"
-  },
-  {
-   "id": "23e197dab769",
-   "tajuk": "Daripada gred C kepada A, Qadejah cemerlang dalam peperiksaan Cambridge English, Aliff Syukri luah rasa bangga – ‘Abah dan mama tak pandai sekolah...’ | SinarPlus",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOcjVBZTFOSXpoLXlHUHBPZlhYYWx1Wld1UTJMYzBoNlRzVElvQUlZQUxEQ0lRdkFObEZTZnhDZ0lFaEpxTnZMajRiMXhZVV9LWU5hcl9lakozTzUyVkdoMTRBTXVURDJTZWs0cEFfWmU2RlN5NzJRZnNfZ1hEOGYwdlBITXdLN2JBUlNTeXZHbEVXRzl2bkNuYnM1dllndU9fUlVnT1g4TWtzbFJYMVpUOGdDXzN3c1hJQVgwTFc5c3VPYnRPeHN1ZWR2bDd3eDE0cHNJTk94am5CaUg3aTc0MFBFVzRLSEs3SElvejhCOHpxb3VpcEZfNzBlUGpJOHdUeEtBWXBaLVpQVmtSdEhDcHl2MG9CYkJJd1c0Snl5eUJCY01YUUN4S3NRVlBLNEZOSGdaWERSd0rSAWRBVV95cUxQREVJTWRLVVU0NFdiMVJRNW9nN29jVzBCTFBVemVOVkZMVHRDRlRaZ0g4VzdTM040Y2ZyVkdCV0t6dWdxRkYtRlNITFhhY2d6dlpJNk93dUxqV1ppNExHRmdDcHh1?oc=5",
-   "sumber": "sinar",
-   "masa": "2026-12-31T01:23:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah",
-    "peperiksaan"
-   ],
-   "jenis": "berita"
   },
   {
    "id": "39e46384d194",
@@ -12934,6 +12872,15 @@
  ],
  "ditolak": [
   {
+   "tajuk": "Chinese mum who funded daughters’ university degrees via sex work killed by client over US$15 fee",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcmVCbTV2N0NLcnU5RTRLU25WSnhNXzJTQWVwc1pYUm1sOElRc0xIV1h1TFVOTDFkTDFCSDlZTHJWTGszNGdwNGxBaFJCWDVydFhEdWg3Q0JyWHQ1RTVrY2ZEZEU1N3pVWFVydkVocm83QkZGODJKdTRHYmJ0UHBkUjRqVHdYT1RiOGZYbnN1WnAtX0toaTZjQmJ1anhTNTVzVTBTY0tlNVFkZTNrTUxUTktDWWFnbk10amJINWR0RFlzczBlUXI0ejV5bWJIQjF4Z3FBNi1VN3FQaE9PRXZCLVI2VTJmZEtaeFJudmZzQQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-31T11:38:00Z",
+   "ringkasan": "",
+   "sebab": "dibuang oleh pengurus",
+   "hiburan": false
+  },
+  {
    "tajuk": "Kolej UNITI perkukuh jaringan antarabangsa berkaitan industri halal dengan 4 universiti di Indonesia",
    "url": "https://www.sinarharian.com.my/article/810674/sinar-islam/edisi-halal/kolej-uniti-perkukuh-jaringan-antarabangsa-berkaitan-industri-halal-dengan-4-universiti-di-indonesianbsp",
    "sumber": "sinar",
@@ -12965,6 +12912,18 @@
    "hiburan": false
   },
   {
+   "tajuk": "Korea Selatan beri 1 juta won kepada pengantin baharu, tanggung yuran pengajian di universiti",
+   "url": "https://www.hmetro.com.my/global/asia/2026/12/1455055/korea-selatan-beri-1-juta-won-kepada-pengantin-baharu-tanggung-yuran",
+   "sumber": "hmetro",
+   "masa": "2026-12-31T06:56:39Z",
+   "ringkasan": "Seoul: Kerajaan Korea Selatan akan memberikan bantuan tunai sebanyak 1 juta won (RM3,147) kepada setiap pasangan pengantin baharu mulai tahun depan selain menanggung sepenuhnya yuran pengajian di universiti awam di luar…",
+   "sebab": "dibuang oleh pengurus",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "luar"
+  },
+  {
    "tajuk": "Remy terbuka Tuah ikut jejak tetapi pendidikan tetap utama",
    "url": "https://www.utusan.com.my/gaya/2026/12/remy-terbuka-tuah-ikut-jejak-tetapi-pendidikan-tetap-utama/",
    "sumber": "utusan",
@@ -12972,6 +12931,24 @@
    "ringkasan": "KUALA LUMPUR: Pelakon, Remy Ishak tidak menghalang sekiranya anak lelakinya, Tuah Alam mahu mengikut jejak langkahnya dalam bidang seni, namun mahu putera tunggalnya itu mengutamakan pendidikan terlebih dahulu. Remy…",
    "sebab": "bahagian hiburan",
    "hiburan": true
+  },
+  {
+   "tajuk": "Korea Selatan beri 1 juta won kepada pengantin baharu, tanggung yuran pengajian di universiti awam luar Seoul",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRGlleGRISkJmWk1ORUhnWEhOckkxeHZlU1VZM0pkYlpfN0pFaGxfMEhFb2hLcmRnSzdaMDNQRGRpaFRWTlBEclZjWjg5d2FSeEViZmtVdWxfVWNrZl9qQVVhTWY0cTduSXJiVGU0WHJvS0dMekFheW1yUXJ1RlZzWFlIUFRkZkZ6ZmNZcDVMRnhlWG5hOFdtTHQxTGhJZzJ4ODlvLVJDRmQ3cENJMTRnOVFURmZyZ1dCY0g5ZmdmclNPZkY3MWJ2clJ4T3JGdk9yVXZ3?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-31T04:45:00Z",
+   "ringkasan": "",
+   "sebab": "dibuang oleh pengurus",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Daripada gred C kepada A, Qadejah cemerlang dalam peperiksaan Cambridge English, Aliff Syukri luah rasa bangga – ‘Abah dan mama tak pandai sekolah...’ | SinarPlus",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOcjVBZTFOSXpoLXlHUHBPZlhYYWx1Wld1UTJMYzBoNlRzVElvQUlZQUxEQ0lRdkFObEZTZnhDZ0lFaEpxTnZMajRiMXhZVV9LWU5hcl9lakozTzUyVkdoMTRBTXVURDJTZWs0cEFfWmU2RlN5NzJRZnNfZ1hEOGYwdlBITXdLN2JBUlNTeXZHbEVXRzl2bkNuYnM1dllndU9fUlVnT1g4TWtzbFJYMVpUOGdDXzN3c1hJQVgwTFc5c3VPYnRPeHN1ZWR2bDd3eDE0cHNJTk94am5CaUg3aTc0MFBFVzRLSEs3SElvejhCOHpxb3VpcEZfNzBlUGpJOHdUeEtBWXBaLVpQVmtSdEhDcHl2MG9CYkJJd1c0Snl5eUJCY01YUUN4S3NRVlBLNEZOSGdaWERSd0rSAWRBVV95cUxQREVJTWRLVVU0NFdiMVJRNW9nN29jVzBCTFBVemVOVkZMVHRDRlRaZ0g4VzdTM040Y2ZyVkdCV0t6dWdxRkYtRlNITFhhY2d6dlpJNk93dUxqV1ppNExHRmdDcHh1?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-31T01:23:00Z",
+   "ringkasan": "",
+   "sebab": "dibuang oleh pengurus",
+   "hiburan": false
   },
   {
    "tajuk": "Safer schools, consumer protection and unity among Malaysians' hopes for 2027",
