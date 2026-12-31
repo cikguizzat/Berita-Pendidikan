@@ -1,11 +1,10 @@
 {
- "dikemaskini": "2026-12-31T10:41:14Z",
+ "dikemaskini": "2026-12-31T11:41:21Z",
  "suapan": {
-  "berjaya": 69,
+  "berjaya": 70,
   "gagal": [
    "Laman KPM",
-   "Google News Bernama 1",
-   "Google News Sinar Harian 2"
+   "Google News Kosmo 1"
   ]
  },
  "sumber": [
@@ -111,7 +110,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 456
+   "bil": 458
   },
   {
    "bulan": "2026-11",
@@ -1192,6 +1191,35 @@
  ],
  "berita": [
   {
+   "id": "956b3003d2e9",
+   "tajuk": "LKIM Salur Bantuan Persekolahan Kepada 100 Anak Nelayan Hilir Perak",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CTjhlZFlPVDVtTzQwSVBVMVV0UnFMSjgzRUpEQi1sNXFNSE93ME5jbUVQdXpNX2ZEOXhTeUhIbHJWMktocHJZbWdGa2l6UWEwU3pJWTk5YWdhRXQ1VEE?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-31T11:10:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "0176c921551d",
+   "tajuk": "Jangan biar sukan sekolah 'asal ada'",
+   "url": "https://www.sinarharian.com.my/article/810678/berita/sukan/jangan-biar-sukan-sekolah-asal-ada",
+   "sumber": "sinar",
+   "masa": "2026-12-31T10:51:00Z",
+   "ringkasan": "USAHA melahirkan atlet bertaraf antarabangsa perlu bermula sejak di bangku sekolah rendah dengan memastikan murid mendapat pendedahan, kemudahan dan...",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true
+  },
+  {
    "id": "8ffe1c11e613",
    "tajuk": "Guru tebalkan muka cari penaja demi bakat sukan pelajar",
    "url": "https://www.sinarharian.com.my/article/810676/berita/laporan-khas/guru-tebalkan-muka-cari-penaja-demi-bakat-sukan-pelajar",
@@ -1666,9 +1694,9 @@
    "kumpulan": "3050f73232b6"
   },
   {
-   "id": "e9efd8356708",
+   "id": "0919df6d5ef1",
    "tajuk": "JPWPKL Kurangkan Hampir 50 Peratus Kelas Padat, Tiada Kelas Melebihi 50 Murid",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiVHpiYjdMX1NfODhXTkRDa0JUVTFvNUwtdlFla2tpSmRFUDVteVpDUlZkYmVwV1BQLVBsYkVNeHJHVHdxTU0zZUVqRVRISkhESkZZcVpxUjk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1Zi1iZVBKTmtGaWpPQjc0clVnQXh4TjZ0djBDNzFGWnpxTFdfVVlmTDlaYlJ2d241LVZiZFpqcWI1NDY1ekl0Nm1iYzlsTi1iaGppRDN0QU5Sdw?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-31T04:16:00Z",
    "ringkasan": "",
@@ -12069,19 +12097,6 @@
    "kategori": [
     "keselamatan",
     "peperiksaan"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "1f29af9dbf0d",
-   "tajuk": "KKDW Peruntuk RM649,000 Bantu 2,276 Pelajar B40 Di Pahang",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KbGdlX3I3VWlIN1BjZWFTMG9EU2dydDBGQ1JfeTlHYzZ4MlRzT1hfTVdMSHJUSThYNTU5Rm5TbDBzZzNPeVZCMjcwQ1VLeEF2UEN1bTd0OFFRM0FWNXc?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-01T11:06:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid"
    ],
    "jenis": "berita"
   },
