@@ -2,6 +2,24 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "1ae4996a1c02",
+   "tajuk": "Hasrat pesakit kanser tulang tahap 4 duduki SPM bakal terlaksana",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454913/hasrat-pesakit-kanser-tulang-tahap-4-duduki-spm-bakal-terlaksana",
+   "sumber": "hmetro",
+   "masa": "2026-12-31T01:40:34Z",
+   "ringkasan": "Kuala Kedah: Impian Nur Fatihah Balkis A’bdullah Yusufi, 17, menyambung pelajaran dan menduduki peperiksaan Sijil Pelajaran Malaysia (SPM) bakal terlaksana apabila urusan persekolahannya sedang diuruskan oleh Gabungan…",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "1ae4996a1c02"
+  },
+  {
    "id": "5fcf2af001b7",
    "tajuk": "Setahun tertangguh, hasrat pesakit kanser tulang tahap 4 duduki SPM bakal tertunai",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783062/setahun-tertangguh-hasrat-pesakit-kanser-tulang-tahap-4-duduki-spm",
@@ -15,7 +33,22 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "1ae4996a1c02"
+  },
+  {
+   "id": "23e197dab769",
+   "tajuk": "Daripada gred C kepada A, Qadejah cemerlang dalam peperiksaan Cambridge English, Aliff Syukri luah rasa bangga – ‘Abah dan mama tak pandai sekolah...’ | SinarPlus",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOcjVBZTFOSXpoLXlHUHBPZlhYYWx1Wld1UTJMYzBoNlRzVElvQUlZQUxEQ0lRdkFObEZTZnhDZ0lFaEpxTnZMajRiMXhZVV9LWU5hcl9lakozTzUyVkdoMTRBTXVURDJTZWs0cEFfWmU2RlN5NzJRZnNfZ1hEOGYwdlBITXdLN2JBUlNTeXZHbEVXRzl2bkNuYnM1dllndU9fUlVnT1g4TWtzbFJYMVpUOGdDXzN3c1hJQVgwTFc5c3VPYnRPeHN1ZWR2bDd3eDE0cHNJTk94am5CaUg3aTc0MFBFVzRLSEs3SElvejhCOHpxb3VpcEZfNzBlUGpJOHdUeEtBWXBaLVpQVmtSdEhDcHl2MG9CYkJJd1c0Snl5eUJCY01YUUN4S3NRVlBLNEZOSGdaWERSd0rSAWRBVV95cUxQREVJTWRLVVU0NFdiMVJRNW9nN29jVzBCTFBVemVOVkZMVHRDRlRaZ0g4VzdTM040Y2ZyVkdCV0t6dWdxRkYtRlNITFhhY2d6dlpJNk93dUxqV1ppNExHRmdDcHh1?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-31T01:23:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "39e46384d194",

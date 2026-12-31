@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-31T01:41:17Z",
+ "dikemaskini": "2026-12-31T02:41:21Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 434
+   "bil": 435
   },
   {
    "bulan": "2026-11",
@@ -1097,6 +1097,24 @@
  ],
  "berita": [
   {
+   "id": "1ae4996a1c02",
+   "tajuk": "Hasrat pesakit kanser tulang tahap 4 duduki SPM bakal terlaksana",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454913/hasrat-pesakit-kanser-tulang-tahap-4-duduki-spm-bakal-terlaksana",
+   "sumber": "hmetro",
+   "masa": "2026-12-31T01:40:34Z",
+   "ringkasan": "Kuala Kedah: Impian Nur Fatihah Balkis A’bdullah Yusufi, 17, menyambung pelajaran dan menduduki peperiksaan Sijil Pelajaran Malaysia (SPM) bakal terlaksana apabila urusan persekolahannya sedang diuruskan oleh Gabungan…",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "1ae4996a1c02"
+  },
+  {
    "id": "5fcf2af001b7",
    "tajuk": "Setahun tertangguh, hasrat pesakit kanser tulang tahap 4 duduki SPM bakal tertunai",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783062/setahun-tertangguh-hasrat-pesakit-kanser-tulang-tahap-4-duduki-spm",
@@ -1110,7 +1128,22 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "1ae4996a1c02"
+  },
+  {
+   "id": "23e197dab769",
+   "tajuk": "Daripada gred C kepada A, Qadejah cemerlang dalam peperiksaan Cambridge English, Aliff Syukri luah rasa bangga – ‘Abah dan mama tak pandai sekolah...’ | SinarPlus",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOcjVBZTFOSXpoLXlHUHBPZlhYYWx1Wld1UTJMYzBoNlRzVElvQUlZQUxEQ0lRdkFObEZTZnhDZ0lFaEpxTnZMajRiMXhZVV9LWU5hcl9lakozTzUyVkdoMTRBTXVURDJTZWs0cEFfWmU2RlN5NzJRZnNfZ1hEOGYwdlBITXdLN2JBUlNTeXZHbEVXRzl2bkNuYnM1dllndU9fUlVnT1g4TWtzbFJYMVpUOGdDXzN3c1hJQVgwTFc5c3VPYnRPeHN1ZWR2bDd3eDE0cHNJTk94am5CaUg3aTc0MFBFVzRLSEs3SElvejhCOHpxb3VpcEZfNzBlUGpJOHdUeEtBWXBaLVpQVmtSdEhDcHl2MG9CYkJJd1c0Snl5eUJCY01YUUN4S3NRVlBLNEZOSGdaWERSd0rSAWRBVV95cUxQREVJTWRLVVU0NFdiMVJRNW9nN29jVzBCTFBVemVOVkZMVHRDRlRaZ0g4VzdTM040Y2ZyVkdCV0t6dWdxRkYtRlNITFhhY2d6dlpJNk93dUxqV1ppNExHRmdDcHh1?oc=5",
+   "sumber": "sinar",
+   "masa": "2026-12-31T01:23:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "peperiksaan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "39e46384d194",
@@ -12275,8 +12308,8 @@
    "hiburan": false
   },
   {
-   "tajuk": "MoHE - Search - Results from #20",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ud0hRWVZWOVhMY3hPNXBZcThvZnlpX1dCOG1OZEpINDRBWUx6M0M2aXJ6VHEyQ2RKYUVpaFJ5MWtRSEE4VmV5X1lZNE5xcWVVckYwOGk0cng3akhrMTlMc3E0anV2S3VybHF3RjF3?oc=5",
+   "tajuk": "MoHE - Search - Results from #300",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JS3NJWVpGdXNJNng0azFIM1FreVpMUFdQaDNDLXJ5MWNDMXQ3Rl9BUFRFb1BLYU80eEFKMV9KOV9nbHVpcWJsandsQzc3N1pHOGw2eUZuZ0ZVcDZDM3p5ckdSbw?oc=5",
    "sumber": "kpt",
    "masa": "2026-12-29T04:59:03Z",
    "ringkasan": "",
@@ -12284,8 +12317,8 @@
    "hiburan": false
   },
   {
-   "tajuk": "MoHE - Search - Results from #300",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JS3NJWVpGdXNJNng0azFIM1FreVpMUFdQaDNDLXJ5MWNDMXQ3Rl9BUFRFb1BLYU80eEFKMV9KOV9nbHVpcWJsandsQzc3N1pHOGw2eUZuZ0ZVcDZDM3p5ckdSbw?oc=5",
+   "tajuk": "MoHE - Search - Results from #20",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ud0hRWVZWOVhMY3hPNXBZcThvZnlpX1dCOG1OZEpINDRBWUx6M0M2aXJ6VHEyQ2RKYUVpaFJ5MWtRSEE4VmV5X1lZNE5xcWVVckYwOGk0cng3akhrMTlMc3E0anV2S3VybHF3RjF3?oc=5",
    "sumber": "kpt",
    "masa": "2026-12-29T04:59:03Z",
    "ringkasan": "",
@@ -13921,14 +13954,6 @@
    "masa": "2026-12-17T04:05:00Z",
    "ringkasan": "",
    "sebab": "tragedi atau jenayah tanpa kaitan pendidikan"
-  },
-  {
-   "tajuk": "Mesin pencetak rosak, cuti sekolah punca pejabat imigresen sesak",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzdlR3pOZjY0TEY4R2VoYnBIX2QzMjhNTXQwNU5UOVYtcG1QV1JhSEo2X29WNWVKUnR6eTg5TG5tQXgzUUdpTlA3TjFlNkFCdlpkeUEyTW9LRS1oMm1fVlZBWlFqNlE5bElYeUptcHdnbkZIa2lSa050Z1YxVHB0c09sRlo0QmlyX0FfaUIxOVBDS3QxeHY4cjVYZy01SWx5SkE?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-17T02:21:00Z",
-   "ringkasan": "",
-   "sebab": "hanya menyebut cuti sekolah"
   }
  ]
 }
