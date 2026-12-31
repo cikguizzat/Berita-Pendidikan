@@ -2,6 +2,38 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "c5dfd55d9def",
+   "tajuk": "Cikgu terpaksa guna SPayLater beli peralatan sukan sekolah",
+   "url": "https://www.sinarharian.com.my/article/810575/berita/laporan-khas/cikgu-terpaksa-guna-spaylater-beli-peralatan-sukan-sekolah",
+   "sumber": "sinar",
+   "masa": "2026-12-31T00:30:00Z",
+   "ringkasan": "USAHA melahirkan atlet yang mampu menghadiahkan kejayaan di peringkat antarabangsa sememangnya menuntut pendedahan sejak di bangku persekolahan. Namun, isu...",
+   "bahasa": "ms",
+   "kategori": [
+    "guru",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "ceb644f3aa08",
+   "tajuk": "Komitmen guru perlu disokong penglibatan aktif ibu bapa",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1782983/komitmen-guru-perlu-disokong-penglibatan-aktif-ibu-bapa",
+   "sumber": "bharian",
+   "masa": "2026-12-31T00:00:26Z",
+   "ringkasan": "Semalam bermula tempoh mesyuarat pengurusan sekolah bagi sesi persekolahan 2027 dengan setiap sekolah memilih satu hari dalam tempoh ditetapkan Kementerian Pendidikan (KPM). Bagaimanapun, kerja guru sebenarnya sudah…",
+   "bahasa": "ms",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true
+  },
+  {
    "id": "c8cc05e3299a",
    "tajuk": "Healthy eating starts in the school canteen",
    "url": "https://www.nst.com.my/news/nst-special/2026/12/1609465/healthy-eating-starts-school-canteen",

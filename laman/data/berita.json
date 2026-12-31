@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-30T23:53:08Z",
+ "dikemaskini": "2026-12-31T00:41:18Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 429
+   "bil": 431
   },
   {
    "bulan": "2026-11",
@@ -1096,6 +1096,38 @@
   }
  ],
  "berita": [
+  {
+   "id": "c5dfd55d9def",
+   "tajuk": "Cikgu terpaksa guna SPayLater beli peralatan sukan sekolah",
+   "url": "https://www.sinarharian.com.my/article/810575/berita/laporan-khas/cikgu-terpaksa-guna-spaylater-beli-peralatan-sukan-sekolah",
+   "sumber": "sinar",
+   "masa": "2026-12-31T00:30:00Z",
+   "ringkasan": "USAHA melahirkan atlet yang mampu menghadiahkan kejayaan di peringkat antarabangsa sememangnya menuntut pendedahan sejak di bangku persekolahan. Namun, isu...",
+   "bahasa": "ms",
+   "kategori": [
+    "guru",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "ceb644f3aa08",
+   "tajuk": "Komitmen guru perlu disokong penglibatan aktif ibu bapa",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1782983/komitmen-guru-perlu-disokong-penglibatan-aktif-ibu-bapa",
+   "sumber": "bharian",
+   "masa": "2026-12-31T00:00:26Z",
+   "ringkasan": "Semalam bermula tempoh mesyuarat pengurusan sekolah bagi sesi persekolahan 2027 dengan setiap sekolah memilih satu hari dalam tempoh ditetapkan Kementerian Pendidikan (KPM). Bagaimanapun, kerja guru sebenarnya sudah…",
+   "bahasa": "ms",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true
+  },
   {
    "id": "c8cc05e3299a",
    "tajuk": "Healthy eating starts in the school canteen",
@@ -12177,6 +12209,15 @@
    "hiburan": false
   },
   {
+   "tajuk": "MoHE - Search - Results from #20",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ud0hRWVZWOVhMY3hPNXBZcThvZnlpX1dCOG1OZEpINDRBWUx6M0M2aXJ6VHEyQ2RKYUVpaFJ5MWtRSEE4VmV5X1lZNE5xcWVVckYwOGk0cng3akhrMTlMc3E0anV2S3VybHF3RjF3?oc=5",
+   "sumber": "kpt",
+   "masa": "2026-12-29T04:59:03Z",
+   "ringkasan": "",
+   "sebab": "halaman hasil carian, bukan berita",
+   "hiburan": false
+  },
+  {
    "tajuk": "MoHE - Search - Results from #400",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45UGRWb1VRR3AwWDhaeVV1NlFUMlZYanFvN1BkUkphWWRONGxVSUxKZFlQX19kY3hrdG8zYldhcnc4bG1yR20ybS12Wk5ISTBKbE5qMzJCNHdTMW1wbE1B?oc=5",
    "sumber": "kpt",
@@ -12186,8 +12227,8 @@
    "hiburan": false
   },
   {
-   "tajuk": "MoHE - Search - Results from #20",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ud0hRWVZWOVhMY3hPNXBZcThvZnlpX1dCOG1OZEpINDRBWUx6M0M2aXJ6VHEyQ2RKYUVpaFJ5MWtRSEE4VmV5X1lZNE5xcWVVckYwOGk0cng3akhrMTlMc3E0anV2S3VybHF3RjF3?oc=5",
+   "tajuk": "MoHE - Search - Results from #300",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JS3NJWVpGdXNJNng0azFIM1FreVpMUFdQaDNDLXJ5MWNDMXQ3Rl9BUFRFb1BLYU80eEFKMV9KOV9nbHVpcWJsandsQzc3N1pHOGw2eUZuZ0ZVcDZDM3p5ckdSbw?oc=5",
    "sumber": "kpt",
    "masa": "2026-12-29T04:59:03Z",
    "ringkasan": "",
@@ -13831,22 +13872,6 @@
    "masa": "2026-12-17T02:21:00Z",
    "ringkasan": "",
    "sebab": "hanya menyebut cuti sekolah"
-  },
-  {
-   "tajuk": "Down to the wire as schools vie for Kota Kemuning Cup",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0JwVTBwaVpFU3FfcFJvWkYxZ1BZYlQ5dG5kYVZrbHZDYjVHTUtuTUsxTnVZT1lHUzZwWV9tNUtqTFNFY0w4bm95eUhRbkZoMk8yaXpHOXhTOTRZZHgzUGEyQTl6TUpWbmZYalFkazVPdXJMNTUtSGtpWXdKR05HRHdTVW5uODRmRXhkbWlQT2t2Q1B5WGljTW5aYTB5bU92aG92Q2FkUlNfMUx5?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-17T00:03:19Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan"
-  },
-  {
-   "tajuk": "Students share digital skills with elephant centre staff",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGpWUE9fWHc1T1dMVEFtY0d0ZWZNUzk1SWVYb0dPSGMwMi1mcVFGdVpHaTFDNUJBUHBBaEtmOUxKRENMajJDdnY1WUNOQk16QVNKREpDSmZMZG9WYVdXMjFoRlJ0dDRLVEYzQmNiRFIwYklUZzhoUVZNRHRmVHFTSGZtVlhuSUQ2c2dCcTE3QUMtb2FYZEhDQnNSc0lyODB3NUktaHh4S2Z6NkhpcVI3Sw?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-16T23:59:40Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan"
   }
  ]
 }
