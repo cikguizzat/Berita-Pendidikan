@@ -2,6 +2,90 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "ee3f63926846",
+   "tajuk": "Persekolahan 2027: 30,233 murid masuk Tahun Satu di Kedah",
+   "url": "https://www.sinarharian.com.my/article/810634/edisi/utara/persekolahan-2027-30233-murid-masuk-tahun-satu-di-kedah",
+   "sumber": "sinar",
+   "masa": "2026-12-31T05:31:00Z",
+   "ringkasan": "JITRA - Seramai 30,233 kanak-kanak berusia lima dan enam tahun mendapat kelulusan kemasukan ke Tahun Satu bagi sesi persekolahan 2027 di Kedah.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "ee3f63926846"
+  },
+  {
+   "id": "bdcdc6a8380f",
+   "tajuk": "Haramkan seumur hidup guru pesalah seksual",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1455011/haramkan-seumur-hidup-guru-pesalah-seksual",
+   "sumber": "hmetro",
+   "masa": "2026-12-31T05:24:30Z",
+   "ringkasan": "Kuala Lumpur: Guru yang disabitkan dengan kesalahan seksual terhadap kanak-kanak wajar dipecat dan dilarang seumur hidup daripada bertugas dalam sektor pendidikan.",
+   "bahasa": "ms",
+   "kategori": [
+    "guru",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "3964796cb46f",
+   "tajuk": "More than 30,000 Year One pupils set to start school in Kedah, state education chief says there’s room for all",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/31/more-than-30000-year-one-pupils-set-to-start-school-in-kedah-state-education-chief-says-theres-room-for-all/249066",
+   "sumber": "malaymail",
+   "masa": "2026-12-31T05:15:00Z",
+   "ringkasan": "JITRA, Dec 31 — A total of 1,035 classes are needed to accommodate the intake of Year One pupils in Kedah for the 2027 school session, up from 1,005 in 2026.",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "0c95bac5b255",
+   "tajuk": "30,233 murid bersedia masuk Tahun 1 di Kedah",
+   "url": "https://www.utusan.com.my/nasional/2026/12/30233-murid-bersedia-masuk-tahun-1-di-kedah/",
+   "sumber": "utusan",
+   "masa": "2026-12-31T04:51:39Z",
+   "ringkasan": "KUBANG PASU: Sebanyak 2,513 kanak-kanak enam tahun bersedia memasuki Tahun 1 dengan keseluruhan 30,233 murid termasuk tujuh tahun bagi Sesi Persekolahan 2027 bermula minggu depan.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "ee3f63926846"
+  },
+  {
+   "id": "be7a41341cc7",
+   "tajuk": "Korea Selatan beri 1 juta won kepada pengantin baharu, tanggung yuran pengajian di universiti awam luar Seoul",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRGlleGRISkJmWk1ORUhnWEhOckkxeHZlU1VZM0pkYlpfN0pFaGxfMEhFb2hLcmRnSzdaMDNQRGRpaFRWTlBEclZjWjg5d2FSeEViZmtVdWxfVWNrZl9qQVVhTWY0cTduSXJiVGU0WHJvS0dMekFheW1yUXJ1RlZzWFlIUFRkZkZ6ZmNZcDVMRnhlWG5hOFdtTHQxTGhJZzJ4ODlvLVJDRmQ3cENJMTRnOVFURmZyZ1dCY0g5ZmdmclNPZkY3MWJ2clJ4T3JGdk9yVXZ3?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-31T04:45:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian"
+  },
+  {
    "id": "167c2c203322",
    "tajuk": "More than 50 pupils in a classroom? KL Education Dept chief dismisses viral claims, eyes cap of 40",
    "url": "https://www.malaymail.com/news/malaysia/2026/12/31/more-than-50-pupils-in-a-classroom-kl-education-dept-chief-dismisses-viral-claims-eyes-cap-of-40/249058",
@@ -3317,8 +3401,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my",
-   "kumpulan": "83d7f06da45e"
+   "lokasi": "my"
   },
   {
    "id": "0e452f5fcdd9",
