@@ -1,9 +1,20 @@
 {
- "dikemaskini": "2026-12-31T05:41:20Z",
+ "dikemaskini": "2026-12-31T06:01:34Z",
  "suapan": {
-  "berjaya": 71,
+  "berjaya": 60,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News KPT 2",
+   "Google News Bernama 3",
+   "Google News Berita RTM 3",
+   "Google News Berita Harian 1",
+   "Google News Harian Metro 2",
+   "Google News Harian Metro 3",
+   "Google News Sinar Harian 3",
+   "Google News Utusan Malaysia 3",
+   "Google News New Straits Times 1",
+   "Google News New Straits Times 2",
+   "Tanda rencana sinarharian.com.my/suara-sinar"
   ]
  },
  "sumber": [
@@ -109,7 +120,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 446
+   "bil": 448
   },
   {
    "bulan": "2026-11",
@@ -521,7 +532,7 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 46,
+   "laporan": 48,
    "portal": 10,
    "hari": [
     {
@@ -549,7 +560,7 @@
        "lain": []
       }
      ],
-     "lagi": 2
+     "lagi": 4
     },
     {
      "tarikh": "2026-12-30",
@@ -1123,6 +1134,36 @@
   }
  ],
  "berita": [
+  {
+   "id": "98aa038c58ec",
+   "tajuk": "73,500 KANAK-KANAK BERUSIA ENAM TAHUN DIDAFTARKAN KE TAHUN SATU BAGI SESI PERSEKOLAHAN 2027.",
+   "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/73500-kanak-kanak-berusia-enam-tahun-didaftarkan-ke-tahun-satu-bagi-sesi-persekolahan-2027/",
+   "sumber": "rtm",
+   "masa": "2026-12-31T05:49:53Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "e514b376658d",
+   "tajuk": "Countdown to the first day of school begins with Year One orientation sessions in KL, Perlis, Kedah and Johor",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/31/countdown-to-the-first-day-of-school-begins-with-year-one-orientation-sessions-in-kl-perlis-kedah-and-johor/249072",
+   "sumber": "malaymail",
+   "masa": "2026-12-31T05:37:00Z",
+   "ringkasan": "KUALA LUMPUR, Dec 31 — Primary schools in Johor, Kedah, Perlis and the Federal Territory of Kuala Lumpur welcomed Year One pupils for orientation sessions today to help them familiarise themselves with school life ahead…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
   {
    "id": "ee3f63926846",
    "tajuk": "Persekolahan 2027: 30,233 murid masuk Tahun Satu di Kedah",
