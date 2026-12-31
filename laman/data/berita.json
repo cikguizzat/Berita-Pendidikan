@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-31T03:41:17Z",
+ "dikemaskini": "2026-12-31T04:41:20Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 434
+   "bil": 441
   },
   {
    "bulan": "2026-11",
@@ -521,9 +521,29 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 41,
+   "laporan": 43,
    "portal": 10,
    "hari": [
+    {
+     "tarikh": "2026-12-31",
+     "peristiwa": [
+      {
+       "tajuk": "Johor kedua tertinggi terima murid tahun satu usia enam tahun",
+       "url": "https://www.utusan.com.my/nasional/2026/12/johor-kedua-tertinggi-terima-murid-tahun-satu-usia-enam-tahun/",
+       "sumber": "utusan",
+       "bahasa": "ms",
+       "lain": []
+      },
+      {
+       "tajuk": "Selangor’s youngest school starters — 15,000 six-year-olds set to enter Year One on Jan 4",
+       "url": "https://www.malaymail.com/news/malaysia/2026/12/31/selangors-youngest-school-starters-15000-six-year-olds-set-to-enter-year-one-on-jan-4/249055",
+       "sumber": "malaymail",
+       "bahasa": "en",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
     {
      "tarikh": "2026-12-30",
      "peristiwa": [
@@ -1110,6 +1130,141 @@
  ],
  "berita": [
   {
+   "id": "167c2c203322",
+   "tajuk": "More than 50 pupils in a classroom? KL Education Dept chief dismisses viral claims, eyes cap of 40",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/31/more-than-50-pupils-in-a-classroom-kl-education-dept-chief-dismisses-viral-claims-eyes-cap-of-40/249058",
+   "sumber": "malaymail",
+   "masa": "2026-12-31T04:17:00Z",
+   "ringkasan": "KUALA LUMPUR, Dec 31 — The Federal Territory of Kuala Lumpur Education Department (JPWPKL) has reduced the number of overcrowded classrooms across the capital by almost 50 per cent ahead of the 2027 school session…",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "e9efd8356708",
+   "tajuk": "JPWPKL Kurangkan Hampir 50 Peratus Kelas Padat, Tiada Kelas Melebihi 50 Murid",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiVHpiYjdMX1NfODhXTkRDa0JUVTFvNUwtdlFla2tpSmRFUDVteVpDUlZkYmVwV1BQLVBsYkVNeHJHVHdxTU0zZUVqRVRISkhESkZZcVpxUjk?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-31T04:16:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "jpn",
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "9780b036d58d",
+   "tajuk": "Ibu bapa pilih SJKC untuk tambah nilai anak bina kemahiran komunikasi bahasa lain",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1454975/ibu-bapa-pilih-sjkc-untuk-tambah-nilai-anak-bina-kemahiran-komunikasi",
+   "sumber": "hmetro",
+   "masa": "2026-12-31T04:10:33Z",
+   "ringkasan": "Kangar: Keperluan menguasai bahasa Mandarin pada masa kini menjadi antara faktor utama ibu bapa memilih Sekolah Jenis Kebangsaan Cina (SJKC) sebagai medium pendidikan anak-anak mereka.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "9780b036d58d"
+  },
+  {
+   "id": "d339dfb5af64",
+   "tajuk": "Ibu bapa pilih hantar anak ke SJKC untuk belajar Mandarin sebagai tambah nilai",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783204/ibu-bapa-pilih-hantar-anak-ke-sjkc-untuk-belajar-mandarin-sebagai",
+   "sumber": "bharian",
+   "masa": "2026-12-31T04:03:58Z",
+   "ringkasan": "KANGAR: Keperluan menguasai bahasa Mandarin pada masa kini menjadi antara faktor utama ibu bapa memilih Sekolah Jenis Kebangsaan Cina (SJKC) sebagai medium pendidikan anak-anak mereka.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "9780b036d58d"
+  },
+  {
+   "id": "7cf48365e998",
+   "tajuk": "Selangor’s youngest school starters — 15,000 six-year-olds set to enter Year One on Jan 4",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/31/selangors-youngest-school-starters-15000-six-year-olds-set-to-enter-year-one-on-jan-4/249055",
+   "sumber": "malaymail",
+   "masa": "2026-12-31T04:00:00Z",
+   "ringkasan": "BANGI, Dec 31 — Selangor has recorded 15,000 six-year-old pupils enrolling in Year One for the 2027 school session, out of approximately 103,000 new pupils registered in the state.",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "8176802d0705",
+   "tajuk": "Johor kedua tertinggi terima murid tahun satu usia enam tahun",
+   "url": "https://www.utusan.com.my/nasional/2026/12/johor-kedua-tertinggi-terima-murid-tahun-satu-usia-enam-tahun/",
+   "sumber": "utusan",
+   "masa": "2026-12-31T03:57:22Z",
+   "ringkasan": "JOHOR BAHRU: Seramai 60,714 murid tahun satu bakal memulakan sesi persekolahan 2027 di 912 buah sekolah rendah di Johor, termasuk 9,196 kanak-kanak berusia enam tahun.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "0694c3da16ba",
+   "tajuk": "Tiga siri latihan PLKN dipinda, ambil kira SPM, Ramadan, Aidilfitri",
+   "url": "https://www.utusan.com.my/nasional/2026/12/tiga-siri-latihan-plkn-dipinda-ambil-kira-spm-ramadan-aidilfitri/",
+   "sumber": "utusan",
+   "masa": "2026-12-31T03:50:16Z",
+   "ringkasan": "KUALA LUMPUR: Jabatan Latihan Khidmat Negara (JLKN) menyelaraskan semula tarikh pelaksanaan Program Latihan Khidmat Negara (PLKN) 3.0 2027 melibatkan pindaan terhadap tiga daripada empat siri latihan yang dijadualkan.",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "0694c3da16ba"
+  },
+  {
+   "id": "496de008c072",
+   "tajuk": "Four days to school reopening, flood-hit Mersing families struggle to replace uniforms and supplies",
+   "url": "https://www.malaymail.com/news/malaysia/2026/12/31/four-days-to-school-reopening-flood-hit-mersing-families-struggle-to-replace-uniforms-and-supplies/249051",
+   "sumber": "malaymail",
+   "masa": "2026-12-31T03:41:00Z",
+   "ringkasan": "MERSING, Dec 31 — With schools set to reopen in four days, flood victims in this district are facing added challenges in getting their children ready for the new school term.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "55f892199df2",
    "tajuk": "Tiga siri latihan PLKN dipinda, ambil kira SPM, Ramadan dan Aidilfitri - JLKN",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783169/tiga-siri-latihan-plkn-dipinda-ambil-kira-spm-ramadan-dan-aidilfitri",
@@ -1123,7 +1278,22 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "0694c3da16ba"
+  },
+  {
+   "id": "2548e67153f0",
+   "tajuk": "Mangsa Banjir Berdepan Cabaran Buat Persediaan Sesi Baharu Persekolahan",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVUERyaWhYZXVWS25rUW93VGF4NHpYNHRzZGJyNWZJcTlueG1Ya1lPYkZjNjFvZTJqWnVJMFNjNzFmcTFDbWYwZFludGVlTHBIR2U5Mm91VjVLSVJxeXc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-31T03:20:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "1ae4996a1c02",
@@ -2344,6 +2514,21 @@
    "isi_sokong": true,
    "lokasi": "my",
    "kumpulan": "88f9b5f047a4"
+  },
+  {
+   "id": "a25d3aed4993",
+   "tajuk": "Fadhlina bidas dakwaan Haim Hilman, nafi dua pelajar di Jitra dibuang sekolah akibat kemiskinan",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcUhiU0hYWThBc1VyWlZNX0ZrQW9xOXJvaExidTFmamRYRWZ3SnRhdm50RVRNUkRuSHdISHFmSHR3eE82Q3dMY09XSzlKeHZYYVktWGx0YTFIbjJ1WlpqbEhDTzNHWmxMVjdXcVlGNUhFZnRhbUtOeDFzMzllX191OVZBdUUzYk0?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-29T07:01:29Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "7031e9427338",
@@ -8922,7 +9107,8 @@
     "sekolah",
     "keselamatan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "052bff33218d"
   },
   {
    "id": "aeec6bc5d4c3",
@@ -9660,7 +9846,24 @@
     "keselamatan",
     "peperiksaan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "9ddd7af8404a"
+  },
+  {
+   "id": "9ddd7af8404a",
+   "tajuk": "Psychosocial Programmes Help Affected 2026 SPM Candidates Cope - Khairudin",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaR1hYSmtHYUtoOTdtWXJjR191dTlUeUtTQnBDRURWbVY3dXNrMXJ6T2oxdUd0cGUxQW91M0hDN1dFSFZ1bXRMVVpBMjh2MUwtM280Yg?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-17T08:00:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "9ddd7af8404a"
   },
   {
    "id": "3d0066f02ba0",
@@ -13977,14 +14180,6 @@
    "ringkasan": "",
    "sebab": "tiada kata sokongan",
    "hiburan": false
-  },
-  {
-   "tajuk": "Calon SPM maut nahas dua motosikal",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxSGwyTFF4cUwxSzB1aGl0bFVNbzFuajNOdFVvREk0UEt4d1REbVRtcGJkSzJteUYwemNPNE5zcmI4NWh0M1o5TTVQT0tEZlpVbE5FZnFSdjVVOG1aTjBfNW1ZMDlqQ0RCX19fN0l6MTAzUDNoZVBEck5lRQ?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-17T04:05:00Z",
-   "ringkasan": "",
-   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan"
   }
  ]
 }
