@@ -1,9 +1,14 @@
 {
- "dikemaskini": "2026-12-31T06:41:17Z",
+ "dikemaskini": "2026-12-31T07:41:20Z",
  "suapan": {
-  "berjaya": 71,
+  "berjaya": 66,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News KPT 3",
+   "Google News Bernama 3",
+   "Google News Berita Harian 2",
+   "Google News Utusan Malaysia 1",
+   "Google News The Star 1"
   ]
  },
  "sumber": [
@@ -109,7 +114,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 450
+   "bil": 453
   },
   {
    "bulan": "2026-11",
@@ -521,22 +526,28 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 52,
+   "laporan": 55,
    "portal": 11,
    "hari": [
     {
      "tarikh": "2026-12-31",
      "peristiwa": [
       {
-       "tajuk": "Johor terima 60,714 murid Tahun Satu sesi 2027",
-       "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/johor-terima-60714-murid-tahun-satu-sesi-2027/",
-       "sumber": "rtm",
+       "tajuk": "Johor kedua tertinggi terima murid tahun satu usia enam tahun",
+       "url": "https://www.utusan.com.my/nasional/2026/12/johor-kedua-tertinggi-terima-murid-tahun-satu-usia-enam-tahun/",
+       "sumber": "utusan",
        "bahasa": "ms",
        "lain": [
         {
-         "tajuk": "Johor kedua tertinggi terima murid tahun satu usia enam tahun",
-         "url": "https://www.utusan.com.my/nasional/2026/12/johor-kedua-tertinggi-terima-murid-tahun-satu-usia-enam-tahun/",
-         "sumber": "utusan",
+         "tajuk": "Johor kedua tertinggi di Malaysia catat pendaftaran murid 6 tahun",
+         "url": "https://www.kosmo.com.my/2026/12/31/johor-kedua-tertinggi-di-malaysia-catat-pendaftaran-murid-6-tahun/",
+         "sumber": "kosmo",
+         "bahasa": "ms"
+        },
+        {
+         "tajuk": "Johor terima 60,714 murid Tahun Satu sesi 2027",
+         "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/johor-terima-60714-murid-tahun-satu-sesi-2027/",
+         "sumber": "rtm",
          "bahasa": "ms"
         }
        ]
@@ -552,11 +563,17 @@
          "url": "https://www.utusan.com.my/nasional/2026/12/30233-murid-bersedia-masuk-tahun-1-di-kedah/",
          "sumber": "utusan",
          "bahasa": "ms"
+        },
+        {
+         "tajuk": "30,233 murid usia lima dan enam tahun daftar Tahun Satu di Kedah",
+         "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/30233-murid-usia-lima-dan-enam-tahun-daftar-tahun-satu-di-kedah/",
+         "sumber": "rtm",
+         "bahasa": "ms"
         }
        ]
       }
      ],
-     "lagi": 5
+     "lagi": 6
     },
     {
      "tarikh": "2026-12-30",
@@ -1170,6 +1187,124 @@
  ],
  "berita": [
   {
+   "id": "77b54189f136",
+   "tajuk": "Tiada kelas lebih 50 murid di Kuala Lumpur",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQanJVZUdyX2NCUVdRaGRuLXM2RlVBQzQycjh5dXRHYmR5M2Fhd3R5MUF3Z3UzaWFuTUdYR05sVFVFNEg4eksyXzJodnI5V2luMEJ0dFQ0R0NaZkNGR25UcmJvRGJxaEtqZkpMNl9WZVRzRENkQlZ3LXJNUVRZaHc2Yi1DbnEtNndUMjF4bmhMNA?oc=5",
+   "sumber": "utusan",
+   "masa": "2026-12-31T07:24:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "640adebe6454",
+   "tajuk": "30,233 murid usia lima dan enam tahun daftar Tahun Satu di Kedah",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/30233-murid-usia-lima-dan-enam-tahun-daftar-tahun-satu-di-kedah/",
+   "sumber": "rtm",
+   "masa": "2026-12-31T07:20:00Z",
+   "ringkasan": "JITRA, 31 Disember – Seramai 30,233 kanak-kanak berusia lima dan enam tahun mendaftar untuk memasuki Tahun Satu bagi sesi persekolahan 2027 di Kedah.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "ee3f63926846"
+  },
+  {
+   "id": "656c06e6645a",
+   "tajuk": "Johor, Kedah, Perlis adakan sesi suai kenal murid tahun satu menjelang sesi persekolahan 2027",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNUZFMFgyalkzeS1FQklwZFpZZGxuRWNHVzEtUDdHVzZ3YkNOR1ZkTzJJeE9YRDF2WUlERm1rRjhVTGFHM2JLbXlkWHVGTTNxRWdCeDcyTlNEVXpHTlJDWG01Nkt3VlBfek1NMUhZYVBVY0IxS2FZUkhUckdHd192RmF6cTRGLTVMSlpidE5zNUZMTlN2dkU3cGNJMlFJR2huZVhpZ0JPSUdlWkNxM1RVZnY0M0N4dkw0ZzR0MkE4Ql94aWR6bG9HRUFQMm9YT00?oc=5",
+   "sumber": "awani",
+   "masa": "2026-12-31T07:11:38Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "35c1cf734c1b",
+   "tajuk": "Guru al-Quran tawar perkhidmatan jahit lencana sekolah secara pandu lalu",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1455059/guru-al-quran-tawar-perkhidmatan-jahit-lencana-sekolah-secara-pandu-lalu",
+   "sumber": "hmetro",
+   "masa": "2026-12-31T07:02:57Z",
+   "ringkasan": "Alor Setar: Menjelang sessi persekolahan 2027, seorang guru al-Quran mengambil inisiatif menyediakan perkhidmatan menjahit lencana dan tanda nama sekolah di rumahnya termasuk secara pandu lalu bagi memudahkan urusan ibu…",
+   "bahasa": "ms",
+   "kategori": [
+    "guru",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "12ba50ad4020",
+   "tajuk": "Korea Selatan beri 1 juta won kepada pengantin baharu, tanggung yuran pengajian di universiti",
+   "url": "https://www.hmetro.com.my/global/asia/2026/12/1455055/korea-selatan-beri-1-juta-won-kepada-pengantin-baharu-tanggung-yuran",
+   "sumber": "hmetro",
+   "masa": "2026-12-31T06:56:39Z",
+   "ringkasan": "Seoul: Kerajaan Korea Selatan akan memberikan bantuan tunai sebanyak 1 juta won (RM3,147) kepada setiap pasangan pengantin baharu mulai tahun depan selain menanggung sepenuhnya yuran pengajian di universiti awam di luar…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "luar",
+   "utama": true,
+   "kumpulan": "12ba50ad4020"
+  },
+  {
+   "id": "34198d86d0d5",
+   "tajuk": "500 murid Permatang Pauh terima bantuan persekolahan bernilai RM100,000",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783499/500-murid-permatang-pauh-terima-bantuan-persekolahan-bernilai",
+   "sumber": "bharian",
+   "masa": "2026-12-31T06:51:41Z",
+   "ringkasan": "BUKIT MERTAJAM: Seramai 500 murid di kawasan Permatang Pauh menerima bantuan awal persekolahan berjumlah keseluruhan kira-kira RM100,000 menerusi Program Jom Ke Sekolah (JKS) 2027.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "a99f396facea",
+   "tajuk": "15,000 murid enam tahun masuk sekolah di Selangor tahun 2027",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/15000-murid-enam-tahun-masuk-sekolah-di-selangor-tahun-2027/",
+   "sumber": "rtm",
+   "masa": "2026-12-31T06:40:17Z",
+   "ringkasan": "BANGI, 31 Disember – Kira-kira 15,000 daripada 103,000 murid yang bakal memasuki Tahun Satu di Selangor bagi sesi persekolahan 2027 merupakan kanak-kanak berusia enam tahun.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "a99f396facea"
+  },
+  {
    "id": "81b5e29390e6",
    "tajuk": "199 Penang childcare, kindergarten centres take steps to legalise operations",
    "url": "https://www.nst.com.my/news/regional/2026/12/1609783/199-penang-childcare-kindergarten-centres-take-steps-legalise",
@@ -1235,21 +1370,24 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "5a57fadbd0f4"
+   "kumpulan": "8176802d0705"
   },
   {
-   "id": "48a8c7ccd4e1",
+   "id": "e3b84ddb62a9",
    "tajuk": "Johor kedua tertinggi di Malaysia catat pendaftaran murid 6 tahun",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOTJja3dYc0VNZEszbUhhWXpWTUxHZG5WbTBXanhXLWo5dkJlQkZxSnA1ajdpeFRSTXVEVDFRVnJiNWZvMGVmSU1sdUNxeEg3d1NDb1pOLWNUaHA2SjIxQUx5TlVNSlNfdHlvTkM2UXVsbW9WRlNpOEZUcWQxb1hxV24xOGhlNVVrbXE0RktwNzVNRnRkeU02bmxHR254WHlRVk15Uw?oc=5",
+   "url": "https://www.kosmo.com.my/2026/12/31/johor-kedua-tertinggi-di-malaysia-catat-pendaftaran-murid-6-tahun/",
    "sumber": "kosmo",
-   "masa": "2026-12-31T06:10:00Z",
-   "ringkasan": "",
+   "masa": "2026-12-31T06:10:44Z",
+   "ringkasan": "JOHOR BAHRU – Johor merekodkan kedudukan kedua tertinggi di negara ini bagi pendaftaran kanak-kanak berusia enam tahun ke Tahun Satu apabila seramai 9,196 murid direkodkan bagi sesi persekolahan 2027.",
    "bahasa": "ms",
    "kategori": [
     "murid"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "8176802d0705"
   },
   {
    "id": "4dea995d8307",
@@ -1379,7 +1517,8 @@
     "ipt"
    ],
    "jenis": "berita",
-   "luar": "bahagian"
+   "luar": "bahagian",
+   "kumpulan": "12ba50ad4020"
   },
   {
    "id": "167c2c203322",
@@ -1463,7 +1602,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "a99f396facea"
   },
   {
    "id": "8176802d0705",
@@ -1480,7 +1620,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "5a57fadbd0f4"
+   "utama": true,
+   "kumpulan": "8176802d0705"
   },
   {
    "id": "0694c3da16ba",
