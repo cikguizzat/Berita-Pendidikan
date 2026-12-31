@@ -1,10 +1,9 @@
 {
- "dikemaskini": "2026-12-31T17:41:14Z",
+ "dikemaskini": "2026-12-31T18:41:14Z",
  "suapan": {
-  "berjaya": 70,
+  "berjaya": 71,
   "gagal": [
-   "Laman KPM",
-   "Tanda luar utusan.com.my/luar-negara"
+   "Laman KPM"
   ]
  },
  "sumber": [
@@ -108,6 +107,10 @@
   }
  ],
  "arkib": [
+  {
+   "bulan": "2027-01",
+   "bil": 1
+  },
   {
    "bulan": "2026-12",
    "bil": 460
@@ -1225,6 +1228,22 @@
   }
  ],
  "berita": [
+  {
+   "id": "46846421c2cf",
+   "tajuk": "Intimidasi terhadap mahasiswa, tenaga akademik, pendekatan lapuk - Adam Adli",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1784352/intimidasi-terhadap-mahasiswa-tenaga-akademik-pendekatan-lapuk-adam",
+   "sumber": "bharian",
+   "masa": "2026-12-31T18:30:47Z",
+   "ringkasan": "KUALA LUMPUR: Timbalan Menteri Pendidikan Tinggi, Adam Adli Abdul Halim, memandang serius laporan serbuan pihak berkuasa terhadap pemimpin mahasiswa berhubung protes di Universiti Teknikal Malaysia Melaka (UTeM), petang…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
   {
    "id": "8233bc57727c",
    "tajuk": "Ancaman bom gemparkan universiti, polis tidak jumpa objek meragukan",
