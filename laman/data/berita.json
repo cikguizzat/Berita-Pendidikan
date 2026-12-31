@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-31T08:41:14Z",
+ "dikemaskini": "2026-12-31T09:41:18Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2026-12",
-   "bil": 452
+   "bil": 455
   },
   {
    "bulan": "2026-11",
@@ -121,7 +121,7 @@
   "f4516ec85b65",
   "9e4b53b9896d",
   "db9125f17e72",
-  "f80621c5ad3b"
+  "52a35798fe5e"
  ],
  "jejak": [
   {
@@ -521,7 +521,7 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 56,
+   "laporan": 58,
    "portal": 12,
    "hari": [
     {
@@ -568,7 +568,7 @@
        ]
       }
      ],
-     "lagi": 7
+     "lagi": 9
     },
     {
      "tarikh": "2026-12-30",
@@ -1083,10 +1083,10 @@
  "gabungan_ragu": [
   [
    [
-    "3050f73232b6"
+    "39e46384d194"
    ],
    [
-    "167c2c203322"
+    "2a3834f2ba11"
    ]
   ],
   [
@@ -1189,6 +1189,68 @@
   }
  ],
  "berita": [
+  {
+   "id": "2a3834f2ba11",
+   "tajuk": "AI, data analytics key to preventing student dropouts",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1609906/ai-data-analytics-key-preventing-student-dropouts",
+   "sumber": "nst",
+   "masa": "2026-12-31T09:16:45Z",
+   "ringkasan": "KUALA LUMPUR: Although the number of students dropping out of the education system has declined, the issue warrants continued attention as leaving school prematurely can undermine their educational opportunities and…",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "39e46384d194"
+  },
+  {
+   "id": "9c533090b1b2",
+   "tajuk": "Edu Ministry to ensure conducive learning environments for Year One pupils",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWURaNk5tUUFaRFRpOEZ2cl9Zc2o2dmdCMF9CcGczX1hkNTFXVktzcmlCcWlZaUJXM2N1VEx5SzhFbUM4bTdJbGlEN1doLUR5dVI3Q1BxZXM5LTRkdVBJT3NSV21BUXhqNGJacFQ5UURITFdZeWs3UW5pMGdtS0ZvUDZULWJETmFSNUVCQnFxdW1VVXpzaVZWcDJvX0liWTYydWlPQ2dtcy0yUGdrM0dWRHJDZkZYaGIzNngzUFplQWdLUQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-31T09:06:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "1e5f4f88e0ca",
+   "tajuk": "3 states, KL hold Year One orientation ahead of new school session",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1609900/3-states-kl-hold-year-one-orientation-ahead-new-school-session",
+   "sumber": "nst",
+   "masa": "2026-12-31T09:01:18Z",
+   "ringkasan": "KUALA LUMPUR: Primary schools in Johor, Kedah, Perlis and the Federal Territory of Kuala Lumpur welcomed Year One pupils for orientation sessions today to help them familiarise themselves with school life ahead of the…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "1e5f4f88e0ca"
+  },
+  {
+   "id": "5135ddb6f3cd",
+   "tajuk": "Quran teacher eases back-to-school rush with drive-through sewing service",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3V2ZHNIR21YQW1EM1dUMG1oRjMyekhYQTdKdXljQUNVMklHOXF3ZGZ2X0FHT3pmNVNieVJvazB1RXctSEM5RUdteURndkg4RzZSTkVNMVdZdVlKX1RVaTVtLVpNYzFqckdvZDhBcS1zY3gteENRNjhyR3Nkdm1INjNUdVNZemdfd296Y2hDUjI5WnZKczZFMjV4cWcxREZRTEtQaE9KS3FBdmtVOVZzb0lXaEI4TGVxUU85SVYzMTE?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-31T08:33:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "guru",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "3050f73232b6",
    "tajuk": "Tiada kelas lebih 50 murid di Kuala Lumpur",
@@ -1458,7 +1520,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "1e5f4f88e0ca"
   },
   {
    "id": "ee3f63926846",
@@ -1778,7 +1841,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "39e46384d194"
   },
   {
    "id": "123700cd674f",
@@ -2056,6 +2121,20 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "f9fdd23eae82",
+   "tajuk": "209 Asnaf Students Receive Religious School Uniforms Under TIJARI From TERAS",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyT1U4WEZlOGJJRnhIX0MyaHBsQWJZbVZZQ0QyRFZtYVBRVVBJTFFmX1lXMlQ5cjFvVnZJMGl3X1JxYWdyRTg3T2hWZ0FCdi1QMng0Q1lsWjZzMFdZLS1DSg?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-30T08:24:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
     "sekolah"
    ],
    "jenis": "berita"
@@ -12622,6 +12701,25 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Online sellers peddle fake exam papers for universities in Hong Kong for just RM935",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcWFWcWZZOUJuREw4dlphd1hPbTY0elo5cFBON0RWMlpoeHF2VzYyaVVzQUI2V1FlSWJ2Qm9TV2FZM1U1OHFCRy1FY0VaZk1ZSFZqQ1NybTNRNW5jbmRFdkoydmJERXVtekthamdFcUdEdG1KTU1oQVpldUZFUmoydkd1MjZjRTYyV1FLaGV5c0l3LTVvVWEwTjRzYXJtYWJsMzNlUmJmOE42XzBxOHd3aVM5TzdFLWFHLWVfdzhrN3BRb3RoUFNwVDVnbHVUU2JHSWJkdVJKSVh5QVhnNEJB?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-31T09:15:00Z",
+   "ringkasan": "",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Big Caring Foundation helps Orang Asli, welfare home children prepare for new school year",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNM0g1WHd6VTJ6YmdlVmVPakV1eDZ0ZVRLdzFiamtPTHpyeXNiM0ZXOWRINlNXU01fb1ZCQ01hTFlYYmFQd1pZNF9JS2pmS1RReHdmbm5yNFdNRGthWTBFaWZ3b29vOXRCQzZ0RHNGQ0dkUmVwekJhVEFfTzZYT2lLRnUwemNpekVjSlB3QzdDSEtCMTRRSXpRMHBiVTdac0F3WkVOOU5OdkRVR21YN21vdzZIczN3Rk1xRG1NeHNhZ2daVHZ6NEw4T3VEMG95anZ3QmhLSQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-31T08:55:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "Remy terbuka Tuah ikut jejak tetapi pendidikan tetap utama",
    "url": "https://www.utusan.com.my/gaya/2026/12/remy-terbuka-tuah-ikut-jejak-tetapi-pendidikan-tetap-utama/",

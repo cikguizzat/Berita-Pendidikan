@@ -2,6 +2,68 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "2a3834f2ba11",
+   "tajuk": "AI, data analytics key to preventing student dropouts",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1609906/ai-data-analytics-key-preventing-student-dropouts",
+   "sumber": "nst",
+   "masa": "2026-12-31T09:16:45Z",
+   "ringkasan": "KUALA LUMPUR: Although the number of students dropping out of the education system has declined, the issue warrants continued attention as leaving school prematurely can undermine their educational opportunities and…",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "39e46384d194"
+  },
+  {
+   "id": "9c533090b1b2",
+   "tajuk": "Edu Ministry to ensure conducive learning environments for Year One pupils",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWURaNk5tUUFaRFRpOEZ2cl9Zc2o2dmdCMF9CcGczX1hkNTFXVktzcmlCcWlZaUJXM2N1VEx5SzhFbUM4bTdJbGlEN1doLUR5dVI3Q1BxZXM5LTRkdVBJT3NSV21BUXhqNGJacFQ5UURITFdZeWs3UW5pMGdtS0ZvUDZULWJETmFSNUVCQnFxdW1VVXpzaVZWcDJvX0liWTYydWlPQ2dtcy0yUGdrM0dWRHJDZkZYaGIzNngzUFplQWdLUQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-31T09:06:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "1e5f4f88e0ca",
+   "tajuk": "3 states, KL hold Year One orientation ahead of new school session",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1609900/3-states-kl-hold-year-one-orientation-ahead-new-school-session",
+   "sumber": "nst",
+   "masa": "2026-12-31T09:01:18Z",
+   "ringkasan": "KUALA LUMPUR: Primary schools in Johor, Kedah, Perlis and the Federal Territory of Kuala Lumpur welcomed Year One pupils for orientation sessions today to help them familiarise themselves with school life ahead of the…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "1e5f4f88e0ca"
+  },
+  {
+   "id": "5135ddb6f3cd",
+   "tajuk": "Quran teacher eases back-to-school rush with drive-through sewing service",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV3V2ZHNIR21YQW1EM1dUMG1oRjMyekhYQTdKdXljQUNVMklHOXF3ZGZ2X0FHT3pmNVNieVJvazB1RXctSEM5RUdteURndkg4RzZSTkVNMVdZdVlKX1RVaTVtLVpNYzFqckdvZDhBcS1zY3gteENRNjhyR3Nkdm1INjNUdVNZemdfd296Y2hDUjI5WnZKczZFMjV4cWcxREZRTEtQaE9KS3FBdmtVOVZzb0lXaEI4TGVxUU85SVYzMTE?oc=5",
+   "sumber": "thestar",
+   "masa": "2026-12-31T08:33:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "guru",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "3050f73232b6",
    "tajuk": "Tiada kelas lebih 50 murid di Kuala Lumpur",
    "url": "https://www.utusan.com.my/nasional/2026/12/tiada-kelas-lebih-50-murid-di-kuala-lumpur/",
@@ -270,7 +332,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "1e5f4f88e0ca"
   },
   {
    "id": "ee3f63926846",
@@ -590,7 +653,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "39e46384d194"
   },
   {
    "id": "123700cd674f",
@@ -868,6 +933,20 @@
    "ringkasan": "",
    "bahasa": "ms",
    "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "f9fdd23eae82",
+   "tajuk": "209 Asnaf Students Receive Religious School Uniforms Under TIJARI From TERAS",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyT1U4WEZlOGJJRnhIX0MyaHBsQWJZbVZZQ0QyRFZtYVBRVVBJTFFmX1lXMlQ5cjFvVnZJMGl3X1JxYWdyRTg3T2hWZ0FCdi1QMng0Q1lsWjZzMFdZLS1DSg?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-30T08:24:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
     "sekolah"
    ],
    "jenis": "berita"
