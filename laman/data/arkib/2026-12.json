@@ -2,6 +2,58 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "ea5586d834ca",
+   "tajuk": "Ancaman bom di universiti swasta adalah palsu",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc2hTbVVFdFZPeThzdEFvWVF5LU9iVHZ6ZFZvdFV4d2tBVTlCODFZeUkxYnZCNUhLNldaMlFLQXlPN2t2dVd1TnBLYk1GOEExbktJZlFTb3E0V2FacDdPZEVSZkZhR09zWU5kd3gzemsxeTZzS1Vqdko4Sno3bW81SmEtbnVkOVVQSlE?oc=5",
+   "sumber": "kosmo",
+   "masa": "2026-12-31T15:35:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "kumpulan": "811e18fd711d"
+  },
+  {
+   "id": "811e18fd711d",
+   "tajuk": "Ancaman bom di universiti swasta hantaran palsu - PDRM",
+   "url": "https://www.bharian.com.my/berita/kes/2026/12/1784233/ancaman-bom-di-universiti-swasta-hantaran-palsu-pdrm",
+   "sumber": "bharian",
+   "masa": "2026-12-31T15:22:17Z",
+   "ringkasan": "KAJANG: Penuntut dan petugas universiti swasta di sini, gempar gara-gara hantaran dimuat naik individu tidak dikenali mendakwa memasang bom di institusi pendidikan itu, hari ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "811e18fd711d"
+  },
+  {
+   "id": "4666fc05e51c",
+   "tajuk": "Police find no suspicious objects after bomb threat at private university",
+   "url": "https://www.nst.com.my/news/nation/2026/12/1610042/police-find-no-suspicious-objects-after-bomb-threat-private-university",
+   "sumber": "nst",
+   "masa": "2026-12-31T14:52:53Z",
+   "ringkasan": "KAJANG: Police found no suspicious objects at a private university here after a bomb threat was posted on social media, causing alarm among students and staff.",
+   "bahasa": "en",
+   "kategori": [
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "811e18fd711d"
+  },
+  {
    "id": "5adb2178cf83",
    "tajuk": "Chinese mum who funded daughters’ university degrees via sex work killed by client over US$15 fee",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcmVCbTV2N0NLcnU5RTRLU25WSnhNXzJTQWVwc1pYUm1sOElRc0xIV1h1TFVOTDFkTDFCSDlZTHJWTGszNGdwNGxBaFJCWDVydFhEdWg3Q0JyWHQ1RTVrY2ZEZEU1N3pVWFVydkVocm83QkZGODJKdTRHYmJ0UHBkUjRqVHdYT1RiOGZYbnN1WnAtX0toaTZjQmJ1anhTNTVzVTBTY0tlNVFkZTNrTUxUTktDWWFnbk10amJINWR0RFlzczBlUXI0ejV5bWJIQjF4Z3FBNi1VN3FQaE9PRXZCLVI2VTJmZEtaeFJudmZzQQ?oc=5",
@@ -3877,8 +3929,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my",
-   "kumpulan": "83d7f06da45e"
+   "lokasi": "my"
   },
   {
    "id": "0e452f5fcdd9",
