@@ -2,6 +2,54 @@
  "bulan": "2026-12",
  "berita": [
   {
+   "id": "5fcf2af001b7",
+   "tajuk": "Setahun tertangguh, hasrat pesakit kanser tulang tahap 4 duduki SPM bakal tertunai",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783062/setahun-tertangguh-hasrat-pesakit-kanser-tulang-tahap-4-duduki-spm",
+   "sumber": "bharian",
+   "masa": "2026-12-31T01:28:59Z",
+   "ringkasan": "KUALA KEDAH: Impian Nur Fatihah Balkis A'bdullah Yusufi, 17, menduduki Sijil Pelajaran Malaysia (SPM) bakal terlaksana apabila urusan persekolahannya sedang diuruskan Gabungan Pelajar Melayu Semenanjung (GPMS) Kedah.",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "39e46384d194",
+   "tajuk": "Manfaatkan analitik data, teknologi AI kesan awal risiko keciciran murid - Pakar",
+   "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783048/manfaatkan-analitik-data-teknologi-ai-kesan-awal-risiko-keciciran",
+   "sumber": "bharian",
+   "masa": "2026-12-31T01:07:31Z",
+   "ringkasan": "KUALA LUMPUR: Meskipun jumlah murid yang tercicir daripada sistem persekolahan menunjukkan penurunan, isu itu masih perlu diberi perhatian kerana keciciran boleh menjejaskan peluang pendidikan dan masa depan mereka.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "123700cd674f",
+   "tajuk": "Pahang tubuh tabung khas bantu kebajikan mahasiswa",
+   "url": "https://www.sinarharian.com.my/article/810541/berita/nasional/pahang-tubuh-tabung-khas-bantu-kebajikan-mahasiswa",
+   "sumber": "sinar",
+   "masa": "2026-12-31T01:05:00Z",
+   "ringkasan": "SHAH ALAM - Kerajaan Negeri Pahang melancarkan Inisiatif Cakna Bakti Negeri Siswa Universiti Teknologi MARA (UiTM) Se-Malaysia sebanyak RM100,000 bagi membantu kebajikan mahasiswa anak Pahang yang melanjutkan pengajian…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
    "id": "c5dfd55d9def",
    "tajuk": "Cikgu terpaksa guna SPayLater beli peralatan sukan sekolah",
    "url": "https://www.sinarharian.com.my/article/810575/berita/laporan-khas/cikgu-terpaksa-guna-spaylater-beli-peralatan-sukan-sekolah",
