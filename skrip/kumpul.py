@@ -219,7 +219,12 @@ def asal_luar(b, manual=False):
     if b.get("bahagian_luar") or manual:
         return "bahagian"
     if b.get("lokasi"):  # isi artikel sudah dibaca dan memberi jawapan
-        return "isi" if b["lokasi"] == "luar" and not dari_malaysia(b["ringkasan"]) else None
+        if b["lokasi"] != "luar" or dari_malaysia(b["ringkasan"]):
+            return None
+        # Rencana tempatan sering memetik kajian luar negara: tajuk atau ringkasannya mesti turut menyebut tempat asing.
+        if b.get("jenis") == "rencana" and not (luar_negara(b["tajuk"], b["ringkasan"], b["url"]) or luar_negara(b["ringkasan"])):
+            return None
+        return "isi"
     return "tajuk" if luar_negara(b["tajuk"], b["ringkasan"], b["url"]) else None
 
 
@@ -265,8 +270,8 @@ def gabung(calon, sekarang, luar_manual=(), terima_manual=(), ditolak=None, buan
                 tolak(b, k, sebab)
             continue
         b = {**b, "bahagian_luar": k in luar, "seksyen_rencana": pendapat.get(k)}
-        b["luar"] = asal_luar(b, k in manual)
         b["jenis"] = "kpm" if b["sumber"] == "kpm" else "rencana" if rencana(b) else "berita"
+        b["luar"] = asal_luar(b, k in manual)
         if tapis_luar and b["luar"] and b["jenis"] == "berita" and k not in terima and not ISU_LUAR.search(b["tajuk"]):
             tolak(b, k, BUKAN_ISU_LUAR)
             continue

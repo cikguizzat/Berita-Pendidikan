@@ -410,6 +410,15 @@ class Kumpul(unittest.TestCase):
         self.assertIn("site%3Aa.com", url)
         self.assertIsNone(tetap)
 
+    def test_rencana_memetik_kajian_luar_negara(self):
+        from kumpul import asal_luar
+        b = lambda t, r, jenis: {"sumber": "rtm", "tajuk": t, "ringkasan": r, "url": "https://a/1", "lokasi": "luar", "jenis": jenis}
+        t = "Kenapa anak senang dengar kata cikgu dari ibu bapa?"
+        self.assertIsNone(asal_luar(b(t, "Kalau cikgu suruh, sekali cakap terus buat.", "rencana")))
+        self.assertEqual(asal_luar(b("Why are students in South Korea protesting?", "", "rencana")), "isi")
+        self.assertEqual(asal_luar(b("Why are students protesting?", "Thousands marched in Seoul.", "rencana")), "isi")
+        self.assertEqual(asal_luar(b(t, "", "berita")), "isi")
+
     def test_tempat_malaysia_di_awal_berita(self):
         from kumpul import asal_luar
         from lokasi import lokasi_isi
