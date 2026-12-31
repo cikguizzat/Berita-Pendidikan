@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-31T15:41:17Z",
+ "dikemaskini": "2026-12-31T16:41:27Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -121,7 +121,7 @@
   "f4516ec85b65",
   "9e4b53b9896d",
   "db9125f17e72",
-  "52a35798fe5e"
+  "811e18fd711d"
  ],
  "jejak": [
   {
@@ -1084,6 +1084,7 @@
   [
    [
     "811e18fd711d",
+    "8233bc57727c",
     "ea5586d834ca"
    ],
    [
@@ -1183,9 +1184,83 @@
    "sumber": "hmetro",
    "bahasa": "ms",
    "tarikh": "2027-03-31"
+  },
+  {
+   "tajuk": "Sesi persekolahan 2027, ibu bapa mulai sibuk buat persiapan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sesi-persekolahan-2027-ibu-bapa-mulai-sibuk-buat-persiapan/",
+   "sumber": "rtm",
+   "bahasa": "ms",
+   "tarikh": "2027-12-26"
+  },
+  {
+   "tajuk": "Ibu bapa mula sibuk buat persiapan sekolah 2027",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/ibu-bapa-mula-sibuk-buat-persiapan-sekolah-2027/",
+   "sumber": "rtm",
+   "bahasa": "ms",
+   "tarikh": "2027-12-27"
+  },
+  {
+   "tajuk": "Calon SPM 2026 dinasihat urus tekanan hadapi peperiksaan ulangan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/calon-spm-2026-dinasihat-urus-tekanan-hadapi-peperiksaan-ulangan/",
+   "sumber": "rtm",
+   "bahasa": "ms",
+   "tarikh": "2027-12-28"
+  },
+  {
+   "tajuk": "60 pelajar DUN Kayang terima sumbangan keperluan persekolahan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/60-pelajar-dun-kayang-terima-sumbangan-keperluan-persekolahan/",
+   "sumber": "rtm",
+   "bahasa": "ms",
+   "tarikh": "2027-12-28"
+  },
+  {
+   "tajuk": "Banjir 2 pagi tak halang calon SPM terus ulang kaji di PPS",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/banjir-2-pagi-tak-halang-calon-spm-terus-ulang-kaji-di-pps/",
+   "sumber": "rtm",
+   "bahasa": "ms",
+   "tarikh": "2027-12-28"
+  },
+  {
+   "tajuk": "Sekolah tidak dibenarkan memotong wang BAP",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sekolah-tidak-dibenarkan-memotong-wang-bap/",
+   "sumber": "rtm",
+   "bahasa": "ms",
+   "tarikh": "2027-12-29"
+  },
+  {
+   "tajuk": "Sekolah tentukan tarikh agihan bantuan awal persekolahan 2027",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sekolah-tentukan-tarikh-agihan-bantuan-awal-persekolahan-2027/",
+   "sumber": "rtm",
+   "bahasa": "ms",
+   "tarikh": "2027-12-29"
+  },
+  {
+   "tajuk": "Lebih 3,000 murid enam tahun daftar tahun satu di Negeri Sembilan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lebih-3000-murid-enam-tahun-daftar-tahun-satu-di-negeri-sembilan/",
+   "sumber": "rtm",
+   "bahasa": "ms",
+   "tarikh": "2027-12-29"
   }
  ],
  "berita": [
+  {
+   "id": "8233bc57727c",
+   "tajuk": "Ancaman bom gemparkan universiti, polis tidak jumpa objek meragukan",
+   "url": "https://www.hmetro.com.my/mutakhir/2026/12/1455212/ancaman-bom-gemparkan-universiti-polis-tidak-jumpa-objek-meragukan",
+   "sumber": "hmetro",
+   "masa": "2026-12-31T15:41:42Z",
+   "ringkasan": "Kajang: Penuntut dan petugas universiti swasta di sini, gempar gara-gara hantaran dimuat naik individu tidak dikenali mendakwa memasang bom di institusi pendidikan itu, hari ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "811e18fd711d"
+  },
   {
    "id": "ea5586d834ca",
    "tajuk": "Ancaman bom di universiti swasta adalah palsu",
