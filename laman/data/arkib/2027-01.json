@@ -2,17 +2,20 @@
  "bulan": "2027-01",
  "berita": [
   {
-   "id": "190479574171",
+   "id": "86cae49d808a",
    "tajuk": "Projek USF selesai, pertimbang diperluas ke institusi pendidikan lain di bawah KPM",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSDJhUnM2czdIV0Q0TU9YOE5jaTAzOEV2SHVvQjVBcXJ6eklOWjZEdFdBZ2dydUdrd1JaVGY2Q1UtZkZ4aE1mRWVYUUdYbjFFUlZXdHZHYWE2dlVZYUR0cFNJMy1ENHI4Qk9ZdFNWZm5PRnkxUUQ1MWl3MzQ3N1NHc1NjbnFhcDNNcW40bmJNV1AzNlFyWTlCckp6UExBSHJxWVpsQjdEcTVKb1dmdVBaUHF1aUdWYVBMSjBaWFpVandDaTA?oc=5",
+   "url": "https://www.utusan.com.my/nasional/2027/01/projek-usf-selesai-pertimbang-diperluas-ke-institusi-pendidikan-lain-di-bawah-kpm/",
    "sumber": "utusan",
-   "masa": "2027-01-01T13:43:00Z",
-   "ringkasan": "",
+   "masa": "2027-01-01T13:43:32Z",
+   "ringkasan": "KULAI: Projek Pemberian Perkhidmatan Sejagat (USF) bagi penyediaan kemudahan Wi-Fi di institusi pengajian tinggi (IPT), melibatkan universiti awam, telah siap sepenuhnya bagi Fasa Dua.",
    "bahasa": "ms",
    "kategori": [
     "kementerian"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
   },
   {
    "id": "b972c31adecb",
