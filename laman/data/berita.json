@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-01T04:41:14Z",
+ "dikemaskini": "2027-01-01T05:41:16Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -125,7 +125,7 @@
   "9e4b53b9896d",
   "db9125f17e72",
   "811e18fd711d",
-  "52a35798fe5e"
+  "a0544644019d"
  ],
  "jejak": [
   {
@@ -1236,6 +1236,43 @@
  ],
  "berita": [
   {
+   "id": "623728fc8cf6",
+   "tajuk": "UTeM denies police raid on hostel linked to student assembly",
+   "url": "https://www.nst.com.my/news/regional/2027/01/1610335/utem-denies-police-raid-hostel-linked-student-assembly",
+   "sumber": "nst",
+   "masa": "2027-01-01T05:32:20Z",
+   "ringkasan": "KUALA LUMPUR: Universiti Teknikal Malaysia Melaka (UTeM) has denied that a police raid on a student residential college was linked to a peaceful assembly held earlier.",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "a0544644019d"
+  },
+  {
+   "id": "a0544644019d",
+   "tajuk": "Serbuan polis berkait kes dadah di asrama bukan sebab perhimpunan pelajar - UTeM",
+   "url": "https://www.bharian.com.my/berita/kes/2027/01/1784895/serbuan-polis-berkait-kes-dadah-di-asrama-bukan-sebab-perhimpunan-pelajar",
+   "sumber": "bharian",
+   "masa": "2027-01-01T04:54:08Z",
+   "ringkasan": "KUALA LUMPUR: Universiti Teknikal Malaysia Melaka (UTeM) menafikan dakwaan serbuan polis ke atas sebuah kolej kediaman pelajar mempunyai kaitan dengan perhimpunan aman yang diadakan sebelum ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "a0544644019d"
+  },
+  {
    "id": "8d1759d914d9",
    "tajuk": "Dai tanpa suara: Capai impian bergelar guru",
    "url": "https://www.hmetro.com.my/utama/2027/01/1455355/dai-tanpa-suara-capai-impian-bergelar-guru",
@@ -1266,7 +1303,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "a0544644019d"
   },
   {
    "id": "f666b3590d89",
@@ -1285,17 +1323,20 @@
    "lokasi": "my"
   },
   {
-   "id": "c865265f2865",
+   "id": "8cfda81de21b",
    "tajuk": "Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWx2dmtXU1BWZVhOYUtfVC1fR040amdCUnl2alhHUll2dXVFMGZXQWl1MWE4a0FoZHhCTWlLRWVtbS1tZUNkZHh2emFxWWdOZXMyR1l6Qy1mWklSd2FXTGdFVVhsMHFVQXI1cTdmVkJHaHRlWjZBb00xbGxwd2p4UzBZTkR2cGF6MENOaThjanU2akxmYzNoalpJRnNJczhzb2tr?oc=5",
+   "url": "https://www.kosmo.com.my/2027/01/01/mahasiswa-bukan-penjenayah-hentikan-intimidasi-di-utem-adam-adli/",
    "sumber": "kosmo",
    "masa": "2027-01-01T02:20:00Z",
-   "ringkasan": "",
+   "ringkasan": "PETALING JAYA – Timbalan Menteri Pendidikan Tinggi, Adam Adli menegaskan mahasiswa tidak seharusnya diperlakukan seperti penjenayah hanya kerana berani menyuarakan pandangan dan menyatakan bantahan.",
    "bahasa": "ms",
    "kategori": [
     "ipt"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
   },
   {
    "id": "f653a60b57c2",
