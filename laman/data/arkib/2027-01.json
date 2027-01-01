@@ -2,6 +2,49 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "29ecc8142371",
+   "tajuk": "3 mahasiswa UTeM jalani ujian air kencing dipersoal",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455511/3-mahasiswa-utem-jalani-ujian-air-kencing-dipersoal",
+   "sumber": "hmetro",
+   "masa": "2027-01-01T10:04:48Z",
+   "ringkasan": "Melaka: Arahan tiga daripada lima mahasiswa menjalani ujian air kencing susulan dakwaan penyalahgunaan dadah di Universiti Teknikal Malaysia Melaka (UTeM) dipersoalkan Ahli Parlimen Masjid Tanah, Datuk Mas Ermieyati…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "300d940394c4",
+   "tajuk": "Teaching children about money today to prepare them for tomorrow's challenges",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSTZTUEt0SUt5SjkydXRSWHJkQnBsb0FROHVWNEtsd283T1l0U3NvSExZN3hwSWZCZzhQS1NGcW5FZTR4WDNiOWZiOHhNeGY2XzY3N2hOd0NHMXkwSEhNNUVFQTZ6dGRZTktoNmR0QU9KcTd2NmJ5VFdWOG1iT3o3MkpwWUJ5czZWYjd5QUVuSDRmZDBvcUlZMEFYam1Xb0pYLVdJREF0QUxwd19qZVBrZmRNUWlRSWx0VTNrdkxkX1E5Qnd3STZ4V0p5dDMxQ3M?oc=5",
+   "sumber": "thestar",
+   "masa": "2027-01-01T10:00:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [],
+   "jenis": "berita"
+  },
+  {
+   "id": "aeb78645b0ce",
+   "tajuk": "MCMC bincang tambah akses Wi-Fi di Kolej Tingkatan Enam, IPGM",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/mcmc-bincang-tambah-akses-wi-fi-di-kolej-tingkatan-enam-ipgm/",
+   "sumber": "rtm",
+   "masa": "2027-01-01T09:43:01Z",
+   "ringkasan": "KULAI, 1 Januari – Suruhanjaya Komunikasi dan Multimedia Malaysia (MCMC) akan mengadakan perbincangan dengan Kementerian Pendidikan (KPM) berhubung keperluan menambah titik akses (access point) Wi-Fi di Kolej Tingkatan…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "8af9c12e0115",
    "tajuk": "Akta A1770 langkah penting perkasa akses pendidikan",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/akta-a1770-langkah-penting-perkasa-akses-pendidikan/",
