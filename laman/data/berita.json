@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-01T22:55:31Z",
+ "dikemaskini": "2027-01-01T23:41:31Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,11 +109,11 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 39
+   "bil": 41
   },
   {
    "bulan": "2026-12",
-   "bil": 462
+   "bil": 461
   },
   {
    "bulan": "2026-11",
@@ -132,9 +132,22 @@
    "id": "kebocoran-spm",
    "tajuk": "Kebocoran kertas SPM 2026",
    "terang": "Dakwaan kebocoran soalan, kes mahkamah dan peperiksaan yang dijadualkan semula.",
-   "laporan": 60,
+   "laporan": 61,
    "portal": 12,
    "hari": [
+    {
+     "tarikh": "2027-01-02",
+     "peristiwa": [
+      {
+       "tajuk": "Kertas soalan ulangan enam subjek SPM 2026 siap sepenuhnya",
+       "url": "https://www.utusan.com.my/berita/2027/01/kertas-soalan-ulangan-enam-subjek-spm-2026-siap-sepenuhnya/",
+       "sumber": "utusan",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
     {
      "tarikh": "2026-12-28",
      "peristiwa": [
@@ -1163,6 +1176,13 @@
    "tarikh": "2027-01-11"
   },
   {
+   "tajuk": "Kertas soalan ulangan enam subjek SPM 2026 siap sepenuhnya",
+   "url": "https://www.utusan.com.my/berita/2027/01/kertas-soalan-ulangan-enam-subjek-spm-2026-siap-sepenuhnya/",
+   "sumber": "utusan",
+   "bahasa": "ms",
+   "tarikh": "2027-01-18"
+  },
+  {
    "tajuk": "Elaun sara hidup pelajar Tingkatan 6 diagih mulai 25 Januari",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1780410/elaun-sara-hidup-pelajar-tingkatan-6-diagih-mulai-25-januari",
    "sumber": "bharian",
@@ -1231,16 +1251,38 @@
    "sumber": "rtm",
    "bahasa": "ms",
    "tarikh": "2027-12-29"
-  },
-  {
-   "tajuk": "Sekolah tentukan tarikh agihan bantuan awal persekolahan 2027",
-   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sekolah-tentukan-tarikh-agihan-bantuan-awal-persekolahan-2027/",
-   "sumber": "rtm",
-   "bahasa": "ms",
-   "tarikh": "2027-12-29"
   }
  ],
  "berita": [
+  {
+   "id": "6e14100e3b0e",
+   "tajuk": "Kertas soalan ulangan enam subjek SPM 2026 siap sepenuhnya",
+   "url": "https://www.utusan.com.my/berita/2027/01/kertas-soalan-ulangan-enam-subjek-spm-2026-siap-sepenuhnya/",
+   "sumber": "utusan",
+   "masa": "2027-01-01T22:52:45Z",
+   "ringkasan": "PETALING JAYA: Semua kertas peperiksaan bagi Sijil Pelajaran Malaysia (SPM) 2026 yang dijadual berlangsung semula pada 11 hingga 18 Januari ini telah siap sepenuhnya.",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "dc3e18bca6d9",
+   "tajuk": "Sistem Penajaan Pendidikan Tinggi (ePPT)",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAyTFVYSGNFLTlmYV9XbC12eGFHQnFpaHBiSURjN1FhcFZvUjlTaUFoeWNVVFd4R0VwYTlBVEcwNVJaRWNuY1NId3g1UHE?oc=5",
+   "sumber": "kpt",
+   "masa": "2027-01-01T22:23:13Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "bfca927995a3",
    "tajuk": "KPM peruntuk RM68.98 bilion bagi tahun 2027, BAP turut naik",
@@ -3227,7 +3269,8 @@
    "kategori": [
     "ipt"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "52a35798fe5e"
   },
   {
    "id": "fbe1b5272871",
@@ -13722,15 +13765,6 @@
  ],
  "ditolak": [
   {
-   "tajuk": "PM minta ibu bapa tumpu persiapan sekolah anak",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM2pRNWdrZW51RTVVY0psblU3NkgwaS1wVUtrMndyMDN3bS0yZWdmUDExUkQ4Q2lXQl9oTnc5SUloU0pFNThubHAwWGhOck1nZ0V0MmJsYzdaMHJyNjBlaWhjRTZmTlF2YVh6T1hLSUJOUkFKNFFsVU1lblRCQmNxcWN3Y3ZTbXRyenBhZVVhOVZxQQ?oc=5",
-   "sumber": "utusan",
-   "masa": "2027-01-01T22:40:00Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan",
-   "hiburan": false
-  },
-  {
    "tajuk": "Ethiopia to introduce Chinese language education across federal boarding schools",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ0pmdFpvQkt4OFlmLU94akZkTnA1c21Id2dKQkQtYTNVb0d5YndiYmljZ0d4VkwwN1Z1czUwUmQ0N3c4S3ZqQlBQWDU5VFFuV0RSdFVXeWFYTHpMMXRpZnpKSEJ1YVk4RFhzeFVvckMxbkNrSGRDZFVUNExxQWJGdTRJak45SjdGV1N4WFl0MW5kSGthcW12bk9hd0RIZ1otZDVxOExRbkwwWTZRenBZRzNpNHdMRXB2M3VhQ0RZQ3RSekhIc1lfag?oc=5",
    "sumber": "thestar",
@@ -14042,9 +14076,9 @@
   },
   {
    "tajuk": "Harapan Pengarah Pendidikan di Cemara Seni 2.0",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56SjhoQXAzSHpxdjFVTmFtR1FOd2p6aUFpTnRVZldITFp6SkJRZVlBeXh0dHVxX2wwdUk0bnBCa2RNVjFNOFZBemM4RTA3ZXA2U3o1NDYyWFVrRkZZRTExRDFnQUFNc3FU0gFoQVVfeXFMTnpKOGhBcDNIenF2MVVOYW1HUU53anppQWlOdFVmV0hMWnpKQlFlWUF5eHR0dXFfbDB1STRucEJrZE1WMU04VkF6YzhFMDdlcDZTejU0NjJYVWtGRllFMTFEMWdBQU1zcVQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWlhVmF3WlVQbnZGN2dULXR4M2diVnprX0JjYnNCay1NTktGOS1tcjhKQk9yYkl3N0I4Q1Ribzg1NGVMSmRvb05VNHNzX0FEMFlQWnJyZHA3eTBpdEVBOG85bU1OblEzc1YyNmhJWnB0VkJNLVM1T2VYWmZPa2JuMTJLNElwQ0l4UEZZRzVqZGthUy1wX2lMY2ZVNlNfTkhwYzUzdHlERDJjcGYxYlljVGNlb2HSAWhBVV95cUxOeko4aEFwM0h6cXYxVU5hbUdRTndqemlBaU50VWZXSExaekpCUWVZQXl4dHR1cV9sMHVJNG5wQmtkTVYxTThWQXpjOEUwN2VwNlN6NTQ2MlhVa0ZGWUUxMUQxZ0FBTXNxVA?oc=5",
    "sumber": "sinar",
-   "masa": "2026-12-30T08:09:00Z",
+   "masa": "2026-12-30T08:00:20Z",
    "ringkasan": "",
    "sebab": "tiada kata sokongan",
    "hiburan": false

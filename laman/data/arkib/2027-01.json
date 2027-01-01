@@ -2,6 +2,35 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "6e14100e3b0e",
+   "tajuk": "Kertas soalan ulangan enam subjek SPM 2026 siap sepenuhnya",
+   "url": "https://www.utusan.com.my/berita/2027/01/kertas-soalan-ulangan-enam-subjek-spm-2026-siap-sepenuhnya/",
+   "sumber": "utusan",
+   "masa": "2027-01-01T22:52:45Z",
+   "ringkasan": "PETALING JAYA: Semua kertas peperiksaan bagi Sijil Pelajaran Malaysia (SPM) 2026 yang dijadual berlangsung semula pada 11 hingga 18 Januari ini telah siap sepenuhnya.",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "dc3e18bca6d9",
+   "tajuk": "Sistem Penajaan Pendidikan Tinggi (ePPT)",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAyTFVYSGNFLTlmYV9XbC12eGFHQnFpaHBiSURjN1FhcFZvUjlTaUFoeWNVVFd4R0VwYTlBVEcwNVJaRWNuY1NId3g1UHE?oc=5",
+   "sumber": "kpt",
+   "masa": "2027-01-01T22:23:13Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "bfca927995a3",
    "tajuk": "KPM peruntuk RM68.98 bilion bagi tahun 2027, BAP turut naik",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHNidjhZUE9rX2d6T0dKbG5RUTRGN01sbHdacjVScWRmd2xLanBiTXhTMFRyZ3JEN0FQQ0NYSXl6TVVSdFd4eFBRQU5va215azZ3eUx6ekRkZUpPajA0cU82YVZocVctQ2tld19UTWd4M2hVc2k0ZVFyWUNMeVJjX0xFWlpKSE9lZGRnU011dVhlQnJY?oc=5",
