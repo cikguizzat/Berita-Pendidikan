@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-01T10:41:16Z",
+ "dikemaskini": "2027-01-01T11:41:32Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 35
+   "bil": 36
   },
   {
    "bulan": "2026-12",
@@ -1238,6 +1238,23 @@
   }
  ],
  "berita": [
+  {
+   "id": "984071f7dda5",
+   "tajuk": "RM100,000 disalur bantu persiapan murid ke sekolah",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/rm100000-disalur-bantu-persiapan-murid-ke-sekolah/",
+   "sumber": "rtm",
+   "masa": "2027-01-01T11:01:31Z",
+   "ringkasan": "TANJUNG MINYAK, 1 Januari – Sebanyak RM100,000 diperuntukkan Jabatan Perdana Menteri menerusi Yayasan Taqwa bagi menjayakan program sumbangan Jom Ke Sekolah di Sekolah Kebangsaan (SK) Tanjung Minyak 2, Melaka.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
   {
    "id": "29ecc8142371",
    "tajuk": "3 mahasiswa UTeM jalani ujian air kencing dipersoal",
@@ -13611,6 +13628,15 @@
  ],
  "ditolak": [
   {
+   "tajuk": "Tiga pelajar UTeM negatif dadah, tiada tangkapan dibuat",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR1c1YWMtS1ZWclRGNmxoTWxEX29rb1hzODRvT0NiU195WnpaMjh0NUFpOXhEWHhnVGg4VFpyM2E2TWVxc2w3dFdNZm1Na1l3aG1icXFhUTJHVERiQlVrZWxXdDhtTzQ1ZWFuU2xEZV9NNHlzWTZPZzdEM3BqNnpLcXRNejExNlYzb1U4bThOS1JNdE5LdEdIRE01SFdkbFJMd3Rlc1l6dngtbWlVM2VPaUdZUTHSAVxBVV95cUxQUklBZVp2RG5TMTJ3VGtkTUd2a0M2OEo4RVFZVWFmeFUtZzhQSXdINVlMbml6QmhseG1rUlh5RUQxNGpVTUQ5YkdpQVdiNElhZFNDNGF5MDRjTldJbQ?oc=5",
+   "sumber": "sinar",
+   "masa": "2027-01-01T11:12:00Z",
+   "ringkasan": "",
+   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan",
+   "hiburan": false
+  },
+  {
    "tajuk": "Beri tumpuan persiapan anak-anak masuk sekolah - PM",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM1dlSWxpc3lNeE1aWnN2djZjcHNTT0c4NUprbHJydkdRU1pZNkJTWkh6YjdneG92a2RrSlBLRUlOcmtIbnBSaWNSNHRnYXZRNDlURUtCLUZxZ2pkS08xVjVhT0tQUHI4VVBQR1E3R3ZHMXlRM2wxb0ZZMVVPLU1QZHoydXBTQVk2b0E?oc=5",
    "sumber": "awani",
@@ -13618,6 +13644,28 @@
    "ringkasan": "",
    "sebab": "tiada kata sokongan",
    "hiburan": false
+  },
+  {
+   "tajuk": "[UPDATED] PM tells parents to focus on children's preparations for school",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmZRUGE2T2FaMzFUeS1NNUhRNEIwcFpKZWxUbGMzaDJQd0VoQkYtSm5wZlVfVTVNWTVacTlBUjFKVVRQZjA3VEh6R05IOXlJekNJVHNfT3VqQjc3ODJhYjdkRHY5RUVobEtMaVF0SmoyeElsbzdtVUV3aGwyNFFRZmhwcFNwamF0U2Z3bk13TW9ZX0xpM1VfN2FXSGJienhJZXpKN2swRndLeEJhZ3pEUg?oc=5",
+   "sumber": "nst",
+   "masa": "2027-01-01T08:57:35Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Seoul National University latest hit in South Korea’s university cyberattack wave, data exposed",
+   "url": "https://www.malaymail.com/news/world/2027/01/01/seoul-national-university-latest-hit-in-south-koreas-university-cyberattack-wave-data-exposed/249196",
+   "sumber": "malaymail",
+   "masa": "2027-01-01T08:56:25Z",
+   "ringkasan": "SEOUL, Jan 1 — Personal information of students, faculties and staff using South Korean Seoul National University’s (SNU) email accounts were leaked from a cyberattack, the school said Friday, a month after the school’s…",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
+   "disemak": true,
+   "hiburan": false,
+   "isi_sokong": true,
+   "lokasi": "luar"
   },
   {
    "tajuk": "Pemeriksaan di kolej kediaman UTeM tiada tangkapan, pelajar negatif dadah",
@@ -15597,14 +15645,6 @@
    "ringkasan": "",
    "sebab": "sukan",
    "hiburan": false
-  },
-  {
-   "tajuk": "Syasya guns down birthday gift after winning tense shoot-off at Asean University Games",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMC1HeFhFdG1sNGZVQmhJS1BpWHhrUHEyZVNkclJMRG1mYWdWWW5URDAxMTRucWFRRjFRMnAyWlppWENPQ2NabGN2Q19kMXJZdEpTalBQdzhHV1VOb3pHWFVDQVViTFZsTER1dklKMkc4b1cyYWlzSnpWZFNHTkhkSzNCVnctWV9DU1E2WUpTdDNnVTJOVnU1RXlMa19iTWwyRFVfNm5MSGQ2ZnpucS1RTXQ5TnFOUTd6clB5MURKN3IyS0FncGxWVlc3bzYyZDYwWG5QcjdB?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-18T11:33:08Z",
-   "ringkasan": "",
-   "sebab": "sukan"
   }
  ]
 }

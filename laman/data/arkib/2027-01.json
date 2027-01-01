@@ -2,6 +2,23 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "984071f7dda5",
+   "tajuk": "RM100,000 disalur bantu persiapan murid ke sekolah",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/rm100000-disalur-bantu-persiapan-murid-ke-sekolah/",
+   "sumber": "rtm",
+   "masa": "2027-01-01T11:01:31Z",
+   "ringkasan": "TANJUNG MINYAK, 1 Januari – Sebanyak RM100,000 diperuntukkan Jabatan Perdana Menteri menerusi Yayasan Taqwa bagi menjayakan program sumbangan Jom Ke Sekolah di Sekolah Kebangsaan (SK) Tanjung Minyak 2, Melaka.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "29ecc8142371",
    "tajuk": "3 mahasiswa UTeM jalani ujian air kencing dipersoal",
    "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455511/3-mahasiswa-utem-jalani-ujian-air-kencing-dipersoal",
