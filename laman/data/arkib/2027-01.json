@@ -2,6 +2,183 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "eddb4fb30467",
+   "tajuk": "Bimbang gelombang banjir berulang, ibu bapa sedia persiapan sekolah ala kadar",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1785149/bimbang-gelombang-banjir-berulang-ibu-bapa-sedia-persiapan-sekolah",
+   "sumber": "bharian",
+   "masa": "2027-01-01T07:27:04Z",
+   "ringkasan": "DUNGUN: Penduduk di kawasan berisiko banjir di sini terpaksa membuat persiapan persekolahan anak-anak secara ala kadar menjelang pembukaan sesi persekolahan berbaki tiga hari lagi.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "14b917c3654e",
+   "tajuk": "Tumpukan persiapan anak sesi persekolahan 2027 - PM",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1785144/tumpukan-persiapan-anak-sesi-persekolahan-2027-pm",
+   "sumber": "bharian",
+   "masa": "2027-01-01T07:23:15Z",
+   "ringkasan": "SEMENYIH: Datuk Seri Anwar Ibrahim meminta ibu bapa supaya memberi tumpuan kepada persiapan anak mereka untuk memasuki sesi persekolahan 2027 pada Isnin ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "20c48d00d598",
+   "tajuk": "Anwar tells parents to get children ready for school and ‘leave the rest to me’",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/01/anwar-tells-parents-to-get-children-ready-for-school-and-leave-the-rest-to-me/249187",
+   "sumber": "malaymail",
+   "masa": "2027-01-01T07:17:00Z",
+   "ringkasan": "KUALA LUMPUR, Jan 1 — Prime Minister Datuk Seri Anwar Ibrahim today urged parents to focus on preparing their children for the new school year, reminding them to ensure all necessities are in order ahead of schools…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "42dfb11c1a0d",
+   "tajuk": "Sekolah di Johor tetap dibuka 4 Januari",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1785139/sekolah-di-johor-tetap-dibuka-4-januari",
+   "sumber": "bharian",
+   "masa": "2027-01-01T07:15:54Z",
+   "ringkasan": "JOHOR BAHRU: Sesi persekolahan di seluruh Johor bermula 4 Januari ini tetap berjalan seperti biasa, meskipun beberapa sekolah masih beroperasi sebagai Pusat Pemindahan Sementara (PPS) mangsa banjir.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "42dfb11c1a0d"
+  },
+  {
+   "id": "6bbb247fb4cf",
+   "tajuk": "Sekolah Johor tetap dibuka walau ada masih jadi PPS",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455428/sekolah-johor-tetap-dibuka-walau-ada-masih-jadi-pps",
+   "sumber": "hmetro",
+   "masa": "2027-01-01T07:14:33Z",
+   "ringkasan": "Johor Bahru: Sesi persekolahan di seluruh Johor bermula 4 Januari ini tetap berjalan seperti biasa, meskipun beberapa sekolah masih beroperasi sebagai Pusat Pemindahan Sementara (PPS) mangsa banjir.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "42dfb11c1a0d"
+  },
+  {
+   "id": "923b29a5ba69",
+   "tajuk": "Gangguan bekalan air UiTM Machang: Pelajar terpaksa angkut baldi, tumpang mandi di masjid",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455426/gangguan-bekalan-air-uitm-machang-pelajar-terpaksa-angkut-baldi-tumpang",
+   "sumber": "hmetro",
+   "masa": "2027-01-01T07:11:48Z",
+   "ringkasan": "Machang: Terpaksa mengangkut baldi berisi air ke tingkat atas kolej kediaman, membeli air mineral malah mandi di masjid berhampiran.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "96aa00eec589",
+   "tajuk": "PM tells parents to focus on children's preparations for school",
+   "url": "https://www.nst.com.my/news/nation/2027/01/1610385/pm-tells-parents-focus-childrens-preparations-school",
+   "sumber": "nst",
+   "masa": "2027-01-01T07:07:55Z",
+   "ringkasan": "SEMENYIH: Datuk Seri Anwar Ibrahim has urged parents to focus on preparing their children for the 2027 school session, which begins this Monday.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "173447036340",
+   "tajuk": "Good higher education policies to be retained after review, says Lukanisman",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDJkeGNCX1AyLVpFN3ZLcGdLUms4OFVkRFU0VjcwYlBMZWY3a0lmOVRiclpWdHdXai1pZm5aYVktOUw3MU1PdnUyeHQ2bVFXSlc2eGxHZmhkdmhFNjh5ZDdkRldMd0w5ZUV3c3kzWWs2cHo5amVFWHEtOUlrQk84TDBnUzllZTdUTzhGNlFRbXBkdDVESWkwMkxjZW54amt6VnFTZEJCeUdmVE5ZTFBlRXZYbjROemxrbzhZVUpmajQ1UQ?oc=5",
+   "sumber": "thestar",
+   "masa": "2027-01-01T07:04:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "dc7e326c65b8",
+   "tajuk": "Lebih 5,000 pengunjung dijangka hadir Karnival Pendidikan: Dari Sekolah ke Universiti 2027",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lebih-5000-pengunjung-dijangka-hadir-karnival-pendidikan-dari-sekolah-ke-universiti-2027/",
+   "sumber": "rtm",
+   "masa": "2027-01-01T06:46:18Z",
+   "ringkasan": "KUALA KANGSAR, 1 Januari – Lebih 5,000 pengunjung dijangka menghadiri Karnival Pendidikan: Dari Sekolah ke Universiti 2027 Parlimen Padang Rengas, yang berlangsung di Dewan Millenium, Lubuk Merbau, Kuala Kangsar, esok.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "e9a084d724cc",
+   "tajuk": "Serbuan polis di asrama tiada kaitan dengan perhimpunan mahasiswa – UTeM",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdjhybktTajdNRmFyMlhPY3Q0Ylg4ZDQ0elFsNEtld1VkSi1MdDhxMncweFlkd1lDb1cxNUJrZXRGZ1F0eVlpZWgwbFFEZGZCa0hTYkV0N3NZM2dlbU84Wk01UEM1ellPOFE3QU51bzlhMlFUSXk2N0tKZmw1T0V4TGJLZ1ZUT25sUlpYcGdpcjBiUl9FQmJaZS1rVjVmemk0ZU1OckNQS050azA?oc=5",
+   "sumber": "kosmo",
+   "masa": "2027-01-01T06:44:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "kumpulan": "a0544644019d"
+  },
+  {
+   "id": "c5bc81fb6c9f",
+   "tajuk": "Ibu bapa manfaat cuti umum beli kelengkapan sekolah anak",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455412/ibu-bapa-manfaat-cuti-umum-beli-kelengkapan-sekolah-anak",
+   "sumber": "hmetro",
+   "masa": "2027-01-01T06:41:53Z",
+   "ringkasan": "Kuala Lumpur: Berbaki tiga hari sebelum sesi persekolahan 2027 bermula, masih ramai ibu bapa sibuk membuat persiapan akhir bagi melengkapkan keperluan persekolahan anak masing-masing.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "937ea77166a1",
    "tajuk": "Isu UTeM jangan jejaskan pembelajaran mahasiswa",
    "url": "https://www.bharian.com.my/berita/nasional/2027/01/1785054/isu-utem-jangan-jejaskan-pembelajaran-mahasiswa",
