@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-31T23:41:14Z",
+ "dikemaskini": "2027-01-01T00:41:16Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 3
+   "bil": 6
   },
   {
    "bulan": "2026-12",
@@ -1228,6 +1228,48 @@
   }
  ],
  "berita": [
+  {
+   "id": "6a0697beafd3",
+   "tajuk": "University, resort join forces to protect Mulu’s fireflies",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMzdmQ3UySmpXVW1MbUltazUzVWtzU1B3OUxHUU4zQWtmQ2xfMHNxUjlWbjBNZ1E0S08zOHRhZ1JZS0t2Ui10ZlJLa1NUT2IxbGQ0VDNLSnVnRFZfSnJja2poQmRRQWJPTm9QZERfOWZITzE5VFM3bGpzQWJ0ZW90T0VmV3l2WFFUUkpVYjd2d25GX1FjbVJaQldUN1hKb29mMXdrQmpNWTNpVmI2TmE2Qg?oc=5",
+   "sumber": "thestar",
+   "masa": "2027-01-01T00:31:26Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "efcfa0d5ab23",
+   "tajuk": "Penang school library gets RM100,000 upgrade",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkZrRHJLOTJpZzJnOHo4ZUprdi1pd2NMLVUxWUE2MEc2RkpJZ1RTR0dZeWNpdHpiLWFKNGlXS0FDRG1jZE0wQTc3WXIzcXhFa3NyVm9wbHpaeEFsRGp3b0F2NER0OVQ3WUFfMlVTRERuZTFtQnA1bjMxSVAwclNqcWRsb0xydG95dFNWQzRZbkNlVFdjbnhHTHJWdkxUS1E?oc=5",
+   "sumber": "thestar",
+   "masa": "2027-01-01T00:30:56Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "37f6b942b11f",
+   "tajuk": "Pendidikan jawi perlu langkaui bilik darjah",
+   "url": "https://www.bharian.com.my/rencana/minda-pembaca/2027/01/1784493/pendidikan-jawi-perlu-langkaui-bilik-darjah",
+   "sumber": "bharian",
+   "masa": "2027-01-01T00:04:19Z",
+   "ringkasan": "TULISAN jawi menjadi warisan persuratan Melayu yang menyimpan sejarah keintelektualan dan jati diri masyarakat. Namun, kelangsungannya dalam kehidupan semasa berdepan cabaran apabila penggunaannya semakin terbatas…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "isi_sokong": true,
+   "seksyen_rencana": "bahagian rencana"
+  },
   {
    "id": "9400e96d5810",
    "tajuk": "AI, data analytics key to preventing student dropouts in Malaysia, experts say",
@@ -14930,14 +14972,6 @@
    "masa": "2026-12-18T01:59:00Z",
    "ringkasan": "",
    "sebab": "siaran promosi atau buletin"
-  },
-  {
-   "tajuk": "Terapi Gen KL003 Kanglin Biotec Ditampilkan dalam Program Pendidikan ASH 2026, Mencatat Sejarah sebagai yang Pertama bagi Institusi Perubatan Tanah Besar China",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWXlKVGVmZG9nZzVKV1AtQWhKUGJYLU5PSjlZMzBJemJKVlJSVFBacUhGTExBRGJhYnFaRVRPVURrUm5URDhpR2xYXzhndWJwS1NrZ2ctR0J3TU1lcktwakJuelJjdm9SdkNOZ2g3X0RXOUltcjUzY29La2YxRTdZQ2Y2dHEwNkRjVVhKRGpWblFlU2dnMktJUHFHaVk5RHRCbmptY2Yzc1Vib3lnSmNjdlBmN25SMlR0VHhubWcwWmdqSkx2d2RqTTNvYzBVQ1AzNmxENDM0VmNiTGJGV0gybzVEbHdKcXp4dXVYMW8xOG92QkRYQTEzYURVRmlwT0pnb0xMOFNENTQ2YXN1V2dZUFpUdi1QdEhFWjZfYWVqUXM?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-18T00:41:00Z",
-   "ringkasan": "",
-   "sebab": "promosi atau perniagaan"
   }
  ]
 }
