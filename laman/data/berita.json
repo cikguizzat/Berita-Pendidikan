@@ -1,11 +1,68 @@
 {
- "dikemaskini": "2027-01-01T02:41:16Z",
+ "dikemaskini": "2027-01-01T02:51:50Z",
  "suapan": {
-  "berjaya": 69,
+  "berjaya": 12,
   "gagal": [
    "Laman KPM",
+   "Google News KPT 1",
+   "Google News KPT 2",
+   "Google News KPT 3",
+   "Google News Bernama 1",
+   "Google News Bernama 2",
+   "Google News Bernama 3",
+   "Google News Berita RTM 1",
+   "Google News Berita RTM 2",
+   "Google News Berita RTM 3",
+   "Google News Berita Harian 1",
+   "Google News Berita Harian 2",
+   "Google News Berita Harian 3",
+   "Google News Harian Metro 1",
+   "Google News Harian Metro 2",
+   "Google News Harian Metro 3",
+   "Google News Sinar Harian 1",
+   "Google News Sinar Harian 2",
+   "Google News Sinar Harian 3",
    "Google News Utusan Malaysia 1",
-   "Google News Utusan Malaysia 2"
+   "Google News Utusan Malaysia 2",
+   "Google News Utusan Malaysia 3",
+   "Google News Kosmo 1",
+   "Google News Kosmo 2",
+   "Google News Kosmo 3",
+   "Google News Astro Awani 1",
+   "Google News Astro Awani 2",
+   "Google News Astro Awani 3",
+   "Google News The Star 1",
+   "Google News The Star 2",
+   "Google News New Straits Times 1",
+   "Google News New Straits Times 2",
+   "Google News Malay Mail 1",
+   "Google News Malay Mail 2",
+   "Tanda luar thestar.com.my/aseanplus",
+   "Tanda luar thestar.com.my/news/world",
+   "Tanda luar malaymail.com/news/world",
+   "Tanda luar nst.com.my/world",
+   "Tanda luar astroawani.com/berita-dunia",
+   "Tanda luar utusan.com.my/luar-negara",
+   "Tanda luar bharian.com.my/dunia",
+   "Tanda luar hmetro.com.my/global",
+   "Tanda rencana thestar.com.my/opinion",
+   "Tanda rencana nst.com.my/opinion",
+   "Tanda rencana malaymail.com/news/what-you-think",
+   "Tanda rencana bharian.com.my/rencana",
+   "Tanda rencana hmetro.com.my/rencana",
+   "Tanda rencana hmetro.com.my/addin",
+   "Tanda rencana utusan.com.my/rencana",
+   "Tanda rencana berita.rtm.gov.my/fokus/perspektif",
+   "Tanda rencana sinarharian.com.my/suara-sinar",
+   "Tanda rencana astroawani.com/kolumnis",
+   "Google News penulis site:utusan.com.my",
+   "Google News penulis site:sinarharian.com.my OR site:astroawani.com",
+   "Google News penulis site:bharian.com.my OR site:hmetro.com.my OR site:nst.com.my",
+   "Google News penulis site:berita.rtm.gov.my OR site:bernama.com OR site:utusan.com.my",
+   "Google News penulis site:malaymail.com",
+   "Google News tajuk site:astroawani.com",
+   "Google News khas 1",
+   "Google News khas 2"
   ]
  },
  "sumber": [
@@ -1093,16 +1150,7 @@
    "rencana": []
   }
  ],
- "gabungan_ragu": [
-  [
-   [
-    "3050f73232b6"
-   ],
-   [
-    "167c2c203322"
-   ]
-  ]
- ],
+ "gabungan_ragu": [],
  "cadangan_tarikh": [
   {
    "tajuk": "Johor terima 60,714 murid Tahun Satu sesi 2027",
