@@ -2,6 +2,23 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "75858109c628",
+   "tajuk": "Melaka police check UTeM hostel over drug claims, three students test negative",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/01/melaka-police-check-utem-hostel-over-drug-claims-three-students-test-negative/249213",
+   "sumber": "malaymail",
+   "masa": "2027-01-01T12:02:00Z",
+   "ringkasan": "ALOR GAJAH, Jan 1 — Three Universiti Teknikal Malaysia Melaka (UTeM) students tested negative for drugs following information received by police about possible drug abuse at the university.",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
    "id": "984071f7dda5",
    "tajuk": "RM100,000 disalur bantu persiapan murid ke sekolah",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/rm100000-disalur-bantu-persiapan-murid-ke-sekolah/",
@@ -32,7 +49,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "29ecc8142371"
   },
   {
    "id": "300d940394c4",
@@ -107,7 +126,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "29ecc8142371"
   },
   {
    "id": "58517e3753f1",

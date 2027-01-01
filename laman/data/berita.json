@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-01T11:41:32Z",
+ "dikemaskini": "2027-01-01T12:41:14Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -113,7 +113,7 @@
   },
   {
    "bulan": "2026-12",
-   "bil": 460
+   "bil": 461
   },
   {
    "bulan": "2026-11",
@@ -1087,6 +1087,14 @@
  "gabungan_ragu": [
   [
    [
+    "29ecc8142371"
+   ],
+   [
+    "8f5845d829d2"
+   ]
+  ],
+  [
+   [
     "4acf07ac6ee9",
     "3e52b7a3ff3a"
    ],
@@ -1239,6 +1247,23 @@
  ],
  "berita": [
   {
+   "id": "75858109c628",
+   "tajuk": "Melaka police check UTeM hostel over drug claims, three students test negative",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/01/melaka-police-check-utem-hostel-over-drug-claims-three-students-test-negative/249213",
+   "sumber": "malaymail",
+   "masa": "2027-01-01T12:02:00Z",
+   "ringkasan": "ALOR GAJAH, Jan 1 — Three Universiti Teknikal Malaysia Melaka (UTeM) students tested negative for drugs following information received by police about possible drug abuse at the university.",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
    "id": "984071f7dda5",
    "tajuk": "RM100,000 disalur bantu persiapan murid ke sekolah",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/rm100000-disalur-bantu-persiapan-murid-ke-sekolah/",
@@ -1269,7 +1294,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "29ecc8142371"
   },
   {
    "id": "300d940394c4",
@@ -1344,7 +1371,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "29ecc8142371"
   },
   {
    "id": "58517e3753f1",
@@ -2881,6 +2909,20 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my"
+  },
+  {
+   "id": "3004d004c7d1",
+   "tajuk": "Kehadiran ibu bapa terima bantuan RM200 di sekolah supaya tahu perkembangan anak - PM",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNGZMRnJHclBkWEM4NnQzaGM4bkFOMVhGU0hrb3hnMHFNUE00YVh6ZVdfdFVoOU9nanNTLUsxUDNGa0daU1JxcVlwUFJmWkgwN2RJVU9lUng5azFDM1RiVkpIS3VEc0JqZnBibnVxeWNXVFVnc1Z1THYwdnRtRnpKTWhSejBKLUU?oc=5",
+   "sumber": "hmetro",
+   "masa": "2026-12-30T13:39:46Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita"
   },
   {
    "id": "20956f65e133",
@@ -12913,9 +12955,9 @@
    "jenis": "berita"
   },
   {
-   "id": "bc088d0532c8",
+   "id": "9d0663ae7395",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
