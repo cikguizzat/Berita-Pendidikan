@@ -2,6 +2,138 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "f24758de58e7",
+   "tajuk": "'Semak buku, gunting rambut, jaga kebersihan' - Pesanan PM kepada ibu bapa menjelang pembukaan sekolah Isnin ini",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455460/semak-buku-gunting-rambut-jaga-kebersihan-pesanan-pm-kepada-ibu-bapa",
+   "sumber": "hmetro",
+   "masa": "2027-01-01T08:12:48Z",
+   "ringkasan": "Semenyih: Datuk Seri Anwar Ibrahim meminta ibu bapa supaya memberi tumpuan kepada persiapan anak mereka untuk memasuki sesi persekolahan 2027 pada Isnin ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "30fe901be0ee"
+  },
+  {
+   "id": "5dfa5a7c3549",
+   "tajuk": "Pulang dari Kelantan selesaikan urusan persekolahan anak: Jenazah pegawai JMF, dua anak disemadi di Benut",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455453/pulang-dari-kelantan-selesaikan-urusan-persekolahan-anak-jenazah-pegawai",
+   "sumber": "hmetro",
+   "masa": "2027-01-01T07:58:57Z",
+   "ringkasan": "Pontian: Jenazah tiga beranak yang maut dalam kemalangan membabitkan empat kenderaan di Jalan Yong Peng-Segamat malam tadi selamat dikebumikan di Tanah Perkuburan Islam Parit Kerimon, Benut, di sini, hari ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "43b002cf5c8c",
+   "tajuk": "PPS Terakhir SK Labong Ditutup, Banjir Di Johor Pulih",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91b1E3d0k3VWhZRTY5ZEV1TU5yczVSMnRJc0ZKNlBQYVhBTmllbkF3WktvTmtTQUhlN1hGSzBqM0R1YVFoYWRFejRnd0xzSnJ3cXVZNGpyNUg?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-01T07:58:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "3e52b7a3ff3a",
+   "tajuk": "Ibu Bapa Diminta Beri Tumpuan Kepada Persiapan Anak Kembali Ke Sekolah Pada Isnin - Anwar",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54V3ZPaVJJWGtzVnljVXp3eE5GQUlvajVMUUhtd1FrTDdmaXRMaTZaYkgwR3ZUQkNTT3lWYklaLUJZR3kyOFhDMi1wOG1rYi1yUS1kMTlqRWtjZw?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-01T07:55:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "kumpulan": "4acf07ac6ee9"
+  },
+  {
+   "id": "7ba5994848b3",
+   "tajuk": "Johor schools to reopen on Jan 4 despite some still serving as flood relief centres",
+   "url": "https://www.nst.com.my/news/regional/2027/01/1610410/johor-schools-reopen-jan-4-despite-some-still-serving-flood-relief",
+   "sumber": "nst",
+   "masa": "2027-01-01T07:53:30Z",
+   "ringkasan": "JOHOR BARU: Schools in Johor will reopen as scheduled on Jan 4, although some are still being used as flood relief centres.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "42dfb11c1a0d"
+  },
+  {
+   "id": "4acf07ac6ee9",
+   "tajuk": "PM ingatkan ibu bapa fokus persiapan persekolahan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/pm-ingatkan-ibu-bapa-fokus-persiapan-persekolahan/",
+   "sumber": "rtm",
+   "masa": "2027-01-01T07:44:37Z",
+   "ringkasan": "S EMENYIH, 1 Januari – Perdana Menteri, Datuk Seri Anwar Ibrahim mengingatkan ibu bapa supaya memainkan peranan dalam memastikan anak-anak membuat persiapan rapi menjelang pembukaan sesi persekolahan pada Isnin ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "4acf07ac6ee9"
+  },
+  {
+   "id": "0c88e9534a9a",
+   "tajuk": "Isu UTeM jangan sampai jejaskan pembelajaran mahasiswa",
+   "url": "https://www.kosmo.com.my/2027/01/01/isu-utem-jangan-sampai-jejaskan-pembelajaran-mahasiswa/",
+   "sumber": "kosmo",
+   "masa": "2027-01-01T07:40:04Z",
+   "ringkasan": "MELAKA – Kerajaan negeri mahu kemelut yang melanda Universiti Teknikal Malaysia Melaka (UTeM) diselesaikan segera mengikut prosedur ditetapkan tanpa menjejaskan kebajikan dan masa depan mahasiswa.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "0c88e9534a9a"
+  },
+  {
+   "id": "2fea08953dc8",
+   "tajuk": "PM minta ibu bapa tumpu persiapan anak ke sekolah",
+   "url": "https://www.utusan.com.my/nasional/2027/01/pm-minta-ibu-bapa-tumpu-persiapan-anak-ke-sekolah/",
+   "sumber": "utusan",
+   "masa": "2027-01-01T07:30:27Z",
+   "ringkasan": "HULU LANGAT: Golongan ibu bapa diingatkan untuk membuat persiapan untuk anak-anak mereka menjelang pembukaan sesi persekolahan termasuk memastikan kelengkapan sekolah, tahap kesihatan dan kebersihan diri berada dalam…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "30fe901be0ee"
+  },
+  {
    "id": "eddb4fb30467",
    "tajuk": "Bimbang gelombang banjir berulang, ibu bapa sedia persiapan sekolah ala kadar",
    "url": "https://www.bharian.com.my/berita/nasional/2027/01/1785149/bimbang-gelombang-banjir-berulang-ibu-bapa-sedia-persiapan-sekolah",
@@ -32,7 +164,26 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "30fe901be0ee"
+  },
+  {
+   "id": "30fe901be0ee",
+   "tajuk": "'Ibu bapa tumpu persiapan sekolah anak, jangan fikir yang lain, saya fikir esok' - PM",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1785144/ibu-bapa-tumpu-persiapan-sekolah-anak-jangan-fikir-yang-lain-saya",
+   "sumber": "bharian",
+   "masa": "2027-01-01T07:23:15Z",
+   "ringkasan": "SEMENYIH: Datuk Seri Anwar Ibrahim meminta ibu bapa supaya memberi tumpuan kepada persiapan anak mereka untuk memasuki sesi persekolahan 2027 pada Isnin ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "30fe901be0ee"
   },
   {
    "id": "20c48d00d598",
@@ -48,7 +199,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "4acf07ac6ee9"
   },
   {
    "id": "42dfb11c1a0d",
@@ -148,18 +300,21 @@
    "lokasi": "my"
   },
   {
-   "id": "e9a084d724cc",
+   "id": "42bdf899fdea",
    "tajuk": "Serbuan polis di asrama tiada kaitan dengan perhimpunan mahasiswa – UTeM",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdjhybktTajdNRmFyMlhPY3Q0Ylg4ZDQ0elFsNEtld1VkSi1MdDhxMncweFlkd1lDb1cxNUJrZXRGZ1F0eVlpZWgwbFFEZGZCa0hTYkV0N3NZM2dlbU84Wk01UEM1ellPOFE3QU51bzlhMlFUSXk2N0tKZmw1T0V4TGJLZ1ZUT25sUlpYcGdpcjBiUl9FQmJaZS1rVjVmemk0ZU1OckNQS050azA?oc=5",
+   "url": "https://www.kosmo.com.my/2027/01/01/serbuan-polis-di-asrama-tiada-kaitan-dengan-perhimpunan-mahasiswa-utem/",
    "sumber": "kosmo",
-   "masa": "2027-01-01T06:44:00Z",
-   "ringkasan": "",
+   "masa": "2027-01-01T06:44:05Z",
+   "ringkasan": "PETALING JAYA – Universiti Teknikal Malaysia Melaka (UTeM) menafikan serbuan polis di salah sebuah kolej kediaman pelajarnya mempunyai kaitan dengan perhimpunan mahasiswa yang diadakan malam tadi.",
    "bahasa": "ms",
    "kategori": [
     "keselamatan",
     "ipt"
    ],
    "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
    "kumpulan": "a0544644019d"
   },
   {
@@ -192,7 +347,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "0c88e9534a9a"
   },
   {
    "id": "67f75dc66b27",
@@ -265,6 +421,22 @@
    "lokasi": "my",
    "utama": true,
    "kumpulan": "a0544644019d"
+  },
+  {
+   "id": "7690838f1a02",
+   "tajuk": "YGMB perkukuh agenda kebajikan dan perlindungan guru",
+   "url": "https://www.utusan.com.my/nasional/2027/01/ygmb-perkukuh-agenda-kebajikan-dan-perlindungan-guru/",
+   "sumber": "utusan",
+   "masa": "2027-01-01T04:23:23Z",
+   "ringkasan": "PETALING JAYA: Yayasan Guru Malaysia Berhad (YGMB) akan terus memperkukuh agenda kebajikan, kesejahteraan dan perlindungan warga pendidik sebagai antara keutamaan utama dalam usaha membina ekosistem pendidikan negara…",
+   "bahasa": "ms",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
   },
   {
    "id": "8d1759d914d9",

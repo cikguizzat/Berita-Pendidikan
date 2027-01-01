@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-01T07:41:18Z",
+ "dikemaskini": "2027-01-01T08:41:15Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 25
+   "bil": 28
   },
   {
    "bulan": "2026-12",
@@ -122,10 +122,10 @@
  ],
  "isu": [
   "2f75442041ae",
-  "db9125f17e72",
   "a0544644019d",
   "811e18fd711d",
-  "39e46384d194"
+  "30fe901be0ee",
+  "4acf07ac6ee9"
  ],
  "jejak": [
   {
@@ -475,24 +475,17 @@
        "lain": []
       }
      ],
-     "lagi": 2
+     "lagi": 3
     },
     {
      "tarikh": "2026-12-02",
      "peristiwa": [
       {
-       "tajuk": "Kertas SPM bocor: Pengkhianatan amanah, kegagalan integriti individu",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzU1N09oVDNWbUpRbU1xQjVQYkZrcmVwV0pzNUd2V2YzNXYtSkxzUGhoLUFvemhQMnRYXy10M0Mwa1hyMG0zdTVGbHpqVFFZOHRUeERjemNMd1VkQkU2ZnFyQmY3dWItSFZTZjd4dmltYlpWdkcxdnB0cXFubU5HSUtaMktwQVF6V0F4cUROamhGVGk3YjdocTBWY3dIczF0Ql9rSmJLY2x4NjluM3VGRjJPTFVLS2l1eU4taDctZ0hHQTB40gFcQVVfeXFMUFhkQm5maElLNE5yQkYtYUhUTjk0ZWZGcFU4SGQtNnVzZldmS1lSeTJTM29QMlRQN3A5eEV4b1lFejEzT1NETnhaV0ttQ1pDbi1XbVd1MERXc080UTI?oc=5",
-       "sumber": "sinar",
+       "tajuk": "Kertas SPM bocor bukan salah SOP, tapi pengkhianatan amanah",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2VOOXNiQnZNWUlCeHVia09YdUNkOGdmNFhZWEUyaHMwQXRyWi0zb21UZlE0QlFmRnNYRG9BVjN3TUwxUGt2M2drcTdSX0VudlFkNk1nQXRUbGdWb3ZvOWlkeXpJOF85Z2s2M01qc2NXbTctTmdMbHBVZ3VkVUNLU0hUY1ZXS0ZjLWdTblNLUDZZUVY1aHlXTHNsSWVIYVhmTURWN2hLcm1CbjNfd3fSAbMBQVVfeXFMUFhvbGU0cWpRRUEwVXVaYXlVbVhZLWlKYjkwSXlTSnA3TzhtVmZhbFVucTkwb2JQSWRoWjFaVEplbHRhaGs0RVpEcDFyMEh3SlFYM0RnOEZDNUZNOG1KbzRuek1vV21nNHR4akMxZmM2QVo4N1Nqd3FBY1VIbk5mOEhyeFltQXBSNWRVbjlmTXFWeGZQNEhsZnRuMExublZZa0xRRTFrVm5pQlpKUERvM2VTWmc?oc=5",
+       "sumber": "hmetro",
        "bahasa": "ms",
-       "lain": [
-        {
-         "tajuk": "Kertas SPM bocor bukan salah SOP, tapi pengkhianatan amanah",
-         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2VOOXNiQnZNWUlCeHVia09YdUNkOGdmNFhZWEUyaHMwQXRyWi0zb21UZlE0QlFmRnNYRG9BVjN3TUwxUGt2M2drcTdSX0VudlFkNk1nQXRUbGdWb3ZvOWlkeXpJOF85Z2s2M01qc2NXbTctTmdMbHBVZ3VkVUNLU0hUY1ZXS0ZjLWdTblNLUDZZUVY1aHlXTHNsSWVIYVhmTURWN2hLcm1CbjNfd3fSAbMBQVVfeXFMUFhvbGU0cWpRRUEwVXVaYXlVbVhZLWlKYjkwSXlTSnA3TzhtVmZhbFVucTkwb2JQSWRoWjFaVEplbHRhaGs0RVpEcDFyMEh3SlFYM0RnOEZDNUZNOG1KbzRuek1vV21nNHR4akMxZmM2QVo4N1Nqd3FBY1VIbk5mOEhyeFltQXBSNWRVbjlmTXFWeGZQNEhsZnRuMExublZZa0xRRTFrVm5pQlpKUERvM2VTWmc?oc=5",
-         "sumber": "hmetro",
-         "bahasa": "ms"
-        }
-       ]
+       "lain": []
       },
       {
        "tajuk": "Pelanggaran SOP Bilik Kebal Punca Kertas SPM Bocor, 420,828 Calon Terkesan - Pengarah LP",
@@ -1091,7 +1084,17 @@
    "rencana": []
   }
  ],
- "gabungan_ragu": [],
+ "gabungan_ragu": [
+  [
+   [
+    "4acf07ac6ee9",
+    "3e52b7a3ff3a"
+   ],
+   [
+    "20c48d00d598"
+   ]
+  ]
+ ],
  "cadangan_tarikh": [
   {
    "tajuk": "Sekolah di Johor tetap dibuka 4 Januari",
@@ -1236,6 +1239,138 @@
  ],
  "berita": [
   {
+   "id": "f24758de58e7",
+   "tajuk": "'Semak buku, gunting rambut, jaga kebersihan' - Pesanan PM kepada ibu bapa menjelang pembukaan sekolah Isnin ini",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455460/semak-buku-gunting-rambut-jaga-kebersihan-pesanan-pm-kepada-ibu-bapa",
+   "sumber": "hmetro",
+   "masa": "2027-01-01T08:12:48Z",
+   "ringkasan": "Semenyih: Datuk Seri Anwar Ibrahim meminta ibu bapa supaya memberi tumpuan kepada persiapan anak mereka untuk memasuki sesi persekolahan 2027 pada Isnin ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "30fe901be0ee"
+  },
+  {
+   "id": "5dfa5a7c3549",
+   "tajuk": "Pulang dari Kelantan selesaikan urusan persekolahan anak: Jenazah pegawai JMF, dua anak disemadi di Benut",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455453/pulang-dari-kelantan-selesaikan-urusan-persekolahan-anak-jenazah-pegawai",
+   "sumber": "hmetro",
+   "masa": "2027-01-01T07:58:57Z",
+   "ringkasan": "Pontian: Jenazah tiga beranak yang maut dalam kemalangan membabitkan empat kenderaan di Jalan Yong Peng-Segamat malam tadi selamat dikebumikan di Tanah Perkuburan Islam Parit Kerimon, Benut, di sini, hari ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "43b002cf5c8c",
+   "tajuk": "PPS Terakhir SK Labong Ditutup, Banjir Di Johor Pulih",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91b1E3d0k3VWhZRTY5ZEV1TU5yczVSMnRJc0ZKNlBQYVhBTmllbkF3WktvTmtTQUhlN1hGSzBqM0R1YVFoYWRFejRnd0xzSnJ3cXVZNGpyNUg?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-01T07:58:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "3e52b7a3ff3a",
+   "tajuk": "Ibu Bapa Diminta Beri Tumpuan Kepada Persiapan Anak Kembali Ke Sekolah Pada Isnin - Anwar",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54V3ZPaVJJWGtzVnljVXp3eE5GQUlvajVMUUhtd1FrTDdmaXRMaTZaYkgwR3ZUQkNTT3lWYklaLUJZR3kyOFhDMi1wOG1rYi1yUS1kMTlqRWtjZw?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-01T07:55:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "kumpulan": "4acf07ac6ee9"
+  },
+  {
+   "id": "7ba5994848b3",
+   "tajuk": "Johor schools to reopen on Jan 4 despite some still serving as flood relief centres",
+   "url": "https://www.nst.com.my/news/regional/2027/01/1610410/johor-schools-reopen-jan-4-despite-some-still-serving-flood-relief",
+   "sumber": "nst",
+   "masa": "2027-01-01T07:53:30Z",
+   "ringkasan": "JOHOR BARU: Schools in Johor will reopen as scheduled on Jan 4, although some are still being used as flood relief centres.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "42dfb11c1a0d"
+  },
+  {
+   "id": "4acf07ac6ee9",
+   "tajuk": "PM ingatkan ibu bapa fokus persiapan persekolahan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/pm-ingatkan-ibu-bapa-fokus-persiapan-persekolahan/",
+   "sumber": "rtm",
+   "masa": "2027-01-01T07:44:37Z",
+   "ringkasan": "S EMENYIH, 1 Januari – Perdana Menteri, Datuk Seri Anwar Ibrahim mengingatkan ibu bapa supaya memainkan peranan dalam memastikan anak-anak membuat persiapan rapi menjelang pembukaan sesi persekolahan pada Isnin ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "4acf07ac6ee9"
+  },
+  {
+   "id": "0c88e9534a9a",
+   "tajuk": "Isu UTeM jangan sampai jejaskan pembelajaran mahasiswa",
+   "url": "https://www.kosmo.com.my/2027/01/01/isu-utem-jangan-sampai-jejaskan-pembelajaran-mahasiswa/",
+   "sumber": "kosmo",
+   "masa": "2027-01-01T07:40:04Z",
+   "ringkasan": "MELAKA – Kerajaan negeri mahu kemelut yang melanda Universiti Teknikal Malaysia Melaka (UTeM) diselesaikan segera mengikut prosedur ditetapkan tanpa menjejaskan kebajikan dan masa depan mahasiswa.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "0c88e9534a9a"
+  },
+  {
+   "id": "2fea08953dc8",
+   "tajuk": "PM minta ibu bapa tumpu persiapan anak ke sekolah",
+   "url": "https://www.utusan.com.my/nasional/2027/01/pm-minta-ibu-bapa-tumpu-persiapan-anak-ke-sekolah/",
+   "sumber": "utusan",
+   "masa": "2027-01-01T07:30:27Z",
+   "ringkasan": "HULU LANGAT: Golongan ibu bapa diingatkan untuk membuat persiapan untuk anak-anak mereka menjelang pembukaan sesi persekolahan termasuk memastikan kelengkapan sekolah, tahap kesihatan dan kebersihan diri berada dalam…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "30fe901be0ee"
+  },
+  {
    "id": "eddb4fb30467",
    "tajuk": "Bimbang gelombang banjir berulang, ibu bapa sedia persiapan sekolah ala kadar",
    "url": "https://www.bharian.com.my/berita/nasional/2027/01/1785149/bimbang-gelombang-banjir-berulang-ibu-bapa-sedia-persiapan-sekolah",
@@ -1266,7 +1401,26 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "30fe901be0ee"
+  },
+  {
+   "id": "30fe901be0ee",
+   "tajuk": "'Ibu bapa tumpu persiapan sekolah anak, jangan fikir yang lain, saya fikir esok' - PM",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1785144/ibu-bapa-tumpu-persiapan-sekolah-anak-jangan-fikir-yang-lain-saya",
+   "sumber": "bharian",
+   "masa": "2027-01-01T07:23:15Z",
+   "ringkasan": "SEMENYIH: Datuk Seri Anwar Ibrahim meminta ibu bapa supaya memberi tumpuan kepada persiapan anak mereka untuk memasuki sesi persekolahan 2027 pada Isnin ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "30fe901be0ee"
   },
   {
    "id": "20c48d00d598",
@@ -1282,7 +1436,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "4acf07ac6ee9"
   },
   {
    "id": "42dfb11c1a0d",
@@ -1382,18 +1537,21 @@
    "lokasi": "my"
   },
   {
-   "id": "e9a084d724cc",
+   "id": "42bdf899fdea",
    "tajuk": "Serbuan polis di asrama tiada kaitan dengan perhimpunan mahasiswa – UTeM",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdjhybktTajdNRmFyMlhPY3Q0Ylg4ZDQ0elFsNEtld1VkSi1MdDhxMncweFlkd1lDb1cxNUJrZXRGZ1F0eVlpZWgwbFFEZGZCa0hTYkV0N3NZM2dlbU84Wk01UEM1ellPOFE3QU51bzlhMlFUSXk2N0tKZmw1T0V4TGJLZ1ZUT25sUlpYcGdpcjBiUl9FQmJaZS1rVjVmemk0ZU1OckNQS050azA?oc=5",
+   "url": "https://www.kosmo.com.my/2027/01/01/serbuan-polis-di-asrama-tiada-kaitan-dengan-perhimpunan-mahasiswa-utem/",
    "sumber": "kosmo",
-   "masa": "2027-01-01T06:44:00Z",
-   "ringkasan": "",
+   "masa": "2027-01-01T06:44:05Z",
+   "ringkasan": "PETALING JAYA – Universiti Teknikal Malaysia Melaka (UTeM) menafikan serbuan polis di salah sebuah kolej kediaman pelajarnya mempunyai kaitan dengan perhimpunan mahasiswa yang diadakan malam tadi.",
    "bahasa": "ms",
    "kategori": [
     "keselamatan",
     "ipt"
    ],
    "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
    "kumpulan": "a0544644019d"
   },
   {
@@ -1426,7 +1584,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "0c88e9534a9a"
   },
   {
    "id": "67f75dc66b27",
@@ -1499,6 +1658,22 @@
    "lokasi": "my",
    "utama": true,
    "kumpulan": "a0544644019d"
+  },
+  {
+   "id": "7690838f1a02",
+   "tajuk": "YGMB perkukuh agenda kebajikan dan perlindungan guru",
+   "url": "https://www.utusan.com.my/nasional/2027/01/ygmb-perkukuh-agenda-kebajikan-dan-perlindungan-guru/",
+   "sumber": "utusan",
+   "masa": "2027-01-01T04:23:23Z",
+   "ringkasan": "PETALING JAYA: Yayasan Guru Malaysia Berhad (YGMB) akan terus memperkukuh agenda kebajikan, kesejahteraan dan perlindungan warga pendidik sebagai antara keutamaan utama dalam usaha membina ekosistem pendidikan negara…",
+   "bahasa": "ms",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
   },
   {
    "id": "8d1759d914d9",
@@ -4200,9 +4375,9 @@
    "kumpulan": "f4516ec85b65"
   },
   {
-   "id": "e0197460f495",
+   "id": "a898ab948dc7",
    "tajuk": "Zambry digugurkan, Lukanisman ambil alih Menteri KPT",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSUtXa2VVaTR6UGZIWW1WOW4yd1JFdXVvTEY1azdDWnJDdkVKanRCTjdyWFMwZFlqS0VWZnlxSEFydTlFQzltQUpHNzZqN2lYeldRcGJTaFJ3b2czazZnekg5NkZRU1ctaGNUdUMwblpDbXJJdmx0bFBoQ29mX0hCQzl4cExWSE9TdzBoU0h4MzlhTk4tcExSRHRpR0FRUE02MlpPcWZFNHNGRzM2aW9XZmxralIwQnN5RDl1cl9WZU9tQWx60gFcQVVfeXFMT2lULTYtUUlSWE43cFlYT0pUOFpLMFNnMkRRSXNkc3lmVEpvYnVrT25JckNtVkFVZ1Z5OVVMMFlldG5NSkdxNXJBTXJ2MTBCT2RxdHloWHo4c1dLYTM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3kwT0ZwUkVnQmZLMjRVVEdzRkVkV3RNQ0lkMXhRb1B6M1cwcE80Z0tKb2I3WDV1cGhuSjYtX3pWSDlfWlRobHVFQkpNOURNWTIyQ214bHFNSExwZHJOcmtYNFNQVHo1Sk5TTlVLUEFZQVhna0ZidExuWThOM0hQbzFSdnVVdTlfOHdjdldmbUc3WldQWmgzaXFScW1tUklGYXB1ZTZ5YlUzRUxNcW5aR0d2Y9IBXEFVX3lxTE9pVC02LVFJUlhON3BZWE9KVDhaSzBTZzJEUUlzZHN5ZlRKb2J1a09uSXJDbVZBVWdWeTlVTDBZZXRuTUpHcTVyQU1ydjEwQk9kcXR5aFh6OHNXS2Ez?oc=5",
    "sumber": "sinar",
    "masa": "2026-12-29T02:34:00Z",
    "ringkasan": "",
@@ -12611,9 +12786,7 @@
     "keselamatan",
     "peperiksaan"
    ],
-   "jenis": "berita",
-   "utama": true,
-   "kumpulan": "4add09610cac"
+   "jenis": "berita"
   },
   {
    "id": "9d0663ae7395",
@@ -12689,21 +12862,6 @@
     "keselamatan"
    ],
    "jenis": "berita"
-  },
-  {
-   "id": "4c96c85072f8",
-   "tajuk": "Kertas SPM bocor bukan salah SOP, tapi pengkhianatan amanah",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2VOOXNiQnZNWUlCeHVia09YdUNkOGdmNFhZWEUyaHMwQXRyWi0zb21UZlE0QlFmRnNYRG9BVjN3TUwxUGt2M2drcTdSX0VudlFkNk1nQXRUbGdWb3ZvOWlkeXpJOF85Z2s2M01qc2NXbTctTmdMbHBVZ3VkVUNLU0hUY1ZXS0ZjLWdTblNLUDZZUVY1aHlXTHNsSWVIYVhmTURWN2hLcm1CbjNfd3fSAbMBQVVfeXFMUFhvbGU0cWpRRUEwVXVaYXlVbVhZLWlKYjkwSXlTSnA3TzhtVmZhbFVucTkwb2JQSWRoWjFaVEplbHRhaGs0RVpEcDFyMEh3SlFYM0RnOEZDNUZNOG1KbzRuek1vV21nNHR4akMxZmM2QVo4N1Nqd3FBY1VIbk5mOEhyeFltQXBSNWRVbjlmTXFWeGZQNEhsZnRuMExublZZa0xRRTFrVm5pQlpKUERvM2VTWmc?oc=5",
-   "sumber": "hmetro",
-   "masa": "2026-12-02T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "keselamatan",
-    "peperiksaan"
-   ],
-   "jenis": "berita",
-   "kumpulan": "4add09610cac"
   },
   {
    "id": "4b7031675c47",
@@ -13361,12 +13519,21 @@
  ],
  "ditolak": [
   {
-   "tajuk": "PM minta ibu bapa tumpu persiapan anak ke sekolah",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRkdWQnVMY1ZvOGJYSWxucE5fMVJ2NW41THdsTGZjZDFzVTFtMExnTlV5SU1sMW5namg4djlpcTdRcTdrVW1VZ3lLTWJXMnVHb0d3RldNVzhjLWhYYS1ROHE2anhUS0VDb25FZlo0SjNIcnV6M21iMk1mSWdfNXdaN2hUT2d0NzhUckZDaUdZWDBRVlg2ZHVrZg?oc=5",
-   "sumber": "utusan",
-   "masa": "2027-01-01T07:30:00Z",
+   "tajuk": "Peringatkan ibu bapa, pelajar-pelajar semak buku, gunting rambut – PM",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkRWTzZ6Q1RlRU1vRndKUXRqSTBHcU01dXI1M0JmbTl3cXA2T1dycFdVNjU5MWYweUl4T2ZkRHBfcUpXVTMxVDZkbUFnTE5MeFctS0ozR3hwMDJNSkl5QXQyWFVJbUpSV2NXYjN6emRKVFhpYmpmT1VObU5HMFU2WmU5UUhFZGdpWnR4MXJXMURVYU12Tl9QNTRmY09OZjFlaEQzYg?oc=5",
+   "sumber": "kosmo",
+   "masa": "2027-01-01T08:15:00Z",
    "ringkasan": "",
    "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Pemeriksaan di kolej kediaman UTeM tiada tangkapan, pelajar negatif dadah",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455461/pemeriksaan-di-kolej-kediaman-utem-tiada-tangkapan-pelajar-negatif-dadah",
+   "sumber": "hmetro",
+   "masa": "2027-01-01T08:12:58Z",
+   "ringkasan": "Kuala Lumpur: Polis mengesahkan melakukan pemeriksaan ke atas sebuah kolej kediaman pelajar Universiti Teknikal Malaysia Melaka (UTeM) susulan aduan penyalahgunaan dadah.",
+   "sebab": "tragedi atau jenayah tanpa kaitan pendidikan",
    "hiburan": false
   },
   {
@@ -15346,15 +15513,6 @@
    "masa": "2026-12-18T11:33:08Z",
    "ringkasan": "",
    "sebab": "sukan"
-  },
-  {
-   "tajuk": "Anak Pemandu Bas Sekolah Kini Pemilik 120 Bas",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RQzhaRGt3V211Q1FYN3ZNejNJeVpvenpWRTRsTDEweHpUaGItdGtjQnowcjhmRlJYcXhURkxDakpQU3BOeGxCbGd3cTRxRHNIdlU3emt1SlZReC15MHc?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-18T07:51:00Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan",
-   "hiburan": false
   }
  ]
 }
