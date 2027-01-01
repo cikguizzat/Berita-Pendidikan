@@ -2,6 +2,22 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "8d1759d914d9",
+   "tajuk": "Dai tanpa suara: Capai impian bergelar guru",
+   "url": "https://www.hmetro.com.my/utama/2027/01/1455355/dai-tanpa-suara-capai-impian-bergelar-guru",
+   "sumber": "hmetro",
+   "masa": "2027-01-01T04:05:21Z",
+   "ringkasan": "Nilai: “Haraplah dapat masuk ke syurga sama-sama dengan kawan-kawan pekak dan sama-sama dengan asatizah yang mengajar saya tentang al-Quran.”",
+   "bahasa": "ms",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "8359632a5775",
    "tajuk": "UTeM nafi serbuan polis berkait perhimpunan pelajar",
    "url": "https://www.sinarharian.com.my/article/810731/berita/semasa/utem-nafi-serbuan-polis-berkait-perhimpunan-pelajar",
