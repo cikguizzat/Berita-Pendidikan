@@ -10899,7 +10899,9 @@
     "keselamatan",
     "peperiksaan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "4add09610cac"
   },
   {
    "id": "9d0663ae7395",
@@ -10988,7 +10990,8 @@
     "keselamatan",
     "peperiksaan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "4add09610cac"
   },
   {
    "id": "1f29af9dbf0d",

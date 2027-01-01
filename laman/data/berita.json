@@ -1,9 +1,11 @@
 {
- "dikemaskini": "2027-01-01T01:51:41Z",
+ "dikemaskini": "2027-01-01T02:41:16Z",
  "suapan": {
-  "berjaya": 71,
+  "berjaya": 69,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News Utusan Malaysia 1",
+   "Google News Utusan Malaysia 2"
   ]
  },
  "sumber": [
@@ -109,11 +111,11 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 9
+   "bil": 11
   },
   {
    "bulan": "2026-12",
-   "bil": 461
+   "bil": 460
   },
   {
    "bulan": "2026-11",
@@ -122,10 +124,10 @@
  ],
  "isu": [
   "2f75442041ae",
-  "f4516ec85b65",
   "9e4b53b9896d",
   "db9125f17e72",
-  "811e18fd711d"
+  "811e18fd711d",
+  "52a35798fe5e"
  ],
  "jejak": [
   {
@@ -475,17 +477,24 @@
        "lain": []
       }
      ],
-     "lagi": 3
+     "lagi": 2
     },
     {
      "tarikh": "2026-12-02",
      "peristiwa": [
       {
-       "tajuk": "Kertas SPM bocor bukan salah SOP, tapi pengkhianatan amanah",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2VOOXNiQnZNWUlCeHVia09YdUNkOGdmNFhZWEUyaHMwQXRyWi0zb21UZlE0QlFmRnNYRG9BVjN3TUwxUGt2M2drcTdSX0VudlFkNk1nQXRUbGdWb3ZvOWlkeXpJOF85Z2s2M01qc2NXbTctTmdMbHBVZ3VkVUNLU0hUY1ZXS0ZjLWdTblNLUDZZUVY1aHlXTHNsSWVIYVhmTURWN2hLcm1CbjNfd3fSAbMBQVVfeXFMUFhvbGU0cWpRRUEwVXVaYXlVbVhZLWlKYjkwSXlTSnA3TzhtVmZhbFVucTkwb2JQSWRoWjFaVEplbHRhaGs0RVpEcDFyMEh3SlFYM0RnOEZDNUZNOG1KbzRuek1vV21nNHR4akMxZmM2QVo4N1Nqd3FBY1VIbk5mOEhyeFltQXBSNWRVbjlmTXFWeGZQNEhsZnRuMExublZZa0xRRTFrVm5pQlpKUERvM2VTWmc?oc=5",
-       "sumber": "hmetro",
+       "tajuk": "Kertas SPM bocor: Pengkhianatan amanah, kegagalan integriti individu",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzU1N09oVDNWbUpRbU1xQjVQYkZrcmVwV0pzNUd2V2YzNXYtSkxzUGhoLUFvemhQMnRYXy10M0Mwa1hyMG0zdTVGbHpqVFFZOHRUeERjemNMd1VkQkU2ZnFyQmY3dWItSFZTZjd4dmltYlpWdkcxdnB0cXFubU5HSUtaMktwQVF6V0F4cUROamhGVGk3YjdocTBWY3dIczF0Ql9rSmJLY2x4NjluM3VGRjJPTFVLS2l1eU4taDctZ0hHQTB40gFcQVVfeXFMUFhkQm5maElLNE5yQkYtYUhUTjk0ZWZGcFU4SGQtNnVzZldmS1lSeTJTM29QMlRQN3A5eEV4b1lFejEzT1NETnhaV0ttQ1pDbi1XbVd1MERXc080UTI?oc=5",
+       "sumber": "sinar",
        "bahasa": "ms",
-       "lain": []
+       "lain": [
+        {
+         "tajuk": "Kertas SPM bocor bukan salah SOP, tapi pengkhianatan amanah",
+         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2VOOXNiQnZNWUlCeHVia09YdUNkOGdmNFhZWEUyaHMwQXRyWi0zb21UZlE0QlFmRnNYRG9BVjN3TUwxUGt2M2drcTdSX0VudlFkNk1nQXRUbGdWb3ZvOWlkeXpJOF85Z2s2M01qc2NXbTctTmdMbHBVZ3VkVUNLU0hUY1ZXS0ZjLWdTblNLUDZZUVY1aHlXTHNsSWVIYVhmTURWN2hLcm1CbjNfd3fSAbMBQVVfeXFMUFhvbGU0cWpRRUEwVXVaYXlVbVhZLWlKYjkwSXlTSnA3TzhtVmZhbFVucTkwb2JQSWRoWjFaVEplbHRhaGs0RVpEcDFyMEh3SlFYM0RnOEZDNUZNOG1KbzRuek1vV21nNHR4akMxZmM2QVo4N1Nqd3FBY1VIbk5mOEhyeFltQXBSNWRVbjlmTXFWeGZQNEhsZnRuMExublZZa0xRRTFrVm5pQlpKUERvM2VTWmc?oc=5",
+         "sumber": "hmetro",
+         "bahasa": "ms"
+        }
+       ]
       },
       {
        "tajuk": "Pelanggaran SOP Bilik Kebal Punca Kertas SPM Bocor, 420,828 Calon Terkesan - Pengarah LP",
@@ -1237,6 +1246,35 @@
   }
  ],
  "berita": [
+  {
+   "id": "c865265f2865",
+   "tajuk": "Mahasiswa bukan penjenayah, hentikan intimidasi di UTeM – Adam Adli",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWx2dmtXU1BWZVhOYUtfVC1fR040amdCUnl2alhHUll2dXVFMGZXQWl1MWE4a0FoZHhCTWlLRWVtbS1tZUNkZHh2emFxWWdOZXMyR1l6Qy1mWklSd2FXTGdFVVhsMHFVQXI1cTdmVkJHaHRlWjZBb00xbGxwd2p4UzBZTkR2cGF6MENOaThjanU2akxmYzNoalpJRnNJczhzb2tr?oc=5",
+   "sumber": "kosmo",
+   "masa": "2027-01-01T02:20:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "f653a60b57c2",
+   "tajuk": "Mahal sangatkah secebis senyuman di koridor universiti?",
+   "url": "https://berita.rtm.gov.my/fokus/perspektif/senarai-berita-fokus/perspektif/senarai-artikel/mahal-sangatkah-secebis-senyuman-di-koridor-universiti/",
+   "sumber": "rtm",
+   "masa": "2027-01-01T02:08:37Z",
+   "ringkasan": "Dari jauh, saya nampak sekumpulan pelajar rancak berbual dan sesekali ketawa. Sebaik sahaja kami berselisih di koridor, ada yang tiba-tiba menunduk memandang telefon pintar…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "rencana",
+   "disemak": true,
+   "isi_sokong": false,
+   "seksyen_rencana": "bahagian rencana"
+  },
   {
    "id": "6081df545e48",
    "tajuk": "KAHARO Jewels bantu 50 kanak-kanak asnaf, sumbang beg sekolah dan baucar persediaan persekolahan | SinarPlus",
@@ -12265,7 +12303,9 @@
     "keselamatan",
     "peperiksaan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "4add09610cac"
   },
   {
    "id": "9d0663ae7395",
@@ -12354,7 +12394,8 @@
     "keselamatan",
     "peperiksaan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "4add09610cac"
   },
   {
    "id": "4b7031675c47",
@@ -13011,6 +13052,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Niaga AWANI: Pendidikan 2027 | Mempersiapkan Generasi Untuk Dunia Baharu",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTTVpWFdvN1p1N05COXBoZHVQYlpzMVJmdW1ONmlBNFM0NXhuRmNCd2ZpWWZzRWxOS2NHSnNNUllYaVRwTW16MExmeVNqUUdwVVBhbnk3d1NXMWlqYTdsLXFqMXRuVTlfRzFEclBhOXNDemMyd3BDUWNXZTdFVGplS1d5RTBVYmROWVRvV1BmaS1WQjVUN21RYVMycV9rRDZoZnZRMA?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-01T02:22:13Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "Tragedi cuti sekolah, remaja lemas mandi air terjun Lata Mengkuang",
    "url": "https://www.kosmo.com.my/2027/01/01/tragedi-cuti-sekolah-remaja-lemas-mandi-air-terjun-lata-mengkuang/",
@@ -14997,32 +15047,6 @@
    "ringkasan": "",
    "sebab": "promosi atau perniagaan",
    "hiburan": false
-  },
-  {
-   "tajuk": "How Afghan women are resisting the medical school ban",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcUdFMjZ3RVBJR2E0LWhtVjRlaDJ2RWJJZ0VpQkJHdUpSWUZVSUc2a3BqN0RRZ1JGYV9vRnhmS0xXOHljcDllR3lLSGszY0pTT2J2eGF0cnoxSUpXWmgtal9xU3ZrV2N5UDdHbktnSGtWTFhzUy1yQ1hoeW8zeG9pOGdfeUFncnVVVXBGNEt0U2czYjhJRG56ckhfNkdDVUF3bWfSAacBQVVfeXFMUEJnRmphRW0zTVZNcUNkekhJWUZJaF9MMURNNWFrNHU0U1FLZXF5bjAzeWNWaFpxVWZGMzdNNERPVXF3TVR6Q1pkWGFXR3NSSllPMDczYy1WUWRrVTRPZVdXYi1tZGVraldtU2VHVGlxcGRHTTRpQXBEb1NkN3hMclR3QkRNc3lvTjdzRUVzQkV1dVdvZElENFdEQWJWcGpnQjI1V25LdzA?oc=5",
-   "sumber": "nst",
-   "masa": "2026-12-18T02:40:27Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan",
-   "hiburan": false
-  },
-  {
-   "tajuk": "Islamic University of Madinah Sertai 50 Universiti Arab Terbaik dengan Kemajuan Terbesar dalam Times Higher Education Arab University Rankings 2027",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNNDJXZHZES1l2TTZTcGJMTkFqOG56SWNIVmFMLVVfM2twU2Z5OTNhemdZd2NNWHdzWTVGVVhCRDFmaHFzTmRGQWs0dXBKMmIzenR3UDBSd0diblN4T2Z3R3BjNnkzZVRPTVJ4R09ldktWa0djcXJpMDlUdVFJbGJNR3Z3N1ZSZmJ6WXJCZUpjaWpsajJTS0x1ZXVJNDBzQ3ZzeXdOSWJtZjRzVndpbWpVWDdEWkc2S2ZUbjY0WmhvQ3pielJkTGhLSXFFaURHWG43VFBlSkhnZ2c5aE81U1MzRWxlYWpsN3RrMm02bUwtR21ETVFVLUp5WjFrWUF2S0ZhdDMxVzJYRmpkY2ZQSUFvcmZNcE1xT1hFNzhUR19HTE5KUk0?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-18T02:14:00Z",
-   "ringkasan": "",
-   "sebab": "siaran promosi atau buletin",
-   "hiburan": false
-  },
-  {
-   "tajuk": "University of Madinah Catat Keuntungan Terbesar di Arab Saudi dan Kedua Terbesar di Dunia Arab di QS Arab Region University Rankings 2027",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOS3VEZnJ6a09rOUhHQU5GdTJtdU5TRUM0cHNDYXU5UFdsbkFJYkNkN2paNnZ0My1INWR1TUNYZk01ZlltaVJnWll6UmVxS3dDNUg2OTNqTWVYV2JFbFU3LWxFOHBZOHRJTm1pWUF1eERaNmdwbzExWkdUdnRfVWQtZEc1SjZIZ21mWDc2YTV2U2JucjhJWk9VWFFnT19pQ2pmY3QtZUhramVhV1R0bEtwamxBQWdHSnZLU3hQZmxJR2ZQaU1wcVZxTnlNTC1PX1ROQTAxQjlrejZ0UmpDcnNNV3RhazNJQjMyZzdsa0ttQzN6S2Q0OS0xZU84QXYzejRkWmRaeg?oc=5",
-   "sumber": "kosmo",
-   "masa": "2026-12-18T01:59:00Z",
-   "ringkasan": "",
-   "sebab": "siaran promosi atau buletin"
   }
  ]
 }
