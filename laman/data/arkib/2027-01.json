@@ -2,6 +2,70 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "8af9c12e0115",
+   "tajuk": "Akta A1770 langkah penting perkasa akses pendidikan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/akta-a1770-langkah-penting-perkasa-akses-pendidikan/",
+   "sumber": "rtm",
+   "masa": "2027-01-01T09:12:19Z",
+   "ringkasan": "KUALA LUMPUR, 1 Januari – Pelaksanaan Akta Pendidikan (Pindaan) 2025 (Akta A1770) yang mewajibkan persekolahan sehingga tamat Tingkatan Lima bermula hari ini dilihat sebagai langkah penting dalam memperluas akses kepada…",
+   "bahasa": "ms",
+   "kategori": [
+    "akta"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "3f9284271198",
+   "tajuk": "Lukanisman teliti dasar KPT, teruskan amalan baik pentadbiran terdahulu",
+   "url": "https://www.sinarharian.com.my/article/810773/berita/nasional/lukanisman-teliti-dasar-kpt-teruskan-amalan-baik-pentadbiran-terdahulu",
+   "sumber": "sinar",
+   "masa": "2027-01-01T08:46:00Z",
+   "ringkasan": "SHAH ALAM - Dasar sedia ada Kementerian Pendidikan Tinggi (KPT) akan diteliti semula, manakala amalan baik daripada pentadbiran terdahulu akan diteruskan.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "8f5845d829d2",
+   "tajuk": "Serbuan kolej kediaman UTeM: Mas Ermieyati tuntut penjelasan empat perkara",
+   "url": "https://www.sinarharian.com.my/article/810772/berita/nasional/serbuan-kolej-kediaman-utem-mas-ermieyati-tuntut-penjelasan-empat-perkara",
+   "sumber": "sinar",
+   "masa": "2027-01-01T08:34:00Z",
+   "ringkasan": "SHAH ALAM - Ahli Parlimen Masjid Tanah, Datuk Mas Ermieyati Samsudin menuntut penjelasan pihak bertanggungjawab berhubung empat perkara yang dibangkitkan susulan serbuan di kolej kediaman pelajar Universiti Teknikal…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "58517e3753f1",
+   "tajuk": "Peringatkan ibu bapa, pelajar-pelajar semak buku, gunting rambut – PM",
+   "url": "https://www.kosmo.com.my/2027/01/01/peringatkan-ibu-bapa-pelajar-pelajar-semak-buku-gunting-rambut-pm/",
+   "sumber": "kosmo",
+   "masa": "2027-01-01T08:15:01Z",
+   "ringkasan": "SEMENYIH – Perdana Menteri, Datuk Seri Anwar Ibrahim menasihati ibu bapa agar memberikan tumpuan sepenuhnya kepada persiapan anak-anak menjelang pembukaan sesi persekolahan 2027 pada Isnin ini, termasuk memastikan…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "f24758de58e7",
    "tajuk": "'Semak buku, gunting rambut, jaga kebersihan' - Pesanan PM kepada ibu bapa menjelang pembukaan sekolah Isnin ini",
    "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455460/semak-buku-gunting-rambut-jaga-kebersihan-pesanan-pm-kepada-ibu-bapa",

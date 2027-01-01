@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-01T08:41:15Z",
+ "dikemaskini": "2027-01-01T09:39:03Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 28
+   "bil": 32
   },
   {
    "bulan": "2026-12",
@@ -1238,6 +1238,70 @@
   }
  ],
  "berita": [
+  {
+   "id": "8af9c12e0115",
+   "tajuk": "Akta A1770 langkah penting perkasa akses pendidikan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/akta-a1770-langkah-penting-perkasa-akses-pendidikan/",
+   "sumber": "rtm",
+   "masa": "2027-01-01T09:12:19Z",
+   "ringkasan": "KUALA LUMPUR, 1 Januari – Pelaksanaan Akta Pendidikan (Pindaan) 2025 (Akta A1770) yang mewajibkan persekolahan sehingga tamat Tingkatan Lima bermula hari ini dilihat sebagai langkah penting dalam memperluas akses kepada…",
+   "bahasa": "ms",
+   "kategori": [
+    "akta"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "3f9284271198",
+   "tajuk": "Lukanisman teliti dasar KPT, teruskan amalan baik pentadbiran terdahulu",
+   "url": "https://www.sinarharian.com.my/article/810773/berita/nasional/lukanisman-teliti-dasar-kpt-teruskan-amalan-baik-pentadbiran-terdahulu",
+   "sumber": "sinar",
+   "masa": "2027-01-01T08:46:00Z",
+   "ringkasan": "SHAH ALAM - Dasar sedia ada Kementerian Pendidikan Tinggi (KPT) akan diteliti semula, manakala amalan baik daripada pentadbiran terdahulu akan diteruskan.",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "8f5845d829d2",
+   "tajuk": "Serbuan kolej kediaman UTeM: Mas Ermieyati tuntut penjelasan empat perkara",
+   "url": "https://www.sinarharian.com.my/article/810772/berita/nasional/serbuan-kolej-kediaman-utem-mas-ermieyati-tuntut-penjelasan-empat-perkara",
+   "sumber": "sinar",
+   "masa": "2027-01-01T08:34:00Z",
+   "ringkasan": "SHAH ALAM - Ahli Parlimen Masjid Tanah, Datuk Mas Ermieyati Samsudin menuntut penjelasan pihak bertanggungjawab berhubung empat perkara yang dibangkitkan susulan serbuan di kolej kediaman pelajar Universiti Teknikal…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "58517e3753f1",
+   "tajuk": "Peringatkan ibu bapa, pelajar-pelajar semak buku, gunting rambut – PM",
+   "url": "https://www.kosmo.com.my/2027/01/01/peringatkan-ibu-bapa-pelajar-pelajar-semak-buku-gunting-rambut-pm/",
+   "sumber": "kosmo",
+   "masa": "2027-01-01T08:15:01Z",
+   "ringkasan": "SEMENYIH – Perdana Menteri, Datuk Seri Anwar Ibrahim menasihati ibu bapa agar memberikan tumpuan sepenuhnya kepada persiapan anak-anak menjelang pembukaan sesi persekolahan 2027 pada Isnin ini, termasuk memastikan…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
   {
    "id": "f24758de58e7",
    "tajuk": "'Semak buku, gunting rambut, jaga kebersihan' - Pesanan PM kepada ibu bapa menjelang pembukaan sekolah Isnin ini",
@@ -12789,9 +12853,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -12845,21 +12909,6 @@
     "murid",
     "keselamatan",
     "peperiksaan"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "a5b0441044d2",
-   "tajuk": "JPNS Urges Schools To Strengthen Preparedness Amid Flood Risks",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qaTJqTWtIVUpEUnlUV2pHbkRVaFd4RUkyNWY3N0VTMGF6YlJPbEhEdTNFRHlja2xQa1VDeHNSSVVOUEZtUmVTX2QzS1lFQnM4aDIxTzMxZWN2dGZWMF9XTnB5Q3k?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-02T09:22:26Z",
-   "ringkasan": "",
-   "bahasa": "en",
-   "kategori": [
-    "jpn",
-    "sekolah",
-    "keselamatan"
    ],
    "jenis": "berita"
   },
@@ -13518,15 +13567,6 @@
   }
  ],
  "ditolak": [
-  {
-   "tajuk": "Peringatkan ibu bapa, pelajar-pelajar semak buku, gunting rambut – PM",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkRWTzZ6Q1RlRU1vRndKUXRqSTBHcU01dXI1M0JmbTl3cXA2T1dycFdVNjU5MWYweUl4T2ZkRHBfcUpXVTMxVDZkbUFnTE5MeFctS0ozR3hwMDJNSkl5QXQyWFVJbUpSV2NXYjN6emRKVFhpYmpmT1VObU5HMFU2WmU5UUhFZGdpWnR4MXJXMURVYU12Tl9QNTRmY09OZjFlaEQzYg?oc=5",
-   "sumber": "kosmo",
-   "masa": "2027-01-01T08:15:00Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan",
-   "hiburan": false
-  },
   {
    "tajuk": "Pemeriksaan di kolej kediaman UTeM tiada tangkapan, pelajar negatif dadah",
    "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455461/pemeriksaan-di-kolej-kediaman-utem-tiada-tangkapan-pelajar-negatif-dadah",
