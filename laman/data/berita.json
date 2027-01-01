@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-01T01:41:14Z",
+ "dikemaskini": "2027-01-01T01:51:41Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 8
+   "bil": 9
   },
   {
    "bulan": "2026-12",
@@ -1084,7 +1084,16 @@
    "rencana": []
   }
  ],
- "gabungan_ragu": [],
+ "gabungan_ragu": [
+  [
+   [
+    "3050f73232b6"
+   ],
+   [
+    "167c2c203322"
+   ]
+  ]
+ ],
  "cadangan_tarikh": [
   {
    "tajuk": "Johor terima 60,714 murid Tahun Satu sesi 2027",
@@ -1228,6 +1237,21 @@
   }
  ],
  "berita": [
+  {
+   "id": "6081df545e48",
+   "tajuk": "KAHARO Jewels bantu 50 kanak-kanak asnaf, sumbang beg sekolah dan baucar persediaan persekolahan | SinarPlus",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOemhhN0Fxd2prSXNSWWFfNzdTOUNyN3M3bHZoR3hxekxTNnlXR2pkR3dtdndsaG5qeUVTeU9SUzV4c3UycVUxQ3BQaEFjY0hCczVuUWN2R3o4VXR5NUpzY2Q2WmZ5Z0U1TVlKWUdXLWEtZjVYRU1hYjJSbDVIY2ROSG05VHFaSTRITWN6OWFWQ2l0LW1GMUt6c3dSMGt2MGF6Q0ctUXd0RjJoUUsyb1NoVGFmRHVyQWRheTBRdzY2SnJvQjJSYTFXVEhqdmU3aHlZWVNkWUwtckhaSGhVekZSZFdVTE9aODZCRE1yNS1PbEV1OG1T0gFkQVVfeXFMTUNXTm5yM2lTSnNtTU41cDh4aklmeUgtb0F5ZGFfMzRIM2ZqS0hfeXNhQWo2WEhtaEIxWUNPNE9tR0g2Sl9xODgxam1yVTI4YWotQWd3TmMtaDlQMnhVY2oxMFVmeA?oc=5",
+   "sumber": "sinar",
+   "masa": "2027-01-01T01:18:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "b4f00adfb179",
    "tajuk": "Preschools want direct payments made to them",
