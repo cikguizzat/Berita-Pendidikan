@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-01T12:48:53Z",
+ "dikemaskini": "2027-01-01T13:41:32Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,11 +109,11 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 36
+   "bil": 37
   },
   {
    "bulan": "2026-12",
-   "bil": 461
+   "bil": 462
   },
   {
    "bulan": "2026-11",
@@ -1229,6 +1229,19 @@
  ],
  "berita": [
   {
+   "id": "b972c31adecb",
+   "tajuk": "Pertandingan Deklamasi Puisi Kemerdekaan Bersempena Dekad Membaca Kebangsaan dan Sambutan Bulan Kebangsaan Peringkat Kementerian Pendidikan Tinggi 2026 › Koha online catalog",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84cDBpM0VmbHlLVGZNektZckxxalgweXRBM01KZFMtRGdJQndDQjJEbGY5cUk2bjFtR2JFQnV6eHdoNHJNUnFFNGNINmZxVXpjcTR5QjZXamEwaVpKM19nZHZma19RVWIyQ2ZrY1BXdzF0ems?oc=5",
+   "sumber": "kpt",
+   "masa": "2027-01-01T12:23:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "75858109c628",
    "tajuk": "Melaka police check UTeM hostel over drug claims, three students test negative",
    "url": "https://www.malaymail.com/news/malaysia/2027/01/01/melaka-police-check-utem-hostel-over-drug-claims-three-students-test-negative/249213",
@@ -1893,6 +1906,22 @@
    "seksyen_rencana": "bahagian rencana"
   },
   {
+   "id": "ce2eb6b2da8b",
+   "tajuk": "Bila ada rezeki, kita kena berkongsi’ – KAHARO Jewels santuni 50 kanak-kanak asnaf, bantu persiapan kembali ke sekolah | SinarPlus",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZ2F1ZmRyU2lhVmxJRHNPUVpoZ2JSa3NfRW14Z2VlU0VKeUF2T0w4UzdIMDlfcjJjRFVINHMxcjlPazhCX3lHb3I3REdaeExjTVgyNUxhWkQxSENtQnVkbXJSYmJ1bDdXU3VJUGVPd3dPcUFkYnFrbjJFY09qYlR2OTNPR0t0SXM0cWstMnFXclNpMnpsU3pnXzJ2c013c2ViMU8wMXluczFGS20tSFloZVRMNHotOWpQeVp1Y3NvUXU4clQ0amt4cTVZTDlsQmxraTFjdGRvMTVPRGhEMl96YVlOcGlPSGZEVWtNR1loTmdHWmNhVzc5UFd3UzNLUHZ6NWFUdmtpMmlBNVNx0gFkQVVfeXFMTUNXTm5yM2lTSnNtTU41cDh4aklmeUgtb0F5ZGFfMzRIM2ZqS0hfeXNhQWo2WEhtaEIxWUNPNE9tR0g2Sl9xODgxam1yVTI4YWotQWd3TmMtaDlQMnhVY2oxMFVmeA?oc=5",
+   "sumber": "sinar",
+   "masa": "2027-01-01T01:18:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "ce2eb6b2da8b"
+  },
+  {
    "id": "6081df545e48",
    "tajuk": "KAHARO Jewels bantu 50 kanak-kanak asnaf, sumbang beg sekolah dan baucar persediaan persekolahan | SinarPlus",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOemhhN0Fxd2prSXNSWWFfNzdTOUNyN3M3bHZoR3hxekxTNnlXR2pkR3dtdndsaG5qeUVTeU9SUzV4c3UycVUxQ3BQaEFjY0hCczVuUWN2R3o4VXR5NUpzY2Q2WmZ5Z0U1TVlKWUdXLWEtZjVYRU1hYjJSbDVIY2ROSG05VHFaSTRITWN6OWFWQ2l0LW1GMUt6c3dSMGt2MGF6Q0ctUXd0RjJoUUsyb1NoVGFmRHVyQWRheTBRdzY2SnJvQjJSYTFXVEhqdmU3aHlZWVNkWUwtckhaSGhVekZSZFdVTE9aODZCRE1yNS1PbEV1OG1T0gFkQVVfeXFMTUNXTm5yM2lTSnNtTU41cDh4aklmeUgtb0F5ZGFfMzRIM2ZqS0hfeXNhQWo2WEhtaEIxWUNPNE9tR0g2Sl9xODgxam1yVTI4YWotQWd3TmMtaDlQMnhVY2oxMFVmeA?oc=5",
@@ -1905,7 +1934,8 @@
     "sekolah",
     "bantuan"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "ce2eb6b2da8b"
   },
   {
    "id": "b4f00adfb179",
@@ -3154,8 +3184,7 @@
    "kategori": [
     "ipt"
    ],
-   "jenis": "berita",
-   "kumpulan": "52a35798fe5e"
+   "jenis": "berita"
   },
   {
    "id": "fbe1b5272871",
@@ -12937,9 +12966,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
