@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-01T12:41:14Z",
+ "dikemaskini": "2027-01-01T12:48:53Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -1084,25 +1084,7 @@
    "rencana": []
   }
  ],
- "gabungan_ragu": [
-  [
-   [
-    "29ecc8142371"
-   ],
-   [
-    "8f5845d829d2"
-   ]
-  ],
-  [
-   [
-    "4acf07ac6ee9",
-    "3e52b7a3ff3a"
-   ],
-   [
-    "20c48d00d598"
-   ]
-  ]
- ],
+ "gabungan_ragu": [],
  "cadangan_tarikh": [
   {
    "tajuk": "Sekolah di Johor tetap dibuka 4 Januari",
@@ -12996,21 +12978,6 @@
     "ppd",
     "guru",
     "murid"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "983c73489682",
-   "tajuk": "Pelanggaran SOP Bilik Kebal Punca Kertas SPM Bocor, 420,828 Calon Terkesan - Pengarah LP",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EYXBHOXJaRnhheEJMV3BZbjhtNlJhSjY4UU5YMTYwQ00wRjNneDFYcU1meTE2bzdVOFk3TUNYbUpOckJOcjZ5bnNQM1RVMm82UjNPSA?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-02T12:47:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "keselamatan",
-    "peperiksaan"
    ],
    "jenis": "berita"
   },
