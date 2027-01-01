@@ -1,10 +1,10 @@
 {
- "dikemaskini": "2027-01-01T15:41:14Z",
+ "dikemaskini": "2027-01-01T16:41:15Z",
  "suapan": {
   "berjaya": 70,
   "gagal": [
    "Laman KPM",
-   "Google News Bernama 3"
+   "Tanda rencana hmetro.com.my/addin"
   ]
  },
  "sumber": [
@@ -110,7 +110,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 38
+   "bil": 39
   },
   {
    "bulan": "2026-12",
@@ -894,9 +894,22 @@
    "id": "bantuan-awal-persekolahan",
    "tajuk": "Bantuan Awal Persekolahan 2027",
    "terang": "Kadar baharu RM200 seorang murid dan tarikh penyaluran.",
-   "laporan": 24,
+   "laporan": 25,
    "portal": 11,
    "hari": [
+    {
+     "tarikh": "2027-01-02",
+     "peristiwa": [
+      {
+       "tajuk": "KPM peruntuk RM68.98 bilion bagi tahun 2027, BAP turut naik",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHNidjhZUE9rX2d6T0dKbG5RUTRGN01sbHdacjVScWRmd2xLanBiTXhTMFRyZ3JEN0FQQ0NYSXl6TVVSdFd4eFBRQU5va215azZ3eUx6ekRkZUpPajA0cU82YVZocVctQ2tld19UTWd4M2hVc2k0ZVFyWUNMeVJjX0xFWlpKSE9lZGRnU011dVhlQnJY?oc=5",
+       "sumber": "awani",
+       "bahasa": "ms",
+       "lain": []
+      }
+     ],
+     "lagi": 0
+    },
     {
      "tarikh": "2026-12-29",
      "peristiwa": [
@@ -1229,6 +1242,20 @@
   }
  ],
  "berita": [
+  {
+   "id": "bfca927995a3",
+   "tajuk": "KPM peruntuk RM68.98 bilion bagi tahun 2027, BAP turut naik",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHNidjhZUE9rX2d6T0dKbG5RUTRGN01sbHdacjVScWRmd2xLanBiTXhTMFRyZ3JEN0FQQ0NYSXl6TVVSdFd4eFBRQU5va215azZ3eUx6ekRkZUpPajA0cU82YVZocVctQ2tld19UTWd4M2hVc2k0ZVFyWUNMeVJjX0xFWlpKSE9lZGRnU011dVhlQnJY?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-01T16:16:39Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "86cae49d808a",
    "tajuk": "Projek USF selesai, pertimbang diperluas ke institusi pendidikan lain di bawah KPM",
