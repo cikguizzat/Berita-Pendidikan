@@ -1,10 +1,9 @@
 {
- "dikemaskini": "2027-01-02T06:41:14Z",
+ "dikemaskini": "2027-01-02T07:41:15Z",
  "suapan": {
-  "berjaya": 70,
+  "berjaya": 71,
   "gagal": [
-   "Laman KPM",
-   "Google News Bernama 2"
+   "Laman KPM"
   ]
  },
  "sumber": [
@@ -110,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 63
+   "bil": 67
   },
   {
    "bulan": "2026-12",
@@ -122,7 +121,7 @@
   }
  ],
  "isu": [
-  "8a5653069812",
+  "a2e7b2c2d2af",
   "2f6a7172293c",
   "5a57fadbd0f4",
   "811e18fd711d",
@@ -546,7 +545,7 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 67,
+   "laporan": 68,
    "portal": 12,
    "hari": [
     {
@@ -574,7 +573,7 @@
        "lain": []
       }
      ],
-     "lagi": 4
+     "lagi": 5
     },
     {
      "tarikh": "2026-12-31",
@@ -1163,7 +1162,9 @@
    [
     "2f6a7172293c",
     "f529b5f58085",
-    "c5f3d6bd8e5f",
+    "c5f3d6bd8e5f"
+   ],
+   [
     "8b668b452d9c"
    ],
    [
@@ -1327,17 +1328,175 @@
  ],
  "berita": [
   {
-   "id": "bfcb2ad46abf",
+   "id": "fd743bebc481",
+   "tajuk": "Unity government boosts education support, 1,200 Padang Rengas students receive aid",
+   "url": "https://www.nst.com.my/news/nation/2027/01/1610903/unity-government-boosts-education-support-1200-padang-rengas-students",
+   "sumber": "nst",
+   "masa": "2027-01-02T07:39:01Z",
+   "ringkasan": "KUALA KANGSAR: The unity government is stepping up efforts to ensure students from less well-off families have access to education by providing vouchers worth RM400,000 to about 1,200 students in the Padang Rengas…",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "5f8411d0d7b1"
+  },
+  {
+   "id": "e0ffb10b5b95",
+   "tajuk": "Pendedahan Awal Alam Persekolahan Dorong Ibu Bapa Hantar Anak Enam Tahun Ke Tahun Satu",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9neG0tMG10TFE5cUNiT2h5ZUpFWlllcTZxbU5IYWJxTHF6LVVjLXZxYW1talRTRm1jZ0d5MkI0MDN3emFWUzJnZnp0X3NZZGY5d09ZSG1tQjZwbHZyYkE?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-02T07:26:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "5147fd4b4d9e",
+   "tajuk": "Usaha 35 tahun hapus sekolah dua sesi terancam - Pakar",
+   "url": "https://www.sinarharian.com.my/article/810847/berita/nasional/usaha-35-tahun-hapus-sekolah-dua-sesi-terancam---pakar",
+   "sumber": "sinar",
+   "masa": "2027-01-02T07:15:00Z",
+   "ringkasan": "SHAH ALAM - Usaha kerajaan sejak 35 tahun lalu untuk menghapuskan sistem persekolahan dua sesi di negara ini dikhuatiri terjejas susulan pelaksanaan dasar kemasukan kanak-kanak berusia enam tahun ke Tahun Satu.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "c9fc0f94cb14",
+   "tajuk": "Tidak wajar murid pulang 6.50 petang",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tidak-wajar-murid-pulang-6-50-petang/",
+   "sumber": "rtm",
+   "masa": "2027-01-02T07:12:29Z",
+   "ringkasan": "KEPALA BATAS, 2 Januari – Jabatan Pendidikan Negeri (JPN) dan Pejabat Pendidikan Daerah (PPD) akan memantau situasi jadual persekolahan bertujuan memastikan kebajikan murid khususnya Tahun Satu tidak terjejas susulan…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "a2e7b2c2d2af"
+  },
+  {
+   "id": "5f8411d0d7b1",
+   "tajuk": "Baucar persekolahan bantu 1,200 pelajar di Padang Rengas",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/baucar-persekolahan-bantu-1200-pelajar-di-padang-rengas/",
+   "sumber": "rtm",
+   "masa": "2027-01-02T07:05:27Z",
+   "ringkasan": "KUALA KANGSAR, 2 Januari – Seramai kira-kira 1,200 pelajar di Parlimen Padang Rengas menerima bantuan baucar persekolahan menerusi penganjuran Karnival Pendidikan:Dari Sekolah ke Universiti 2027 melibatkan sumbangan…",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "5f8411d0d7b1"
+  },
+  {
+   "id": "0a89fa3ab516",
+   "tajuk": "Ringankan perbelanjaan ibu bapa, 200 pelajar gunting rambut percuma",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455802/ringankan-perbelanjaan-ibu-bapa-200-pelajar-gunting-rambut-percuma",
+   "sumber": "hmetro",
+   "masa": "2027-01-02T07:03:58Z",
+   "ringkasan": "Kuala Lumpur: Lebih 200 pelajar daripada keluarga berpendapatan rendah dan golongan asnaf menerima khidmat gunting rambut percuma bagi meringankan perbelanjaan keluarga menjelang pembukaan sesi persekolahan.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "0a89fa3ab516"
+  },
+  {
+   "id": "5e1be73a2608",
+   "tajuk": "Zakat MAIWP, NGO 'belanja' 200 anak asnaf, ibu bapa pendapatan rendah gunting rambut sebelum masuk sekolah",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1786439/zakat-maiwp-ngo-belanja-200-anak-asnaf-ibu-bapa-pendapatan-rendah",
+   "sumber": "bharian",
+   "masa": "2027-01-02T06:52:32Z",
+   "ringkasan": "KUALA LUMPUR: Beban persiapan persekolahan ibu bapa berpendapatan rendah dan golongan asnaf sedikit terubat apabila lebih 200 pelajar di ibu negara menerima khidmat gunting rambut secara percuma hari ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "0a89fa3ab516"
+  },
+  {
+   "id": "854a20a29000",
+   "tajuk": "Beri ruang KPT putuskan kemelut UTeM - Exco Melaka",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455787/beri-ruang-kpt-putuskan-kemelut-utem-exco-melaka",
+   "sumber": "hmetro",
+   "masa": "2027-01-02T06:41:46Z",
+   "ringkasan": "Melaka: Kerajaan negeri meminta semua pihak bertenang dan memberi ruang kepada Kementerian Pendidikan Tinggi (KPT) menyelesaikan kemelut membabitkan Universiti Teknikal Malaysia Melaka (UTeM).",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "854a20a29000"
+  },
+  {
+   "id": "444cf85eee0a",
+   "tajuk": "Beri ruang KPT putuskan kemelut UTeM",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1786433/beri-ruang-kpt-putuskan-kemelut-utem",
+   "sumber": "bharian",
+   "masa": "2027-01-02T06:41:38Z",
+   "ringkasan": "AYER MOLEK: Kerajaan negeri Melaka meminta semua pihak bertenang dan memberi ruang kepada Kementerian Pendidikan Tinggi (KPT) menyelesaikan kemelut membabitkan Universiti Teknikal Malaysia Melaka (UTeM), sekali gus…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "854a20a29000"
+  },
+  {
+   "id": "5ca796efd369",
    "tajuk": "KPM teliti rungutan ibu bapa berhubung pembelian buku latihan",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlEzZ1ZWZzJvMWJ6cEk1a2Z5aFJ6Y01DN1Z6YmF1cXBobWVqU1FqUE1yS2tsUmZ2aGozSkpLVnRiUWQzaTZyYXJveEp4dFhJdktJVnlYRGEtVUFiWmdaU2p6RG5SQ2h5SGJaR3JQOTR5cHlndXZ1VHB2djVhQ2VIekVKMGtFUXUtSzJzRnlYcUVFSFRHNE45N1p2OHYxLXc?oc=5",
+   "url": "https://www.kosmo.com.my/2027/01/02/kpm-teliti-rungutan-ibu-bapa-berhubung-pembelian-buku-latihan/",
    "sumber": "kosmo",
    "masa": "2027-01-02T06:25:00Z",
-   "ringkasan": "",
+   "ringkasan": "SEBERANG PERAI – Kementerian Pendidikan (KPM) akan meneliti rungutan ibu bapa berhubung kewajipan membeli buku latihan tambahan di koperasi sekolah meskipun masih mempunyai buku yang belum habis digunakan dari tahun…",
    "bahasa": "ms",
    "kategori": [
     "kementerian"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
   },
   {
    "id": "c26c11f3e102",
@@ -1369,7 +1528,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "8a5653069812"
+   "kumpulan": "a2e7b2c2d2af"
   },
   {
    "id": "820ad7f5db33",
@@ -1481,7 +1640,7 @@
     "sekolah"
    ],
    "jenis": "berita",
-   "kumpulan": "8a5653069812"
+   "kumpulan": "a2e7b2c2d2af"
   },
   {
    "id": "cafcd4db9670",
@@ -1530,7 +1689,8 @@
     "murid",
     "sekolah"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "a2e7b2c2d2af"
   },
   {
    "id": "45a0b653e550",
@@ -1683,8 +1843,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "8a5653069812"
+   "kumpulan": "a2e7b2c2d2af"
   },
   {
    "id": "90d58d2f6131",
@@ -1706,12 +1865,12 @@
    "kumpulan": "2f6a7172293c"
   },
   {
-   "id": "4108ed6c4965",
+   "id": "a2e7b2c2d2af",
    "tajuk": "Sesi sekolah tidak boleh tamat pukul 6.50 petang – Fadhlina",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN0lSYnhUZV9JWmptbjZRMGNBQ0NaY3dhWDB6WnpkcUZXekNaaFlScGhVYmNwVUc4d19FcThQQUowWnI3cFNGeXpyMDVFSzdwZENGWFZtSFU0YXRrUWxiR1hqT1Q3MEVKU0dSbTdCdVB2OHFPZk5wcU1SRUdRb3B1OVg4elBmdzZ4aE50UHR6MGVJeDBLNjY2TGhn?oc=5",
+   "url": "https://www.kosmo.com.my/2027/01/02/sesi-sekolah-tidak-boleh-tamat-pukul-6-50-petang-fadhlina/",
    "sumber": "kosmo",
    "masa": "2027-01-02T03:11:00Z",
-   "ringkasan": "",
+   "ringkasan": "KEPALA BATAS – Sekolah tidak sepatutnya menamatkan sesi persekolahan pada pukul 6.50 petang, kata Menteri Pendidikan, Fadhlina Sidek.",
    "bahasa": "ms",
    "kategori": [
     "kementerian",
@@ -1719,7 +1878,11 @@
     "keselamatan"
    ],
    "jenis": "berita",
-   "kumpulan": "8a5653069812"
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "a2e7b2c2d2af"
   },
   {
    "id": "0fb8af8ee64c",
@@ -1771,7 +1934,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "8a5653069812"
+   "kumpulan": "a2e7b2c2d2af"
   },
   {
    "id": "91a7f4f359b2",
@@ -6677,21 +6840,6 @@
    "kumpulan": "3b3e50868687"
   },
   {
-   "id": "6c06ee0093ef",
-   "tajuk": "PROGRAM JOM KE SEKOLAH 2027 RINGANKAN BEBAN 500 KELUARGA ASNAF",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RelE1RGlFdi1oMTlrSkRSTElwdW83S3NNOGZfWDNNX3AxQjdPa3F0NG8tSTAwY2pFN1N0M2pLYU51blI0UlJweVNadEZqN1FRUUUyMHM3TFlydlFpZHc?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-26T10:43:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "utama": true,
-   "kumpulan": "6c06ee0093ef"
-  },
-  {
    "id": "d8e391349d24",
    "tajuk": "Jom Ke Sekolah 2027 School Aid Eases Financial Burden For Asnaf Families",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNM3dSS19Ld0k2R1hhNUhOZENHdjRwY2xnM0MxWVlFRFRYaDJNVURaWTVDdlVGbHhFYnhWTVRST2RBY196Y1hjTEEyd09ycHAtbFBVaw?oc=5",
@@ -6704,6 +6852,21 @@
     "bantuan"
    ],
    "jenis": "berita",
+   "kumpulan": "6c06ee0093ef"
+  },
+  {
+   "id": "6c06ee0093ef",
+   "tajuk": "PROGRAM JOM KE SEKOLAH 2027 RINGANKAN BEBAN 500 KELUARGA ASNAF",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RelE1RGlFdi1oMTlrSkRSTElwdW83S3NNOGZfWDNNX3AxQjdPa3F0NG8tSTAwY2pFN1N0M2pLYU51blI0UlJweVNadEZqN1FRUUUyMHM3TFlydlFpZHc?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T10:43:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "utama": true,
    "kumpulan": "6c06ee0093ef"
   },
   {
@@ -13721,9 +13884,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -16462,15 +16625,6 @@
    "masa": "2026-12-19T08:53:55Z",
    "ringkasan": "",
    "sebab": "sukan",
-   "hiburan": false
-  },
-  {
-   "tajuk": "Pelajar dakwa diperdaya jadi orang tengah sindiket tipu tiket konsert",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd2J2NjN2VHQ1Y3FpV1JwcmtfYWkyWHZfVmpMMnh6YTk5UHc5QVJEbldIdVJoMVp2UHkyazJpTU5OSjlzeUFPaWFMV1JWMWRyTUFlTnF2bjU2VzJRbnl1WGgxN2JPeEs4TUxpam9YU1QtV3NsdXlfWGdVQktxQy1RTUNvdDVGcXd2LURLSXlFNlA2emw5SU8ydmJiOVUyS2xBMU9KVzI1Nk9iVzV3X2R4Q1p5bnFSMEktdGlsTDE2Z0tSa3B4d19kQ3gzVndIX3JjeVFZ0gHGAUFVX3lxTE9ZazNseEZuRWZfeVNmaWRVT2drRVlwcG5TajdMUlhTelIydzFEZnpiWHIweVlHanhXOTVNWl9xc3UzMU44aUQ1OGpjRW50MEJCbkFjZUVYR09lbDBvSkRUemJQQ1h2Z1p0SG80SVpEZ0dRd05aaDhRenBlb3JUN2hXMy1CMmdHaFJqQlNLZ3U2WVFlNGV1dl9lT3ZDNHhrWjM2aXZQb3J3Q3pYcGFIc0EtdWZPdDhnWmZLNWhicDNMNkJUV2prZw?oc=5",
-   "sumber": "bharian",
-   "masa": "2026-12-19T06:55:30Z",
-   "ringkasan": "",
-   "sebab": "penipuan wang tanpa kaitan pendidikan",
    "hiburan": false
   }
  ]
