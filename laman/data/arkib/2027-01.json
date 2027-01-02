@@ -2,17 +2,49 @@
  "bulan": "2027-01",
  "berita": [
   {
-   "id": "a372df62832b",
-   "tajuk": "Murid tahun satu tak sepatutnya pulang 6.50 petang",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa3ZvS25XZWdoa3c1emhiSUhVN3VmU3VvcGFtN1ZEckpXaVRKN3E5UDdWbHRsSlBYV2UxdFA1MDZkVkhadUNRYUVjZkpUbjBZYmRvWGdTY3RtaE8xUU1JOVlRWG5lTVVZQXcwcEVOMDZ0UUowZTIyd3VwRE0wcTJDXzJ4T3JPYWVDN3l3TC05MnYxMDhqTDZjSA?oc=5",
-   "sumber": "utusan",
-   "masa": "2027-01-02T05:33:00Z",
+   "id": "bfcb2ad46abf",
+   "tajuk": "KPM teliti rungutan ibu bapa berhubung pembelian buku latihan",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlEzZ1ZWZzJvMWJ6cEk1a2Z5aFJ6Y01DN1Z6YmF1cXBobWVqU1FqUE1yS2tsUmZ2aGozSkpLVnRiUWQzaTZyYXJveEp4dFhJdktJVnlYRGEtVUFiWmdaU2p6RG5SQ2h5SGJaR3JQOTR5cHlndXZ1VHB2djVhQ2VIekVKMGtFUXUtSzJzRnlYcUVFSFRHNE45N1p2OHYxLXc?oc=5",
+   "sumber": "kosmo",
+   "masa": "2027-01-02T06:25:00Z",
    "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "c26c11f3e102",
+   "tajuk": "Kemasukan murid tahun satu, JPN perluas kapasiti sekolah",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR1lVWWlSZ0ZVNG1qYWRGdTJFSWhOQ1JDcXJCRzVZVWc4VkVKZjZGcGJjb01sQ21ma1cyU19UTmwyTVIxc19HNjlwM29KRXE1alQzbENZVEs3YUFyZ3hnVFVxclExaTAwWUNCX2xqYi1GQVR6R1haU3JhVHgxNEMtUVhxVUx6M1VUOEYtQ0xHVnd6LUQzcHpBTUxPU0dBeUE?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-02T06:15:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "jpn",
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "4b630880f971",
+   "tajuk": "Murid tahun satu tak sepatutnya pulang 6.50 petang",
+   "url": "https://www.utusan.com.my/terkini/2027/01/murid-tahun-satu-tak-sepatutnya-pulang-6-50-petang/",
+   "sumber": "utusan",
+   "masa": "2027-01-02T05:33:36Z",
+   "ringkasan": "KEPALA BATAS: Sesi pembelajaran murid sesi petang khususnya tahun satu tidak sepatutnya dijadualkan tamat pada pukul 6.50 petang kerana mereka memerlukan jadual persekolahan yang bersesuaian dengan kebajikan dan…",
    "bahasa": "ms",
    "kategori": [
     "murid"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "8a5653069812"
   },
   {
    "id": "820ad7f5db33",

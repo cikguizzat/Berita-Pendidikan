@@ -1,9 +1,10 @@
 {
- "dikemaskini": "2027-01-02T05:41:14Z",
+ "dikemaskini": "2027-01-02T06:41:14Z",
  "suapan": {
-  "berjaya": 71,
+  "berjaya": 70,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News Bernama 2"
   ]
  },
  "sumber": [
@@ -109,11 +110,11 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 62
+   "bil": 63
   },
   {
    "bulan": "2026-12",
-   "bil": 461
+   "bil": 462
   },
   {
    "bulan": "2026-11",
@@ -121,9 +122,9 @@
   }
  ],
  "isu": [
+  "8a5653069812",
   "2f6a7172293c",
   "5a57fadbd0f4",
-  "8a5653069812",
   "811e18fd711d",
   "5261a76cb9a1"
  ],
@@ -545,7 +546,7 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 66,
+   "laporan": 67,
    "portal": 12,
    "hari": [
     {
@@ -573,7 +574,7 @@
        "lain": []
       }
      ],
-     "lagi": 3
+     "lagi": 4
     },
     {
      "tarikh": "2026-12-31",
@@ -1326,17 +1327,49 @@
  ],
  "berita": [
   {
-   "id": "a372df62832b",
-   "tajuk": "Murid tahun satu tak sepatutnya pulang 6.50 petang",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa3ZvS25XZWdoa3c1emhiSUhVN3VmU3VvcGFtN1ZEckpXaVRKN3E5UDdWbHRsSlBYV2UxdFA1MDZkVkhadUNRYUVjZkpUbjBZYmRvWGdTY3RtaE8xUU1JOVlRWG5lTVVZQXcwcEVOMDZ0UUowZTIyd3VwRE0wcTJDXzJ4T3JPYWVDN3l3TC05MnYxMDhqTDZjSA?oc=5",
-   "sumber": "utusan",
-   "masa": "2027-01-02T05:33:00Z",
+   "id": "bfcb2ad46abf",
+   "tajuk": "KPM teliti rungutan ibu bapa berhubung pembelian buku latihan",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlEzZ1ZWZzJvMWJ6cEk1a2Z5aFJ6Y01DN1Z6YmF1cXBobWVqU1FqUE1yS2tsUmZ2aGozSkpLVnRiUWQzaTZyYXJveEp4dFhJdktJVnlYRGEtVUFiWmdaU2p6RG5SQ2h5SGJaR3JQOTR5cHlndXZ1VHB2djVhQ2VIekVKMGtFUXUtSzJzRnlYcUVFSFRHNE45N1p2OHYxLXc?oc=5",
+   "sumber": "kosmo",
+   "masa": "2027-01-02T06:25:00Z",
    "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "c26c11f3e102",
+   "tajuk": "Kemasukan murid tahun satu, JPN perluas kapasiti sekolah",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR1lVWWlSZ0ZVNG1qYWRGdTJFSWhOQ1JDcXJCRzVZVWc4VkVKZjZGcGJjb01sQ21ma1cyU19UTmwyTVIxc19HNjlwM29KRXE1alQzbENZVEs3YUFyZ3hnVFVxclExaTAwWUNCX2xqYi1GQVR6R1haU3JhVHgxNEMtUVhxVUx6M1VUOEYtQ0xHVnd6LUQzcHpBTUxPU0dBeUE?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-02T06:15:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "jpn",
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "4b630880f971",
+   "tajuk": "Murid tahun satu tak sepatutnya pulang 6.50 petang",
+   "url": "https://www.utusan.com.my/terkini/2027/01/murid-tahun-satu-tak-sepatutnya-pulang-6-50-petang/",
+   "sumber": "utusan",
+   "masa": "2027-01-02T05:33:36Z",
+   "ringkasan": "KEPALA BATAS: Sesi pembelajaran murid sesi petang khususnya tahun satu tidak sepatutnya dijadualkan tamat pada pukul 6.50 petang kerana mereka memerlukan jadual persekolahan yang bersesuaian dengan kebajikan dan…",
    "bahasa": "ms",
    "kategori": [
     "murid"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "8a5653069812"
   },
   {
    "id": "820ad7f5db33",
@@ -3893,8 +3926,7 @@
    "kategori": [
     "ipt"
    ],
-   "jenis": "berita",
-   "kumpulan": "52a35798fe5e"
+   "jenis": "berita"
   },
   {
    "id": "fbe1b5272871",
@@ -6645,21 +6677,6 @@
    "kumpulan": "3b3e50868687"
   },
   {
-   "id": "d8e391349d24",
-   "tajuk": "Jom Ke Sekolah 2027 School Aid Eases Financial Burden For Asnaf Families",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNM3dSS19Ld0k2R1hhNUhOZENHdjRwY2xnM0MxWVlFRFRYaDJNVURaWTVDdlVGbHhFYnhWTVRST2RBY196Y1hjTEEyd09ycHAtbFBVaw?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-26T10:43:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah",
-    "bantuan"
-   ],
-   "jenis": "berita",
-   "kumpulan": "6c06ee0093ef"
-  },
-  {
    "id": "6c06ee0093ef",
    "tajuk": "PROGRAM JOM KE SEKOLAH 2027 RINGANKAN BEBAN 500 KELUARGA ASNAF",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RelE1RGlFdi1oMTlrSkRSTElwdW83S3NNOGZfWDNNX3AxQjdPa3F0NG8tSTAwY2pFN1N0M2pLYU51blI0UlJweVNadEZqN1FRUUUyMHM3TFlydlFpZHc?oc=5",
@@ -6672,6 +6689,21 @@
    ],
    "jenis": "berita",
    "utama": true,
+   "kumpulan": "6c06ee0093ef"
+  },
+  {
+   "id": "d8e391349d24",
+   "tajuk": "Jom Ke Sekolah 2027 School Aid Eases Financial Burden For Asnaf Families",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNM3dSS19Ld0k2R1hhNUhOZENHdjRwY2xnM0MxWVlFRFRYaDJNVURaWTVDdlVGbHhFYnhWTVRST2RBY196Y1hjTEEyd09ycHAtbFBVaw?oc=5",
+   "sumber": "bernama",
+   "masa": "2026-12-26T10:43:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
    "kumpulan": "6c06ee0093ef"
   },
   {
@@ -14372,6 +14404,24 @@
  ],
  "ditolak": [
   {
+   "tajuk": "PENDIDIKAN MENENGAH WAJIB, IBU BAPA PERLU AMBIL TAHU",
+   "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/pendidikan-menengah-wajib-ibu-bapa-perlu-ambil-tahu/",
+   "sumber": "rtm",
+   "masa": "2027-01-02T05:59:56Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Outrage erupts over mild reprimand for Chinese student who threw hot coffee at waitress",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRFpfektKMVRZbzRVOVBTMW5wY3hVcWFWcDJXWko0cmhBQ0lRTG9tWVdOODFsSmpMd0lRdUNpT0o0eVZheEtkMTRtTUxHUGEzTXl3OHI5YXhPNm5FbUp2YUZfV28yZFAwY3l0ZVIxWVhCNG5zYVBnbmdhWk9kVElLMWJHU2FwVmN0OFhsRUZxVEJIRmJ3YjJZOTRxZkVvM3QtMVdfMkQ4NHZxc1dJQWlsMkhGaWRtVy1YRW9acVdKVUo3V2dVVVpNbVBaVmhKRUNFVE5CeGx3cmFZV1U4LXVQMkFocnA?oc=5",
+   "sumber": "thestar",
+   "masa": "2027-01-02T05:43:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
    "tajuk": "Schools Term - The Star",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11XzdoSERtdjU1c0otOUZWd1l3emNwdHBrS1J0TFVyM1VzNmU1aWhKdWQ0ZkotaW4zbnNwOHB2M05ERmJBQ3d3ZzBvQ2xWdlZrRFItRXNUU1o0SFVOM2VUeGNZSTg?oc=5",
    "sumber": "thestar",
@@ -16421,24 +16471,6 @@
    "masa": "2026-12-19T06:55:30Z",
    "ringkasan": "",
    "sebab": "penipuan wang tanpa kaitan pendidikan",
-   "hiburan": false
-  },
-  {
-   "tajuk": "162,000 kenderaan dijangka guna WCE sehari sempena Krismas, cuti sekolah",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSVpwcG5uUFVqeE1pMmdrbk5mTDdPbnhtcWNma3Y5UlI1c0syRkVXS1BiYk1SV0JnVnRueE9MODRvekRSZk9ZQXRUaU0tckpSRzNWTC0yUmMxZmU0TE1OdmxzSDktTTNlcU85bGU1MTl2Z3dpcEpqc2NxM0xsQ0NPbDd1SkFCeVhuamJFUlFwNWxNOEZoUWpXemFXWUVWY3RVQk0wQjZmclNuRVdjUG93THR4cTdiajBndnlNN1RLR1RPd0kwanVEOHBqM0TSAVxBVV95cUxQaUtaUlV5QW45S2VwRzYxR3RQTTF2NGJjR1VaeVdWN1c5R2x0QWpvTXV6b3FpcHNfOElVZi1mZS1CNTZucEkzaUhXN2dVUDl6Z3FQTXhQdng3ZTRJaA?oc=5",
-   "sumber": "sinar",
-   "masa": "2026-12-19T06:28:00Z",
-   "ringkasan": "",
-   "sebab": "hanya menyebut cuti sekolah",
-   "hiburan": false
-  },
-  {
-   "tajuk": "WCE jangka lebih 160,000 kenderaan sempena Krismas, cuti sekolah",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWER5RDVld29TQU11NzFaOVctbXhOSVFsaG5Qa3JzVHJ3UkY0N3VuWXh5VmZieFpldU9DM3pzaDRhTVduN0VnYTBkWXZ1UDdWZzZTMHYtNkRSbk9Tbkw5dHMwX19KU0dMOVlEVjQ1aEFJSXNYUFBZYkIyUTNvRTJ1V2hWeEx6YjFBbUhST1JJTzBGb0p4aGRacTczSllhVEQwbHg4SDJPMUxQWUtqNHNlYVA0VdIBuAFBVV95cUxOT21rQ1NEbEZMaW5Jd2xZS1pqMVpEZGxjZFFReGRmWEVfZTl0OWhQU1kwTWEzLUduVUZMeU54cWlpaFVrQ1J4U1pqOVIzMS1BY3NSaHpkbmd4cnJUTzBHdjEzck5nR3JzVXlJbTZRY19pNzI1N0Fva0JFdUxxdDJDbVNZbTVFbE5XVlZfX0ZVS1lma1QwSWNsSFlGYml4X0xmbllzSTRHdC1NM09nOS05LU4xVXp5V1c1?oc=5",
-   "sumber": "hmetro",
-   "masa": "2026-12-19T05:45:53Z",
-   "ringkasan": "",
-   "sebab": "hanya menyebut cuti sekolah",
    "hiburan": false
   }
  ]
