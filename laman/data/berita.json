@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-02T08:41:17Z",
+ "dikemaskini": "2027-01-02T09:41:27Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 68
+   "bil": 70
   },
   {
    "bulan": "2026-12",
@@ -1162,7 +1162,7 @@
    [
     "c5f3d6bd8e5f",
     "2f6a7172293c",
-    "f529b5f58085"
+    "b731f65bed12"
    ],
    [
     "bb31520cacf4"
@@ -1330,6 +1330,51 @@
   }
  ],
  "berita": [
+  {
+   "id": "51c1f0145d71",
+   "tajuk": "500 Students Receive School Supply Vouchers In Kangar",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lMVBHN1o4UmRYc0ZrSjdscDJQcV9GZ1E4MGJLc05NZmstZUVKUVNXY2c3c0Eza0h6WFozdDhhMUFtVzdiSWltTlhzb01BcllaU1ZQcDdrb0xudw?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-02T08:58:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "be81e0707f1b"
+  },
+  {
+   "id": "2cf4f1360ab2",
+   "tajuk": "500 Murid, Pelajar Parlimen Kangar Terima Baucar Kelengkapan Persekolahan",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yenNKZ0dHVy1Wb1g3TnVVamYzZGMxVURqN1lDQklnZmRldmxZZHRXRzVpS2U0WnhxbG1zM01qZExYU2FIUWhRUlgxNXF5eS1ZQnk2TTNvMWJGY096VW1KMkJHbTc?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-02T08:57:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "be81e0707f1b"
+  },
+  {
+   "id": "443be1bae115",
+   "tajuk": "Fatihah cekal hadapi kanser, tekad duduki SPM",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd0VlZ0hrRWZVTUJ0UXNNemJmWHBXQi1jSmVER2RkOHQtNUJUUnF6OFkxc1ozQ0dCQ2pNZDQtbjlqWC1ZOXJSZDJwaFJrOUh5RS1xdjh5cDVpS2VOUHJDeG1TclctNGpJZl8yWGJFRVdNUTlJWGVTTWs2WW9YNk1RVWJKVQ?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-02T08:40:13Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "09da86d810b2",
    "tajuk": "Konflik Asia Barat: Pelajar Malaysia selamat kecam tindakan Amerika Syarikat",
@@ -1776,9 +1821,9 @@
    "lokasi": "my"
   },
   {
-   "id": "f529b5f58085",
+   "id": "b731f65bed12",
    "tajuk": "Penyediaan Infrastruktur Sekolah Siap Lebih 90 Peratus - Fadhlina",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtdmp3UVlNYXJLN1ZlYVlMc1BOWHZKWjJaemNqekFTQWlVWFE3TU5FbnVqNmFsWWpva0l0X01ONUcwb1hBazhLNmJYMDJ2NjhMSGdqdnBKLUc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pbk9CYUE0MHJ5RnQ1V1BBb1liM0hIcm4tTXdZd1U5aUg5TWlOWmp6aDVJSU1ZQkthWjhGdGZxTV9wR1Q5ZVc1TjRpdHFTZ3ZIN3Fkdlh1bUpMSlUtZzE1QlNWZEQ?oc=5",
    "sumber": "bernama",
    "masa": "2027-01-02T04:17:00Z",
    "ringkasan": "",
@@ -3278,7 +3323,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "be81e0707f1b"
+   "utama": true,
+   "kumpulan": "34198d86d0d5"
   },
   {
    "id": "a99f396facea",
@@ -3312,7 +3358,8 @@
     "sekolah",
     "ipt"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "34198d86d0d5"
   },
   {
    "id": "81b5e29390e6",
@@ -14519,8 +14566,26 @@
  ],
  "ditolak": [
   {
-   "tajuk": "IBU BAPA GIAT BUAT PERSIAPAN ANAK MENJELANG PEMBUKAAN SEKOLAH 2027",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAya2JmR1pkMF9OV1FPLVQycmtlLVFySXBaYkFFQnBrVDZPYmFpRTh3LU10a2xFLTd5ZVZyNHJ2QmxNaG9UQU9xeF9MRHVCYndIa2VzUVFfSnJybnpJa0E?oc=5",
+   "tajuk": "Aliran trafik lebuh raya utama terkawal menjelang berakhir cuti sekolah",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1786601/aliran-trafik-lebuh-raya-utama-terkawal-menjelang-berakhir-cuti",
+   "sumber": "bharian",
+   "masa": "2027-01-02T08:50:27Z",
+   "ringkasan": "KUALA LUMPUR: Aliran trafik di beberapa lebuh raya utama menuju Lembah Klang masih lancar dan terkawal petang ini, menjelang berakhirnya cuti persekolahan.",
+   "sebab": "hanya menyebut cuti sekolah",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Cuti sekolah bakal berakhir, aliran trafik di lebuh raya utama terkawal",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455849/cuti-sekolah-bakal-berakhir-aliran-trafik-di-lebuh-raya-utama-terkawal",
+   "sumber": "hmetro",
+   "masa": "2027-01-02T08:48:51Z",
+   "ringkasan": "Kuala Lumpur: Aliran trafik di beberapa lebuh raya utama menuju ke Lembah Klang masih lancar dan terkawal petang ini, menjelang berakhirnya cuti persekolahan.",
+   "sebab": "hanya menyebut cuti sekolah",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Ibu Bapa Giat Buat Persiapan Anak Menjelang Pembukaan Sekolah 2027",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xc3ZwTHdFOWxoZG5Nb3lBYXdBMmFpS285M2FkbHVtcnpvQVcxRmZuQUZJdXlrby1HdVlqbHJLZXFsTkxsbGkzX2JwN2pkS0FVWFZNNWNKY0tpTGxSYVE?oc=5",
    "sumber": "bernama",
    "masa": "2027-01-02T07:55:00Z",
    "ringkasan": "",
@@ -15440,7 +15505,7 @@
   },
   {
    "tajuk": "Hasrat Prebet Muammar Thaqif Beli Persiapan Sekolah Adik-adiknya Tidak Kesampaian",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15V3lLNXg3OTJCMmhxTllxSzBFU2xuSlJWMVQ3NTZIZjdCLVZ5Vmd6NzlVdVIwZUt5S2R0RG11dnd5YzAyX25MajN6Um1UUldISExQanhrQUIzd0x4amc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPQWhhMjVjbVBFaGVyS0VJTlBheGk5MHlYNWhBOVVqWEhRTUVOdGJIWTQzQTRjM29sS1hIU3RBaG1aQ0hEVml6RFlaNXlCM3JhbTEtOWdfR3RtQQ?oc=5",
    "sumber": "bernama",
    "masa": "2026-12-27T06:39:00Z",
    "ringkasan": "",
@@ -16567,25 +16632,6 @@
    "masa": "2026-12-19T10:41:16Z",
    "ringkasan": "",
    "sebab": "tiada kata sokongan",
-   "hiburan": false
-  },
-  {
-   "tajuk": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSTZWSXhxX2wxODQ2azlqV0V4QXF1RkZOd0w4LXdJTFZUTWEweVBUbzF4THcxUTFPSHlHOXRsOGVzLVViOXZJUmVhLTl6LURRRUZlWDdEMXUtaktBTk11S0ZiSDlxejA2TnRNd0xOa2JDT25ySFg5dTdrcHc4SUVvNzBNbTVnVGtQVTJsMV9jRmtsb0pIM3N5d0REVWZfRGhzNzJfVTUtc00yY2Y3bGpieVBYN0FlSTlMWDlVNHl0emlBcGxLMm4zLTgwRmYzNEpMVGZyVDBEeG5QWVltaGc?oc=5",
-   "sumber": "thestar",
-   "masa": "2026-12-19T08:56:00Z",
-   "ringkasan": "",
-   "sebab": "berita luar negara tanpa isu pendidikan",
-   "luar": "bahagian",
-   "hiburan": false
-  },
-  {
-   "tajuk": "Malaysia crowned overall champions at Asean University Games",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbHFZeGtVVG41TzlPWkxQY0NzMlIzQ0FUc1drMGU3dFdfOERoblpiRDk1ems5ZnEycEFaSjBONkNQZ2xLOVZlRmVRcHp6Y0pRQVFaVnRETmQwaVpteXF0bXltN2lnLVVMZVdldkU0M2h0UzdjVkFtejZQekpPVXJQVzJVQ1pyLTk2RkJ6WDN1OVJheGRta183U1h3XzQxYUJQV3ZiejhVYjhsX01TLWFfZ1JqVmdkckEwXzVkOW13RE1zd9IBtAFBVV95cUxNbHVJdEx6NUpMa0IydE9faWVPaWRRRXN4QXVmdUhKQmY0QVBoWmg1cUVJUndidHFGN1JVNGVDdFVIbm5EcThaeVhIc0gwUVJmZktQelNVNWF1NW1xWGdjZ2N3TGdsdGVLMjE1X1pPSXFJMmNPV3ZhQ0o0QTVnQW1FYlM3X21BZC1tVWFsRGl5NmVZajRVVFZyQUlZVjl0SXBNX2NjSk42N1VLaXk0dWJ1cHJxWG0?oc=5",
-   "sumber": "nst",
-   "masa": "2026-12-19T08:53:55Z",
-   "ringkasan": "",
-   "sebab": "sukan",
    "hiburan": false
   }
  ]

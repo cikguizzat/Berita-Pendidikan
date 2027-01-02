@@ -287,7 +287,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "be81e0707f1b"
+   "utama": true,
+   "kumpulan": "34198d86d0d5"
   },
   {
    "id": "a99f396facea",
@@ -321,7 +322,8 @@
     "sekolah",
     "ipt"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "kumpulan": "34198d86d0d5"
   },
   {
    "id": "81b5e29390e6",

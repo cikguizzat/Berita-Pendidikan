@@ -2,6 +2,51 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "51c1f0145d71",
+   "tajuk": "500 Students Receive School Supply Vouchers In Kangar",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lMVBHN1o4UmRYc0ZrSjdscDJQcV9GZ1E4MGJLc05NZmstZUVKUVNXY2c3c0Eza0h6WFozdDhhMUFtVzdiSWltTlhzb01BcllaU1ZQcDdrb0xudw?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-02T08:58:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "be81e0707f1b"
+  },
+  {
+   "id": "2cf4f1360ab2",
+   "tajuk": "500 Murid, Pelajar Parlimen Kangar Terima Baucar Kelengkapan Persekolahan",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yenNKZ0dHVy1Wb1g3TnVVamYzZGMxVURqN1lDQklnZmRldmxZZHRXRzVpS2U0WnhxbG1zM01qZExYU2FIUWhRUlgxNXF5eS1ZQnk2TTNvMWJGY096VW1KMkJHbTc?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-02T08:57:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "be81e0707f1b"
+  },
+  {
+   "id": "443be1bae115",
+   "tajuk": "Fatihah cekal hadapi kanser, tekad duduki SPM",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd0VlZ0hrRWZVTUJ0UXNNemJmWHBXQi1jSmVER2RkOHQtNUJUUnF6OFkxc1ozQ0dCQ2pNZDQtbjlqWC1ZOXJSZDJwaFJrOUh5RS1xdjh5cDVpS2VOUHJDeG1TclctNGpJZl8yWGJFRVdNUTlJWGVTTWs2WW9YNk1RVWJKVQ?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-02T08:40:13Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "09da86d810b2",
    "tajuk": "Konflik Asia Barat: Pelajar Malaysia selamat kecam tindakan Amerika Syarikat",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdU1XTG9yOUE2SFpQSDlCX3pWT0dBcWZQbExIUDhRajdwQzRGMElsanFRazVFbGFuLXJ3c3pibkxSTEU2NElybklsVGFxTnVuNkotR2MtcVM4MU1CczhpSUlILWFfSGNhYnJLWUU0WFVyaUdObG4zZnNObGpLd3BTVkdkWnRqRUtfOXFOSnFvQ3l6Smk1VFFKSUdBWHN3dTRMcWpuQTYtQnZoOExv?oc=5",
@@ -447,9 +492,9 @@
    "lokasi": "my"
   },
   {
-   "id": "f529b5f58085",
+   "id": "b731f65bed12",
    "tajuk": "Penyediaan Infrastruktur Sekolah Siap Lebih 90 Peratus - Fadhlina",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtdmp3UVlNYXJLN1ZlYVlMc1BOWHZKWjJaemNqekFTQWlVWFE3TU5FbnVqNmFsWWpva0l0X01ONUcwb1hBazhLNmJYMDJ2NjhMSGdqdnBKLUc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pbk9CYUE0MHJ5RnQ1V1BBb1liM0hIcm4tTXdZd1U5aUg5TWlOWmp6aDVJSU1ZQkthWjhGdGZxTV9wR1Q5ZVc1TjRpdHFTZ3ZIN3Fkdlh1bUpMSlUtZzE1QlNWZEQ?oc=5",
    "sumber": "bernama",
    "masa": "2027-01-02T04:17:00Z",
    "ringkasan": "",
