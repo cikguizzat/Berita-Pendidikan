@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-02T01:41:16Z",
+ "dikemaskini": "2027-01-02T02:41:15Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 44
+   "bil": 46
   },
   {
    "bulan": "2026-12",
@@ -123,9 +123,9 @@
  "isu": [
   "2f75442041ae",
   "811e18fd711d",
+  "5261a76cb9a1",
   "6e14100e3b0e",
-  "30fe901be0ee",
-  "4acf07ac6ee9"
+  "30fe901be0ee"
  ],
  "jejak": [
   {
@@ -1120,6 +1120,7 @@
  "gabungan_ragu": [
   [
    [
+    "5261a76cb9a1",
     "2a69d4752590"
    ],
    [
@@ -1271,6 +1272,57 @@
  ],
  "berita": [
   {
+   "id": "91a7f4f359b2",
+   "tajuk": "Fadhlina: Schools must not end sessions at 6.50pm",
+   "url": "https://www.nst.com.my/news/nation/2027/01/1610748/fadhlina-schools-must-not-end-sessions-650pm",
+   "sumber": "nst",
+   "masa": "2027-01-02T02:30:35Z",
+   "ringkasan": "KEPALA BATAS: No school should end its session as late as 6.50pm, Education Minister Fadhlina Sidek said, amid concerns over Year One dismissal times.",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "5261a76cb9a1",
+   "tajuk": "Berbelanja berhemat beli kelengkapan sekolah anak",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455687/berbelanja-berhemat-beli-kelengkapan-sekolah-anak",
+   "sumber": "hmetro",
+   "masa": "2027-01-02T02:19:32Z",
+   "ringkasan": "Kuala Lumpur: Menjelang pembukaan sesi persekolahan 2027, Isnin ini, ibu bapa memanfaatkan baki dua hari untuk melengkapkan persiapan anak-anak dengan berbelanja secara berhemat dan mendapatkan kelengkapan pada harga…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "5261a76cb9a1"
+  },
+  {
+   "id": "5213d4efc982",
+   "tajuk": "ikhlas.com ringan beban 421 penerima menerusi Program Back to School",
+   "url": "https://www.hmetro.com.my/bisnes/2027/01/1455681/ikhlascom-ringan-beban-421-penerima-menerusi-program-back-school",
+   "sumber": "hmetro",
+   "masa": "2027-01-02T02:07:04Z",
+   "ringkasan": "Kuala Lumpur: Ikhlas Com Travel & Umrah Sdn Bhd (ikhlas.com) menyalurkan wang wakalah berjumlah RM70,000 menerusi inisiatif ikhlas.com Untukmu bagi membantu 421 penerima menerusi Program Back to School yang merangkumi…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
    "id": "25c460c7cdd1",
    "tajuk": "SPM leak: Replacement papers ready as over 420,000 candidates prepare for Jan 11–18 resits, Examinations Board director says",
    "url": "https://www.malaymail.com/news/malaysia/2027/01/02/spm-leak-replacement-papers-ready-as-over-420000-candidates-prepare-for-jan-1118-resits-examinations-board-director-says/249236",
@@ -1321,8 +1373,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "2a69d4752590"
+   "kumpulan": "5261a76cb9a1"
   },
   {
    "id": "2d1f456a7041",
@@ -1355,7 +1406,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "2a69d4752590"
+   "kumpulan": "5261a76cb9a1"
   },
   {
    "id": "6e14100e3b0e",
@@ -13169,9 +13220,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -13871,6 +13922,18 @@
   {
    "tajuk": "Smooth sailing on Malaysia’s highways this morning, but LLM expects heavier traffic tomorrow ahead of school reopening",
    "url": "https://www.malaymail.com/news/malaysia/2027/01/02/smooth-sailing-on-malaysias-highways-this-morning-but-llm-expects-heavier-traffic-tomorrow-ahead-of-school-reopening/249238",
+   "sumber": "malaymail",
+   "masa": "2027-01-02T01:30:00Z",
+   "ringkasan": "KUALA LUMPUR, Jan 2 — Traffic on all major highways nationwide was reported to be smooth as of 8.30am today, but is expected to increase tomorrow, following the end of the school holidays.",
+   "sebab": "tiada kata sokongan",
+   "disemak": true,
+   "hiburan": false,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "tajuk": "Heading back to KL? Expect heavier highway traffic tomorrow ahead of school reopening, says LLM",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/02/heading-back-to-kl-expect-heavier-highway-traffic-tomorrow-ahead-of-school-reopening-says-llm/249238",
    "sumber": "malaymail",
    "masa": "2027-01-02T01:30:00Z",
    "ringkasan": "KUALA LUMPUR, Jan 2 — Traffic on all major highways nationwide was reported to be smooth as of 8.30am today, but is expected to increase tomorrow, following the end of the school holidays.",
