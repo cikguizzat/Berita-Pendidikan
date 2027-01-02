@@ -1,11 +1,9 @@
 {
- "dikemaskini": "2027-01-02T13:01:40Z",
+ "dikemaskini": "2027-01-02T13:41:15Z",
  "suapan": {
-  "berjaya": 69,
+  "berjaya": 71,
   "gagal": [
-   "Laman KPM",
-   "Google News Berita RTM 1",
-   "Google News Berita Harian 3"
+   "Laman KPM"
   ]
  },
  "sumber": [
@@ -14770,6 +14768,16 @@
    "masa": "2027-01-01T17:22:00Z",
    "ringkasan": "",
    "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Online outrage: China teacher slammed for offering make-up exams in exchange for organ donor sign-ups",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOS1rVzZ6SU16WXVUSG9OTnhXNWg4aHNfczBiM2RkdlltSUxYUUJwdnc3N0hJc2o4SGxtLUR5Z29OaXZIdHplZjctblpNYWxhWlBEbWJ4bTUtblN3WUdQM0NyWjR0cGxMbUFzbXpwN3BKYnFSUnJ1cmoxZ3dMSkpMRXlhZFY0YmgyRzNTZHBTbk9jdHhlV3BFQ0hLMnRINEJBOUpJaWJRdHpSQ0R6YXdmbWYyNlNRZG14QWI2di1WZEpnNWFOMy1TbDBfNXdDaS11aGZEdWtPSVJHWkNOM1FmTkRLZVRBS1h1Mzd0S2lTRnF5c1ZKNWc?oc=5",
+   "sumber": "thestar",
+   "masa": "2027-01-01T14:21:00Z",
+   "ringkasan": "",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "luar": "bahagian",
    "hiburan": false
   },
   {
