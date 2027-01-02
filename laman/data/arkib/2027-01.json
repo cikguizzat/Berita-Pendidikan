@@ -623,7 +623,7 @@
     "sekolah"
    ],
    "jenis": "berita",
-   "kumpulan": "c5f3d6bd8e5f"
+   "kumpulan": "2f6a7172293c"
   },
   {
    "id": "2f6a7172293c",
@@ -640,7 +640,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "utama": true,
+   "kumpulan": "2f6a7172293c"
   },
   {
    "id": "8b668b452d9c",
@@ -694,9 +695,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my",
-   "utama": true,
-   "kumpulan": "c5f3d6bd8e5f"
+   "lokasi": "my"
   },
   {
    "id": "8a5653069812",

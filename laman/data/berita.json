@@ -1,10 +1,11 @@
 {
- "dikemaskini": "2027-01-02T13:00:16Z",
+ "dikemaskini": "2027-01-02T13:01:40Z",
  "suapan": {
-  "berjaya": 70,
+  "berjaya": 69,
   "gagal": [
    "Laman KPM",
-   "Google News Sinar Harian 3"
+   "Google News Berita RTM 1",
+   "Google News Berita Harian 3"
   ]
  },
  "sumber": [
@@ -110,7 +111,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 79
+   "bil": 80
   },
   {
    "bulan": "2026-12",
@@ -126,7 +127,7 @@
   "5a57fadbd0f4",
   "811e18fd711d",
   "854a20a29000",
-  "c5f3d6bd8e5f"
+  "5261a76cb9a1"
  ],
  "jejak": [
   {
@@ -1917,7 +1918,7 @@
     "sekolah"
    ],
    "jenis": "berita",
-   "kumpulan": "c5f3d6bd8e5f"
+   "kumpulan": "2f6a7172293c"
   },
   {
    "id": "2f6a7172293c",
@@ -1934,7 +1935,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "utama": true,
+   "kumpulan": "2f6a7172293c"
   },
   {
    "id": "8b668b452d9c",
@@ -1988,9 +1990,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my",
-   "utama": true,
-   "kumpulan": "c5f3d6bd8e5f"
+   "lokasi": "my"
   },
   {
    "id": "8a5653069812",
