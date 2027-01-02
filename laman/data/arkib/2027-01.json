@@ -178,8 +178,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "lokasi": "my"
   },
   {
    "id": "fd743bebc481",
@@ -660,7 +659,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "utama": true,
+   "kumpulan": "8b668b452d9c"
   },
   {
    "id": "d721c5571c7f",
@@ -732,8 +732,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "lokasi": "my"
   },
   {
    "id": "a2e7b2c2d2af",
@@ -771,7 +770,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "kumpulan": "8b668b452d9c"
   },
   {
    "id": "c7d40db35956",

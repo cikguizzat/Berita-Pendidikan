@@ -1,9 +1,10 @@
 {
- "dikemaskini": "2027-01-02T12:41:14Z",
+ "dikemaskini": "2027-01-02T13:00:16Z",
  "suapan": {
-  "berjaya": 71,
+  "berjaya": 70,
   "gagal": [
-   "Laman KPM"
+   "Laman KPM",
+   "Google News Sinar Harian 3"
   ]
  },
  "sumber": [
@@ -109,7 +110,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 76
+   "bil": 79
   },
   {
    "bulan": "2026-12",
@@ -122,10 +123,10 @@
  ],
  "isu": [
   "a2e7b2c2d2af",
-  "c5f3d6bd8e5f",
   "5a57fadbd0f4",
   "811e18fd711d",
-  "854a20a29000"
+  "854a20a29000",
+  "c5f3d6bd8e5f"
  ],
  "jejak": [
   {
@@ -556,24 +557,17 @@
        "url": "https://www.nst.com.my/news/nation/2027/01/1610761/sufficient-teachers-and-facilities-year-one-intake-fadhlina-assures",
        "sumber": "nst",
        "bahasa": "en",
-       "lain": [
-        {
-         "tajuk": "Schools must end classes by 6.25pm, Fadhlina says amid concerns over late dismissal for Year One pupils",
-         "url": "https://www.malaymail.com/news/malaysia/2027/01/02/schools-must-end-classes-by-625pm-fadhlina-says-amid-concerns-over-late-dismissal-for-year-one-pupils/249258",
-         "sumber": "malaymail",
-         "bahasa": "en"
-        }
-       ]
+       "lain": []
       },
       {
-       "tajuk": "KPM diminta pertimbang tenaga sokongan bersasar untuk kelas Tahun Satu",
-       "url": "https://www.bharian.com.my/berita/nasional/2027/01/1786126/kpm-diminta-pertimbang-tenaga-sokongan-bersasar-untuk-kelas-tahun",
-       "sumber": "bharian",
-       "bahasa": "ms",
+       "tajuk": "Schools must end classes by 6.25pm, Fadhlina says amid concerns over late dismissal for Year One pupils",
+       "url": "https://www.malaymail.com/news/malaysia/2027/01/02/schools-must-end-classes-by-625pm-fadhlina-says-amid-concerns-over-late-dismissal-for-year-one-pupils/249258",
+       "sumber": "malaymail",
+       "bahasa": "en",
        "lain": []
       }
      ],
-     "lagi": 5
+     "lagi": 6
     },
     {
      "tarikh": "2026-12-31",
@@ -1157,36 +1151,7 @@
    "rencana": []
   }
  ],
- "gabungan_ragu": [
-  [
-   [
-    "c5f3d6bd8e5f",
-    "2f6a7172293c",
-    "b731f65bed12"
-   ],
-   [
-    "bb31520cacf4"
-   ],
-   [
-    "8b668b452d9c"
-   ],
-   [
-    "90d58d2f6131"
-   ],
-   [
-    "0fb8af8ee64c"
-   ]
-  ],
-  [
-   [
-    "5261a76cb9a1",
-    "2a69d4752590"
-   ],
-   [
-    "8c094eb034f3"
-   ]
-  ]
- ],
+ "gabungan_ragu": [],
  "cadangan_tarikh": [
   {
    "tajuk": "Sekolah di Johor tetap dibuka 4 Januari",
@@ -1507,8 +1472,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "lokasi": "my"
   },
   {
    "id": "fd743bebc481",
@@ -1989,7 +1953,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "utama": true,
+   "kumpulan": "8b668b452d9c"
   },
   {
    "id": "d721c5571c7f",
@@ -2061,8 +2026,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "lokasi": "my"
   },
   {
    "id": "a2e7b2c2d2af",
@@ -2100,7 +2064,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "kumpulan": "8b668b452d9c"
   },
   {
    "id": "c7d40db35956",
@@ -14719,6 +14683,15 @@
    "masa": "2027-01-02T07:55:00Z",
    "ringkasan": "",
    "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Kerajaan MADANI Perkukuh Sokongan Pendidikan, 1,200 Pelajar Padang Rengas Terima Bantuan",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGQ1FPa0pjaXV5UkUzeDJqdXZaZjhhYnJNNU1nMjRZcXppUGFIejd1NTd2VC1NcklOWnl1QzZtbndEYkRIVVNzM2x6QXhCWTJoYjdqWmFwUldpUExLOGc?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-02T06:13:00Z",
+   "ringkasan": "",
+   "sebab": "berita luar negara tanpa isu pendidikan",
    "hiburan": false
   },
   {
