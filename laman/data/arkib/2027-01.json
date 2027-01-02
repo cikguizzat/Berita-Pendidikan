@@ -2,6 +2,35 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "9b1ba1ab6648",
+   "tajuk": "Program Pembentukan Karakter: Beri guru latihan mencukupi",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT3BDT1h6cUxaRmdWRnVHbTc1b0lxcVlqOW5lYTlZN04xOTd3M0NVaWlfUWhtMUJoZHhRRUVmYnVSRmZ3YVdZN2YwMUZDdzc1V0pBTUZaLWJkc1FpX0RUWXRKZ1hmaFBJUE1ES3pFdVo3SUtWTE51Y2dYX1R5eVdOSUFqalJjc1ktRWhsR24xQTlQSHlLbWI1OVJmRDZpWDA?oc=5",
+   "sumber": "utusan",
+   "masa": "2027-01-02T00:24:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "guru"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "8c094eb034f3",
+   "tajuk": "Parents race to get school essentials before Monday",
+   "url": "https://www.nst.com.my/news/nation/2027/01/1610670/parents-race-get-school-essentials-monday",
+   "sumber": "nst",
+   "masa": "2027-01-02T00:20:26Z",
+   "ringkasan": "KUALA LUMPUR: With the 2027 school session set to begin on Monday, parents are making last-minute preparations to ensure their children have everything they need, while keeping a close eye on their spending.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "6e14100e3b0e",
    "tajuk": "Kertas soalan ulangan enam subjek SPM 2026 siap sepenuhnya",
    "url": "https://www.utusan.com.my/berita/2027/01/kertas-soalan-ulangan-enam-subjek-spm-2026-siap-sepenuhnya/",
