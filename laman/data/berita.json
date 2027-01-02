@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-02T10:41:15Z",
+ "dikemaskini": "2027-01-02T11:41:16Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 75
+   "bil": 76
   },
   {
    "bulan": "2026-12",
@@ -1330,6 +1330,20 @@
   }
  ],
  "berita": [
+  {
+   "id": "f444331eeb7f",
+   "tajuk": "AWANI Borneo [02/01/2027] – 15 rumah atas air berdekatan Kampung Numbak musnah | Wajib beli buku latihan tambahan, KPM teliti rungutan ibu bapa | Polis Siasat Kaitan Sindiket Devid Udin Dengan Politik",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeFdJZU11VW1hTFNSeEhHQUxvRWg5VVVkekFfc0dZVWc5QTA2ZmVXWUtwOU5GNVN5QWJPQzhxaEFvVmVseEpicVdnZ3V4dmRQLWdNdGxDMkp3U1J5eWE5TEFCNTdsWDltTWZjd2VpYld4X1lEOC15ZEN4WFBHaGJWQ1dtU05YU242RDFremx1clljeXpDdnFNUzU2T3pyM3JXT1ZXRHNDbjRSZWpwRzdidHVkVnZJYUkxc2NXaEtSZUdSa3QzUEVKUVZMTmZleWt1aGQtcTJuallHRllvclhsamdKMk1pRGg5?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-02T11:04:18Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "keselamatan"
+   ],
+   "jenis": "berita"
+  },
   {
    "id": "409b271cabf6",
    "tajuk": "Dapat nombor 1 dalam peperiksaan, rupanya tipu guna 20 akaun AI ahli keluarga",
@@ -14813,6 +14827,24 @@
    "hiburan": false
   },
   {
+   "tajuk": "Padang Rengas Komrat Education Carnival Offers Back-To-School Aid",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BWUJzZmszZm5UcHhYMDkxbnpQOWRKZi1yS01QSzdqRG1tOU9LOTNscFlHX3NoeXV2U3NGblc3ZjNqcU5RbFlYcUMwcEZ5cHFSWDRNVElxNGtjTFBTMWE2SmFiaG0?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-01T10:41:00Z",
+   "ringkasan": "",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "hiburan": false
+  },
+  {
+   "tajuk": "Karnival Padang Rengas Sedia Pelbagai Inisiatif Pendidikan, Bantuan Persekolahan",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wYkVxVHZqSHlEYlNlVFRIRWo1T2NkT2J4Q2hfWnUxSHo2ajljdklRVXVLbm9OcXRtYnllNU5NODZNeUUwYWNvWkIwU2RkTTdIaXdreGcxVXpoZw?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-01T10:40:00Z",
+   "ringkasan": "",
+   "sebab": "berita luar negara tanpa isu pendidikan",
+   "hiburan": false
+  },
+  {
    "tajuk": "Beri tumpuan persiapan anak-anak masuk sekolah - PM",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM1dlSWxpc3lNeE1aWnN2djZjcHNTT0c4NUprbHJydkdRU1pZNkJTWkh6YjdneG92a2RrSlBLRUlOcmtIbnBSaWNSNHRnYXZRNDlURUtCLUZxZ2pkS08xVjVhT0tQUHI4VVBQR1E3R3ZHMXlRM2wxb0ZZMVVPLU1QZHoydXBTQVk2b0E?oc=5",
    "sumber": "awani",
@@ -16747,15 +16779,6 @@
    "masa": "2026-12-19T15:06:00Z",
    "ringkasan": "",
    "sebab": "siaran promosi atau buletin",
-   "hiburan": false
-  },
-  {
-   "tajuk": "Fewer students, more clinics - Malay Mail",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMlduSU1HempXbExUMjh1bTdRTkhmYUJTQ1FldEN3cjhCUFRqSFRfdzM5aUFXSFBKWFNHdEFlbW9rLV9VS2NIdElGcE9DX0F6LU8wUUN2VXZCbTRlUUYxYzRaOE5TWVVBUUJKaWRoRDk5MGhFVE84VmVWckdENm1RRlNNaVV6ZVpzU2ctdjJwRWp3V25xd21TVEhxeXI2STFsczNsczJwYmh1VzRMLXJjRHlyRVVONmdyclpKWDluOS1oVGYyQlY0RUcxWUwzVVgxTkUwWQ?oc=5",
-   "sumber": "malaymail",
-   "masa": "2026-12-19T10:41:16Z",
-   "ringkasan": "",
-   "sebab": "tiada kata sokongan",
    "hiburan": false
   }
  ]
