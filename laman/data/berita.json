@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-02T02:41:15Z",
+ "dikemaskini": "2027-01-02T03:19:28Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 46
+   "bil": 49
   },
   {
    "bulan": "2026-12",
@@ -123,9 +123,9 @@
  "isu": [
   "2f75442041ae",
   "811e18fd711d",
+  "8a5653069812",
   "5261a76cb9a1",
-  "6e14100e3b0e",
-  "30fe901be0ee"
+  "6e14100e3b0e"
  ],
  "jejak": [
   {
@@ -545,9 +545,29 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 59,
+   "laporan": 61,
    "portal": 12,
    "hari": [
+    {
+     "tarikh": "2027-01-02",
+     "peristiwa": [
+      {
+       "tajuk": "Schools must end classes by 6.25pm, Fadhlina says amid concerns over late dismissal for Year One pupils",
+       "url": "https://www.malaymail.com/news/malaysia/2027/01/02/schools-must-end-classes-by-625pm-fadhlina-says-amid-concerns-over-late-dismissal-for-year-one-pupils/249258",
+       "sumber": "malaymail",
+       "bahasa": "en",
+       "lain": [
+        {
+         "tajuk": "Sufficient teachers and facilities for Year One intake, Fadhlina assures parents",
+         "url": "https://www.nst.com.my/news/nation/2027/01/1610761/sufficient-teachers-and-facilities-year-one-intake-fadhlina-assures",
+         "sumber": "nst",
+         "bahasa": "en"
+        }
+       ]
+      }
+     ],
+     "lagi": 0
+    },
     {
      "tarikh": "2026-12-31",
      "peristiwa": [
@@ -1120,6 +1140,14 @@
  "gabungan_ragu": [
   [
    [
+    "90d58d2f6131"
+   ],
+   [
+    "0fb8af8ee64c"
+   ]
+  ],
+  [
+   [
     "5261a76cb9a1",
     "2a69d4752590"
    ],
@@ -1271,6 +1299,113 @@
   }
  ],
  "berita": [
+  {
+   "id": "8a5653069812",
+   "tajuk": "Tiada sekolah dibenarkan tamat sesi pembelajaran jam 6.50 petang - Fadhlina",
+   "url": "https://www.hmetro.com.my/utama/2027/01/1455707/tiada-sekolah-dibenarkan-tamat-sesi-pembelajaran-jam-650-petang-fadhlina",
+   "sumber": "hmetro",
+   "masa": "2027-01-02T03:15:24Z",
+   "ringkasan": "Kepala Batas: Kebimbangan ibu bapa mengenai waktu pulang murid sekolah rendah terjawab apabila Kementerian Pendidikan (KPM) menegaskan bahawa tiada mana-mana sekolah dibenarkan menamatkan sesi pembelajaran selewat jam…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "8a5653069812"
+  },
+  {
+   "id": "90d58d2f6131",
+   "tajuk": "Schools must end classes by 6.25pm, Fadhlina says amid concerns over late dismissal for Year One pupils",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/02/schools-must-end-classes-by-625pm-fadhlina-says-amid-concerns-over-late-dismissal-for-year-one-pupils/249258",
+   "sumber": "malaymail",
+   "masa": "2027-01-02T03:12:00Z",
+   "ringkasan": "KUALA LUMPUR, Jan 2 — Schools should not be keeping pupils in class until 6.50pm, Education Minister Datuk Seri Fadhlina Sidek said today, amid concerns over late dismissal times for Year One pupils.",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "90d58d2f6131"
+  },
+  {
+   "id": "4108ed6c4965",
+   "tajuk": "Sesi sekolah tidak boleh tamat pukul 6.50 petang – Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN0lSYnhUZV9JWmptbjZRMGNBQ0NaY3dhWDB6WnpkcUZXekNaaFlScGhVYmNwVUc4d19FcThQQUowWnI3cFNGeXpyMDVFSzdwZENGWFZtSFU0YXRrUWxiR1hqT1Q3MEVKU0dSbTdCdVB2OHFPZk5wcU1SRUdRb3B1OVg4elBmdzZ4aE50UHR6MGVJeDBLNjY2TGhn?oc=5",
+   "sumber": "kosmo",
+   "masa": "2027-01-02T03:11:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah",
+    "keselamatan"
+   ],
+   "jenis": "berita",
+   "kumpulan": "8a5653069812"
+  },
+  {
+   "id": "0fb8af8ee64c",
+   "tajuk": "Sufficient teachers and facilities for Year One intake, Fadhlina assures parents",
+   "url": "https://www.nst.com.my/news/nation/2027/01/1610761/sufficient-teachers-and-facilities-year-one-intake-fadhlina-assures",
+   "sumber": "nst",
+   "masa": "2027-01-02T03:00:09Z",
+   "ringkasan": "KEPALA BATAS: Schools nationwide have sufficient teachers and facilities to accommodate the increase in Year One enrolment this year following the move to allow 6-year-olds to enter primary school, Education Minister…",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "90d58d2f6131"
+  },
+  {
+   "id": "c7d40db35956",
+   "tajuk": "Dakwaan intimidasi mahasiswa UTeM perlu disiasat telus - MBM",
+   "url": "https://www.sinarharian.com.my/article/810821/edisi/selangor-kl/dakwaan-intimidasi-mahasiswa-utem-perlu-disiasat-telus---mbm",
+   "sumber": "sinar",
+   "masa": "2027-01-02T02:59:00Z",
+   "ringkasan": "SHAH ALAM – Dakwaan intimidasi terhadap mahasiswa perlu diberikan perhatian serius, disiasat secara telus dan ditangani secara adil bagi memelihara keyakinan serta hubungan antara mahasiswa, pengurusan universiti dan…",
+   "bahasa": "ms",
+   "kategori": [
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
+  {
+   "id": "615117b3eab9",
+   "tajuk": "Sesi persekolahan ikut jadual waktu standard ditetapkan KPM, tidak boleh tamat jam 6.50 petang - Fadhlina",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1786048/sesi-persekolahan-ikut-jadual-waktu-standard-ditetapkan-kpm-tidak",
+   "sumber": "bharian",
+   "masa": "2027-01-02T02:46:19Z",
+   "ringkasan": "KEPALA BATAS: Sekolah tidak sepatutnya menamatkan sesi persekolahan pada jam 6.50 petang, kata Menteri Pendidikan, Fadhlina Sidek.",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "8a5653069812"
+  },
   {
    "id": "91a7f4f359b2",
    "tajuk": "Fadhlina: Schools must not end sessions at 6.50pm",
