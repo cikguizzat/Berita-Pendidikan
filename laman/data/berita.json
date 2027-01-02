@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-02T07:41:15Z",
+ "dikemaskini": "2027-01-02T08:41:17Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 67
+   "bil": 68
   },
   {
    "bulan": "2026-12",
@@ -122,7 +122,7 @@
  ],
  "isu": [
   "a2e7b2c2d2af",
-  "2f6a7172293c",
+  "c5f3d6bd8e5f",
   "5a57fadbd0f4",
   "811e18fd711d",
   "5261a76cb9a1"
@@ -1160,9 +1160,12 @@
  "gabungan_ragu": [
   [
    [
+    "c5f3d6bd8e5f",
     "2f6a7172293c",
-    "f529b5f58085",
-    "c5f3d6bd8e5f"
+    "f529b5f58085"
+   ],
+   [
+    "bb31520cacf4"
    ],
    [
     "8b668b452d9c"
@@ -1186,13 +1189,6 @@
  ],
  "cadangan_tarikh": [
   {
-   "tajuk": "Persiapan sesi persekolahan baharu berjalan lancar - Fadhlina",
-   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455711/persiapan-sesi-persekolahan-baharu-berjalan-lancar-fadhlina",
-   "sumber": "hmetro",
-   "bahasa": "ms",
-   "tarikh": "2027-01-04"
-  },
-  {
    "tajuk": "Sekolah di Johor tetap dibuka 4 Januari",
    "url": "https://www.bharian.com.my/berita/nasional/2027/01/1785139/sekolah-di-johor-tetap-dibuka-4-januari",
    "sumber": "bharian",
@@ -1210,6 +1206,13 @@
    "tajuk": "3,404 kanak-kanak usia 6 tahun antara 20,344 murid daftar Tahun Satu di Negeri Sembilan",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783435/3404-kanak-kanak-usia-6-tahun-antara-20344-murid-daftar-tahun-satu",
    "sumber": "bharian",
+   "bahasa": "ms",
+   "tarikh": "2027-01-04"
+  },
+  {
+   "tajuk": "Persiapan sesi persekolahan baharu berjalan lancar - Fadhlina",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455711/persiapan-sesi-persekolahan-baharu-berjalan-lancar-fadhlina",
+   "sumber": "hmetro",
    "bahasa": "ms",
    "tarikh": "2027-01-04"
   },
@@ -1327,6 +1330,38 @@
   }
  ],
  "berita": [
+  {
+   "id": "09da86d810b2",
+   "tajuk": "Konflik Asia Barat: Pelajar Malaysia selamat kecam tindakan Amerika Syarikat",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdU1XTG9yOUE2SFpQSDlCX3pWT0dBcWZQbExIUDhRajdwQzRGMElsanFRazVFbGFuLXJ3c3pibkxSTEU2NElybklsVGFxTnVuNkotR2MtcVM4MU1CczhpSUlILWFfSGNhYnJLWUU0WFVyaUdObG4zZnNObGpLd3BTVkdkWnRqRUtfOXFOSnFvQ3l6Smk1VFFKSUdBWHN3dTRMcWpuQTYtQnZoOExv?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-02T08:33:02Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "bb31520cacf4",
+   "tajuk": "Lantikan COS, langkah KPM tampung keperluan kekurangan guru",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lantikan-cos-langkah-kpm-tampung-keperluan-kekurangan-guru/",
+   "sumber": "rtm",
+   "masa": "2027-01-02T08:10:33Z",
+   "ringkasan": "KEPALA BATAS, 2 Januari – Lebih 90 peratus kerja penyediaan infrastruktur sekolah di kebanyakan negeri telah siap sebelum sesi persekolahan 2027 menerusi penyediaan secara berperingkat mengikut perancangan Kementerian…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "c5f3d6bd8e5f"
+  },
   {
    "id": "fd743bebc481",
    "tajuk": "Unity government boosts education support, 1,200 Padang Rengas students receive aid",
@@ -1753,7 +1788,7 @@
     "sekolah"
    ],
    "jenis": "berita",
-   "kumpulan": "2f6a7172293c"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "2f6a7172293c",
@@ -1770,8 +1805,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "2f6a7172293c"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "8b668b452d9c",
@@ -1790,7 +1824,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "2f6a7172293c"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "d721c5571c7f",
@@ -1825,7 +1859,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "2f6a7172293c"
+   "utama": true,
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "8a5653069812",
@@ -1862,7 +1897,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "2f6a7172293c"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "a2e7b2c2d2af",
@@ -1900,7 +1935,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "2f6a7172293c"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "c7d40db35956",
@@ -13829,89 +13864,6 @@
    "tanpa_jam": true
   },
   {
-   "id": "3445e0e13e6a",
-   "tajuk": "Melaka Cadang Guna AI Pada CCTV Bilik Kebal, Elak Kebocoran Kertas Peperiksaan",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82Y3dkZjNkTmo4TENZbVV6S21yTnRuY1NzY1RBT0p0WDhSQzdnWGVNQVVTd1ZtdVRHOHUzbkNwWjVzTmhqRURQQzBoa2tyenVNMl9kVlhqWnQ0MmstVnc?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-03T08:38:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "keselamatan",
-    "peperiksaan"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "9a925d8a2e9a",
-   "tajuk": "Heret pembocor kertas SPM ke mahkamah, usah sekadar tukar tempat tugas",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdDFva2tURVRBNk4wR1JOZlZmTER1ai1WOEp4X1d6aXVMWVVnZU54Q093bVJnVTlvUEdNOU1YaW1fa2xuRDdfVWRKVlpLVXpNdmtDYTg3WFZpd184ekF5WS12N1RKdTVCYlJyaXBpaHhYOUpKLVNQWXVfYWV6Yk1naUZkWnNrSzAzV0lPWWNLbFYtYUYtQ3FsaXVVdnJvV0VTY1JMN2pVY2p1UkI0anZra2pTTU5kaHFiUjhPZmM5ZDU0T1Y0MUNDZXNVOVBNR2xSMV9pem4xLUZHWERiTHFjbnpvaU1LRUcxQWZJdFQ3Sy1NUnJ0Wm9mNDloUHhvZjllaHBrU01fdEN6X2NEOXBn?oc=5",
-   "sumber": "utusan",
-   "masa": "2026-12-03T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "peperiksaan"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "2a3e8cd45b6e",
-   "tajuk": "Kertas SPM bocor: Pesalah wajar berdepan pendakwaan jenayah - Anuar",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdTdYUmZUTUswazJPQW9qSnR0akx3OWs0X3dnTDRmWFZ4amtTS09kOFZFeFFSYVlKVTRNcXVoa0RPb0tuTmg5REtQMVhWYjFjei1nYjRfRDF6eGtfbU1peUZrWlBPNzZPeHp1MUpRa1RIRUJmN0VsVjRGZ25hVkNlbDFWSTE4NWpVWHZHN3ZXMjIzVUZHa0V6ZzlUNUNHdEh6clBaMTR1SDJKUUE?oc=5",
-   "sumber": "awani",
-   "masa": "2026-12-03T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "keselamatan",
-    "peperiksaan"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "4add09610cac",
-   "tajuk": "Kertas SPM bocor: Pengkhianatan amanah, kegagalan integriti individu",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNzU1N09oVDNWbUpRbU1xQjVQYkZrcmVwV0pzNUd2V2YzNXYtSkxzUGhoLUFvemhQMnRYXy10M0Mwa1hyMG0zdTVGbHpqVFFZOHRUeERjemNMd1VkQkU2ZnFyQmY3dWItSFZTZjd4dmltYlpWdkcxdnB0cXFubU5HSUtaMktwQVF6V0F4cUROamhGVGk3YjdocTBWY3dIczF0Ql9rSmJLY2x4NjluM3VGRjJPTFVLS2l1eU4taDctZ0hHQTB40gFcQVVfeXFMUFhkQm5maElLNE5yQkYtYUhUTjk0ZWZGcFU4SGQtNnVzZldmS1lSeTJTM29QMlRQN3A5eEV4b1lFejEzT1NETnhaV0ttQ1pDbi1XbVd1MERXc080UTI?oc=5",
-   "sumber": "sinar",
-   "masa": "2026-12-03T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "keselamatan",
-    "peperiksaan"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "bc088d0532c8",
-   "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
-   "sumber": "hmetro",
-   "masa": "2026-12-03T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "kementerian",
-    "keselamatan",
-    "peperiksaan"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "aadb56900a31",
-   "tajuk": "Dulu ke sekolah bawa beg plastik beras, kini anak Orang Asli genggam ijazah kelas pertama",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWEZZV3JHZjZYR1B4aXNMNjlFV3lIcXp4eFJSTnF0NjBId2lBcW15TjlXTFFHUm5tR0FIaDBzMWdOUjlyZzBKTHFHc1dGTk9oUS1fLXNxdGdyQWxPa3lycnEySERoNXRtUmJ0ZE1SUUtHRXdMX2o3SV82MlBPY1gzSjNFUzVYY0k?oc=5",
-   "sumber": "hmetro",
-   "masa": "2026-12-03T08:00:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "sekolah"
-   ],
-   "jenis": "berita"
-  },
-  {
    "id": "4b7031675c47",
    "tajuk": "We know ‘slay’ but not ‘seutas’? — Muhammad Noor Abdul Aziz and Mohd Isha Awang",
    "url": "https://www.malaymail.com/news/what-you-think/2026/11/25/we-know-slay-but-not-seutas-muhammad-noor-abdul-aziz-and-mohd-isha-awang/244770",
@@ -14566,6 +14518,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "IBU BAPA GIAT BUAT PERSIAPAN ANAK MENJELANG PEMBUKAAN SEKOLAH 2027",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAya2JmR1pkMF9OV1FPLVQycmtlLVFySXBaYkFFQnBrVDZPYmFpRTh3LU10a2xFLTd5ZVZyNHJ2QmxNaG9UQU9xeF9MRHVCYndIa2VzUVFfSnJybnpJa0E?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-02T07:55:00Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "PENDIDIKAN MENENGAH WAJIB, IBU BAPA PERLU AMBIL TAHU",
    "url": "https://berita.rtm.gov.my/fokus/fakta-visual/senarai-berita-fokus/fakta-visual/senarai-artikel/pendidikan-menengah-wajib-ibu-bapa-perlu-ambil-tahu/",

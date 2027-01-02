@@ -2,6 +2,38 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "09da86d810b2",
+   "tajuk": "Konflik Asia Barat: Pelajar Malaysia selamat kecam tindakan Amerika Syarikat",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdU1XTG9yOUE2SFpQSDlCX3pWT0dBcWZQbExIUDhRajdwQzRGMElsanFRazVFbGFuLXJ3c3pibkxSTEU2NElybklsVGFxTnVuNkotR2MtcVM4MU1CczhpSUlILWFfSGNhYnJLWUU0WFVyaUdObG4zZnNObGpLd3BTVkdkWnRqRUtfOXFOSnFvQ3l6Smk1VFFKSUdBWHN3dTRMcWpuQTYtQnZoOExv?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-02T08:33:02Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "keselamatan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "bb31520cacf4",
+   "tajuk": "Lantikan COS, langkah KPM tampung keperluan kekurangan guru",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/lantikan-cos-langkah-kpm-tampung-keperluan-kekurangan-guru/",
+   "sumber": "rtm",
+   "masa": "2027-01-02T08:10:33Z",
+   "ringkasan": "KEPALA BATAS, 2 Januari – Lebih 90 peratus kerja penyediaan infrastruktur sekolah di kebanyakan negeri telah siap sebelum sesi persekolahan 2027 menerusi penyediaan secara berperingkat mengikut perancangan Kementerian…",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "guru"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "c5f3d6bd8e5f"
+  },
+  {
    "id": "fd743bebc481",
    "tajuk": "Unity government boosts education support, 1,200 Padang Rengas students receive aid",
    "url": "https://www.nst.com.my/news/nation/2027/01/1610903/unity-government-boosts-education-support-1200-padang-rengas-students",
@@ -427,7 +459,7 @@
     "sekolah"
    ],
    "jenis": "berita",
-   "kumpulan": "2f6a7172293c"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "2f6a7172293c",
@@ -444,8 +476,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "2f6a7172293c"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "8b668b452d9c",
@@ -464,7 +495,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "2f6a7172293c"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "d721c5571c7f",
@@ -499,7 +530,8 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "2f6a7172293c"
+   "utama": true,
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "8a5653069812",
@@ -536,7 +568,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "2f6a7172293c"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "a2e7b2c2d2af",
@@ -574,7 +606,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "2f6a7172293c"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "c7d40db35956",
