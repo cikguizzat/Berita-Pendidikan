@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-02T00:41:15Z",
+ "dikemaskini": "2027-01-02T01:41:16Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 43
+   "bil": 44
   },
   {
    "bulan": "2026-12",
@@ -122,8 +122,8 @@
  ],
  "isu": [
   "2f75442041ae",
-  "a0544644019d",
   "811e18fd711d",
+  "6e14100e3b0e",
   "30fe901be0ee",
   "4acf07ac6ee9"
  ],
@@ -132,7 +132,7 @@
    "id": "kebocoran-spm",
    "tajuk": "Kebocoran kertas SPM 2026",
    "terang": "Dakwaan kebocoran soalan, kes mahkamah dan peperiksaan yang dijadualkan semula.",
-   "laporan": 61,
+   "laporan": 62,
    "portal": 12,
    "hari": [
     {
@@ -143,7 +143,14 @@
        "url": "https://www.utusan.com.my/berita/2027/01/kertas-soalan-ulangan-enam-subjek-spm-2026-siap-sepenuhnya/",
        "sumber": "utusan",
        "bahasa": "ms",
-       "lain": []
+       "lain": [
+        {
+         "tajuk": "SPM leak: Replacement papers ready as over 420,000 candidates prepare for Jan 11–18 resits, Examinations Board director says",
+         "url": "https://www.malaymail.com/news/malaysia/2027/01/02/spm-leak-replacement-papers-ready-as-over-420000-candidates-prepare-for-jan-1118-resits-examinations-board-director-says/249236",
+         "sumber": "malaymail",
+         "bahasa": "en"
+        }
+       ]
       }
      ],
      "lagi": 0
@@ -1110,7 +1117,16 @@
    "rencana": []
   }
  ],
- "gabungan_ragu": [],
+ "gabungan_ragu": [
+  [
+   [
+    "2a69d4752590"
+   ],
+   [
+    "8c094eb034f3"
+   ]
+  ]
+ ],
  "cadangan_tarikh": [
   {
    "tajuk": "Sekolah di Johor tetap dibuka 4 Januari",
@@ -1255,17 +1271,74 @@
  ],
  "berita": [
   {
-   "id": "9b1ba1ab6648",
+   "id": "25c460c7cdd1",
+   "tajuk": "SPM leak: Replacement papers ready as over 420,000 candidates prepare for Jan 11–18 resits, Examinations Board director says",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/02/spm-leak-replacement-papers-ready-as-over-420000-candidates-prepare-for-jan-1118-resits-examinations-board-director-says/249236",
+   "sumber": "malaymail",
+   "masa": "2027-01-02T01:25:00Z",
+   "ringkasan": "KUALA LUMPUR, Jan 2 — All replacement papers for the 2026 Sijil Pelajaran Malaysia (SPM) repeat examinations are ready, with more than 420,000 candidates set to resit examinations from January 11 to 18 following a leak…",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "keselamatan",
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "6e14100e3b0e"
+  },
+  {
+   "id": "2f9fbbfd2a75",
+   "tajuk": "All papers ready for 2026 SPM repeat examinations",
+   "url": "https://www.nst.com.my/news/nation/2027/01/1610694/all-papers-ready-2026-spm-repeat-examinations",
+   "sumber": "nst",
+   "masa": "2027-01-02T01:09:44Z",
+   "ringkasan": "KUALA LUMPUR: All examination papers for the 2026 Sijil Pelajaran Malaysia (SPM) repeat examinations, scheduled from Jan 11 to 18, have been fully prepared.",
+   "bahasa": "en",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "my",
+   "kumpulan": "6e14100e3b0e"
+  },
+  {
+   "id": "2a69d4752590",
+   "tajuk": "Ibu bapa rancang perbelanjaan, lengkapkan keperluan sekolah anak",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1785870/ibu-bapa-rancang-perbelanjaan-lengkapkan-keperluan-sekolah-anak",
+   "sumber": "bharian",
+   "masa": "2027-01-02T00:42:30Z",
+   "ringkasan": "KUALA LUMPUR: Menjelang pembukaan sesi persekolahan 2027 Isnin ini, ibu bapa memanfaatkan baki dua hari untuk melengkapkan persiapan anak-anak dengan berbelanja secara berhemat dan mendapatkan kelengkapan pada harga…",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "2a69d4752590"
+  },
+  {
+   "id": "2d1f456a7041",
    "tajuk": "Program Pembentukan Karakter: Beri guru latihan mencukupi",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT3BDT1h6cUxaRmdWRnVHbTc1b0lxcVlqOW5lYTlZN04xOTd3M0NVaWlfUWhtMUJoZHhRRUVmYnVSRmZ3YVdZN2YwMUZDdzc1V0pBTUZaLWJkc1FpX0RUWXRKZ1hmaFBJUE1ES3pFdVo3SUtWTE51Y2dYX1R5eVdOSUFqalJjc1ktRWhsR24xQTlQSHlLbWI1OVJmRDZpWDA?oc=5",
+   "url": "https://www.utusan.com.my/berita/2027/01/program-pembentukan-karakter-beri-guru-latihan-mencukupi/",
    "sumber": "utusan",
-   "masa": "2027-01-02T00:24:00Z",
-   "ringkasan": "",
+   "masa": "2027-01-02T00:24:45Z",
+   "ringkasan": "PETALING JAYA: Guru perlu diberi latihan mencukupi bagi memahami sepenuhnya kurikulum Program Pembentukan Karakter supaya matlamat pelaksanaannya tercapai.",
    "bahasa": "ms",
    "kategori": [
     "guru"
    ],
-   "jenis": "berita"
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
   },
   {
    "id": "8c094eb034f3",
@@ -1281,7 +1354,8 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "kumpulan": "2a69d4752590"
   },
   {
    "id": "6e14100e3b0e",
@@ -1297,7 +1371,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "6e14100e3b0e"
   },
   {
    "id": "dc3e18bca6d9",
@@ -1880,8 +1956,7 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": false,
-   "lokasi": "my",
-   "kumpulan": "a0544644019d"
+   "lokasi": "my"
   },
   {
    "id": "9fc74c1ef60c",
@@ -2020,6 +2095,22 @@
    "seksyen_rencana": "bahagian rencana"
   },
   {
+   "id": "ce2eb6b2da8b",
+   "tajuk": "Bila ada rezeki, kita kena berkongsi’ – KAHARO Jewels santuni 50 kanak-kanak asnaf, bantu persiapan kembali ke sekolah | SinarPlus",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZ2F1ZmRyU2lhVmxJRHNPUVpoZ2JSa3NfRW14Z2VlU0VKeUF2T0w4UzdIMDlfcjJjRFVINHMxcjlPazhCX3lHb3I3REdaeExjTVgyNUxhWkQxSENtQnVkbXJSYmJ1bDdXU3VJUGVPd3dPcUFkYnFrbjJFY09qYlR2OTNPR0t0SXM0cWstMnFXclNpMnpsU3pnXzJ2c013c2ViMU8wMXluczFGS20tSFloZVRMNHotOWpQeVp1Y3NvUXU4clQ0amt4cTVZTDlsQmxraTFjdGRvMTVPRGhEMl96YVlOcGlPSGZEVWtNR1loTmdHWmNhVzc5UFd3UzNLUHZ6NWFUdmtpMmlBNVNx0gFkQVVfeXFMTUNXTm5yM2lTSnNtTU41cDh4aklmeUgtb0F5ZGFfMzRIM2ZqS0hfeXNhQWo2WEhtaEIxWUNPNE9tR0g2Sl9xODgxam1yVTI4YWotQWd3TmMtaDlQMnhVY2oxMFVmeA?oc=5",
+   "sumber": "sinar",
+   "masa": "2027-01-01T01:18:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "utama": true,
+   "kumpulan": "ce2eb6b2da8b"
+  },
+  {
    "id": "6081df545e48",
    "tajuk": "KAHARO Jewels bantu 50 kanak-kanak asnaf, sumbang beg sekolah dan baucar persediaan persekolahan | SinarPlus",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOemhhN0Fxd2prSXNSWWFfNzdTOUNyN3M3bHZoR3hxekxTNnlXR2pkR3dtdndsaG5qeUVTeU9SUzV4c3UycVUxQ3BQaEFjY0hCczVuUWN2R3o4VXR5NUpzY2Q2WmZ5Z0U1TVlKWUdXLWEtZjVYRU1hYjJSbDVIY2ROSG05VHFaSTRITWN6OWFWQ2l0LW1GMUt6c3dSMGt2MGF6Q0ctUXd0RjJoUUsyb1NoVGFmRHVyQWRheTBRdzY2SnJvQjJSYTFXVEhqdmU3aHlZWVNkWUwtckhaSGhVekZSZFdVTE9aODZCRE1yNS1PbEV1OG1T0gFkQVVfeXFMTUNXTm5yM2lTSnNtTU41cDh4aklmeUgtb0F5ZGFfMzRIM2ZqS0hfeXNhQWo2WEhtaEIxWUNPNE9tR0g2Sl9xODgxam1yVTI4YWotQWd3TmMtaDlQMnhVY2oxMFVmeA?oc=5",
@@ -2033,23 +2124,7 @@
     "bantuan"
    ],
    "jenis": "berita",
-   "utama": true,
-   "kumpulan": "6081df545e48"
-  },
-  {
-   "id": "ce2eb6b2da8b",
-   "tajuk": "Bila ada rezeki, kita kena berkongsi’ – KAHARO Jewels santuni 50 kanak-kanak asnaf, bantu persiapan kembali ke sekolah | SinarPlus",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZ2F1ZmRyU2lhVmxJRHNPUVpoZ2JSa3NfRW14Z2VlU0VKeUF2T0w4UzdIMDlfcjJjRFVINHMxcjlPazhCX3lHb3I3REdaeExjTVgyNUxhWkQxSENtQnVkbXJSYmJ1bDdXU3VJUGVPd3dPcUFkYnFrbjJFY09qYlR2OTNPR0t0SXM0cWstMnFXclNpMnpsU3pnXzJ2c013c2ViMU8wMXluczFGS20tSFloZVRMNHotOWpQeVp1Y3NvUXU4clQ0amt4cTVZTDlsQmxraTFjdGRvMTVPRGhEMl96YVlOcGlPSGZEVWtNR1loTmdHWmNhVzc5UFd3UzNLUHZ6NWFUdmtpMmlBNVNx0gFkQVVfeXFMTUNXTm5yM2lTSnNtTU41cDh4aklmeUgtb0F5ZGFfMzRIM2ZqS0hfeXNhQWo2WEhtaEIxWUNPNE9tR0g2Sl9xODgxam1yVTI4YWotQWd3TmMtaDlQMnhVY2oxMFVmeA?oc=5",
-   "sumber": "sinar",
-   "masa": "2027-01-01T01:18:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "murid",
-    "sekolah"
-   ],
-   "jenis": "berita",
-   "kumpulan": "6081df545e48"
+   "kumpulan": "ce2eb6b2da8b"
   },
   {
    "id": "b4f00adfb179",
@@ -13094,9 +13169,9 @@
    "jenis": "berita"
   },
   {
-   "id": "bc088d0532c8",
+   "id": "9d0663ae7395",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -13793,6 +13868,18 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Smooth sailing on Malaysia’s highways this morning, but LLM expects heavier traffic tomorrow ahead of school reopening",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/02/smooth-sailing-on-malaysias-highways-this-morning-but-llm-expects-heavier-traffic-tomorrow-ahead-of-school-reopening/249238",
+   "sumber": "malaymail",
+   "masa": "2027-01-02T01:30:00Z",
+   "ringkasan": "KUALA LUMPUR, Jan 2 — Traffic on all major highways nationwide was reported to be smooth as of 8.30am today, but is expected to increase tomorrow, following the end of the school holidays.",
+   "sebab": "tiada kata sokongan",
+   "disemak": true,
+   "hiburan": false,
+   "isi_sokong": false,
+   "lokasi": "my"
+  },
   {
    "tajuk": "Does compulsory education mean compulsory schooling?",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS2lvWjd2S3UzTWtQbVZKZmhXVnFKdktfdC1BNjVRWk43WkZTdk1pajZMTlpqOTh0Mjh4d2VkNXpNRmRtcEdpcVBZTmlRN1JJV3p5T09jWjNNbnBGUGpBNE5KVExyZElxV0t6Y1BGWmxLblJhSXBrd1ZSa3NrQWh2ZjBiMEFDVWlDaWhVdm9OajhRNlhFenVJaFFxNURGRFM1WFhpSzlPUlM?oc=5",
