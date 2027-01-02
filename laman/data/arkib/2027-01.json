@@ -2,6 +2,108 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "45a0b653e550",
+   "tajuk": "BAP : Sekolah tidak perlu guna dana sendiri",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/bap-sekolah-tidak-perlu-guna-dana-sendiri/",
+   "sumber": "rtm",
+   "masa": "2027-01-02T04:33:03Z",
+   "ringkasan": "TANGGA BATU, 2 Januari – Jabatan Pendidikan Negeri Melaka memberi jaminan bahawa sekolah tidak perlu menggunakan dana sendiri atau mendahulukan wang bagi pembayaran Bantuan Awal Persekolahan (BAP) kepada murid.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "140df1f15d45",
+   "tajuk": "Penyediaan infrastruktur sekolah siap lebih 90 peratus - Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd010NDVRUGd0SE1BRGtER21tclpqZVVCek9FcVNNVEJNckY5SzBUWFlSX3ZGLXFPcWNham1oTk9MVXU4Y1NCd0x3UkhLdzZra0liUGY3M2hFOGUtUVBMTFBFaGU2RnY5Y21tQWxKQUNsM2xKM3pJamdkODZlS19KTnNtOEZyNUxnLVQ3bldTV25uZ1d0ZW93UHNoWVpwenR3R09QTy1iLW1xQQ?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-02T04:30:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "kumpulan": "2f6a7172293c"
+  },
+  {
+   "id": "084a6358e23a",
+   "tajuk": "JPN Melaka perkukuh kesiapsiagaan hadapi Monsun Timur Laut",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/jpn-melaka-perkukuh-kesiapsiagaan-hadapi-monsun-timur-laut/",
+   "sumber": "rtm",
+   "masa": "2027-01-02T04:29:36Z",
+   "ringkasan": "TANGGA BATU, 2 Januari – Jabatan Pendidikan Negeri Melaka (JPN Melaka) memperkukuh kesiapsiagaan menghadapi Monsun Timur Laut bagi memastikan keselamatan dan kebajikan murid, khususnya mereka yang tinggal di kawasan…",
+   "bahasa": "ms",
+   "kategori": [
+    "jpn"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "2f6a7172293c",
+   "tajuk": "Lebih 90 peratus infrastruktur sekolah siap hadapi sesi 2027",
+   "url": "https://www.utusan.com.my/terkini/2027/01/lebih-90-peratus-infrastruktur-sekolah-siap-hadapi-sesi-2027/",
+   "sumber": "utusan",
+   "masa": "2027-01-02T04:02:56Z",
+   "ringkasan": "KEPALA BATAS: Lebih 90 peratus kerja-kerja penyediaan infrastruktur sekolah di seluruh negara telah disiapkan sebagai persiapan menghadapi pembukaan sesi persekolahan 2027.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "2f6a7172293c"
+  },
+  {
+   "id": "8b668b452d9c",
+   "tajuk": "Teacher shortages under control, school infrastructure works over 90pc complete in most states, says Fadhlina",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/02/teacher-shortages-under-control-school-infrastructure-works-over-90pc-complete-in-most-states-says-fadhlina/249267",
+   "sumber": "malaymail",
+   "masa": "2027-01-02T03:56:00Z",
+   "ringkasan": "KEPALA BATAS, Jan 2 — More than 90 per cent of school infrastructure preparation works in most states have been completed ahead of the 2027 academic session, said Education Minister Datuk Seri Fadhlina Sidek.",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "guru",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "2f6a7172293c"
+  },
+  {
+   "id": "d721c5571c7f",
+   "tajuk": "KPM diminta pertimbang tenaga sokongan bersasar untuk kelas Tahun Satu",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1786126/kpm-diminta-pertimbang-tenaga-sokongan-bersasar-untuk-kelas-tahun",
+   "sumber": "bharian",
+   "masa": "2027-01-02T03:47:28Z",
+   "ringkasan": "KUALA LUMPUR: Kementerian Pendidikan (KPM) diminta mempertimbangkan penempatan tenaga sokongan secara bersasar di kelas Tahun Satu sepanjang tempoh transisi.",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "c5f3d6bd8e5f",
    "tajuk": "Persiapan sesi persekolahan baharu berjalan lancar - Fadhlina",
    "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455711/persiapan-sesi-persekolahan-baharu-berjalan-lancar-fadhlina",
@@ -17,8 +119,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "c5f3d6bd8e5f"
+   "kumpulan": "2f6a7172293c"
   },
   {
    "id": "8a5653069812",
@@ -56,7 +157,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "kumpulan": "2f6a7172293c"
   },
   {
    "id": "4108ed6c4965",
@@ -90,7 +191,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "kumpulan": "2f6a7172293c"
   },
   {
    "id": "c7d40db35956",

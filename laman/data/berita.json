@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-02T03:41:15Z",
+ "dikemaskini": "2027-01-02T04:41:14Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -109,7 +109,7 @@
  "arkib": [
   {
    "bulan": "2027-01",
-   "bil": 49
+   "bil": 52
   },
   {
    "bulan": "2026-12",
@@ -121,11 +121,11 @@
   }
  ],
  "isu": [
-  "2f75442041ae",
+  "2f6a7172293c",
   "811e18fd711d",
-  "c5f3d6bd8e5f",
   "8a5653069812",
-  "5261a76cb9a1"
+  "5261a76cb9a1",
+  "6e14100e3b0e"
  ],
  "jejak": [
   {
@@ -545,7 +545,7 @@
    "id": "tahun-satu-enam-tahun",
    "tajuk": "Kemasukan Tahun Satu pada umur enam tahun",
    "terang": "Pindaan Akta Pendidikan, persediaan sekolah dan program transisi mulai 2027.",
-   "laporan": 61,
+   "laporan": 62,
    "portal": 12,
    "hari": [
     {
@@ -564,6 +564,13 @@
          "bahasa": "en"
         }
        ]
+      },
+      {
+       "tajuk": "KPM diminta pertimbang tenaga sokongan bersasar untuk kelas Tahun Satu",
+       "url": "https://www.bharian.com.my/berita/nasional/2027/01/1786126/kpm-diminta-pertimbang-tenaga-sokongan-bersasar-untuk-kelas-tahun",
+       "sumber": "bharian",
+       "bahasa": "ms",
+       "lain": []
       }
      ],
      "lagi": 0
@@ -933,7 +940,7 @@
    "id": "bantuan-awal-persekolahan",
    "tajuk": "Bantuan Awal Persekolahan 2027",
    "terang": "Kadar baharu RM200 seorang murid dan tarikh penyaluran.",
-   "laporan": 25,
+   "laporan": 26,
    "portal": 11,
    "hari": [
     {
@@ -943,6 +950,13 @@
        "tajuk": "KPM peruntuk RM68.98 bilion bagi tahun 2027, BAP turut naik",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHNidjhZUE9rX2d6T0dKbG5RUTRGN01sbHdacjVScWRmd2xLanBiTXhTMFRyZ3JEN0FQQ0NYSXl6TVVSdFd4eFBRQU5va215azZ3eUx6ekRkZUpPajA0cU82YVZocVctQ2tld19UTWd4M2hVc2k0ZVFyWUNMeVJjX0xFWlpKSE9lZGRnU011dVhlQnJY?oc=5",
        "sumber": "awani",
+       "bahasa": "ms",
+       "lain": []
+      },
+      {
+       "tajuk": "BAP : Sekolah tidak perlu guna dana sendiri",
+       "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/bap-sekolah-tidak-perlu-guna-dana-sendiri/",
+       "sumber": "rtm",
        "bahasa": "ms",
        "lain": []
       }
@@ -1140,7 +1154,10 @@
  "gabungan_ragu": [
   [
    [
-    "c5f3d6bd8e5f"
+    "2f6a7172293c",
+    "140df1f15d45",
+    "c5f3d6bd8e5f",
+    "8b668b452d9c"
    ],
    [
     "90d58d2f6131"
@@ -1161,6 +1178,13 @@
  ],
  "cadangan_tarikh": [
   {
+   "tajuk": "Persiapan sesi persekolahan baharu berjalan lancar - Fadhlina",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455711/persiapan-sesi-persekolahan-baharu-berjalan-lancar-fadhlina",
+   "sumber": "hmetro",
+   "bahasa": "ms",
+   "tarikh": "2027-01-04"
+  },
+  {
    "tajuk": "Sekolah di Johor tetap dibuka 4 Januari",
    "url": "https://www.bharian.com.my/berita/nasional/2027/01/1785139/sekolah-di-johor-tetap-dibuka-4-januari",
    "sumber": "bharian",
@@ -1178,13 +1202,6 @@
    "tajuk": "3,404 kanak-kanak usia 6 tahun antara 20,344 murid daftar Tahun Satu di Negeri Sembilan",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783435/3404-kanak-kanak-usia-6-tahun-antara-20344-murid-daftar-tahun-satu",
    "sumber": "bharian",
-   "bahasa": "ms",
-   "tarikh": "2027-01-04"
-  },
-  {
-   "tajuk": "Persiapan sesi persekolahan baharu berjalan lancar - Fadhlina",
-   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455711/persiapan-sesi-persekolahan-baharu-berjalan-lancar-fadhlina",
-   "sumber": "hmetro",
    "bahasa": "ms",
    "tarikh": "2027-01-04"
   },
@@ -1303,6 +1320,108 @@
  ],
  "berita": [
   {
+   "id": "45a0b653e550",
+   "tajuk": "BAP : Sekolah tidak perlu guna dana sendiri",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/bap-sekolah-tidak-perlu-guna-dana-sendiri/",
+   "sumber": "rtm",
+   "masa": "2027-01-02T04:33:03Z",
+   "ringkasan": "TANGGA BATU, 2 Januari – Jabatan Pendidikan Negeri Melaka memberi jaminan bahawa sekolah tidak perlu menggunakan dana sendiri atau mendahulukan wang bagi pembayaran Bantuan Awal Persekolahan (BAP) kepada murid.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "140df1f15d45",
+   "tajuk": "Penyediaan infrastruktur sekolah siap lebih 90 peratus - Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd010NDVRUGd0SE1BRGtER21tclpqZVVCek9FcVNNVEJNckY5SzBUWFlSX3ZGLXFPcWNham1oTk9MVXU4Y1NCd0x3UkhLdzZra0liUGY3M2hFOGUtUVBMTFBFaGU2RnY5Y21tQWxKQUNsM2xKM3pJamdkODZlS19KTnNtOEZyNUxnLVQ3bldTV25uZ1d0ZW93UHNoWVpwenR3R09QTy1iLW1xQQ?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-02T04:30:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "kumpulan": "2f6a7172293c"
+  },
+  {
+   "id": "084a6358e23a",
+   "tajuk": "JPN Melaka perkukuh kesiapsiagaan hadapi Monsun Timur Laut",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/jpn-melaka-perkukuh-kesiapsiagaan-hadapi-monsun-timur-laut/",
+   "sumber": "rtm",
+   "masa": "2027-01-02T04:29:36Z",
+   "ringkasan": "TANGGA BATU, 2 Januari – Jabatan Pendidikan Negeri Melaka (JPN Melaka) memperkukuh kesiapsiagaan menghadapi Monsun Timur Laut bagi memastikan keselamatan dan kebajikan murid, khususnya mereka yang tinggal di kawasan…",
+   "bahasa": "ms",
+   "kategori": [
+    "jpn"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "2f6a7172293c",
+   "tajuk": "Lebih 90 peratus infrastruktur sekolah siap hadapi sesi 2027",
+   "url": "https://www.utusan.com.my/terkini/2027/01/lebih-90-peratus-infrastruktur-sekolah-siap-hadapi-sesi-2027/",
+   "sumber": "utusan",
+   "masa": "2027-01-02T04:02:56Z",
+   "ringkasan": "KEPALA BATAS: Lebih 90 peratus kerja-kerja penyediaan infrastruktur sekolah di seluruh negara telah disiapkan sebagai persiapan menghadapi pembukaan sesi persekolahan 2027.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "2f6a7172293c"
+  },
+  {
+   "id": "8b668b452d9c",
+   "tajuk": "Teacher shortages under control, school infrastructure works over 90pc complete in most states, says Fadhlina",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/02/teacher-shortages-under-control-school-infrastructure-works-over-90pc-complete-in-most-states-says-fadhlina/249267",
+   "sumber": "malaymail",
+   "masa": "2027-01-02T03:56:00Z",
+   "ringkasan": "KEPALA BATAS, Jan 2 — More than 90 per cent of school infrastructure preparation works in most states have been completed ahead of the 2027 academic session, said Education Minister Datuk Seri Fadhlina Sidek.",
+   "bahasa": "en",
+   "kategori": [
+    "kementerian",
+    "guru",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "2f6a7172293c"
+  },
+  {
+   "id": "d721c5571c7f",
+   "tajuk": "KPM diminta pertimbang tenaga sokongan bersasar untuk kelas Tahun Satu",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1786126/kpm-diminta-pertimbang-tenaga-sokongan-bersasar-untuk-kelas-tahun",
+   "sumber": "bharian",
+   "masa": "2027-01-02T03:47:28Z",
+   "ringkasan": "KUALA LUMPUR: Kementerian Pendidikan (KPM) diminta mempertimbangkan penempatan tenaga sokongan secara bersasar di kelas Tahun Satu sepanjang tempoh transisi.",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "c5f3d6bd8e5f",
    "tajuk": "Persiapan sesi persekolahan baharu berjalan lancar - Fadhlina",
    "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455711/persiapan-sesi-persekolahan-baharu-berjalan-lancar-fadhlina",
@@ -1318,8 +1437,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "c5f3d6bd8e5f"
+   "kumpulan": "2f6a7172293c"
   },
   {
    "id": "8a5653069812",
@@ -1357,7 +1475,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "kumpulan": "2f6a7172293c"
   },
   {
    "id": "4108ed6c4965",
@@ -1391,7 +1509,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "c5f3d6bd8e5f"
+   "kumpulan": "2f6a7172293c"
   },
   {
    "id": "c7d40db35956",
@@ -13376,9 +13494,9 @@
    "jenis": "berita"
   },
   {
-   "id": "9d0663ae7395",
+   "id": "bc088d0532c8",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -13400,23 +13518,6 @@
    "bahasa": "ms",
    "kategori": [
     "sekolah"
-   ],
-   "jenis": "berita"
-  },
-  {
-   "id": "5ed03fc3a843",
-   "tajuk": "Fadhlina Arah Pegawai JPN, PPD Turun Padang Santuni Pelajar, Guru",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZZXVWbnRic2plZ0swWUctNHhLdm1NYU9HMmNGOGFFclMzZXN6ajZDbmhjeHdmNEI3Z1FvejFrNHBqRUdoSGNQMko2VkxEUGIyQmVrYl9lWlI?oc=5",
-   "sumber": "bernama",
-   "masa": "2026-12-03T03:45:00Z",
-   "ringkasan": "",
-   "bahasa": "ms",
-   "kategori": [
-    "kementerian",
-    "jpn",
-    "ppd",
-    "guru",
-    "murid"
    ],
    "jenis": "berita"
   },
