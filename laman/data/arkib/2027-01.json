@@ -2,6 +2,82 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "409b271cabf6",
+   "tajuk": "Dapat nombor 1 dalam peperiksaan, rupanya tipu guna 20 akaun AI ahli keluarga",
+   "url": "https://www.hmetro.com.my/global/asia/2027/01/1455878/dapat-nombor-1-dalam-peperiksaan-rupanya-tipu-guna-20-akaun-ai-ahli",
+   "sumber": "hmetro",
+   "masa": "2027-01-02T10:32:19Z",
+   "ringkasan": "Seoul: Seorang lelaki yang menduduki tempat pertama dalam peperiksaan Akauntan Cukai Kebangsaan di Korea Selatan tahun lalu didapati meminjam kira-kira 20 akaun Google dan kecerdasan buatan (AI) milik teman wanita serta…",
+   "bahasa": "ms",
+   "kategori": [
+    "peperiksaan"
+   ],
+   "jenis": "berita",
+   "luar": "bahagian",
+   "disemak": true,
+   "isi_sokong": false,
+   "lokasi": "luar"
+  },
+  {
+   "id": "0fdef5f91486",
+   "tajuk": "Fokus minggu depan: Meniti ambang perang besar? | Tumpuan sistem pendidikan negara 2027",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNU2NCT3MtNHZhaTczWmdPSGlqUkVvTlBqVXhYTWctOUx2SWE0U08xTlg3TDlNcFBMeWlMal9sOUpudHhiN0hRRUx5UkhYQUdZeWlYSVFqUGw0Q0g1YTBaaHlraHVsZlczVGJXZkU5NHpCbDlfSk1CRW5Za2E0NndIYnlfaHNaY29CM1NUTzhraXRRMTBmYmRRekhRNmZuS19CM0g5T0F2aGdJTzJKTUp2Rmsyd0IwNmVELXBwelNZajB4UnVKSEZWUklWNzBIN004eGZTX3RiQVZjcjNwRWc?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-02T10:27:11Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [],
+   "jenis": "berita"
+  },
+  {
+   "id": "d8fcf90911ec",
+   "tajuk": "Kemelut UTeM: Melaka beri ruang kepada KPT jalankan siasatan - Exco",
+   "url": "https://www.sinarharian.com.my/article/810867/berita/semasa/kemelut-utem-melaka-beri-ruang-kepada-kpt-jalankan-siasatan---exco",
+   "sumber": "sinar",
+   "masa": "2027-01-02T10:08:00Z",
+   "ringkasan": "MELAKA – Kerajaan Melaka mengambil pendirian untuk tidak campur tangan secara berlebihan dalam kemelut Universiti Teknikal Malaysia Melaka (UTeM), sebaliknya memberi ruang kepada Kementerian Pendidikan Tinggi (KPT)…",
+   "bahasa": "ms",
+   "kategori": [
+    "keselamatan",
+    "ipt"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "854a20a29000"
+  },
+  {
+   "id": "2ce7aae46883",
+   "tajuk": "KPM teliti rungutan ibu bapa",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52NHVLYU5yVExLNFYycENCODNtUUFSSVBVVTM2VlE1V1MyeFZhcUtaYjBsMnlsNXY2TVpwMkFjVmM5MENwY1VrY1lhekVVdVBzaWcxbmMyYVNEMFE3NUJQblI2dFNNemRKUWlTR3V3?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-02T10:00:06Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian"
+   ],
+   "jenis": "berita",
+   "kumpulan": "5ca796efd369"
+  },
+  {
+   "id": "c6cab9065500",
+   "tajuk": "Rezeki remaja dapat cermin mata percuma, wang kerja sambilan untuk keperluan sekolah",
+   "url": "https://www.sinarharian.com.my/article/810865/edisi/pahang/rezeki-remaja-dapat-cermin-mata-percuma-wang-kerja-sambilan-untuk-keperluan-sekolah",
+   "sumber": "sinar",
+   "masa": "2027-01-02T09:42:00Z",
+   "ringkasan": "KUANTAN – Demi memiliki cermin mata bagi membantu penglihatannya, seorang remaja berusia 16 tahun sanggup bekerja sambilan sebagai juruwang sepanjang cuti sekolah untuk mengumpul wang.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
    "id": "51c1f0145d71",
    "tajuk": "500 Students Receive School Supply Vouchers In Kangar",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lMVBHN1o4UmRYc0ZrSjdscDJQcV9GZ1E4MGJLc05NZmstZUVKUVNXY2c3c0Eza0h6WFozdDhhMUFtVzdiSWltTlhzb01BcllaU1ZQcDdrb0xudw?oc=5",
@@ -18,9 +94,9 @@
    "kumpulan": "be81e0707f1b"
   },
   {
-   "id": "2cf4f1360ab2",
+   "id": "28810749bf20",
    "tajuk": "500 Murid, Pelajar Parlimen Kangar Terima Baucar Kelengkapan Persekolahan",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yenNKZ0dHVy1Wb1g3TnVVamYzZGMxVURqN1lDQklnZmRldmxZZHRXRzVpS2U0WnhxbG1zM01qZExYU2FIUWhRUlgxNXF5eS1ZQnk2TTNvMWJGY096VW1KMkJHbTc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xNi1xUEY2QlVsQ1liV2xDTFdRUnhGQktINzdRRHdJeDQ0VEV2VEIyeFNjTmpCTlZTbkxvX09ucE5vMUczY0ZqVmwzbTNlQ2swVHhHT0ZGd2FTZw?oc=5",
    "sumber": "bernama",
    "masa": "2027-01-02T08:57:00Z",
    "ringkasan": "",
@@ -57,6 +133,19 @@
    "kategori": [
     "murid",
     "keselamatan"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "d6437bea654d",
+   "tajuk": "Pupils Welfare - The Star",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KdlpnUEJmZkk3amJkX3BSdi1fb1h0THQxWTB0ZzdsYVN6OHZ1U0lIWjIxLVVnQkJUaGNSbDN5MFJGVnlIcUVIR1BHT0VKZVRvVkZVemVhcE9MV2xfMzhvMGdmR3NQbHM?oc=5",
+   "sumber": "thestar",
+   "masa": "2027-01-02T08:27:45Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
    ],
    "jenis": "berita"
   },
@@ -199,6 +288,21 @@
    "kumpulan": "0a89fa3ab516"
   },
   {
+   "id": "4c3a51c512d6",
+   "tajuk": "Pertiwi Sumbang Bantuan Persekolahan Kepada 150 Pelajar Di Masjid Tanah",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yQjMzV2FocW1lQnY0UU5RSTF6OXRDRmg5R25EMlljZFNCV0VtemMtODlQZUxWZXdQaTJqbWdBRjNkU0VSU0lLMTFwYkxqTkFOaWUzbG5GOWdEdw?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-02T06:51:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "854a20a29000",
    "tajuk": "Beri ruang KPT putuskan kemelut UTeM - Exco Melaka",
    "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455787/beri-ruang-kpt-putuskan-kemelut-utem-exco-melaka",
@@ -247,7 +351,9 @@
    "jenis": "berita",
    "disemak": true,
    "isi_sokong": true,
-   "lokasi": "my"
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "5ca796efd369"
   },
   {
    "id": "c26c11f3e102",
