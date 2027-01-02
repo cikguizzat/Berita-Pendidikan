@@ -2,6 +2,180 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "a372df62832b",
+   "tajuk": "Murid tahun satu tak sepatutnya pulang 6.50 petang",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa3ZvS25XZWdoa3c1emhiSUhVN3VmU3VvcGFtN1ZEckpXaVRKN3E5UDdWbHRsSlBYV2UxdFA1MDZkVkhadUNRYUVjZkpUbjBZYmRvWGdTY3RtaE8xUU1JOVlRWG5lTVVZQXcwcEVOMDZ0UUowZTIyd3VwRE0wcTJDXzJ4T3JPYWVDN3l3TC05MnYxMDhqTDZjSA?oc=5",
+   "sumber": "utusan",
+   "masa": "2027-01-02T05:33:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita"
+  },
+  {
+   "id": "820ad7f5db33",
+   "tajuk": "Making room for six-year-olds — Penang, Melaka and Sarawak add 389 classrooms ahead of school reopening",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/02/making-room-for-six-year-olds-penang-melaka-and-sarawak-add-389-classrooms-ahead-of-school-reopening/249287",
+   "sumber": "malaymail",
+   "masa": "2027-01-02T05:24:00Z",
+   "ringkasan": "KUALA LUMPUR, Jan 2 — In line with the intake of Year One pupils for the 2027 school session, including the six-year-old cohort, various measures have been taken by the state education departments (JPN) to expand school…",
+   "bahasa": "en",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "0ef31542a990",
+   "tajuk": "Even with RM200 school aid, Malaysian parents reuse uniforms and bags to keep spending in check",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/02/even-with-rm200-school-aid-malaysian-parents-reuse-uniforms-and-bags-to-keep-spending-in-check/249282",
+   "sumber": "malaymail",
+   "masa": "2027-01-02T05:14:00Z",
+   "ringkasan": "SIBU, Jan 2 — Parents are carefully planning their back-to-school purchases to avoid placing an additional strain on household budgets, even with the RM200 per-student Early Schooling Assistance (BAP) provided by the…",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah",
+    "bantuan"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "21a1dc2983fc",
+   "tajuk": "Back-to-school relief for parents as Malaysian school bus operators’ federation rules out fare hike for 2027",
+   "url": "https://www.malaymail.com/news/malaysia/2027/01/02/back-to-school-relief-for-parents-as-malaysian-school-bus-operators-federation-rules-out-fare-hike-for-2027/249279",
+   "sumber": "malaymail",
+   "masa": "2027-01-02T05:10:00Z",
+   "ringkasan": "KUALA LUMPUR, Jan 2 — Parents juggling the cost of new uniforms, shoes and stationery have been given some welcome news ahead of the new school year.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "45f5315ab4f6",
+   "tajuk": "Parents walk 20km for five hours to send children to school",
+   "url": "https://www.nst.com.my/news/regional/2027/01/1610805/parents-walk-20km-five-hours-send-children-school",
+   "sumber": "nst",
+   "masa": "2027-01-02T05:08:57Z",
+   "ringkasan": "KOTA MARUDU: Some parents from Kampung Magandai, about 70km from here, have to trek through forests, climb hills and cross rivers for more than five hours just to send their children to the hostel at SK Magandai.",
+   "bahasa": "en",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true
+  },
+  {
+   "id": "08ba67e49575",
+   "tajuk": "Tiada kenaikan tambang bas sekolah tahun ini - GPBSM",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455749/tiada-kenaikan-tambang-bas-sekolah-tahun-ini-gpbsm",
+   "sumber": "hmetro",
+   "masa": "2027-01-02T05:02:22Z",
+   "ringkasan": "Seremban: Gabungan Persatuan Pengusaha Bas Sekolah Malaysia (GPBSM) mengesahkan tiada kenaikan tambang bas sekolah bagi sesi persekolahan 2027, yang bermula esok dan Isnin ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "08ba67e49575"
+  },
+  {
+   "id": "3b4beffe12e7",
+   "tajuk": "Johor expecting 48,132 Year One students for 2027",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVjhkY3RLcG1uVWNwUVo3OXBXUHpSVEo2TWN6d3pyRUN0MTQtbm5vSDA3aGRkMWcwOGpVSW15c050dUt4amZydXdCM1RTUzdfM21NblRzRkpDRXlWVk9saXJIdERMYVdOMUlERzJOWHl1T3MwbWRvaDE2YmVkQmFfc25ZVFBteGdMLThoY3duMVh2ZzZhTWtTM0cyM0Zaa3M?oc=5",
+   "sumber": "thestar",
+   "masa": "2027-01-02T05:01:00Z",
+   "ringkasan": "",
+   "bahasa": "en",
+   "kategori": [
+    "murid"
+   ],
+   "jenis": "berita",
+   "kumpulan": "5a57fadbd0f4"
+  },
+  {
+   "id": "cd1b692510cf",
+   "tajuk": "Sesi sekolah tidak boleh tamat 6.50 petang – Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWE92Sm9fSHpUXzd4R3hGWFFycXNQRkJuUkVJa2JfNnUwRW9VLTZrYVo3OXJ4TEpOSWdvQjQtTHZrdGhyTkVZcjAyVWJtQzVySDR3X09IZ2k2SzhENEpVdDNsSE9nSFpWbVZLMVh4ckcwVnlJSFZLa2JLeGF1R0lnc2g1U1QxbGFVWXZISA?oc=5",
+   "sumber": "awani",
+   "masa": "2027-01-02T04:54:19Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "kumpulan": "8a5653069812"
+  },
+  {
+   "id": "cafcd4db9670",
+   "tajuk": "Tiada kenaikan tambang bas sekolah tahun ini",
+   "url": "https://www.bharian.com.my/berita/nasional/2027/01/1786250/tiada-kenaikan-tambang-bas-sekolah-tahun-ini",
+   "sumber": "bharian",
+   "masa": "2027-01-02T04:51:01Z",
+   "ringkasan": "SEREMBAN: Gabungan Persatuan Pengusaha Bas Sekolah Malaysia (GPBSM) mengesahkan tiada kenaikan tambang bas sekolah bagi sesi persekolahan 2027 yang bermula esok dan Isnin ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "kumpulan": "08ba67e49575"
+  },
+  {
+   "id": "959ffc316e4b",
+   "tajuk": "Murid Tahun Satu di Melaka teruja mulakan persekolahan",
+   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/murid-tahun-satu-di-melaka-teruja-mulakan-persekolahan/",
+   "sumber": "rtm",
+   "masa": "2027-01-02T04:39:36Z",
+   "ringkasan": "TANGGA BATU, 2 Januari – Wajah ceria dan penuh keterujaan jelas terpancar pada murid Tahun Satu yang memulakan langkah pertama ke alam persekolahan rendah di Melaka, hari ini.",
+   "bahasa": "ms",
+   "kategori": [
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my"
+  },
+  {
+   "id": "0e3d5ce72211",
+   "tajuk": "KPM Pantau Jadual Sekolah, Tidak Wajar Murid Pulang 6.50 Petang",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBudDV0ZjNFS0lCX0g1Qlh0TWR0WlpiOFppQUtWcHhubUtFWHVTTlRnblJRdGtNOGFkOVlUWXkyYkVTN1FTcVB1OGRpZnpFR19Pb0FmRUhDc0N2NFVLcmc?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-02T04:38:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "murid",
+    "sekolah"
+   ],
+   "jenis": "berita"
+  },
+  {
    "id": "45a0b653e550",
    "tajuk": "BAP : Sekolah tidak perlu guna dana sendiri",
    "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/bap-sekolah-tidak-perlu-guna-dana-sendiri/",
@@ -19,19 +193,19 @@
    "lokasi": "my"
   },
   {
-   "id": "140df1f15d45",
-   "tajuk": "Penyediaan infrastruktur sekolah siap lebih 90 peratus - Fadhlina",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd010NDVRUGd0SE1BRGtER21tclpqZVVCek9FcVNNVEJNckY5SzBUWFlSX3ZGLXFPcWNham1oTk9MVXU4Y1NCd0x3UkhLdzZra0liUGY3M2hFOGUtUVBMTFBFaGU2RnY5Y21tQWxKQUNsM2xKM3pJamdkODZlS19KTnNtOEZyNUxnLVQ3bldTV25uZ1d0ZW93UHNoWVpwenR3R09QTy1iLW1xQQ?oc=5",
-   "sumber": "awani",
-   "masa": "2027-01-02T04:30:00Z",
+   "id": "868b5f241390",
+   "tajuk": "No school should dismiss pupils as late as 6.50pm, says Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzlyOHd1djlxOU52bVBRMWpDNzBUc1oxQ2U1M1Q1YmZaN2tEd1Voc1NzZDdWTXNqQjExb3FIV1RPLVM4Y3lGTGk3YU5pTERiSWpYeW9YNmdqUndaWFJrV2h2S3hHYzdxMzNOSV85OXN5VEs3eDQyNFNRRzZCWnhnRVYzUHBoNHk0RTFlUnM4bklGNGkzYTBadVNjOElkQ29BU0xHemJTNERoY3JnVi15czRn?oc=5",
+   "sumber": "thestar",
+   "masa": "2027-01-02T04:31:00Z",
    "ringkasan": "",
-   "bahasa": "ms",
+   "bahasa": "en",
    "kategori": [
     "kementerian",
+    "murid",
     "sekolah"
    ],
-   "jenis": "berita",
-   "kumpulan": "2f6a7172293c"
+   "jenis": "berita"
   },
   {
    "id": "084a6358e23a",
@@ -48,6 +222,21 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my"
+  },
+  {
+   "id": "f529b5f58085",
+   "tajuk": "Penyediaan Infrastruktur Sekolah Siap Lebih 90 Peratus - Fadhlina",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtdmp3UVlNYXJLN1ZlYVlMc1BOWHZKWjJaemNqekFTQWlVWFE3TU5FbnVqNmFsWWpva0l0X01ONUcwb1hBazhLNmJYMDJ2NjhMSGdqdnBKLUc?oc=5",
+   "sumber": "bernama",
+   "masa": "2027-01-02T04:17:00Z",
+   "ringkasan": "",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "kumpulan": "2f6a7172293c"
   },
   {
    "id": "2f6a7172293c",
