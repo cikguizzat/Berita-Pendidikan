@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-02T03:19:28Z",
+ "dikemaskini": "2027-01-02T03:41:15Z",
  "suapan": {
   "berjaya": 71,
   "gagal": [
@@ -123,9 +123,9 @@
  "isu": [
   "2f75442041ae",
   "811e18fd711d",
+  "c5f3d6bd8e5f",
   "8a5653069812",
-  "5261a76cb9a1",
-  "6e14100e3b0e"
+  "5261a76cb9a1"
  ],
  "jejak": [
   {
@@ -552,15 +552,15 @@
      "tarikh": "2027-01-02",
      "peristiwa": [
       {
-       "tajuk": "Schools must end classes by 6.25pm, Fadhlina says amid concerns over late dismissal for Year One pupils",
-       "url": "https://www.malaymail.com/news/malaysia/2027/01/02/schools-must-end-classes-by-625pm-fadhlina-says-amid-concerns-over-late-dismissal-for-year-one-pupils/249258",
-       "sumber": "malaymail",
+       "tajuk": "Sufficient teachers and facilities for Year One intake, Fadhlina assures parents",
+       "url": "https://www.nst.com.my/news/nation/2027/01/1610761/sufficient-teachers-and-facilities-year-one-intake-fadhlina-assures",
+       "sumber": "nst",
        "bahasa": "en",
        "lain": [
         {
-         "tajuk": "Sufficient teachers and facilities for Year One intake, Fadhlina assures parents",
-         "url": "https://www.nst.com.my/news/nation/2027/01/1610761/sufficient-teachers-and-facilities-year-one-intake-fadhlina-assures",
-         "sumber": "nst",
+         "tajuk": "Schools must end classes by 6.25pm, Fadhlina says amid concerns over late dismissal for Year One pupils",
+         "url": "https://www.malaymail.com/news/malaysia/2027/01/02/schools-must-end-classes-by-625pm-fadhlina-says-amid-concerns-over-late-dismissal-for-year-one-pupils/249258",
+         "sumber": "malaymail",
          "bahasa": "en"
         }
        ]
@@ -1140,6 +1140,9 @@
  "gabungan_ragu": [
   [
    [
+    "c5f3d6bd8e5f"
+   ],
+   [
     "90d58d2f6131"
    ],
    [
@@ -1175,6 +1178,13 @@
    "tajuk": "3,404 kanak-kanak usia 6 tahun antara 20,344 murid daftar Tahun Satu di Negeri Sembilan",
    "url": "https://www.bharian.com.my/berita/nasional/2026/12/1783435/3404-kanak-kanak-usia-6-tahun-antara-20344-murid-daftar-tahun-satu",
    "sumber": "bharian",
+   "bahasa": "ms",
+   "tarikh": "2027-01-04"
+  },
+  {
+   "tajuk": "Persiapan sesi persekolahan baharu berjalan lancar - Fadhlina",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455711/persiapan-sesi-persekolahan-baharu-berjalan-lancar-fadhlina",
+   "sumber": "hmetro",
    "bahasa": "ms",
    "tarikh": "2027-01-04"
   },
@@ -1289,16 +1299,28 @@
    "sumber": "rtm",
    "bahasa": "ms",
    "tarikh": "2027-12-28"
-  },
-  {
-   "tajuk": "Sekolah tidak dibenarkan memotong wang BAP",
-   "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sekolah-tidak-dibenarkan-memotong-wang-bap/",
-   "sumber": "rtm",
-   "bahasa": "ms",
-   "tarikh": "2027-12-29"
   }
  ],
  "berita": [
+  {
+   "id": "c5f3d6bd8e5f",
+   "tajuk": "Persiapan sesi persekolahan baharu berjalan lancar - Fadhlina",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455711/persiapan-sesi-persekolahan-baharu-berjalan-lancar-fadhlina",
+   "sumber": "hmetro",
+   "masa": "2027-01-02T03:25:37Z",
+   "ringkasan": "Kepala Batas: Segala persiapan menjelang pembukaan sesi persekolahan baharu bermula 4 Januari ini berada dalam keadaan siap siaga sepenuhnya.",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "c5f3d6bd8e5f"
+  },
   {
    "id": "8a5653069812",
    "tajuk": "Tiada sekolah dibenarkan tamat sesi pembelajaran jam 6.50 petang - Fadhlina",
@@ -1335,8 +1357,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "90d58d2f6131"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "4108ed6c4965",
@@ -1370,7 +1391,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "90d58d2f6131"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "c7d40db35956",
@@ -13355,9 +13376,9 @@
    "jenis": "berita"
   },
   {
-   "id": "bc088d0532c8",
+   "id": "9d0663ae7395",
    "tajuk": "KPM, LP perlu audit SOP peperiksaan elak kebocoran berulang",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSUpOd1gtZ1ZiOTN1ajZnTWJJNWRxZW5sSE4xdkQ4ZWtfNy1ZcjZWR2FsM3l1Wk14QUN3UDFmU0U5eVZTMUtsMlY4STEzNTNUVmMyZGFpa2ZNM1NHcm5FSV9LNGJ6bWl5U20wN3Z2RV94dnU5d0FQdlQteTFfX25rc3hUbFE1ZkxUYzhyTjlYVy1kMUFTZHZ2OEY0cGxjb21ZV09zeF81aC1mN3RHUmfSAbMBQVVfeXFMT0ctWVNMUWFhRjlVSnhwdGpPdGxoMnF0SktlbjJTYW5jbWtaN3ZnSk9Nd0thbm55VElwcm9lWVd1cG8xeFFVNGNmWTlUX1FtYjVSWVFKZG9meFpqaFB5Q0NFa3p0eFYwWFdzVGg3RkMyRUNlRzVhYjNzT0FBRzlEcVFoWXJic3hNcGpOVjNza1BOZ3Z2NDBHOHdDQU5JQXRqLUMtdWVtNEZhZ1MtUzdmZXVfNWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzJkVm53VUM4YTB4R2FTd0I0cDlSeUV1WGREY05oNll2TjU3bkxnN3dqbHFUd3M5QTVsSFZmekhnWU80c2s1NnBRWHBYcXc5UDR3aEljM0NmNUZFbnZYVUJKUXpvTkhNMGNFTVU1S2pKb25xdU5BNkpxNktMUEJOUFhmR3hEOXFvUHRlMDlKcGxwUUYteGRVYzF3WVlYbE9ucnRNRzlwNUpOVHNXY2fSAbMBQVVfeXFMTnRhOEdwSXRjX2lsQVE1a2NjTlFYYThHbmdadWx5cXloNV94QldvV0pTNWh3SEY0czdMYmhQYXprQ1l3LWFwbl9yWTlQUV90bnp3ZkZvejg2cWR0SGJFeFpBbm9EM0pMY0l4OW1WOTBMUGNxMjNkdFlTa01iMFBER1haR1FkYUhIcGhUZXNkaFYwbU5RUXlGdlVzT09iSTRwcFNsSm1DWDdNbjhha0JISFJHSVU?oc=5",
    "sumber": "hmetro",
    "masa": "2026-12-03T08:00:00Z",
    "ringkasan": "",
@@ -14054,6 +14075,15 @@
   }
  ],
  "ditolak": [
+  {
+   "tajuk": "Schools Term - The Star",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11XzdoSERtdjU1c0otOUZWd1l3emNwdHBrS1J0TFVyM1VzNmU1aWhKdWQ0ZkotaW4zbnNwOHB2M05ERmJBQ3d3ZzBvQ2xWdlZrRFItRXNUU1o0SFVOM2VUeGNZSTg?oc=5",
+   "sumber": "thestar",
+   "masa": "2027-01-02T02:45:13Z",
+   "ringkasan": "",
+   "sebab": "tiada kata sokongan",
+   "hiburan": false
+  },
   {
    "tajuk": "Smooth sailing on Malaysia’s highways this morning, but LLM expects heavier traffic tomorrow ahead of school reopening",
    "url": "https://www.malaymail.com/news/malaysia/2027/01/02/smooth-sailing-on-malaysias-highways-this-morning-but-llm-expects-heavier-traffic-tomorrow-ahead-of-school-reopening/249238",

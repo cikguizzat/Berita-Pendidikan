@@ -2,6 +2,25 @@
  "bulan": "2027-01",
  "berita": [
   {
+   "id": "c5f3d6bd8e5f",
+   "tajuk": "Persiapan sesi persekolahan baharu berjalan lancar - Fadhlina",
+   "url": "https://www.hmetro.com.my/mutakhir/2027/01/1455711/persiapan-sesi-persekolahan-baharu-berjalan-lancar-fadhlina",
+   "sumber": "hmetro",
+   "masa": "2027-01-02T03:25:37Z",
+   "ringkasan": "Kepala Batas: Segala persiapan menjelang pembukaan sesi persekolahan baharu bermula 4 Januari ini berada dalam keadaan siap siaga sepenuhnya.",
+   "bahasa": "ms",
+   "kategori": [
+    "kementerian",
+    "sekolah"
+   ],
+   "jenis": "berita",
+   "disemak": true,
+   "isi_sokong": true,
+   "lokasi": "my",
+   "utama": true,
+   "kumpulan": "c5f3d6bd8e5f"
+  },
+  {
    "id": "8a5653069812",
    "tajuk": "Tiada sekolah dibenarkan tamat sesi pembelajaran jam 6.50 petang - Fadhlina",
    "url": "https://www.hmetro.com.my/utama/2027/01/1455707/tiada-sekolah-dibenarkan-tamat-sesi-pembelajaran-jam-650-petang-fadhlina",
@@ -37,8 +56,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "utama": true,
-   "kumpulan": "90d58d2f6131"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "4108ed6c4965",
@@ -72,7 +90,7 @@
    "disemak": true,
    "isi_sokong": true,
    "lokasi": "my",
-   "kumpulan": "90d58d2f6131"
+   "kumpulan": "c5f3d6bd8e5f"
   },
   {
    "id": "c7d40db35956",
